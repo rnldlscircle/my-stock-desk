@@ -1,8 +1,11 @@
 name: 관심종목 변경
-# 사이트(폰)에서 버튼을 누르면 GitHub API로 이 워크플로를 실행 → config.json 수정 → 분석 → 배포
-run-name: "관심종목 ${{ inputs.action }} · ${{ inputs.request_id }}"
+# 사이트의 관심종목 버튼 → ① GitHub 이슈 "watch add TSLA 테슬라" 제출(토큰 불필요) 또는 ② 토큰으로 직접 실행
+# → config.json 수정 → 분석 → 배포 → (이슈면) 자동으로 닫기
+run-name: "${{ github.event_name == 'issues' && github.event.issue.title || format('관심종목 {0} · {1}', inputs.action, inputs.request_id) }}"
 
 on:
+  issues:
+    types: [opened]
   workflow_dispatch:
     inputs:
       action:
@@ -25,6 +28,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 # 정기 업데이트와 같은 그룹 → 동시에 config/데이터를 고치지 않도록 순서대로 실행
 concurrency:
@@ -33,6 +37,10 @@ concurrency:
 
 jobs:
   watch:
+    # 공개 저장소라 누구나 이슈를 열 수 있음 → 저장소 주인이 연 "watch ..." 이슈만 처리
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (github.event.issue.author_association == 'OWNER' && startsWith(github.event.issue.title, 'watch '))
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -49,12 +57,13 @@ jobs:
         id: w
         # 입력값은 ${{ }}로 스크립트에 직접 넣지 않고 환경변수로 전달 (명령어 주입 방지)
         env:
+          WATCH_TITLE: ${{ github.event.issue.title }}
           WATCH_ACTION: ${{ inputs.action }}
           WATCH_SYMBOL: ${{ inputs.symbol }}
           WATCH_NAME: ${{ inputs.name }}
         run: node src/watch-cli.js
 
-      - name: 시세·지표 (추가 시 뉴스 분석까지)
+      - name: 시세·지표 (추가·분석 시 뉴스 분석까지)
         run: node src/run.js "$MODE"
         env:
           MODE: ${{ steps.w.outputs.mode }}
@@ -64,15 +73,27 @@ jobs:
       - name: 저장
         env:
           SYM: ${{ steps.w.outputs.symbol }}
-          ACT: ${{ inputs.action }}
         run: |
           git config user.name "dashboard-bot"
           git config user.email "actions@users.noreply.github.com"
           git add config.json site/data state
           git diff --cached --quiet && exit 0
-          git commit -m "watch: $ACT $SYM"
+          git commit -m "watch: $SYM"
           git pull --rebase
           git push
+
+      - name: 요청 이슈 닫기
+        if: always() && github.event_name == 'issues'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NUM: ${{ github.event.issue.number }}
+          STATUS: ${{ job.status }}
+        run: |
+          if [ "$STATUS" = "success" ]; then
+            gh issue close "$NUM" -R "$GITHUB_REPOSITORY" -c "✅ 반영 완료 · 1~2분 뒤 사이트에 보여요"
+          else
+            gh issue close "$NUM" -R "$GITHUB_REPOSITORY" -r "not planned" -c "⚠ 처리하지 못했어요 · 티커가 맞는지 확인해 주세요 (국내는 종목코드 6자리)"
+          fi
 
   deploy:
     needs: watch

@@ -253,9 +253,9 @@ const GH_REPO = location.hostname.endsWith('.github.io')
   ? `${location.hostname.split('.')[0]}/${location.pathname.split('/')[1]}` : 'rnldlscircle/my-stock-desk';
 S.gh = localStorage.getItem('gh-token') || null;
 S.pending = JSON.parse(localStorage.getItem('gh-pending') || 'null');
-const canWatch = () => S.api || !!S.gh;
+const canWatch = () => true; // 로컬 서버 → 토큰 → GitHub 이슈 요청서 순으로 자동 선택
 const ghFetch = (p, opt = {}) => fetch(`https://api.github.com/repos/${GH_REPO}${p}`, {
-  ...opt, headers: { accept: 'application/vnd.github+json', authorization: `Bearer ${S.gh}`, 'x-github-api-version': '2022-11-28', ...(opt.body ? { 'content-type': 'application/json' } : {}) },
+  ...opt, headers: { accept: 'application/vnd.github+json', ...(S.gh ? { authorization: `Bearer ${S.gh}` } : {}), 'x-github-api-version': '2022-11-28', ...(opt.body ? { 'content-type': 'application/json' } : {}) },
 });
 const ACT_KO = { add: '추가', remove: '제거', owned: '보유 표시', unowned: '보유 해제', analyze: '뉴스 분석' };
 
@@ -273,6 +273,18 @@ async function ghDispatch(act, sym, name) {
   pollPending();
 }
 
+// 토큰 없이: 제목이 채워진 GitHub 이슈 작성 화면을 열고, 사용자가 Submit → watch.yml이 처리 후 자동으로 닫음
+function issueRequest(act, sym, name) {
+  const title = ['watch', act, act === 'analyze' ? 'ALL' : sym, name].filter(Boolean).join(' ');
+  const body = '내 주식 데스크에서 자동으로 만든 요청서예요.\n**Submit new issue** 를 누르면 1~2분 뒤 사이트에 반영되고, 이 이슈는 자동으로 닫혀요.\n\n(제목은 고치지 마세요)';
+  window.open(`https://github.com/${GH_REPO}/issues/new?title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`, '_blank', 'noopener');
+  S.pending = { act, sym: act === 'analyze' ? '' : sym, wf: 'watch.yml', mode: 'issue', title: title.toLowerCase(), at: Date.now() };
+  localStorage.setItem('gh-pending', JSON.stringify(S.pending));
+  toast('📝 GitHub 요청서가 열렸어요 → 초록색 Submit 버튼을 누르고 이 앱으로 돌아오세요');
+  pollT = setTimeout(pollPending, 20e3);
+  renderSearch(); renderTech();
+}
+
 let pollT = null;
 function finishPending(msg) {
   S.pending = null; localStorage.removeItem('gh-pending'); clearTimeout(pollT);
@@ -281,14 +293,18 @@ function finishPending(msg) {
 }
 async function pollPending() {
   clearTimeout(pollT);
-  const p = S.pending; if (!p || !S.gh) return;
+  const p = S.pending; if (!p) return;
   renderSearch(); renderTech();
   if (Date.now() - p.at > 15 * 60e3) return finishPending('⚠ 15분이 지나도 끝나지 않았어요. GitHub Actions 화면에서 확인해 주세요.');
   try {
     const since = new Date(p.at - 60e3).toISOString();
-    const r = await ghFetch(`/actions/workflows/${p.wf}/runs?event=workflow_dispatch&per_page=10&created=%3E%3D${since}`);
+    const ev = p.mode === 'issue' ? 'issues' : 'workflow_dispatch';
+    const r = await ghFetch(`/actions/workflows/${p.wf}/runs?event=${ev}&per_page=10&created=%3E%3D${since}`);
     const runs = (await r.json()).workflow_runs ?? [];
-    const run = p.wf === 'watch.yml' ? runs.find((x) => x.display_title?.includes(p.id)) : runs[0]; // 최신순
+    const run = p.mode === 'issue' ? runs.find((x) => x.display_title?.toLowerCase().startsWith(p.title))
+      : p.wf === 'watch.yml' ? runs.find((x) => x.display_title?.includes(p.id)) : runs[0]; // 최신순
+    // 요청서를 제출하지 않고 돌아온 경우: 7분 동안 실행이 없으면 대기 해제
+    if (!run && p.mode === 'issue' && Date.now() - p.at > 7 * 60e3) return finishPending('ℹ 요청서가 제출되지 않은 것 같아요. 다시 하려면 버튼을 한 번 더 눌러 주세요');
     if (run?.status === 'completed') {
       if (run.conclusion !== 'success') {
         return finishPending(p.act === 'add' ? `⚠ ${p.sym} 추가 실패 · 티커가 맞는지 확인해 주세요 (국내는 종목코드 6자리)` : `⚠ ${ACT_KO[p.act]} 실패 (${run.conclusion})`);
@@ -303,8 +319,10 @@ async function pollPending() {
       }
     }
   } catch { /* 일시적 네트워크 오류는 다음 확인 때 재시도 */ }
-  pollT = setTimeout(pollPending, 15e3);
+  pollT = setTimeout(pollPending, S.gh ? 15e3 : 20e3); // 토큰 없으면 공개 API 한도(시간당 60회) 고려
 }
+// GitHub 화면에서 돌아오면 바로 진행 상황 확인
+document.addEventListener('visibilitychange', () => { if (!document.hidden && S.pending) pollPending(); });
 
 function renderGhSetup() {
   const el = $('#gh-setup'); if (!el) return;
@@ -312,7 +330,8 @@ function renderGhSetup() {
   el.innerHTML = S.gh
     ? `<div class="gh-on">📱 이 기기에서 관심종목 관리 <b>켜짐</b> <span class="hint">· 추가/제거는 GitHub에서 1~2분 걸려 반영돼요</span>
         <button class="btn-ghost sm" id="gh-off">이 기기에서 끄기</button></div>`
-    : `<details class="gh-box"><summary>📱 폰에서도 관심종목 추가·제거하기 (처음 한 번 설정)</summary>
+    : `<details class="gh-box"><summary>⚡ (선택) 요청서 없이 버튼 한 번으로 끝내기 · 토큰 등록</summary>
+        <p class="hint">토큰 없이도 관심종목 추가·제거는 돼요(GitHub 요청서에서 Submit). 그 단계까지 없애고 싶을 때만 아래처럼 토큰을 등록하세요.</p>
         <ol>
           <li>GitHub → Settings → Developer settings → <b>Fine-grained tokens</b> → Generate new token
             <a class="more" href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">바로 열기 ↗</a></li>
@@ -360,7 +379,7 @@ function suggest(q) {
       ...rem.map((x) => `<button class="sg" data-s="${esc(x.symbol)}" data-n="${esc(x.name)}"><b>${esc(x.symbol)}</b><span>${esc(x.name)}</span><em>${esc(x.exchange ?? '')} · ${x.type === 'ETF' ? 'ETF' : '주식'}</em></button>`),
       // 로컬 서버가 없으면 Yahoo 검색을 못 하므로, 티커처럼 생긴 입력은 그대로 열 수 있게
       !S.api && /^[A-Za-z]{1,5}(\.[A-Za-z]{1,2})?$|^\d{6}$/.test(q) && !local.some((x) => x.symbol.toLowerCase() === lq)
-        ? `<button class="sg" data-s="${esc(/^\d{6}$/.test(q) ? q + '.KS' : q.toUpperCase())}"><b>${esc(q.toUpperCase())}</b><span>티커로 열기</span><em>${S.gh ? '관심종목 추가 가능' : '분석 전 종목'}</em></button>` : '',
+        ? `<button class="sg" data-s="${esc(/^\d{6}$/.test(q) ? q + '.KS' : q.toUpperCase())}"><b>${esc(q.toUpperCase())}</b><span>티커로 열기</span><em>관심종목 추가 가능</em></button>` : '',
       loading ? '<div class="sg-note">Yahoo에서 찾는 중…</div>' : '',
       `<button class="sg kw" data-k="${esc(q)}">📄 사이트 안에서 “${esc(q)}” 검색 <span>기사 · 브리핑 · 일정</span></button>`,
     ].join('');
@@ -443,9 +462,10 @@ async function watchAction(act, sym, extra) {
   if (S.busy) return;
   if (S.pending) return toast(`⏳ 이전 요청(${S.pending.sym ?? ''} ${ACT_KO[S.pending.act]})을 반영하는 중이에요. 끝난 뒤 다시 눌러 주세요`);
   if (act === 'remove' && !confirm(`${sym}을(를) 분석 종목에서 제거할까요?\n제거하면 대시보드 모든 화면에서 사라지고 트래킹이 멈춥니다.`)) return;
-  if (!S.api && S.gh) { // 폰(공개 사이트): GitHub에서 실행
+  if (!S.api) { // 공개 사이트(폰·PC): GitHub에서 실행
     if (act === 'owned') act = extra === '1' ? 'owned' : 'unowned';
     if (act === 'analyze' && !confirm('뉴스 수집 + Claude 호재/악재 분석을 실행할까요? (1~2분, 약 $0.01)')) return;
+    if (!S.gh) return issueRequest(act, sym, act === 'add' ? extra : ''); // 토큰 없음 → 요청서 (await 전에 열어야 팝업 차단 안 됨)
     try {
       await ghDispatch(act, sym, act === 'add' ? extra : '');
       toast(`📤 ${sym ?? ''} ${ACT_KO[act]} 요청 보냄 · GitHub에서 처리 후 1~2분 뒤 자동 반영돼요`);
@@ -508,7 +528,7 @@ function renderSearch() {
     ? '🟢 로컬 서버 연결됨 · 아무 종목이나 실시간 조회하고 관심종목으로 추가할 수 있어요. 국내 종목은 종목코드(예: 005930)로 검색하세요.'
     : S.gh
       ? '📱 이 기기에서 관심종목 관리 켜짐 · 티커(예: NVDA)나 국내 종목코드(예: 005930)를 입력하고 Enter → 관심종목 추가. 처음 보는 종목의 차트·지표는 추가한 뒤에 생겨요.'
-      : '⚪ 분석 중인 종목·지수·섹터와 사이트 안의 기사를 검색할 수 있어요. 관심종목 추가·제거는 아래 📱 설정을 한 번 하면 폰에서도 돼요.');
+      : '⭐ 티커(예: NVDA)나 국내 종목코드(예: 005930)를 입력하고 Enter → 관심종목 추가. 버튼을 누르면 GitHub 요청서가 열리고, Submit 한 번이면 1~2분 뒤 반영돼요 (GitHub 로그인 필요).');
   renderGhSetup();
   renderWatchList();
   if (S.kw) return renderKeyword(root, S.kw);
@@ -545,9 +565,9 @@ function renderSearch() {
     const known = knownSymbols().find((x) => x.symbol === sym);
     root.innerHTML = S.api
       ? `<article class="panel"><p class="empty">⏳ ${esc(sym)} 시세·지표·뉴스를 불러오는 중…</p></article>`
-      : known || !S.gh ? `<article class="panel"><p class="empty">${known ? `${esc(known.name)}은(는) 지수·섹터 항목이에요. 추세 스캐너에서 지표를 볼 수 있어요. <a class="more" href="#scan">추세 스캐너 →</a>` : `${esc(sym)}은(는) 아직 분석 중인 종목이 아니에요. 아래 📱 설정을 하면 이 화면에서 바로 관심종목으로 추가할 수 있어요.`}</p></article>`
+      : known ? `<article class="panel"><p class="empty">${known ? `${esc(known.name)}은(는) 지수·섹터 항목이에요. 추세 스캐너에서 지표를 볼 수 있어요. <a class="more" href="#scan">추세 스캐너 →</a>` : `${esc(sym)}은(는) 아직 분석 중인 종목이 아니에요. 아래 📱 설정을 하면 이 화면에서 바로 관심종목으로 추가할 수 있어요.`}</p></article>`
       : `<article class="panel add-card"><div class="panel-head"><h2>${esc(sym)}</h2><span class="hint">아직 분석 중인 종목이 아니에요</span></div>
-          <p class="hint">관심종목으로 추가하면 GitHub에서 종목을 확인한 뒤 시세·차트·지표·일정을 계산하고 최근 뉴스를 호재/악재로 분류해요 (1~2분, 약 $0.01). 티커가 틀리면 추가되지 않아요.</p>
+          <p class="hint">관심종목으로 추가하면 GitHub에서 종목을 확인한 뒤 시세·차트·지표·일정을 계산하고 최근 뉴스를 호재/악재로 분류해요 (1~2분, 약 $0.01). 티커가 틀리면 추가되지 않아요.${S.gh ? '' : ' 버튼을 누르면 GitHub 요청서가 열려요 → Submit.'}</p>
           <div class="wb">${watchButtons(sym, S.selName)}</div></article>`;
     return;
   }
