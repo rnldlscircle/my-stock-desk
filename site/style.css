@@ -506,3 +506,19 @@ mark { background: color-mix(in srgb, var(--warn) 35%, transparent); color: inhe
   .search-box input { width: 100%; }
   .legend { margin-left: 0; }
 }
+
+/* ---------- 폰에서 관심종목 관리 (GitHub 원격 실행) ---------- */
+.gh-pending { margin: 0 0 8px; padding: 10px 12px; border: 1px solid var(--warn); border-radius: 8px; background: color-mix(in srgb, var(--warn) 12%, transparent); color: var(--text); }
+.gh-pending::after { content: ''; display: inline-block; width: 10px; height: 10px; margin-left: 8px; border: 2px solid var(--warn); border-right-color: transparent; border-radius: 50%; animation: ghspin .8s linear infinite; vertical-align: -1px; }
+@keyframes ghspin { to { transform: rotate(360deg); } }
+#gh-setup { margin-top: 14px; }
+#gh-setup:empty { display: none; }
+.gh-box { border: 1px dashed var(--border); border-radius: 8px; padding: 10px 14px; }
+.gh-box summary { cursor: pointer; font-weight: 600; color: var(--accent-tx); }
+.gh-box ol { margin: 10px 0; padding-left: 20px; line-height: 1.8; font-size: 13px; }
+.gh-form { display: flex; gap: 8px; margin: 6px 0; }
+.gh-form input { flex: 1; min-width: 0; padding: 8px 10px; border: 1px solid var(--border); border-radius: 6px; background: var(--bg); color: var(--text); font: inherit; }
+.gh-on { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 13px; }
+.gh-on .btn-ghost { margin-left: auto; }
+.add-card .wb { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 8px; }
+@media (max-width: 768px) { .add-card .wb .name-in { flex: 1 1 100%; } .add-card .wb .btn-watch { flex: 1; padding: 10px; } }

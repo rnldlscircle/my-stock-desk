@@ -1,0 +1,83 @@
+name: 관심종목 변경
+# 사이트(폰)에서 버튼을 누르면 GitHub API로 이 워크플로를 실행 → config.json 수정 → 분석 → 배포
+run-name: "관심종목 ${{ inputs.action }} · ${{ inputs.request_id }}"
+
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: 작업
+        type: choice
+        options: [add, remove, owned, unowned]
+        required: true
+      symbol:
+        description: 티커 (예 NVDA, 005930)
+        type: string
+        required: true
+      name:
+        description: 표시 이름 (선택)
+        type: string
+        default: ''
+      request_id:
+        description: 사이트가 진행 상황을 찾기 위한 요청 번호
+        type: string
+        default: manual
+
+permissions:
+  contents: write
+
+# 정기 업데이트와 같은 그룹 → 동시에 config/데이터를 고치지 않도록 순서대로 실행
+concurrency:
+  group: dashboard-update
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+
+      - name: 관심종목 변경
+        id: w
+        # 입력값은 ${{ }}로 스크립트에 직접 넣지 않고 환경변수로 전달 (명령어 주입 방지)
+        env:
+          WATCH_ACTION: ${{ inputs.action }}
+          WATCH_SYMBOL: ${{ inputs.symbol }}
+          WATCH_NAME: ${{ inputs.name }}
+        run: node src/watch-cli.js
+
+      - name: 시세·지표 (추가 시 뉴스 분석까지)
+        run: node src/run.js "$MODE"
+        env:
+          MODE: ${{ steps.w.outputs.mode }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+
+      - name: 저장
+        env:
+          SYM: ${{ steps.w.outputs.symbol }}
+          ACT: ${{ inputs.action }}
+        run: |
+          git config user.name "dashboard-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add config.json site/data state
+          git diff --cached --quiet && exit 0
+          git commit -m "watch: $ACT $SYM"
+          git pull --rebase
+          git push
+
+  deploy:
+    needs: watch
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/pages.yml

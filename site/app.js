@@ -246,6 +246,97 @@ const apiGet = (p) => fetch(p).then(async (r) => { const j = await r.json(); if 
 const apiSend = (method, p, body) => fetch(p, { method, headers: { 'content-type': 'application/json', 'x-desk': '1' }, body: body ? JSON.stringify(body) : undefined })
   .then(async (r) => { const j = await r.json(); if (!r.ok) throw new Error(j.error ?? r.status); return j; });
 const isTracked = (s) => holdingsList().some((h) => h.ticker === s);
+
+// ---------- 폰(공개 사이트)에서 관심종목 관리: GitHub Actions(watch.yml) 원격 실행 ----------
+// 토큰은 이 기기 브라우저(localStorage)에만 저장. 권한은 이 저장소의 Actions 실행뿐.
+const GH_REPO = location.hostname.endsWith('.github.io')
+  ? `${location.hostname.split('.')[0]}/${location.pathname.split('/')[1]}` : 'rnldlscircle/my-stock-desk';
+S.gh = localStorage.getItem('gh-token') || null;
+S.pending = JSON.parse(localStorage.getItem('gh-pending') || 'null');
+const canWatch = () => S.api || !!S.gh;
+const ghFetch = (p, opt = {}) => fetch(`https://api.github.com/repos/${GH_REPO}${p}`, {
+  ...opt, headers: { accept: 'application/vnd.github+json', authorization: `Bearer ${S.gh}`, 'x-github-api-version': '2022-11-28', ...(opt.body ? { 'content-type': 'application/json' } : {}) },
+});
+const ACT_KO = { add: '추가', remove: '제거', owned: '보유 표시', unowned: '보유 해제', analyze: '뉴스 분석' };
+
+async function ghDispatch(act, sym, name) {
+  const id = `${Date.now().toString(36)}${Math.random().toString(36).slice(2, 6)}`;
+  const [wf, inputs] = act === 'analyze'
+    ? ['update.yml', { mode: 'update' }]
+    : ['watch.yml', { action: act, symbol: sym, name: name ?? '', request_id: id }];
+  const r = await ghFetch(`/actions/workflows/${wf}/dispatches`, { method: 'POST', body: JSON.stringify({ ref: 'main', inputs }) });
+  if (r.status === 401) throw new Error('토큰이 만료됐거나 올바르지 않아요. 아래 "폰에서 관리" 설정에서 다시 등록해 주세요.');
+  if (r.status === 403 || r.status === 404) throw new Error('토큰 권한이 부족해요 (이 저장소의 Actions: Read and write 필요).');
+  if (!r.ok) throw new Error(`GitHub 응답 ${r.status}`);
+  S.pending = { id, act, sym, wf, at: Date.now() };
+  localStorage.setItem('gh-pending', JSON.stringify(S.pending));
+  pollPending();
+}
+
+let pollT = null;
+function finishPending(msg) {
+  S.pending = null; localStorage.removeItem('gh-pending'); clearTimeout(pollT);
+  if (msg) toast(msg);
+  renderSearch(); renderTech();
+}
+async function pollPending() {
+  clearTimeout(pollT);
+  const p = S.pending; if (!p || !S.gh) return;
+  renderSearch(); renderTech();
+  if (Date.now() - p.at > 15 * 60e3) return finishPending('⚠ 15분이 지나도 끝나지 않았어요. GitHub Actions 화면에서 확인해 주세요.');
+  try {
+    const since = new Date(p.at - 60e3).toISOString();
+    const r = await ghFetch(`/actions/workflows/${p.wf}/runs?event=workflow_dispatch&per_page=10&created=%3E%3D${since}`);
+    const runs = (await r.json()).workflow_runs ?? [];
+    const run = p.wf === 'watch.yml' ? runs.find((x) => x.display_title?.includes(p.id)) : runs[0]; // 최신순
+    if (run?.status === 'completed') {
+      if (run.conclusion !== 'success') {
+        return finishPending(p.act === 'add' ? `⚠ ${p.sym} 추가 실패 · 티커가 맞는지 확인해 주세요 (국내는 종목코드 6자리)` : `⚠ ${ACT_KO[p.act]} 실패 (${run.conclusion})`);
+      }
+      // 배포 직후엔 GitHub Pages 캐시(최대 10분)로 예전 데이터가 올 수 있어 반영될 때까지 재확인
+      await load();
+      const tracked = holdingsList().some((h) => h.ticker === p.sym || h.ticker === p.sym.replace(/\.KS$/, '.KQ'));
+      const done = p.act === 'add' ? tracked : p.act === 'remove' ? !tracked : true;
+      if (done || Date.now() - p.at > 12 * 60e3) {
+        if (p.act === 'add' && !isTracked(p.sym) && isTracked(p.sym.replace(/\.KS$/, '.KQ'))) S.sel = p.sym.replace(/\.KS$/, '.KQ');
+        return finishPending(done ? `✅ ${p.sym} ${ACT_KO[p.act]} 반영 완료` : '✅ 실행 완료 · 화면 반영이 늦으면 잠시 후 새로고침해 주세요');
+      }
+    }
+  } catch { /* 일시적 네트워크 오류는 다음 확인 때 재시도 */ }
+  pollT = setTimeout(pollPending, 15e3);
+}
+
+function renderGhSetup() {
+  const el = $('#gh-setup'); if (!el) return;
+  if (S.api) { el.innerHTML = ''; return; } // PC 로컬 서버에선 필요 없음
+  el.innerHTML = S.gh
+    ? `<div class="gh-on">📱 이 기기에서 관심종목 관리 <b>켜짐</b> <span class="hint">· 추가/제거는 GitHub에서 1~2분 걸려 반영돼요</span>
+        <button class="btn-ghost sm" id="gh-off">이 기기에서 끄기</button></div>`
+    : `<details class="gh-box"><summary>📱 폰에서도 관심종목 추가·제거하기 (처음 한 번 설정)</summary>
+        <ol>
+          <li>GitHub → Settings → Developer settings → <b>Fine-grained tokens</b> → Generate new token
+            <a class="more" href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">바로 열기 ↗</a></li>
+          <li>Repository access: <b>Only select repositories → ${esc(GH_REPO.split('/')[1])}</b></li>
+          <li>Permissions → Repository permissions → <b>Actions: Read and write</b> (다른 권한은 건드리지 않기)</li>
+          <li>Expiration은 1년 정도로 · 만든 토큰을 아래에 붙여넣기</li>
+        </ol>
+        <div class="gh-form"><input id="gh-token" type="password" placeholder="github_pat_…" autocomplete="off"><button class="btn-watch" id="gh-save">저장</button></div>
+        <p class="hint">토큰은 이 기기 브라우저에만 저장되고, 할 수 있는 일은 이 저장소의 자동 실행(관심종목 변경·분석)뿐이에요. 코드·API 키에는 접근할 수 없어요.</p>
+      </details>`;
+}
+document.addEventListener('click', async (e) => {
+  if (e.target.id === 'gh-off') { if (!confirm('이 기기에서 관심종목 관리를 끌까요? (저장된 토큰 삭제)')) return; localStorage.removeItem('gh-token'); S.gh = null; renderSearch(); renderTech(); }
+  if (e.target.id !== 'gh-save') return;
+  const t = $('#gh-token').value.trim();
+  if (!/^(github_pat_|ghp_)\w+$/.test(t)) return toast('⚠ 토큰 형식이 아니에요 (github_pat_… 로 시작)');
+  S.gh = t;
+  try {
+    const r = await ghFetch('/actions/workflows/watch.yml');
+    if (!r.ok) throw new Error(r.status === 401 ? '토큰이 올바르지 않아요' : '이 저장소에 대한 Actions 권한이 없어요');
+    localStorage.setItem('gh-token', t); toast('✅ 연결됐어요. 이제 이 기기에서 관심종목을 추가·제거할 수 있어요');
+  } catch (err) { S.gh = null; toast(`⚠ ${err.message}`); }
+  renderSearch(); renderTech();
+});
 const REC = { strong_buy: '강력 매수', buy: '매수', hold: '보유', underperform: '비중 축소', sell: '매도', none: '–' };
 
 function knownSymbols() {
@@ -267,6 +358,9 @@ function suggest(q) {
     box.innerHTML = [
       ...local.map((x) => `<button class="sg" data-s="${esc(x.symbol)}"><b>${esc(x.symbol)}</b><span>${esc(x.name)}</span><em class="${x.group === '분석 중' ? 'on' : ''}">${x.group}</em></button>`),
       ...rem.map((x) => `<button class="sg" data-s="${esc(x.symbol)}" data-n="${esc(x.name)}"><b>${esc(x.symbol)}</b><span>${esc(x.name)}</span><em>${esc(x.exchange ?? '')} · ${x.type === 'ETF' ? 'ETF' : '주식'}</em></button>`),
+      // 로컬 서버가 없으면 Yahoo 검색을 못 하므로, 티커처럼 생긴 입력은 그대로 열 수 있게
+      !S.api && /^[A-Za-z]{1,5}(\.[A-Za-z]{1,2})?$|^\d{6}$/.test(q) && !local.some((x) => x.symbol.toLowerCase() === lq)
+        ? `<button class="sg" data-s="${esc(/^\d{6}$/.test(q) ? q + '.KS' : q.toUpperCase())}"><b>${esc(q.toUpperCase())}</b><span>티커로 열기</span><em>${S.gh ? '관심종목 추가 가능' : '분석 전 종목'}</em></button>` : '',
       loading ? '<div class="sg-note">Yahoo에서 찾는 중…</div>' : '',
       `<button class="sg kw" data-k="${esc(q)}">📄 사이트 안에서 “${esc(q)}” 검색 <span>기사 · 브리핑 · 일정</span></button>`,
     ].join('');
@@ -320,21 +414,31 @@ async function fetchLookup(sym) {
 }
 
 function watchButtons(sym, name, { compact = false } = {}) {
-  if (!S.api) return `<span class="hint wb-note">관심종목 추가·제거는 로컬 서버(미리보기.bat)에서 가능</span>`;
+  if (!canWatch()) return `<a class="hint wb-note" href="#search">📱 관심종목 추가·제거 설정 →</a>`;
   if (isTracked(sym)) {
     const h = holdingsList().find((x) => x.ticker === sym);
-    const dis = S.busy ? 'disabled' : '';
+    const dis = S.busy || S.pending ? 'disabled' : '';
     if (compact) return `<button class="btn-watch on sm" data-act="remove" data-s="${esc(sym)}" title="관심종목에서 제거" ${dis}>★ 제거</button>
       <button class="btn-ghost sm" data-act="owned" data-s="${esc(sym)}" data-v="${h.owned ? 0 : 1}" title="${h.owned ? '보유 해제 (관심종목으로)' : '보유 종목으로 표시'}" ${dis}>${h.owned ? '보유 해제' : '보유 표시'}</button>`;
     return `<button class="btn-watch on" data-act="remove" data-s="${esc(sym)}" ${dis}>★ 관심종목 제거</button>
       <button class="btn-ghost" data-act="owned" data-s="${esc(sym)}" data-v="${h.owned ? 0 : 1}" ${dis}>${h.owned ? '보유 해제' : '보유로 표시'}</button>`;
   }
   return `<input class="name-in" id="add-name" value="${esc(name ?? '')}" placeholder="표시 이름 (예: 엔비디아)" title="화면에 보일 이름 · 한글 뉴스 검색어로도 쓰여요">
-    <button class="btn-watch" data-act="add" data-s="${esc(sym)}" ${S.busy ? 'disabled' : ''}>☆ 관심종목 추가</button>`;
+    <button class="btn-watch" data-act="add" data-s="${esc(sym)}" ${S.busy || S.pending ? 'disabled' : ''}>☆ 관심종목 추가</button>`;
 }
 async function watchAction(act, sym, extra) {
   if (S.busy) return;
+  if (S.pending) return toast(`⏳ 이전 요청(${S.pending.sym ?? ''} ${ACT_KO[S.pending.act]})을 반영하는 중이에요. 끝난 뒤 다시 눌러 주세요`);
   if (act === 'remove' && !confirm(`${sym}을(를) 분석 종목에서 제거할까요?\n제거하면 대시보드 모든 화면에서 사라지고 트래킹이 멈춥니다.`)) return;
+  if (!S.api && S.gh) { // 폰(공개 사이트): GitHub에서 실행
+    if (act === 'owned') act = extra === '1' ? 'owned' : 'unowned';
+    if (act === 'analyze' && !confirm('뉴스 수집 + Claude 호재/악재 분석을 실행할까요? (1~2분, 약 $0.01)')) return;
+    try {
+      await ghDispatch(act, sym, act === 'add' ? extra : '');
+      toast(`📤 ${sym ?? ''} ${ACT_KO[act]} 요청 보냄 · GitHub에서 처리 후 1~2분 뒤 자동 반영돼요`);
+    } catch (e) { toast(`⚠ ${e.message}`); }
+    return;
+  }
   S.busy = true; renderSearch(); renderTech();
   try {
     if (act === 'add') {
@@ -386,9 +490,13 @@ function profileBox(p = {}, d) {
 
 function renderSearch() {
   const root = $('#search-result');
-  $('#api-note').innerHTML = S.api
+  const pend = S.pending ? `<div class="gh-pending">⏳ <b>${esc(S.pending.sym ?? '')} ${ACT_KO[S.pending.act]}</b> 반영 중 · GitHub에서 처리하고 있어요 (보통 1~2분, 끝나면 화면이 자동으로 바뀌어요)</div>` : '';
+  $('#api-note').innerHTML = pend + (S.api
     ? '🟢 로컬 서버 연결됨 · 아무 종목이나 실시간 조회하고 관심종목으로 추가할 수 있어요. 국내 종목은 종목코드(예: 005930)로 검색하세요.'
-    : '⚪ 지금은 분석 중인 종목·지수·섹터와 사이트 안의 기사만 검색돼요. 새 종목 조회·관심종목 추가는 PC에서 미리보기.bat으로 열었을 때 가능합니다.';
+    : S.gh
+      ? '📱 이 기기에서 관심종목 관리 켜짐 · 티커(예: NVDA)나 국내 종목코드(예: 005930)를 입력하고 Enter → 관심종목 추가. 처음 보는 종목의 차트·지표는 추가한 뒤에 생겨요.'
+      : '⚪ 분석 중인 종목·지수·섹터와 사이트 안의 기사를 검색할 수 있어요. 관심종목 추가·제거는 아래 📱 설정을 한 번 하면 폰에서도 돼요.');
+  renderGhSetup();
   renderWatchList();
   if (S.kw) return renderKeyword(root, S.kw);
   if (!S.sel) { root.innerHTML = ''; return; }
@@ -405,7 +513,7 @@ function renderSearch() {
       ${techCard(h, q, { idPrefix: 's-', extra: `<span class="wb">${watchButtons(sym)}</span>` })}
       <div class="search-grid">
         <article class="panel"><div class="panel-head"><h2>📰 호재·악재 기사</h2><span class="hint">최근 24시간 ▲${n.counts24h.positive} ●${n.counts24h.neutral} ▼${n.counts24h.negative}</span></div>
-          ${n.items.length ? newsList(n.items.slice(0, 12)) : `<p class="empty">아직 분석된 기사가 없어요. ${S.api ? `<button class="btn-link" data-act="analyze" data-s="${esc(sym)}" ${S.busy ? 'disabled' : ''}>지금 뉴스 분석 (약 $0.01) →</button>` : '다음 자동 업데이트 때 분석됩니다.'}</p>`}</article>
+          ${n.items.length ? newsList(n.items.slice(0, 12)) : `<p class="empty">아직 분석된 기사가 없어요. ${canWatch() ? `<button class="btn-link" data-act="analyze" data-s="${esc(sym)}" ${S.busy || S.pending ? 'disabled' : ''}>지금 뉴스 분석 (약 $0.01) →</button>` : '다음 자동 업데이트 때 분석됩니다.'}</p>`}</article>
         <div class="col">
           <article class="panel"><div class="panel-head"><h2>📅 일정</h2><a class="more" href="#calendar">달력 →</a></div>
             ${upcoming.length ? upcoming.map((e) => evRow(e)).join('') : '<p class="empty">예정된 일정 없음</p>'}
@@ -424,7 +532,10 @@ function renderSearch() {
     const known = knownSymbols().find((x) => x.symbol === sym);
     root.innerHTML = S.api
       ? `<article class="panel"><p class="empty">⏳ ${esc(sym)} 시세·지표·뉴스를 불러오는 중…</p></article>`
-      : `<article class="panel"><p class="empty">${known ? `${esc(known.name)}은(는) 지수·섹터 항목이에요. 추세 스캐너에서 지표를 볼 수 있어요. <a class="more" href="#scan">추세 스캐너 →</a>` : `${esc(sym)}은(는) 아직 분석 중인 종목이 아니에요. 로컬 서버에서 열면 바로 조회하고 관심종목으로 추가할 수 있어요.`}</p></article>`;
+      : known || !S.gh ? `<article class="panel"><p class="empty">${known ? `${esc(known.name)}은(는) 지수·섹터 항목이에요. 추세 스캐너에서 지표를 볼 수 있어요. <a class="more" href="#scan">추세 스캐너 →</a>` : `${esc(sym)}은(는) 아직 분석 중인 종목이 아니에요. 아래 📱 설정을 하면 이 화면에서 바로 관심종목으로 추가할 수 있어요.`}</p></article>`
+      : `<article class="panel add-card"><div class="panel-head"><h2>${esc(sym)}</h2><span class="hint">아직 분석 중인 종목이 아니에요</span></div>
+          <p class="hint">관심종목으로 추가하면 GitHub에서 종목을 확인한 뒤 시세·차트·지표·일정을 계산하고 최근 뉴스를 호재/악재로 분류해요 (1~2분, 약 $0.01). 티커가 틀리면 추가되지 않아요.</p>
+          <div class="wb">${watchButtons(sym, S.selName)}</div></article>`;
     return;
   }
   if (d.error) { root.innerHTML = `<article class="panel"><p class="empty">⚠ ${esc(d.error)}</p></article>`; return; }
@@ -476,7 +587,7 @@ function renderWatchList() {
       <span class="num">${fmtPrice(q)} <small class="${cls(q.changePct)}">${sgn(q.changePct)}</small></span>
       ${trendChip(q.tech)}
       <span class="hint">▲${c.positive} ▼${c.negative}</span>
-      ${S.api ? `<button class="btn-x" data-act="remove" data-s="${esc(h.ticker)}" title="관심종목 제거" ${S.busy ? 'disabled' : ''}>✕</button>` : ''}
+      ${canWatch() ? `<button class="btn-x" data-act="remove" data-s="${esc(h.ticker)}" title="관심종목 제거" ${S.busy || S.pending ? 'disabled' : ''}>✕</button>` : ''}
     </div>`;
   }).join('') : '<p class="empty">분석 중인 종목이 없어요. 위에서 검색해 관심종목으로 추가하세요.</p>';
 }
@@ -770,7 +881,7 @@ function techCard(h, q, { idPrefix = 't-', extra = '' } = {}) {
 function renderTech() {
   const root = $('#tech-cards');
   // 로컬 서버 연결 시에만 관심종목 제거·보유 표시 버튼 노출
-  root.innerHTML = holdingsList().map((h) => techCard(h, quoteOf(h.ticker), { extra: S.api ? `<span class="wb">${watchButtons(h.ticker, null, { compact: true })}</span>` : '' })).join('');
+  root.innerHTML = holdingsList().map((h) => techCard(h, quoteOf(h.ticker), { extra: canWatch() ? `<span class="wb">${watchButtons(h.ticker, null, { compact: true })}</span>` : '' })).join('');
   bindTechCharts(root, quoteOf);
 }
 $('#tech-cards').addEventListener('click', (e) => {
@@ -1015,6 +1126,7 @@ Promise.all([apiReady, load()]).then(() => {
   else if (sp.get('q')) { location.hash = 'search'; pickKeyword(sp.get('q')); }
   else renderSearch();
   renderTech(); // API 연결 여부가 정해진 뒤 버튼 반영
+  if (S.pending) pollPending(); // 앱을 닫았다 열어도 진행 중이던 요청을 이어서 확인
 });
 setInterval(load, 10 * 60 * 1000);
 
