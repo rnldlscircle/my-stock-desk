@@ -7,6 +7,7 @@
 import { runMarket } from './market.js';
 import { runNews } from './news.js';
 import { runBriefing } from './briefing.js';
+import { runCalendar } from './calendar.js';
 import path from 'node:path';
 import { config, DATA, STATE, readJson, writeJson, nowIso } from './lib.js';
 
@@ -18,7 +19,7 @@ function writeMeta() {
   const usage = readJson(path.join(STATE, 'usage.json'), { months: {} });
   writeJson(path.join(DATA, 'meta.json'), {
     updatedAt: nowIso(),
-    holdings: config.holdings.map(({ ticker, name }) => ({ ticker, name })),
+    holdings: config.holdings.map(({ ticker, name, benchmark, benchmarkName, owned }) => ({ ticker, name, benchmark, benchmarkName, owned: owned !== false })),
     industries: config.industries.map(({ id, name, etf, krEtf, recommended }) => ({ id, name, etf, krEtf, recommended })),
     model: Object.entries(config.claude.tasks)
       .map(([k, v]) => `${{ classify: '분류', digest: '산업요약', briefing: '브리핑' }[k]} ${v.model.replace('claude-', '')}`)
@@ -30,6 +31,7 @@ function writeMeta() {
 try {
   await runMarket();
   if (mode !== 'market') await runNews();
+  await runCalendar(); // 뉴스에서 추출한 일정까지 반영하려고 뉴스 다음에 실행
   if (['us-close', 'kr-close', 'weekly'].includes(mode)) await runBriefing(mode);
   writeMeta();
   console.log(`✔ 완료 (${mode}, ${((Date.now() - t0) / 1000).toFixed(1)}초)`);

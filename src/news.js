@@ -16,7 +16,7 @@ function rssUrl(query, lang, window = '2d') {
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
-async function fetchFeed(query, lang, window, retry = 1) {
+export async function fetchFeed(query, lang, window, retry = 1) {
   try {
     await sleep(700); // Google News 요청 간격 (429 방지)
     const feed = await parser.parseURL(rssUrl(query, lang, window));
@@ -79,7 +79,7 @@ const ITEM_SCHEMA = {
       items: {
         type: 'object',
         additionalProperties: false,
-        required: ['ref', 'relevant', 'sentiment', 'impact', 'category', 'summary_ko', 'dup_of'],
+        required: ['ref', 'relevant', 'sentiment', 'impact', 'category', 'summary_ko', 'dup_of', 'event_type', 'event_date', 'event_title'],
         properties: {
           ref: { type: 'string' },
           relevant: { type: 'boolean' },
@@ -88,6 +88,9 @@ const ITEM_SCHEMA = {
           category: { type: 'string', enum: ['실적', '수주·계약', '제품·기술', '규제·정책', '경영·지배구조', '애널리스트', '주가·수급', '업황·거시', '기타'] },
           summary_ko: { type: 'string' },
           dup_of: { type: 'string' },
+          event_type: { type: 'string', enum: ['없음', '실적발표', '주주총회', '투자자행사', '제품·출시', '규제·판결', '기타'] },
+          event_date: { type: 'string' },
+          event_title: { type: 'string' },
         },
       },
     },
@@ -103,6 +106,9 @@ const ITEM_SYSTEM = `당신은 미국 주식을 보유한 한국인 개인투자
 - impact: 실적·대형 계약·규제·경영진 변화처럼 주가를 크게 움직일 만하면 high, 애널리스트 의견·제품 소식은 medium, 일반 시황성 기사는 low.
 - summary_ko: 투자자가 한눈에 이해할 한국어 한 문장(40자 내외). 헤드라인을 직역하지 말고 "무엇이 왜 중요한지"를 쓰세요.
 - dup_of: 같은 종목의 같은 사건(같은 공시·계약·발표)을 다룬 기사가 여럿이면, 가장 정보가 풍부한 하나를 대표로 정해 dup_of를 빈 문자열로 두고 나머지는 대표 기사의 ref를 넣으세요. 중복이 아니면 빈 문자열.
+- event_*: 기사가 앞으로 열릴 구체적인 일정(실적 발표일, 주주총회, 투자자의 날, 제품 출시, 판결·승인 결정일 등)을 날짜와 함께 언급할 때만 채우세요.
+  event_date는 YYYY-MM-DD(기사 날짜 기준으로 계산), event_title은 한국어 짧은 제목(20자 내외).
+  날짜가 명시되지 않았거나 이미 지난 일이면 event_type="없음", event_date="", event_title="".
 모든 입력 기사에 대해 ref를 그대로 돌려주세요.`;
 
 async function analyzeHoldings(db) {
@@ -130,6 +136,8 @@ async function analyzeHoldings(db) {
       analyzed: true, relevant: r.relevant, sentiment: r.sentiment,
       impact: r.impact, category: r.category, summary: r.summary_ko,
       dupOf: r.dup_of && pending[Number(r.dup_of)] && r.dup_of !== r.ref ? pending[Number(r.dup_of)][1].id : null,
+      event: r.relevant && r.event_type !== '없음' && /^\d{4}-\d{2}-\d{2}$/.test(r.event_date)
+        ? { type: r.event_type, date: r.event_date, title: r.event_title } : null,
     });
     fresh.push(entry[1]);
   }

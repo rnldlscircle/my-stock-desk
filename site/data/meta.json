@@ -1,21 +1,40 @@
 {
-  "updatedAt": "2026-12-08T04:32:42.964Z",
+  "updatedAt": "2026-12-08T08:24:58.222Z",
   "holdings": [
     {
       "ticker": "PLTR",
-      "name": "팔란티어"
+      "name": "팔란티어",
+      "benchmark": "QQQ",
+      "benchmarkName": "나스닥100",
+      "owned": true
     },
     {
       "ticker": "MP",
-      "name": "MP머티리얼즈"
+      "name": "MP머티리얼즈",
+      "benchmark": "REMX",
+      "benchmarkName": "희토류 ETF",
+      "owned": true
     },
     {
       "ticker": "DLTR",
-      "name": "달러트리"
+      "name": "달러트리",
+      "benchmark": "XRT",
+      "benchmarkName": "리테일 ETF",
+      "owned": true
     },
     {
       "ticker": "AMPX",
-      "name": "앰프리어스"
+      "name": "앰프리어스",
+      "benchmark": "LIT",
+      "benchmarkName": "배터리 ETF",
+      "owned": true
+    },
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA",
+      "benchmark": "XLK",
+      "benchmarkName": "기술 섹터",
+      "owned": false
     }
   ],
   "industries": [

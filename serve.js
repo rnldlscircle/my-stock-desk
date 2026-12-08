@@ -1,16 +1,74 @@
-// 로컬 미리보기용 정적 서버: node serve.js → http://localhost:8010
+// 로컬 미리보기 서버: node serve.js → http://localhost:8010
+//  - site/ 정적 파일
+//  - /api/*  종목 검색·즉석 조회·관심종목 추가/제거 (이 PC에서만 접속 가능)
 import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
+import { spawn } from 'node:child_process';
+import { search, lookup, addWatch, removeWatch, setOwned } from './src/watchlist.js';
 
-const root = path.join(import.meta.dirname, 'site');
+const dir = import.meta.dirname;
+const root = path.join(dir, 'site');
 const types = { '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.json': 'application/json; charset=utf-8' };
 const port = Number(process.env.PORT ?? 8010);
 
+/** run.js 를 자식 프로세스로 실행 (한 번에 하나씩) */
+let queue = Promise.resolve();
+function runJob(mode) {
+  const job = queue.then(() => new Promise((resolve, reject) => {
+    const p = spawn(process.execPath, ['src/run.js', mode], { cwd: dir, stdio: ['ignore', 'pipe', 'pipe'] });
+    let log = '';
+    p.stdout.on('data', (d) => { log += d; process.stdout.write(d); });
+    p.stderr.on('data', (d) => { log += d; process.stderr.write(d); });
+    p.on('close', (code) => (code === 0 ? resolve(log) : reject(new Error(log.split('\n').filter(Boolean).at(-1) ?? `exit ${code}`))));
+  }));
+  queue = job.catch(() => {});
+  return job;
+}
+
+const send = (res, code, body) => { res.writeHead(code, { 'content-type': types['.json'], 'cache-control': 'no-store' }); res.end(JSON.stringify(body)); };
+const readBody = (req) => new Promise((r) => { let b = ''; req.on('data', (d) => (b += d)); req.on('end', () => { try { r(JSON.parse(b || '{}')); } catch { r({}); } }); });
+
+async function api(req, res, url) {
+  const p = url.pathname;
+  // 쓰기 요청은 전용 헤더 필수 → 다른 웹사이트가 몰래 호출하는 것(CSRF) 차단
+  if (req.method !== 'GET' && req.headers['x-desk'] !== '1') return send(res, 403, { error: 'forbidden' });
+  try {
+    if (p === '/api/ping') return send(res, 200, { ok: true });
+    if (p === '/api/search') return send(res, 200, await search(url.searchParams.get('q') ?? ''));
+    if (p === '/api/lookup') return send(res, 200, await lookup(url.searchParams.get('symbol') ?? ''));
+    if (p === '/api/watch' && req.method === 'POST') {
+      const r = await addWatch(await readBody(req));
+      if (!r.already) await runJob('market'); // 시세·지표·일정은 바로 반영 (API 비용 없음)
+      return send(res, 200, r);
+    }
+    if (p === '/api/watch' && req.method === 'DELETE') {
+      const r = removeWatch(url.searchParams.get('symbol') ?? '');
+      if (!r.missing) await runJob('market');
+      return send(res, 200, r);
+    }
+    if (p === '/api/owned' && req.method === 'POST') {
+      const b = await readBody(req);
+      const r = setOwned(b.symbol ?? '', b.owned);
+      await runJob('market');
+      return send(res, 200, r);
+    }
+    if (p === '/api/analyze' && req.method === 'POST') {
+      await runJob('update'); // 뉴스 수집 + Claude 호재/악재 분류 (약 $0.01)
+      return send(res, 200, { ok: true });
+    }
+    return send(res, 404, { error: 'not found' });
+  } catch (e) {
+    return send(res, 500, { error: e.message });
+  }
+}
+
 http.createServer((req, res) => {
-  const url = decodeURIComponent(new URL(req.url, 'http://x').pathname);
-  const file = path.join(root, url === '/' ? 'index.html' : url);
+  const url = new URL(req.url, 'http://x');
+  if (url.pathname.startsWith('/api/')) return api(req, res, url);
+  const rel = decodeURIComponent(url.pathname);
+  const file = path.join(root, rel === '/' ? 'index.html' : rel);
   if (!file.startsWith(root) || !fs.existsSync(file) || fs.statSync(file).isDirectory()) { res.writeHead(404); return res.end('not found'); }
   res.writeHead(200, { 'content-type': types[path.extname(file)] ?? 'application/octet-stream', 'cache-control': 'no-store' });
   fs.createReadStream(file).pipe(res);
-}).listen(port, () => console.log(`내 주식 데스크 → http://localhost:${port}`));
+}).listen(port, '127.0.0.1', () => console.log(`내 주식 데스크 → http://localhost:${port}`));

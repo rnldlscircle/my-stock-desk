@@ -57,6 +57,11 @@ function buildContext(type) {
   for (const h of config.holdings) {
     const q = (m.holdings ?? []).find((x) => x.symbol === h.ticker) ?? {};
     out.push(`## ${h.name} (${h.ticker}) $${q.price} ${chg(q)}`);
+    const t = q.tech;
+    if (t) {
+      const TR = { 'strong-up': '강한 상승추세', up: '상승추세', side: '횡보·전환', down: '하락추세', 'strong-down': '강한 하락추세' };
+      out.push(`- [기술적] ${TR[t.trend]}(점수 ${t.score}/6) · 20일선 대비 ${fmt(t.vsMa20)} · 50일선 ${fmt(t.vsMa50)} · 200일선 ${fmt(t.vsMa200)} · RSI ${t.rsi} · 52주 범위 위치 ${t.pos52}% · 평소 하루 변동폭(ATR) ±${t.atrPct}%${t.rs ? ` · ${t.rs.name} 대비 3개월 상대강도 ${fmt(t.rs.rs3m)}p` : ''}${t.signals.length ? ' · 신호: ' + t.signals.map((s) => s.text).join(', ') : ''}`);
+    }
     const items = (n.holdings?.[h.ticker]?.items ?? []).filter((i) => Date.parse(i.publishedAt) >= since).slice(0, 12);
     out.push(...(items.length ? items.map((i) => `- [${i.sentiment}/${i.impact}/${i.category}] ${i.summary}`) : ['- (해당 기간 주요 기사 없음)']));
   }
@@ -67,6 +72,12 @@ function buildContext(type) {
     out.push(`## id=${ind.id} ${ind.name} — ${ind.etf} ${etf ? chg(etf) : ''}`);
     if (d) out.push(`- 톤: ${d.tone} / ${d.headline}`, ...d.points.map((p) => `- ${p.text}`));
   }
+  // 다가오는 일정 (watch 작성용)
+  const cal = readJson(path.join(DATA, 'calendar.json'), { events: [] });
+  const today = new Date().toLocaleDateString('sv-SE', { timeZone: 'Asia/Seoul' });
+  const until = new Date(Date.now() + (type === 'weekly' ? 21 : 14) * 864e5).toISOString().slice(0, 10);
+  const upcoming = cal.events.filter((e) => e.date >= today && e.date <= until && !e.result);
+  out.push('# 다가오는 일정 (한국시간)', ...(upcoming.length ? upcoming.map((e) => `- ${e.date} ${e.title}${e.estimate ? ' (날짜 추정)' : ''} — ${e.detail}`) : ['- (없음)']));
   return out.join('\n');
 }
 
@@ -85,6 +96,7 @@ export async function runBriefing(type) {
 - 매수/매도 권유가 아니라 "무엇이 일어났고 왜 중요한지"를 정리하세요.
 - title: 그날 시장을 압축한 제목(25자 내외). summary: 2~3문장 총평.
 - market_points: 시장·섹터 핵심 3~5개. holdings: 보유종목 전부에 대해 signal과 1~2문장 코멘트.
+  뉴스가 핵심이고, [기술적] 줄은 추세가 뉴스와 같은 방향인지 엇갈리는지 짧게 덧붙이는 용도로만 쓰세요.
 - industries: 관심 산업 전부(id 그대로)에 대해 한 문장. watch: 다음에 지켜볼 일정·지표·이슈 2~4개.`,
     schema: SCHEMA,
     prompt: `브리핑 유형: ${t.name} (${k.date} KST)\n초점: ${t.focus}\n\n${buildContext(type)}`,

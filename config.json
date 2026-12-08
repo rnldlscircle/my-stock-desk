@@ -1,9 +1,18 @@
 {
   "claude": {
     "tasks": {
-      "classify": { "model": "claude-haiku-5-5", "effort": "low" },
-      "digest": { "model": "claude-haiku-5-5", "effort": "low" },
-      "briefing": { "model": "claude-opus-5-5", "effort": "low" }
+      "classify": {
+        "model": "claude-haiku-5-5",
+        "effort": "low"
+      },
+      "digest": {
+        "model": "claude-haiku-5-5",
+        "effort": "low"
+      },
+      "briefing": {
+        "model": "claude-opus-5-5",
+        "effort": "low"
+      }
     },
     "pricePerM": {
       "claude-haiku-5-5": [0.1, 0.5],
@@ -11,15 +20,25 @@
     }
   },
   "alerts": {
-    "priceMovePct": 5,
-    "negativeImpact": ["high"]
+    "atrMultiple": 2,
+    "minMovePct": 3,
+    "negativeImpact": ["high"],
+    "earningsRemindDays": 1
   },
   "holdings": [
-    { "ticker": "PLTR", "name": "팔란티어", "queryEn": "Palantir", "queryKo": "팔란티어" },
-    { "ticker": "MP", "name": "MP머티리얼즈", "queryEn": "\"MP Materials\"", "queryKo": "MP머티리얼즈" },
-    { "ticker": "DLTR", "name": "달러트리", "queryEn": "\"Dollar Tree\" stock", "queryKo": "달러트리" },
-    { "ticker": "AMPX", "name": "앰프리어스", "queryEn": "Amprius", "queryKo": "앰프리어스" }
+    { "ticker": "PLTR", "owned": true, "name": "팔란티어", "benchmark": "QQQ", "benchmarkName": "나스닥100", "queryEn": "Palantir", "queryKo": "팔란티어" },
+    { "ticker": "MP", "owned": true, "name": "MP머티리얼즈", "benchmark": "REMX", "benchmarkName": "희토류 ETF", "queryEn": "\"MP Materials\"", "queryKo": "MP머티리얼즈" },
+    { "ticker": "DLTR", "owned": true, "name": "달러트리", "benchmark": "XRT", "benchmarkName": "리테일 ETF", "queryEn": "\"Dollar Tree\" stock", "queryKo": "달러트리" },
+    { "ticker": "AMPX", "owned": true, "name": "앰프리어스", "benchmark": "LIT", "benchmarkName": "배터리 ETF", "queryEn": "Amprius", "queryKo": "앰프리어스" },
+    { "ticker": "NVDA", "owned": false, "name": "NVIDIA", "benchmark": "XLK", "benchmarkName": "기술 섹터", "queryEn": "\"NVIDIA\" stock", "queryKo": "NVIDIA" }
   ],
+  "events": {
+    "_설명": "직접 넣는 일정(날짜는 한국시간). date는 YYYY-MM-DD, time은 HH:MM(선택), ticker는 보유종목 티커(없으면 생략), type은 실적발표·주주총회·투자자행사·제품·출시·배당·기타 중 하나. 예: { \"date\": \"2027-06-10\", \"ticker\": \"PLTR\", \"type\": \"주주총회\", \"title\": \"정기 주주총회\", \"note\": \"온라인 개최\" }",
+    "manual": [],
+    "macro": [
+      { "date": "2026-12-10", "time": "04:00", "title": "FOMC 금리 결정 발표", "note": "미 동부 12/9 14:00 · 파월 의장 기자회견 이어짐" }
+    ]
+  },
   "industries": [
     { "id": "ai", "name": "AI", "etf": "AIQ", "krEtf": "091160.KS", "queryEn": "AI stocks Nvidia OR OpenAI OR \"data center\"", "queryKo": "AI 반도체 주가" },
     { "id": "rareearth", "name": "희토류", "etf": "REMX", "queryEn": "\"rare earth\" stocks OR supply", "queryKo": "희토류" },

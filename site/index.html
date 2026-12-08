@@ -8,75 +8,244 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="top">
-    <div>
-      <h1>내 주식 데스크</h1>
-      <p class="sub" id="updated">불러오는 중…</p>
+  <!-- 헤더 -->
+  <header class="header">
+    <div class="header-inner">
+      <div class="header-title">
+        <span class="logo">📈</span>
+        <div>
+          <h1>내 주식 데스크</h1>
+          <div class="header-sub" id="updated">불러오는 중…</div>
+        </div>
+      </div>
+      <div class="header-meta">
+        <input class="gsearch" id="gsearch" type="search" placeholder="🔎 종목·키워드 검색" aria-label="종목 검색">
+        <div class="chips" id="market-state"></div>
+        <button class="btn-icon" id="theme-toggle" aria-label="화면 테마 전환" title="테마 전환">◐</button>
+        <button class="btn-refresh" id="btn-refresh">⟳ 새로고침</button>
+      </div>
     </div>
-    <div class="top-right">
-      <div class="chips" id="market-state"></div>
-      <button class="ghost" id="theme-toggle" aria-label="화면 테마 전환">◐</button>
-    </div>
+    <!-- 지수 띠 -->
+    <div class="ticker-wrap"><div class="ticker" id="ticker"></div></div>
   </header>
 
-  <nav class="jump">
-    <a href="#briefing">브리핑</a><a href="#overview">마켓</a><a href="#holdings">내 종목</a><a href="#heatmap">섹터</a><a href="#industries">관심 산업</a>
+  <!-- 탭 -->
+  <nav class="tabs-bar">
+    <div class="tabs" id="tabs" role="tablist">
+      <button class="tab" data-group="overview">📋 개요 · 일정</button>
+      <button class="tab" data-group="chart">📐 차트 · 지표</button>
+      <button class="tab" data-group="news">📰 뉴스 · 이슈</button>
+      <button class="tab" data-group="market">🌐 시장 · 산업</button>
+      <button class="tab" data-group="briefing">📝 브리핑</button>
+      <button class="tab" data-group="search">🔎 종목 검색 · 관심종목</button>
+    </div>
+    <div class="subtabs" id="subtabs" role="tablist"></div>
   </nav>
 
-  <main>
-    <section id="briefing" class="card">
-      <div class="sec-head">
-        <h2>오늘의 브리핑</h2>
-        <div class="seg" id="brief-tabs" role="tablist"></div>
-        <select id="brief-history" aria-label="지난 브리핑"></select>
+  <main class="main">
+    <!-- 홈 -->
+    <section class="view" id="view-home">
+      <div class="home-grid">
+        <div class="col">
+          <article class="panel hero" id="home-brief"></article>
+          <article class="panel">
+            <div class="panel-head"><h2>🚨 오늘의 주요 이슈</h2><span class="hint">영향 큼 · 최근 48시간</span></div>
+            <div id="home-issues" class="issue-list"></div>
+          </article>
+        </div>
+        <div class="col">
+          <article class="panel">
+            <div class="panel-head"><h2>📅 다가오는 일정</h2><a class="more" href="#calendar">달력 →</a></div>
+            <div id="home-minical" class="minical"></div>
+            <div id="home-upcoming" class="up-list"></div>
+          </article>
+          <article class="panel">
+            <div class="panel-head"><h2>💼 내 종목</h2><a class="more" href="#tech">차트 →</a></div>
+            <div id="home-holdings" class="mini-holds"></div>
+          </article>
+          <article class="panel">
+            <div class="panel-head"><h2>🔥 오늘의 섹터</h2><a class="more" href="#sectors">히트맵 →</a></div>
+            <div id="home-movers"></div>
+          </article>
+          <article class="panel">
+            <div class="panel-head"><h2>🏭 산업 온도</h2><a class="more" href="#industries">자세히 →</a></div>
+            <div id="home-industries" class="ind-mini"></div>
+          </article>
+        </div>
       </div>
-      <div id="brief-body"></div>
     </section>
 
-    <section id="overview">
-      <div class="sec-head"><h2>마켓 오버뷰</h2><span class="hint">스파크라인: 최근 30거래일 · 상승 빨강 / 하락 파랑</span></div>
-      <div class="tiles" id="tiles"></div>
+    <!-- 종목 검색 · 관심종목 -->
+    <section class="view" id="view-search">
+      <div class="search-hero">
+        <div class="sbox">
+          <input id="sq" type="search" autocomplete="off" placeholder="종목명·티커 (예: NVDA, Tesla, 005930) 또는 키워드 (예: 계약, 관세)">
+          <div class="sugg" id="sugg"></div>
+        </div>
+        <p class="hint" id="api-note"></p>
+      </div>
+      <div id="search-result"></div>
+      <article class="panel">
+        <div class="panel-head"><h2>⭐ 분석 중인 종목 <small>보유 + 관심종목 · 매일 호재/악재·지표·일정을 트래킹</small></h2></div>
+        <div id="watch-list" class="watch-list"></div>
+      </article>
     </section>
 
-    <section id="holdings">
-      <div class="sec-head">
-        <h2>내 종목 이슈 트래커</h2>
-        <div class="seg" id="sent-filter">
-          <button data-f="all" class="on">전체</button>
-          <button data-f="positive">▲ 호재</button>
-          <button data-f="negative">▼ 악재</button>
-          <button data-f="high">영향 큼</button>
+    <!-- 일정 달력 -->
+    <section class="view" id="view-calendar">
+      <article class="panel cal-panel">
+        <div class="cal-head">
+          <div class="month-nav">
+            <button class="btn-icon" id="cal-prev" aria-label="이전 달">◀</button>
+            <b id="cal-title"></b>
+            <button class="btn-icon" id="cal-next" aria-label="다음 달">▶</button>
+            <button class="date-tab" id="cal-today">오늘</button>
+          </div>
+          <div class="month-jump" id="cal-jump"></div>
+        </div>
+        <div class="cal-filters">
+          <div class="pills small" id="cal-tick"></div>
+          <div class="pills small" id="cal-type"></div>
+          <div class="cal-legend"><span class="lg ev-earnings">실적</span><span class="lg ev-meeting">주총·행사</span><span class="lg ev-dividend">배당</span><span class="lg ev-macro">매크로</span></div>
+        </div>
+        <div class="cal-grid" id="cal-grid"></div>
+        <p class="hint" style="margin-top:10px">시간은 모두 한국시간 · 날짜 칸을 누르면 아래에 그날 일정이 자세히 나와요 · <b>추정</b>은 회사가 아직 확정하지 않은 예상일 · 주주총회 등은 뉴스에서 자동 추출되거나 <code>config.json</code>의 <code>events.manual</code>에 직접 넣을 수 있어요</p>
+      </article>
+      <div class="cal-layout">
+        <div class="col">
+          <article class="panel">
+            <div class="panel-head"><h2 id="cal-side-title">📌 다가오는 일정</h2><button class="btn-link" id="cal-side-reset" style="margin:0;display:none">전체 보기</button></div>
+            <div id="cal-side" class="up-list"></div>
+          </article>
+        </div>
+        <div class="col">
+          <article class="panel">
+            <div class="panel-head"><h2>📊 실적 성적표</h2><span class="hint">최근 분기 EPS · 예상 대비</span></div>
+            <div id="cal-track"></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 내 종목 -->
+    <section class="view" id="view-holdings">
+      <div class="toolbar">
+        <div class="pills" id="sent-filter">
+          <button class="pill active" data-f="all">전체</button>
+          <button class="pill" data-f="positive">▲ 호재</button>
+          <button class="pill" data-f="negative">▼ 악재</button>
+          <button class="pill" data-f="high">⚡ 영향 큼</button>
         </div>
       </div>
       <div class="holdings" id="holding-cards"></div>
     </section>
 
-    <section id="heatmap" class="card">
-      <div class="sec-head">
-        <h2>섹터 히트맵</h2>
-        <div class="seg" id="heat-period">
-          <button data-p="changePct" class="on">일간</button>
-          <button data-p="weekPct">주간</button>
-          <button data-p="monthPct">월간</button>
+    <!-- 기술 분석 -->
+    <section class="view" id="view-tech">
+      <div class="toolbar">
+        <div class="pills" id="tech-range">
+          <button class="pill" data-r="60">3개월</button>
+          <button class="pill active" data-r="130">6개월</button>
         </div>
+        <span class="hint">가격·이동평균은 일봉 종가 기준 · 장중에는 현재가로 계산</span>
+        <a class="more" href="#scan" style="margin-left:auto">📘 지표 읽는 법 →</a>
       </div>
-      <h3>미국 섹터 (SPDR ETF)</h3>
-      <div class="heat" id="heat-us"></div>
-      <h3>국내 업종 (대표 ETF)</h3>
-      <div class="heat" id="heat-kr"></div>
-      <h3>관심 산업 테마 ETF</h3>
-      <div class="heat" id="heat-theme"></div>
-      <div class="legend" id="heat-legend"></div>
+      <div class="tech-grid" id="tech-cards"></div>
     </section>
 
-    <section id="industries">
-      <div class="sec-head"><h2>관심 산업 동향</h2><span class="hint">Claude가 최근 기사로 요약 · ⭐ 보유종목 기반 추천 산업</span></div>
+    <!-- 추세 스캐너 -->
+    <section class="view" id="view-scan">
+      <article class="panel">
+        <div class="panel-head">
+          <h2>🧭 추세 스캐너 <small>지수 · 섹터 · 테마 ETF</small></h2>
+          <div class="pills small" id="scan-group">
+            <button class="pill active" data-g="all">전체</button>
+            <button class="pill" data-g="overview">지수·매크로</button>
+            <button class="pill" data-g="usSectors">미국 섹터</button>
+            <button class="pill" data-g="krSectors">국내 업종</button>
+            <button class="pill" data-g="themes">관심 테마</button>
+          </div>
+        </div>
+        <div class="table-wrap"><table class="scan" id="scan-table"></table></div>
+      </article>
+
+      <details class="panel guide">
+        <summary>📘 지표 읽는 법</summary>
+        <ul>
+          <li><b>추세 점수 (-6 ~ +6)</b> 현재가가 20·50·200일선 위에 있는지, 이평선이 정배열(20 &gt; 50 &gt; 200)인지, MACD가 시그널 위인지 6가지를 +1/-1로 합산. +4 이상 강한 상승추세, -4 이하 강한 하락추세.</li>
+          <li><b>이동평균선</b> 20일선은 단기(약 1개월), 50일선은 중기, 200일선은 장기 추세의 기준. 200일선 위·아래는 대세 상승·하락을 가르는 대표 기준선입니다.</li>
+          <li><b>골든·데드크로스</b> 50일선이 200일선을 위로 뚫으면 골든크로스(상승 전환 신호), 아래로 뚫으면 데드크로스.</li>
+          <li><b>RSI(14)</b> 최근 14일 상승·하락 강도. 70 이상 과매수(단기 과열), 30 이하 과매도(단기 과낙폭).</li>
+          <li><b>MACD</b> 단기(12일)·장기(26일) 지수이동평균 차이. 막대가 0 위로 올라오면 상승 탄력, 아래로 내려가면 하락 탄력.</li>
+          <li><b>52주 위치</b> 최근 1년 최저가(0%)~최고가(100%) 사이 어디쯤인지.</li>
+          <li><b>ATR (평균 변동폭)</b> 최근 14일 동안 하루에 평균 몇 % 움직였는지. 급등락 알림은 고정 5%가 아니라 "평소 변동폭의 2배 이상"일 때 보냅니다(최소 3%).</li>
+          <li><b>상대강도</b> 종목 수익률 − 기준 ETF 수익률(%p). +면 업종·시장보다 강하게 움직이는 중. 차트의 선이 우상향이면 기준 대비 계속 강해지는 것.</li>
+          <li><b>거래량</b> 막대는 일별 거래량(상승일 빨강·하락일 파랑), 선은 20일 평균. 매수/매도 거래량비는 최근 20일 상승일 거래량 ÷ 하락일 거래량으로, 1보다 크면 오르는 날 거래가 더 몰렸다는 뜻입니다.</li>
+        </ul>
+        <p class="hint">기술적 지표는 과거 가격의 요약일 뿐 미래를 보장하지 않습니다. 뉴스·실적과 함께 참고하세요.</p>
+      </details>
+    </section>
+
+    <!-- 뉴스 피드 -->
+    <section class="view" id="view-feed">
+      <div class="toolbar">
+        <div class="pills" id="feed-scope"></div>
+        <div class="search-box">
+          <input type="text" id="kw" placeholder="키워드 검색 (예: 계약, 실적, 관세)">
+        </div>
+      </div>
+      <div class="toolbar sub">
+        <div class="pills small" id="feed-sent">
+          <button class="pill active" data-s="all">전체</button>
+          <button class="pill" data-s="positive">▲ 호재</button>
+          <button class="pill" data-s="negative">▼ 악재</button>
+          <button class="pill" data-s="neutral">● 중립</button>
+        </div>
+        <div class="date-tabs" id="feed-days">
+          <button class="date-tab active" data-d="1">오늘</button>
+          <button class="date-tab" data-d="3">3일</button>
+          <button class="date-tab" data-d="10">전체</button>
+        </div>
+        <span class="hint" id="feed-count"></span>
+      </div>
+      <div class="news-grid" id="feed-grid"></div>
+    </section>
+
+    <!-- 섹터 -->
+    <section class="view" id="view-sectors">
+      <div class="toolbar">
+        <div class="pills" id="heat-period">
+          <button class="pill active" data-p="changePct">일간</button>
+          <button class="pill" data-p="weekPct">주간</button>
+          <button class="pill" data-p="monthPct">월간</button>
+        </div>
+        <div class="legend" id="heat-legend"></div>
+      </div>
+      <article class="panel"><div class="panel-head"><h2>🇺🇸 미국 섹터 <small>SPDR ETF</small></h2></div><div class="heat" id="heat-us"></div></article>
+      <article class="panel"><div class="panel-head"><h2>🇰🇷 국내 업종 <small>대표 ETF</small></h2></div><div class="heat" id="heat-kr"></div></article>
+      <article class="panel"><div class="panel-head"><h2>🧭 관심 산업 테마 ETF</h2></div><div class="heat" id="heat-theme"></div></article>
+      <article class="panel"><div class="panel-head"><h2>📊 마켓 오버뷰 <small>최근 30거래일</small></h2></div><div class="tiles" id="tiles"></div></article>
+    </section>
+
+    <!-- 관심 산업 -->
+    <section class="view" id="view-industries">
+      <p class="hint" style="margin-bottom:12px">Claude가 최근 기사로 요약 · ⭐ 보유종목 기반 추천 산업</p>
       <div class="industries" id="industry-cards"></div>
+    </section>
+
+    <!-- 브리핑 -->
+    <section class="view" id="view-briefing">
+      <div class="toolbar">
+        <div class="pills" id="brief-tabs"></div>
+        <select id="brief-history" aria-label="지난 브리핑"></select>
+      </div>
+      <article class="panel" id="brief-body"></article>
     </section>
   </main>
 
-  <footer id="footer"></footer>
+  <footer class="footer" id="footer"></footer>
   <div class="tip" id="tip" role="tooltip"></div>
+  <div class="toast" id="toast"></div>
   <script src="app.js"></script>
 </body>
 </html>
