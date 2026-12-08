@@ -980,9 +980,12 @@ function renderFooter() {
 
 // ---------- 테마 ----------
 document.documentElement.dataset.theme = localStorage.getItem('theme') ?? 'dark';
+// 앱 상단 상태바 색을 테마에 맞춤
+const syncThemeColor = () => document.querySelector('meta[name=theme-color]')?.setAttribute('content', document.documentElement.dataset.theme === 'light' ? '#ffffff' : '#0d1117');
+syncThemeColor();
 $('#theme-toggle').addEventListener('click', () => {
   const t = document.documentElement.dataset.theme === 'light' ? 'dark' : 'light';
-  document.documentElement.dataset.theme = t; localStorage.setItem('theme', t);
+  document.documentElement.dataset.theme = t; localStorage.setItem('theme', t); syncThemeColor();
 });
 
 // ---------- 로드 ----------
@@ -1012,3 +1015,6 @@ Promise.all([apiReady, load()]).then(() => {
   renderTech(); // API 연결 여부가 정해진 뒤 버튼 반영
 });
 setInterval(load, 10 * 60 * 1000);
+
+// 앱 설치(PWA)·오프라인: 서비스 워커 등록
+if ('serviceWorker' in navigator) window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));

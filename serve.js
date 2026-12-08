@@ -9,7 +9,7 @@ import { search, lookup, addWatch, removeWatch, setOwned } from './src/watchlist
 
 const dir = import.meta.dirname;
 const root = path.join(dir, 'site');
-const types = { '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.json': 'application/json; charset=utf-8' };
+const types = { '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.json': 'application/json; charset=utf-8', '.webmanifest': 'application/manifest+json', '.png': 'image/png', '.svg': 'image/svg+xml' };
 const port = Number(process.env.PORT ?? 8010);
 
 /** run.js 를 자식 프로세스로 실행 (한 번에 하나씩) */
