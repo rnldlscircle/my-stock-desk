@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T09:16:35.793Z",
+  "updatedAt": "2026-12-08T09:36:09.111Z",
   "overview": [
     {
       "symbol": "^GSPC",
@@ -822,10 +822,10 @@
       "region": "fx",
       "unit": "원",
       "name": "USD/KRW",
-      "price": 1320.39,
+      "price": 1320.35,
       "changePct": 0.6,
       "weekPct": -0.27,
-      "monthPct": -1.74,
+      "monthPct": -1.75,
       "marketState": "REGULAR",
       "currency": "KRW",
       "spark": [
@@ -947,7 +947,7 @@
         },
         {
           "d": "2026-12-08",
-          "c": 1320.39
+          "c": 1320.35
         }
       ],
       "tech": {
@@ -956,8 +956,8 @@
         "ma200": 1432.44,
         "vsMa20": -0.93,
         "vsMa50": -1.22,
-        "vsMa200": -7.82,
-        "rsi": 39.99,
+        "vsMa200": -7.83,
+        "rsi": 39.96,
         "macd": {
           "line": -5.42,
           "signal": -3.41,
@@ -1150,10 +1150,10 @@
       "label": "VIX 공포지수",
       "region": "us",
       "name": "CBOE Volatility Index",
-      "price": 22.19,
-      "changePct": -4.6,
-      "weekPct": 15.21,
-      "monthPct": 14.03,
+      "price": 21.92,
+      "changePct": -5.75,
+      "weekPct": 13.81,
+      "monthPct": 12.64,
       "marketState": "REGULAR",
       "currency": "USD",
       "spark": [
@@ -1275,30 +1275,30 @@
         },
         {
           "d": "2026-12-08",
-          "c": 22.19
+          "c": 21.92
         }
       ],
       "tech": {
-        "ma20": 23.49,
+        "ma20": 23.48,
         "ma50": 20.19,
         "ma200": 18.88,
-        "vsMa20": -5.54,
-        "vsMa50": 9.89,
-        "vsMa200": 17.54,
-        "rsi": 49.99,
+        "vsMa20": -6.63,
+        "vsMa50": 8.58,
+        "vsMa200": 16.12,
+        "rsi": 49.57,
         "macd": {
-          "line": 0.2,
-          "signal": 0.85,
-          "hist": -0.65
+          "line": 0.18,
+          "signal": 0.84,
+          "hist": -0.66
         },
         "high52": 35.89,
         "low52": 13.47,
-        "pos52": 39,
-        "offHigh": -38.17,
+        "pos52": 38,
+        "offHigh": -38.92,
         "volRatio": null,
-        "atr": 4.29,
-        "atrPct": 19.33,
-        "moveVsAtr": 0.24,
+        "atr": 4.31,
+        "atrPct": 19.67,
+        "moveVsAtr": 0.29,
         "upDownVol": null,
         "score": 2,
         "trend": "up",
@@ -1321,10 +1321,10 @@
       "region": "cmd",
       "unit": "$",
       "name": "Crude Oil Jan 27",
-      "price": 81.91,
-      "changePct": 0.39,
-      "weekPct": -5.21,
-      "monthPct": -5.69,
+      "price": 81.83,
+      "changePct": 0.29,
+      "weekPct": -5.3,
+      "monthPct": -5.78,
       "marketState": "REGULAR",
       "currency": "USD",
       "spark": [
@@ -1446,17 +1446,17 @@
         },
         {
           "d": "2026-12-08",
-          "c": 81.91
+          "c": 81.83
         }
       ],
       "tech": {
         "ma20": 84.39,
         "ma50": 90.98,
         "ma200": 89.33,
-        "vsMa20": -2.94,
-        "vsMa50": -9.97,
-        "vsMa200": -8.3,
-        "rsi": 39.89,
+        "vsMa20": -3.03,
+        "vsMa50": -10.06,
+        "vsMa200": -8.39,
+        "rsi": 39.69,
         "macd": {
           "line": -2.48,
           "signal": -2.66,
@@ -1465,11 +1465,11 @@
         "high52": 112.95,
         "low52": 55.27,
         "pos52": 46,
-        "offHigh": -27.48,
+        "offHigh": -27.55,
         "volRatio": 0.14,
         "atr": 3.58,
         "atrPct": 4.37,
-        "moveVsAtr": 0.09,
+        "moveVsAtr": 0.07,
         "upDownVol": 0.91,
         "score": -2,
         "trend": "down",
@@ -1483,10 +1483,10 @@
       "region": "cmd",
       "unit": "$",
       "name": "Gold Feb 27",
-      "price": 3801.6,
-      "changePct": 0.44,
-      "weekPct": 4.79,
-      "monthPct": -7.6,
+      "price": 3806.3,
+      "changePct": 0.57,
+      "weekPct": 4.92,
+      "monthPct": -7.49,
       "marketState": "REGULAR",
       "currency": "USD",
       "spark": [
@@ -1608,30 +1608,30 @@
         },
         {
           "d": "2026-12-08",
-          "c": 3801.6001
+          "c": 3806.3
         }
       ],
       "tech": {
-        "ma20": 3748.23,
-        "ma50": 3965.65,
-        "ma200": 4370.18,
-        "vsMa20": 1.42,
-        "vsMa50": -4.14,
-        "vsMa200": -13.01,
-        "rsi": 49.01,
+        "ma20": 3748.46,
+        "ma50": 3965.74,
+        "ma200": 4370.2,
+        "vsMa20": 1.54,
+        "vsMa50": -4.02,
+        "vsMa200": -12.9,
+        "rsi": 49.33,
         "macd": {
-          "line": -69.77,
-          "signal": -100.21,
-          "hist": 30.43
+          "line": -69.4,
+          "signal": -100.13,
+          "hist": 30.73
         },
         "high52": 5318.4,
         "low52": 3515.4,
         "pos52": 16,
-        "offHigh": -28.52,
+        "offHigh": -28.43,
         "volRatio": 0.16,
         "atr": 109.17,
         "atrPct": 2.87,
-        "moveVsAtr": 0.15,
+        "moveVsAtr": 0.2,
         "upDownVol": 0.86,
         "score": -2,
         "trend": "down",
