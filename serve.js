@@ -64,11 +64,13 @@ async function api(req, res, url) {
 }
 
 http.createServer((req, res) => {
+  // DNS 리바인딩 차단: localhost/127.0.0.1 주소로 들어온 요청만 처리
+  if (!/^(localhost|127\.0\.0\.1)(:\d+)?$/.test(req.headers.host ?? '')) { res.writeHead(403); return res.end('forbidden'); }
   const url = new URL(req.url, 'http://x');
   if (url.pathname.startsWith('/api/')) return api(req, res, url);
   const rel = decodeURIComponent(url.pathname);
   const file = path.join(root, rel === '/' ? 'index.html' : rel);
-  if (!file.startsWith(root) || !fs.existsSync(file) || fs.statSync(file).isDirectory()) { res.writeHead(404); return res.end('not found'); }
+  if (!(file + path.sep).startsWith(root + path.sep) || !fs.existsSync(file) || fs.statSync(file).isDirectory()) { res.writeHead(404); return res.end('not found'); }
   res.writeHead(200, { 'content-type': types[path.extname(file)] ?? 'application/octet-stream', 'cache-control': 'no-store' });
   fs.createReadStream(file).pipe(res);
 }).listen(port, '127.0.0.1', () => console.log(`내 주식 데스크 → http://localhost:${port}`));

@@ -1,6 +1,8 @@
 // 내 주식 데스크 – 정적 JSON(data/*.json)을 읽어 탭형 대시보드를 그린다
 const $ = (s) => document.querySelector(s);
 const $$ = (s) => [...document.querySelectorAll(s)];
+// 외부 링크는 http(s)만 허용 (javascript: 등 차단)
+const safeUrl = (u = '') => (/^https?:\/\//i.test(String(u).trim()) ? esc(String(u).trim()) : '#');
 const esc = (s = '') => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const cls = (x) => (x == null ? 'flat' : x > 0.05 ? 'up' : x < -0.05 ? 'down' : 'flat');
 const sgn = (x, d = 2) => (x == null ? '–' : `${x > 0 ? '+' : ''}${x.toFixed(d)}%`);
@@ -196,7 +198,7 @@ function renderHome() {
     .sort((a, b) => rank[a.impact] - rank[b.impact] || Date.parse(b.publishedAt) - Date.parse(a.publishedAt))
     .slice(0, 8);
   $('#home-issues').innerHTML = issues.length ? issues.map((i) => `
-    <a class="issue ${i.sentiment}" href="${esc(i.link)}" target="_blank" rel="noopener" title="${esc(i.title)}">
+    <a class="issue ${i.sentiment}" href="${safeUrl(i.link)}" target="_blank" rel="noopener" title="${esc(i.title)}">
       <span class="bar"></span>
       <div>
         <div class="issue-meta"><span class="tag tk">${esc(i.ticker)}</span><span class="badge ${i.sentiment}">${SENT[i.sentiment]}</span>${i.impact === 'high' ? '<span class="tag hi">⚡ 영향 큼</span>' : ''}<span>${esc(i.category)}</span>·<span>${esc(i.source)}</span>·<span>${ago(i.publishedAt)}</span></div>
@@ -368,7 +370,7 @@ function newsList(items, withSent = true) {
   return `<ul class="items flat">${items.map((i) => `<li>
     <div class="row1">${withSent && i.sentiment ? `<span class="badge ${i.sentiment}">${SENT[i.sentiment]}</span>${i.impact === 'high' ? '<span class="tag hi">⚡ 영향 큼</span>' : ''}<span>${esc(i.category ?? '')}</span>·` : ''}<span>${esc(i.source)}</span>·<span>${ago(i.publishedAt)}</span></div>
     ${i.summary ? `<div class="sum">${esc(i.summary)}</div>` : ''}
-    <a class="orig" href="${esc(i.link)}" target="_blank" rel="noopener">${i.lang === 'ko' ? '🇰🇷' : '🇺🇸'} ${esc(i.title)} ↗</a></li>`).join('')}</ul>`;
+    <a class="orig" href="${safeUrl(i.link)}" target="_blank" rel="noopener">${i.lang === 'ko' ? '🇰🇷' : '🇺🇸'} ${esc(i.title)} ↗</a></li>`).join('')}</ul>`;
 }
 function profileBox(p = {}, d) {
   const cap = (v) => (v >= 1e12 ? `$${(v / 1e12).toFixed(2)}T` : v >= 1e9 ? `$${(v / 1e9).toFixed(1)}B` : v ? `$${(v / 1e6).toFixed(0)}M` : '–');
@@ -458,9 +460,9 @@ function renderKeyword(root, k) {
   const total = news.length + inds.length + briefs.length + evs.length;
   root.innerHTML = `<article class="panel"><div class="panel-head"><h2>📄 “${esc(k)}” 사이트 내 검색 결과 ${total}건</h2></div>
     ${total ? '' : '<p class="empty">일치하는 내용이 없어요. 종목이라면 티커(예: NVDA)로 검색해 보세요.</p>'}
-    ${news.length ? `<h4 class="sub-h">종목 기사 ${news.length}</h4><ul class="items flat">${news.map((i) => `<li><div class="row1"><span class="tag tk">${esc(i.ticker)}</span><span class="badge ${i.sentiment}">${SENT[i.sentiment]}</span><span>${esc(i.source)} · ${ago(i.publishedAt)}</span></div><div class="sum">${mark(i.summary)}</div><a class="orig" href="${esc(i.link)}" target="_blank" rel="noopener">${mark(i.title)} ↗</a></li>`).join('')}</ul>` : ''}
+    ${news.length ? `<h4 class="sub-h">종목 기사 ${news.length}</h4><ul class="items flat">${news.map((i) => `<li><div class="row1"><span class="tag tk">${esc(i.ticker)}</span><span class="badge ${i.sentiment}">${SENT[i.sentiment]}</span><span>${esc(i.source)} · ${ago(i.publishedAt)}</span></div><div class="sum">${mark(i.summary)}</div><a class="orig" href="${safeUrl(i.link)}" target="_blank" rel="noopener">${mark(i.title)} ↗</a></li>`).join('')}</ul>` : ''}
     ${briefs.length ? `<h4 class="sub-h">브리핑 ${briefs.length}</h4>${briefs.map((x) => `<div class="bm"><div class="hint">${esc(x.b.typeName)} · ${x.b.date}</div><div>${mark(x.text)}</div></div>`).join('')}` : ''}
-    ${inds.length ? `<h4 class="sub-h">산업 동향 ${inds.length}</h4>${inds.map((x) => `<div class="bm"><div class="hint">🏭 ${esc(x.ind.name)}</div><div>${mark(x.text)}${x.link ? ` <a class="more" href="${esc(x.link)}" target="_blank" rel="noopener">원문 ↗</a>` : ''}</div></div>`).join('')}` : ''}
+    ${inds.length ? `<h4 class="sub-h">산업 동향 ${inds.length}</h4>${inds.map((x) => `<div class="bm"><div class="hint">🏭 ${esc(x.ind.name)}</div><div>${mark(x.text)}${x.link ? ` <a class="more" href="${safeUrl(x.link)}" target="_blank" rel="noopener">원문 ↗</a>` : ''}</div></div>`).join('')}` : ''}
     ${evs.length ? `<h4 class="sub-h">일정 ${evs.length}</h4>${evs.map((e) => evRow(e)).join('')}` : ''}
   </article>`;
 }
@@ -498,7 +500,7 @@ function evRow(e, { showDate = true } = {}) {
     ${showDate ? `<div class="ev-date"><b>${d.getMonth() + 1}/${d.getDate()}</b><span>${WD[d.getDay()]}</span></div>` : ''}
     <div class="ev-body">
       <div class="ev-meta"><span class="ev-type">${EV_ICON[e.type]} ${esc(e.typeName)}</span>${e.ticker ? `<span class="tag tk">${esc(e.ticker)}</span>` : ''}${e.estimate ? '<span class="tag hi">추정</span>' : ''}${res}${e.time ? `<span>${e.time}</span>` : ''}${e.result ? '' : dday(e.date)}</div>
-      <div class="ev-title">${e.link ? `<a href="${esc(e.link)}" target="_blank" rel="noopener">${esc(e.title)} ↗</a>` : esc(e.title)}</div>
+      <div class="ev-title">${e.link ? `<a href="${safeUrl(e.link)}" target="_blank" rel="noopener">${esc(e.title)} ↗</a>` : esc(e.title)}</div>
       ${e.detail ? `<div class="ev-detail">${esc(e.detail)}</div>` : ''}
       <div class="ev-src">출처 · ${esc(e.source)}</div>
     </div>
@@ -630,7 +632,7 @@ function renderHoldings() {
         <li>
           <div class="row1"><span class="badge ${i.sentiment}">${SENT[i.sentiment]}</span>${i.impact === 'high' ? '<span class="tag hi">⚡ 영향 큼</span>' : `<span>${IMPACT[i.impact]}</span>·`}<span>${esc(i.category)}</span>·<span>${ago(i.publishedAt)}</span>·<span>${esc(i.source)}</span>${i.related ? `<span>· 같은 소식 ${i.related}건 더</span>` : ''}</div>
           <div class="sum">${esc(i.summary)}</div>
-          <a class="orig" href="${esc(i.link)}" target="_blank" rel="noopener" title="${esc(i.title)}">${i.lang === 'ko' ? '🇰🇷' : '🇺🇸'} ${esc(i.title)} ↗</a>
+          <a class="orig" href="${safeUrl(i.link)}" target="_blank" rel="noopener" title="${esc(i.title)}">${i.lang === 'ko' ? '🇰🇷' : '🇺🇸'} ${esc(i.title)} ↗</a>
         </li>`).join('') : '<li class="empty">해당하는 기사가 없습니다.</li>'}
       </ul>
     </article>`;
@@ -853,7 +855,7 @@ function renderFeed() {
   ).slice(0, 150);
   $('#feed-count').textContent = `${list.length}건`;
   $('#feed-grid').innerHTML = list.length ? list.map((i) => `
-    <a class="news-card ${i.sentiment ?? ''}" href="${esc(i.link)}" target="_blank" rel="noopener">
+    <a class="news-card ${i.sentiment ?? ''}" href="${safeUrl(i.link)}" target="_blank" rel="noopener">
       <div class="card-meta">
         <span class="tag tk">${esc(i.label)}</span>
         ${i.sentiment ? `<span class="badge ${i.sentiment}">${SENT[i.sentiment]}</span>` : ''}
@@ -935,8 +937,8 @@ function renderIndustries() {
       <div class="icard-top"><h3>${ind.recommended ? '⭐ ' : ''}${esc(ind.name)}</h3>${d ? `<span class="badge ${d.tone}">${SENT[d.tone]}</span>` : ''}</div>
       ${ind.recommended ? `<div class="reco">추천 이유 · ${esc(ind.recommended)}</div>` : ''}
       <div class="etfs">${etfTag(etf)}${etfTag(kr, kr ? '🇰🇷 ' + kr.label : '')}</div>
-      ${d ? `<div class="ihead">${esc(d.headline)}</div><ul class="points">${d.points.map((p) => `<li>${esc(p.text)}${p.link ? `<a href="${esc(p.link)}" target="_blank" rel="noopener">${esc(p.source || '원문')} ↗</a>` : ''}</li>`).join('')}</ul>` : '<p class="empty">요약 대기 중</p>'}
-      ${heads.length ? `<details><summary>최근 헤드라인 ${heads.length}건</summary><ul>${heads.map((h) => `<li><a href="${esc(h.link)}" target="_blank" rel="noopener">${esc(h.title)}</a> · ${esc(h.source)} · ${ago(h.publishedAt)}</li>`).join('')}</ul></details>` : ''}
+      ${d ? `<div class="ihead">${esc(d.headline)}</div><ul class="points">${d.points.map((p) => `<li>${esc(p.text)}${p.link ? `<a href="${safeUrl(p.link)}" target="_blank" rel="noopener">${esc(p.source || '원문')} ↗</a>` : ''}</li>`).join('')}</ul>` : '<p class="empty">요약 대기 중</p>'}
+      ${heads.length ? `<details><summary>최근 헤드라인 ${heads.length}건</summary><ul>${heads.map((h) => `<li><a href="${safeUrl(h.link)}" target="_blank" rel="noopener">${esc(h.title)}</a> · ${esc(h.source)} · ${ago(h.publishedAt)}</li>`).join('')}</ul></details>` : ''}
     </article>`;
   }).join('');
 }
