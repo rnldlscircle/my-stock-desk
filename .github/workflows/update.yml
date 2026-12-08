@@ -1,0 +1,71 @@
+name: 대시보드 업데이트
+
+on:
+  schedule:
+    # GitHub cron은 UTC 기준 (KST = UTC+9). 실제 실행은 수~수십 분 늦어질 수 있음
+    - cron: '0 22 * * 1-5'            # KST 화~토 07:00  미장 마감 브리핑
+    - cron: '0 7 * * 1-5'             # KST 월~금 16:00  국장 마감 브리핑
+    - cron: '0 0 * * 6'               # KST 토 09:00     위클리 리포트
+    - cron: '30 1,4,10,13,15 * * 1-5' # KST 10:30 13:30 19:30 22:30 00:30  수시 업데이트
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 실행 모드
+        type: choice
+        options: [update, us-close, kr-close, weekly, market]
+        default: update
+
+permissions:
+  contents: write
+
+concurrency:
+  group: dashboard-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+
+      - name: 모드 결정
+        id: mode
+        run: |
+          case "${{ github.event.schedule }}" in
+            "0 22 * * 1-5") m=us-close ;;
+            "0 7 * * 1-5")  m=kr-close ;;
+            "0 0 * * 6")    m=weekly ;;
+            *)              m="${{ inputs.mode || 'update' }}" ;;
+          esac
+          echo "mode=$m" >> "$GITHUB_OUTPUT"
+
+      - name: 수집·분석 실행
+        run: node src/run.js ${{ steps.mode.outputs.mode }}
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+
+      - name: 결과 저장
+        run: |
+          git config user.name "dashboard-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add site/data state
+          git diff --cached --quiet && exit 0
+          git commit -m "data: ${{ steps.mode.outputs.mode }} $(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M')"
+          git pull --rebase
+          git push
+
+  # 봇이 올린 커밋은 다른 워크플로를 자동으로 깨우지 않으므로 배포를 직접 호출
+  deploy:
+    needs: update
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/pages.yml

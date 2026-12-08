@@ -1,0 +1,67 @@
+{
+  "claude": {
+    "tasks": {
+      "classify": { "model": "claude-haiku-5-5", "effort": "low" },
+      "digest": { "model": "claude-haiku-5-5", "effort": "low" },
+      "briefing": { "model": "claude-opus-5-5", "effort": "low" }
+    },
+    "pricePerM": {
+      "claude-haiku-5-5": [0.1, 0.5],
+      "claude-opus-5-5": [4, 20]
+    }
+  },
+  "alerts": {
+    "priceMovePct": 5,
+    "negativeImpact": ["high"]
+  },
+  "holdings": [
+    { "ticker": "PLTR", "name": "팔란티어", "queryEn": "Palantir", "queryKo": "팔란티어" },
+    { "ticker": "MP", "name": "MP머티리얼즈", "queryEn": "\"MP Materials\"", "queryKo": "MP머티리얼즈" },
+    { "ticker": "DLTR", "name": "달러트리", "queryEn": "\"Dollar Tree\" stock", "queryKo": "달러트리" },
+    { "ticker": "AMPX", "name": "앰프리어스", "queryEn": "Amprius", "queryKo": "앰프리어스" }
+  ],
+  "industries": [
+    { "id": "ai", "name": "AI", "etf": "AIQ", "krEtf": "091160.KS", "queryEn": "AI stocks Nvidia OR OpenAI OR \"data center\"", "queryKo": "AI 반도체 주가" },
+    { "id": "rareearth", "name": "희토류", "etf": "REMX", "queryEn": "\"rare earth\" stocks OR supply", "queryKo": "희토류" },
+    { "id": "nuclear", "name": "원전", "etf": "URA", "krEtf": "434730.KS", "queryEn": "nuclear power SMR uranium stocks", "queryKo": "원전 SMR" },
+    { "id": "defense", "name": "방산·국방테크", "etf": "ITA", "krEtf": "449450.KS", "recommended": "PLTR(국방 계약)·MP(국방부 지분투자)와 직결", "queryEn": "defense stocks Pentagon contract", "queryKo": "방산 수주" },
+    { "id": "battery", "name": "차세대 배터리·드론", "etf": "LIT", "krEtf": "305540.KS", "recommended": "AMPX(실리콘 음극 배터리, 드론·항공) 업황", "queryEn": "battery stocks silicon anode OR drone", "queryKo": "2차전지 배터리" },
+    { "id": "power", "name": "전력 인프라", "etf": "GRID", "recommended": "AI 데이터센터 전력난 → 원전 수요와 같은 축", "queryEn": "power grid electricity demand data center", "queryKo": "전력망 전력기기" },
+    { "id": "consumer", "name": "미국 소비·리테일", "etf": "XRT", "recommended": "DLTR(저가 소매)에 관세·소비심리가 직접 영향", "queryEn": "US consumer spending retail tariffs", "queryKo": "미국 소비 유통" }
+  ],
+  "overview": [
+    { "symbol": "^GSPC", "label": "S&P 500", "region": "us" },
+    { "symbol": "^IXIC", "label": "나스닥", "region": "us" },
+    { "symbol": "^SOX", "label": "필라델피아 반도체", "region": "us" },
+    { "symbol": "^KS11", "label": "코스피", "region": "kr" },
+    { "symbol": "^KQ11", "label": "코스닥", "region": "kr" },
+    { "symbol": "KRW=X", "label": "원/달러", "region": "fx", "unit": "원" },
+    { "symbol": "^TNX", "label": "미 10년물 금리", "region": "rate", "unit": "%" },
+    { "symbol": "^VIX", "label": "VIX 공포지수", "region": "us" },
+    { "symbol": "CL=F", "label": "WTI 유가", "region": "cmd", "unit": "$" },
+    { "symbol": "GC=F", "label": "금", "region": "cmd", "unit": "$" }
+  ],
+  "usSectors": [
+    { "symbol": "XLK", "label": "기술" },
+    { "symbol": "XLC", "label": "커뮤니케이션" },
+    { "symbol": "XLY", "label": "임의소비재" },
+    { "symbol": "XLP", "label": "필수소비재" },
+    { "symbol": "XLE", "label": "에너지" },
+    { "symbol": "XLF", "label": "금융" },
+    { "symbol": "XLV", "label": "헬스케어" },
+    { "symbol": "XLI", "label": "산업재" },
+    { "symbol": "XLB", "label": "소재" },
+    { "symbol": "XLRE", "label": "부동산" },
+    { "symbol": "XLU", "label": "유틸리티" }
+  ],
+  "krSectors": [
+    { "symbol": "091160.KS", "label": "반도체" },
+    { "symbol": "305540.KS", "label": "2차전지" },
+    { "symbol": "449450.KS", "label": "방산" },
+    { "symbol": "434730.KS", "label": "원전" },
+    { "symbol": "091180.KS", "label": "자동차" },
+    { "symbol": "091170.KS", "label": "은행" },
+    { "symbol": "266420.KS", "label": "헬스케어" },
+    { "symbol": "117700.KS", "label": "건설" }
+  ]
+}

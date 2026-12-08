@@ -1,0 +1,75 @@
+{
+  "updatedAt": "2026-12-08T04:32:42.964Z",
+  "holdings": [
+    {
+      "ticker": "PLTR",
+      "name": "팔란티어"
+    },
+    {
+      "ticker": "MP",
+      "name": "MP머티리얼즈"
+    },
+    {
+      "ticker": "DLTR",
+      "name": "달러트리"
+    },
+    {
+      "ticker": "AMPX",
+      "name": "앰프리어스"
+    }
+  ],
+  "industries": [
+    {
+      "id": "ai",
+      "name": "AI",
+      "etf": "AIQ",
+      "krEtf": "091160.KS"
+    },
+    {
+      "id": "rareearth",
+      "name": "희토류",
+      "etf": "REMX"
+    },
+    {
+      "id": "nuclear",
+      "name": "원전",
+      "etf": "URA",
+      "krEtf": "434730.KS"
+    },
+    {
+      "id": "defense",
+      "name": "방산·국방테크",
+      "etf": "ITA",
+      "krEtf": "449450.KS",
+      "recommended": "PLTR(국방 계약)·MP(국방부 지분투자)와 직결"
+    },
+    {
+      "id": "battery",
+      "name": "차세대 배터리·드론",
+      "etf": "LIT",
+      "krEtf": "305540.KS",
+      "recommended": "AMPX(실리콘 음극 배터리, 드론·항공) 업황"
+    },
+    {
+      "id": "power",
+      "name": "전력 인프라",
+      "etf": "GRID",
+      "recommended": "AI 데이터센터 전력난 → 원전 수요와 같은 축"
+    },
+    {
+      "id": "consumer",
+      "name": "미국 소비·리테일",
+      "etf": "XRT",
+      "recommended": "DLTR(저가 소매)에 관세·소비심리가 직접 영향"
+    }
+  ],
+  "model": "분류 haiku-5-5 · 산업요약 haiku-5-5 · 브리핑 opus-5-5",
+  "usage": {
+    "2026-12": {
+      "calls": 7,
+      "inputTokens": 43972,
+      "outputTokens": 26311,
+      "usd": 0.4662
+    }
+  }
+}

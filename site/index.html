@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>내 주식 데스크</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div>
+      <h1>내 주식 데스크</h1>
+      <p class="sub" id="updated">불러오는 중…</p>
+    </div>
+    <div class="top-right">
+      <div class="chips" id="market-state"></div>
+      <button class="ghost" id="theme-toggle" aria-label="화면 테마 전환">◐</button>
+    </div>
+  </header>
+
+  <nav class="jump">
+    <a href="#briefing">브리핑</a><a href="#overview">마켓</a><a href="#holdings">내 종목</a><a href="#heatmap">섹터</a><a href="#industries">관심 산업</a>
+  </nav>
+
+  <main>
+    <section id="briefing" class="card">
+      <div class="sec-head">
+        <h2>오늘의 브리핑</h2>
+        <div class="seg" id="brief-tabs" role="tablist"></div>
+        <select id="brief-history" aria-label="지난 브리핑"></select>
+      </div>
+      <div id="brief-body"></div>
+    </section>
+
+    <section id="overview">
+      <div class="sec-head"><h2>마켓 오버뷰</h2><span class="hint">스파크라인: 최근 30거래일 · 상승 빨강 / 하락 파랑</span></div>
+      <div class="tiles" id="tiles"></div>
+    </section>
+
+    <section id="holdings">
+      <div class="sec-head">
+        <h2>내 종목 이슈 트래커</h2>
+        <div class="seg" id="sent-filter">
+          <button data-f="all" class="on">전체</button>
+          <button data-f="positive">▲ 호재</button>
+          <button data-f="negative">▼ 악재</button>
+          <button data-f="high">영향 큼</button>
+        </div>
+      </div>
+      <div class="holdings" id="holding-cards"></div>
+    </section>
+
+    <section id="heatmap" class="card">
+      <div class="sec-head">
+        <h2>섹터 히트맵</h2>
+        <div class="seg" id="heat-period">
+          <button data-p="changePct" class="on">일간</button>
+          <button data-p="weekPct">주간</button>
+          <button data-p="monthPct">월간</button>
+        </div>
+      </div>
+      <h3>미국 섹터 (SPDR ETF)</h3>
+      <div class="heat" id="heat-us"></div>
+      <h3>국내 업종 (대표 ETF)</h3>
+      <div class="heat" id="heat-kr"></div>
+      <h3>관심 산업 테마 ETF</h3>
+      <div class="heat" id="heat-theme"></div>
+      <div class="legend" id="heat-legend"></div>
+    </section>
+
+    <section id="industries">
+      <div class="sec-head"><h2>관심 산업 동향</h2><span class="hint">Claude가 최근 기사로 요약 · ⭐ 보유종목 기반 추천 산업</span></div>
+      <div class="industries" id="industry-cards"></div>
+    </section>
+  </main>
+
+  <footer id="footer"></footer>
+  <div class="tip" id="tip" role="tooltip"></div>
+  <script src="app.js"></script>
+</body>
+</html>

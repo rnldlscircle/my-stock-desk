@@ -1,0 +1,39 @@
+// 실행 진입점
+//   node src/run.js update     시세 + 뉴스 분석 (산업 다이제스트 포함)
+//   node src/run.js us-close   시세 + 뉴스 + 미장 마감 브리핑
+//   node src/run.js kr-close   시세 + 뉴스 + 국장 마감 브리핑
+//   node src/run.js weekly     시세 + 뉴스 + 위클리 리포트
+//   node src/run.js market     시세만 (API 비용 없음)
+import { runMarket } from './market.js';
+import { runNews } from './news.js';
+import { runBriefing } from './briefing.js';
+import path from 'node:path';
+import { config, DATA, STATE, readJson, writeJson, nowIso } from './lib.js';
+
+const mode = process.argv[2] ?? 'update';
+const t0 = Date.now();
+
+/** 화면에서 쓰는 메타정보(종목·산업 목록, 이번 달 API 사용량) */
+function writeMeta() {
+  const usage = readJson(path.join(STATE, 'usage.json'), { months: {} });
+  writeJson(path.join(DATA, 'meta.json'), {
+    updatedAt: nowIso(),
+    holdings: config.holdings.map(({ ticker, name }) => ({ ticker, name })),
+    industries: config.industries.map(({ id, name, etf, krEtf, recommended }) => ({ id, name, etf, krEtf, recommended })),
+    model: Object.entries(config.claude.tasks)
+      .map(([k, v]) => `${{ classify: '분류', digest: '산업요약', briefing: '브리핑' }[k]} ${v.model.replace('claude-', '')}`)
+      .join(' · '),
+    usage: usage.months,
+  });
+}
+
+try {
+  await runMarket();
+  if (mode !== 'market') await runNews();
+  if (['us-close', 'kr-close', 'weekly'].includes(mode)) await runBriefing(mode);
+  writeMeta();
+  console.log(`✔ 완료 (${mode}, ${((Date.now() - t0) / 1000).toFixed(1)}초)`);
+} catch (e) {
+  console.error('✖ 실패:', e);
+  process.exitCode = 1;
+}
