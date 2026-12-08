@@ -413,8 +413,11 @@ async function fetchLookup(sym) {
   if (S.sel === sym) renderSearch();
 }
 
-function watchButtons(sym, name, { compact = false } = {}) {
-  if (!canWatch()) return `<a class="hint wb-note" href="#search">📱 관심종목 추가·제거 설정 →</a>`;
+function watchButtons(sym, name, opt = {}) {
+  const html = watchButtonsRaw(sym, name, opt);
+  return canWatch() ? html : html.replace(/data-act="(remove|owned|add)"/g, 'data-act="setup"'); // 권한 없으면 누를 때 설정 안내
+}
+function watchButtonsRaw(sym, name, { compact = false } = {}) {
   if (isTracked(sym)) {
     const h = holdingsList().find((x) => x.ticker === sym);
     const dis = S.busy || S.pending ? 'disabled' : '';
@@ -426,7 +429,17 @@ function watchButtons(sym, name, { compact = false } = {}) {
   return `<input class="name-in" id="add-name" value="${esc(name ?? '')}" placeholder="표시 이름 (예: 엔비디아)" title="화면에 보일 이름 · 한글 뉴스 검색어로도 쓰여요">
     <button class="btn-watch" data-act="add" data-s="${esc(sym)}" ${S.busy || S.pending ? 'disabled' : ''}>☆ 관심종목 추가</button>`;
 }
+function openSetup() {
+  if (location.hash !== '#search') location.hash = 'search';
+  setTimeout(() => {
+    renderSearch();
+    const d = $('#gh-setup details'); if (d) d.open = true;
+    ($('#gh-setup') ?? $('#watch-list'))?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }, 80);
+  toast('📱 이 기기에서 관심종목 관리를 먼저 켜 주세요 (처음 한 번, 아래 안내대로 토큰 등록)');
+}
 async function watchAction(act, sym, extra) {
+  if (act === 'setup' || !canWatch()) return openSetup();
   if (S.busy) return;
   if (S.pending) return toast(`⏳ 이전 요청(${S.pending.sym ?? ''} ${ACT_KO[S.pending.act]})을 반영하는 중이에요. 끝난 뒤 다시 눌러 주세요`);
   if (act === 'remove' && !confirm(`${sym}을(를) 분석 종목에서 제거할까요?\n제거하면 대시보드 모든 화면에서 사라지고 트래킹이 멈춥니다.`)) return;
@@ -587,7 +600,7 @@ function renderWatchList() {
       <span class="num">${fmtPrice(q)} <small class="${cls(q.changePct)}">${sgn(q.changePct)}</small></span>
       ${trendChip(q.tech)}
       <span class="hint">▲${c.positive} ▼${c.negative}</span>
-      ${canWatch() ? `<button class="btn-x" data-act="remove" data-s="${esc(h.ticker)}" title="관심종목 제거" ${S.busy || S.pending ? 'disabled' : ''}>✕</button>` : ''}
+      <button class="btn-x" data-act="${canWatch() ? 'remove' : 'setup'}" data-s="${esc(h.ticker)}" title="관심종목 제거" ${S.busy || S.pending ? 'disabled' : ''}>✕</button>
     </div>`;
   }).join('') : '<p class="empty">분석 중인 종목이 없어요. 위에서 검색해 관심종목으로 추가하세요.</p>';
 }
@@ -881,7 +894,7 @@ function techCard(h, q, { idPrefix = 't-', extra = '' } = {}) {
 function renderTech() {
   const root = $('#tech-cards');
   // 로컬 서버 연결 시에만 관심종목 제거·보유 표시 버튼 노출
-  root.innerHTML = holdingsList().map((h) => techCard(h, quoteOf(h.ticker), { extra: canWatch() ? `<span class="wb">${watchButtons(h.ticker, null, { compact: true })}</span>` : '' })).join('');
+  root.innerHTML = holdingsList().map((h) => techCard(h, quoteOf(h.ticker), { extra: `<span class="wb">${watchButtons(h.ticker, null, { compact: true })}</span>` })).join('');
   bindTechCharts(root, quoteOf);
 }
 $('#tech-cards').addEventListener('click', (e) => {
