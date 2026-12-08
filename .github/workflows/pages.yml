@@ -5,7 +5,7 @@ on:
     branches: [main]
     paths: ['site/**']
   workflow_dispatch:
-  workflow_call:   # update.yml 에서 데이터 갱신 후 호출
+  workflow_call:   # update.yml · watch.yml 에서 데이터 갱신 후 호출
 
 permissions:
   contents: read
@@ -16,12 +16,11 @@ concurrency:
   group: pages
   cancel-in-progress: true
 
+# 업로드와 배포를 별도 job으로 분리 (GitHub 공식 템플릿 구조)
+# 같은 job에서 업로드 직후 배포하면 업로드 파일이 아직 조회되지 않아 "No artifacts found"로 실패할 수 있음
 jobs:
-  deploy:
+  build:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v7
         with:
@@ -30,5 +29,13 @@ jobs:
       - uses: actions/upload-pages-artifact@v5
         with:
           path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - id: deployment
         uses: actions/deploy-pages@v5
