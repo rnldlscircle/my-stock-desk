@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-09T07:20:04.000Z",
+  "updatedAt": "2026-12-09T07:32:55.268Z",
   "events": [
+    {
+      "id": "2026-01-29-TSLA-earnings-34",
+      "typeName": "실적 발표",
+      "date": "2026-01-29",
+      "time": "06:11",
+      "ticker": "TSLA",
+      "type": "earnings",
+      "title": "테슬라 4Q2025 실적",
+      "detail": "EPS $0.50 vs 예상 $0.45 (서프라이즈 +11.0%)",
+      "result": "beat",
+      "estimate": false,
+      "source": "Yahoo"
+    },
     {
       "id": "2026-01-29-000660.KS-earnings-28",
       "typeName": "실적 발표",
@@ -75,6 +88,19 @@
       "type": "earnings",
       "title": "달러트리 4Q2025 실적",
       "detail": "EPS $2.56 vs 예상 $2.53 (서프라이즈 +1.1%)",
+      "result": "beat",
+      "estimate": false,
+      "source": "Yahoo"
+    },
+    {
+      "id": "2026-04-23-TSLA-earnings-35",
+      "typeName": "실적 발표",
+      "date": "2026-04-23",
+      "time": "05:10",
+      "ticker": "TSLA",
+      "type": "earnings",
+      "title": "테슬라 1Q2026 실적",
+      "detail": "EPS $0.41 vs 예상 $0.35 (서프라이즈 +17.1%)",
       "result": "beat",
       "estimate": false,
       "source": "Yahoo"
@@ -158,6 +184,19 @@
       "source": "Yahoo"
     },
     {
+      "id": "2026-07-23-TSLA-earnings-36",
+      "typeName": "실적 발표",
+      "date": "2026-07-23",
+      "time": "05:35",
+      "ticker": "TSLA",
+      "type": "earnings",
+      "title": "테슬라 2Q2026 실적",
+      "detail": "EPS $0.33 vs 예상 $0.54 (서프라이즈 -39.1%)",
+      "result": "miss",
+      "estimate": false,
+      "source": "Yahoo"
+    },
+    {
       "id": "2026-07-29-000660.KS-earnings-30",
       "typeName": "실적 발표",
       "date": "2026-07-29",
@@ -231,6 +270,19 @@
       "type": "earnings",
       "title": "달러트리 2Q2026 실적",
       "detail": "EPS $2.70 vs 예상 $1.14 (서프라이즈 +136.1%)",
+      "result": "beat",
+      "estimate": false,
+      "source": "Yahoo"
+    },
+    {
+      "id": "2026-10-22-TSLA-earnings-37",
+      "typeName": "실적 발표",
+      "date": "2026-10-22",
+      "time": "05:41",
+      "ticker": "TSLA",
+      "type": "earnings",
+      "title": "테슬라 3Q2026 실적",
+      "detail": "EPS $0.48 vs 예상 $0.45 (서프라이즈 +6.4%)",
       "result": "beat",
       "estimate": false,
       "source": "Yahoo"
@@ -334,7 +386,7 @@
       "source": "Yahoo"
     },
     {
-      "id": "2026-12-10-m-macro-35",
+      "id": "2026-12-10-m-macro-40",
       "typeName": "매크로",
       "date": "2026-12-10",
       "time": "04:00",
@@ -356,7 +408,7 @@
       "source": "Yahoo"
     },
     {
-      "id": "2027-01-06-000660.KS-event-34",
+      "id": "2027-01-06-000660.KS-event-39",
       "typeName": "기업 행사",
       "date": "2027-01-06",
       "ticker": "000660.KS",
@@ -376,6 +428,18 @@
       "type": "earnings",
       "title": "SK하이닉스 4Q2026 실적 발표",
       "detail": "날짜 추정(회사 미확정) · EPS 예상 $118318.30 ($109775.58~$133655.00) · 매출 예상 $130035.18B",
+      "estimate": true,
+      "source": "Yahoo"
+    },
+    {
+      "id": "2027-01-28-TSLA-earnings-33",
+      "typeName": "실적 발표",
+      "date": "2027-01-28",
+      "time": null,
+      "ticker": "TSLA",
+      "type": "earnings",
+      "title": "테슬라 4Q2026 실적 발표",
+      "detail": "날짜 추정(회사 미확정) · EPS 예상 $0.50 ($0.36~$0.88) · 매출 예상 $29.10B",
       "estimate": true,
       "source": "Yahoo"
     },
@@ -440,7 +504,7 @@
       "source": "Yahoo"
     },
     {
-      "id": "2027-03-15-AMPX-earnings-33",
+      "id": "2027-03-15-AMPX-earnings-38",
       "typeName": "실적 발표",
       "date": "2027-03-15",
       "ticker": "AMPX",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T07:20:04.001Z",
+  "updatedAt": "2026-12-09T07:32:55.269Z",
   "holdings": [
     {
       "ticker": "PLTR",
@@ -36,12 +36,23 @@
       "name": "SK하이닉스",
       "benchmark": "^KS11",
       "benchmarkName": "코스피"
+    },
+    {
+      "ticker": "TSLA",
+      "name": "테슬라",
+      "benchmark": "XLY",
+      "benchmarkName": "임의소비재 섹터"
     }
   ],
   "members": [
     {
       "name": "최종익",
-      "stocks": []
+      "stocks": [
+        {
+          "ticker": "TSLA",
+          "owned": false
+        }
+      ]
     },
     {
       "name": "조경원",
@@ -163,10 +174,10 @@
   "model": "분류 haiku-5-5 · 산업요약 haiku-5-5 · 브리핑 opus-5-5",
   "usage": {
     "2026-12": {
-      "calls": 16,
-      "inputTokens": 100007,
-      "outputTokens": 63295,
-      "usd": 0.5638
+      "calls": 18,
+      "inputTokens": 110665,
+      "outputTokens": 69670,
+      "usd": 0.568
     }
   }
 }
