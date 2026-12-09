@@ -87,8 +87,8 @@
       "stocks": []
     }
   ],
+  "form": {"url":"https://docs.google.com/forms/d/e/1FAIpQLSc7R-jpKwgFee-zZ1Z6DBgsXFzyh55eLp8TOak9z15TnMbbnA/viewform","entries":{"member":"entry.1018188619","action":"entry.106087227","ticker":"entry.229430734","name":"entry.734422786","request":"entry.159395608"},"labels":{"add":"추가","remove":"제거","owned":"보유 표시","unowned":"보유 해제"}},
   "quoteApi": "https://my-stock-desk-quote.dnjs1592.workers.dev",
-  "form": null,
   "industries": [
     {
       "id": "ai",
