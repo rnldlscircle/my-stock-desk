@@ -152,14 +152,14 @@ function setMember(name) {
 }
 document.addEventListener('click', (e) => {
   const b = e.target.closest('[data-mp]');
-  $('.mpick.open').forEach((p) => { if (!b || !p.contains(b)) p.classList.remove('open'); });
+  $$('.mpick.open').forEach((p) => { if (!b || !p.contains(b)) p.classList.remove('open'); });
   if (!b) return;
   const p = b.closest('.mpick');
   if (b.dataset.mp === 'toggle') { p.classList.toggle('open'); b.setAttribute('aria-expanded', p.classList.contains('open')); return; }
   p.classList.remove('open');
   if (b.dataset.mp !== S.member) setMember(b.dataset.mp);
 });
-document.addEventListener('keydown', (e) => { if (e.key === 'Escape') $('.mpick.open').forEach((p) => p.classList.remove('open')); });
+document.addEventListener('keydown', (e) => { if (e.key === 'Escape') $$('.mpick.open').forEach((p) => p.classList.remove('open')); });
 function needMember() {
   if (S.member && membersList().some((m) => m.name === S.member)) return true;
   toast('👤 먼저 개요 맨 위에서 본인 이름을 선택해 주세요');
