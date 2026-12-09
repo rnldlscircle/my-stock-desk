@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T06:20:11.993Z",
+  "updatedAt": "2026-12-09T07:20:04.001Z",
   "holdings": [
     {
       "ticker": "PLTR",
@@ -30,6 +30,12 @@
       "name": "NVIDIA",
       "benchmark": "XLK",
       "benchmarkName": "기술 섹터"
+    },
+    {
+      "ticker": "000660.KS",
+      "name": "SK하이닉스",
+      "benchmark": "^KS11",
+      "benchmarkName": "코스피"
     }
   ],
   "members": [
@@ -64,7 +70,12 @@
     },
     {
       "name": "윤혜주",
-      "stocks": []
+      "stocks": [
+        {
+          "ticker": "000660.KS",
+          "owned": false
+        }
+      ]
     },
     {
       "name": "강예지",
@@ -87,8 +98,23 @@
       "stocks": []
     }
   ],
-  "form": {"url":"https://docs.google.com/forms/d/e/1FAIpQLSc7R-jpKwgFee-zZ1Z6DBgsXFzyh55eLp8TOak9z15TnMbbnA/viewform","entries":{"member":"entry.1018188619","action":"entry.106087227","ticker":"entry.229430734","name":"entry.734422786","request":"entry.159395608"},"labels":{"add":"추가","remove":"제거","owned":"보유 표시","unowned":"보유 해제"}},
   "quoteApi": "https://my-stock-desk-quote.dnjs1592.workers.dev",
+  "form": {
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLSc7R-jpKwgFee-zZ1Z6DBgsXFzyh55eLp8TOak9z15TnMbbnA/viewform",
+    "entries": {
+      "member": "entry.1018188619",
+      "action": "entry.106087227",
+      "ticker": "entry.229430734",
+      "name": "entry.734422786",
+      "request": "entry.159395608"
+    },
+    "labels": {
+      "add": "추가",
+      "remove": "제거",
+      "owned": "보유 표시",
+      "unowned": "보유 해제"
+    }
+  },
   "industries": [
     {
       "id": "ai",
@@ -137,10 +163,10 @@
   "model": "분류 haiku-5-5 · 산업요약 haiku-5-5 · 브리핑 opus-5-5",
   "usage": {
     "2026-12": {
-      "calls": 14,
-      "inputTokens": 88311,
-      "outputTokens": 55506,
-      "usd": 0.5588
+      "calls": 16,
+      "inputTokens": 100007,
+      "outputTokens": 63295,
+      "usd": 0.5638
     }
   }
 }

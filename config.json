@@ -30,9 +30,25 @@
     { "ticker": "MP", "name": "MP머티리얼즈", "benchmark": "REMX", "benchmarkName": "희토류 ETF", "queryEn": "\"MP Materials\"", "queryKo": "MP머티리얼즈" },
     { "ticker": "DLTR", "name": "달러트리", "benchmark": "XRT", "benchmarkName": "리테일 ETF", "queryEn": "\"Dollar Tree\" stock", "queryKo": "달러트리" },
     { "ticker": "AMPX", "name": "앰프리어스", "benchmark": "LIT", "benchmarkName": "배터리 ETF", "queryEn": "Amprius", "queryKo": "앰프리어스" },
-    { "ticker": "NVDA", "name": "NVIDIA", "benchmark": "XLK", "benchmarkName": "기술 섹터", "queryEn": "\"NVIDIA\" stock", "queryKo": "NVIDIA" }
+    { "ticker": "NVDA", "name": "NVIDIA", "benchmark": "XLK", "benchmarkName": "기술 섹터", "queryEn": "\"NVIDIA\" stock", "queryKo": "NVIDIA" },
+    { "ticker": "000660.KS", "name": "SK하이닉스", "benchmark": "^KS11", "benchmarkName": "코스피", "queryEn": "\"SK hynix\"", "queryKo": "SK하이닉스" }
   ],
-  "form": {"url":"https://docs.google.com/forms/d/e/1FAIpQLSc7R-jpKwgFee-zZ1Z6DBgsXFzyh55eLp8TOak9z15TnMbbnA/viewform","entries":{"member":"entry.1018188619","action":"entry.106087227","ticker":"entry.229430734","name":"entry.734422786","request":"entry.159395608"},"labels":{"add":"추가","remove":"제거","owned":"보유 표시","unowned":"보유 해제"}},
+  "form": {
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLSc7R-jpKwgFee-zZ1Z6DBgsXFzyh55eLp8TOak9z15TnMbbnA/viewform",
+    "entries": {
+      "member": "entry.1018188619",
+      "action": "entry.106087227",
+      "ticker": "entry.229430734",
+      "name": "entry.734422786",
+      "request": "entry.159395608"
+    },
+    "labels": {
+      "add": "추가",
+      "remove": "제거",
+      "owned": "보유 표시",
+      "unowned": "보유 해제"
+    }
+  },
   "quoteApi": "https://my-stock-desk-quote.dnjs1592.workers.dev",
   "members": [
     {
@@ -51,7 +67,9 @@
     },
     {
       "name": "윤혜주",
-      "stocks": []
+      "stocks": [
+        { "ticker": "000660.KS", "owned": false }
+      ]
     },
     {
       "name": "강예지",

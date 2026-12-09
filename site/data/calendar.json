@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-09T06:19:49.687Z",
+  "updatedAt": "2026-12-09T07:20:04.000Z",
   "events": [
+    {
+      "id": "2026-01-29-000660.KS-earnings-28",
+      "typeName": "실적 발표",
+      "date": "2026-01-29",
+      "time": "09:00",
+      "ticker": "000660.KS",
+      "type": "earnings",
+      "title": "SK하이닉스 4Q2025 실적",
+      "detail": "EPS $21522.00 vs 예상 $17822.42 (서프라이즈 +20.8%)",
+      "result": "beat",
+      "estimate": false,
+      "source": "Yahoo"
+    },
     {
       "id": "2026-02-03-PLTR-earnings-1",
       "typeName": "실적 발표",
@@ -67,6 +80,19 @@
       "source": "Yahoo"
     },
     {
+      "id": "2026-04-23-000660.KS-earnings-29",
+      "typeName": "실적 발표",
+      "date": "2026-04-23",
+      "time": "09:00",
+      "ticker": "000660.KS",
+      "type": "earnings",
+      "title": "SK하이닉스 1Q2026 실적",
+      "detail": "EPS $56670.00 vs 예상 $40016.56 (서프라이즈 +41.6%)",
+      "result": "beat",
+      "estimate": false,
+      "source": "Yahoo"
+    },
+    {
       "id": "2026-05-05-PLTR-earnings-2",
       "typeName": "실적 발표",
       "date": "2026-05-05",
@@ -127,6 +153,19 @@
       "type": "earnings",
       "title": "달러트리 1Q2026 실적",
       "detail": "EPS $1.74 vs 예상 $1.54 (서프라이즈 +12.9%)",
+      "result": "beat",
+      "estimate": false,
+      "source": "Yahoo"
+    },
+    {
+      "id": "2026-07-29-000660.KS-earnings-30",
+      "typeName": "실적 발표",
+      "date": "2026-07-29",
+      "time": "09:00",
+      "ticker": "000660.KS",
+      "type": "earnings",
+      "title": "SK하이닉스 2Q2026 실적",
+      "detail": "EPS $131478.00 vs 예상 $70975.38 (서프라이즈 +85.2%)",
       "result": "beat",
       "estimate": false,
       "source": "Yahoo"
@@ -236,6 +275,19 @@
       "source": "Yahoo"
     },
     {
+      "id": "2026-11-16-000660.KS-earnings-31",
+      "typeName": "실적 발표",
+      "date": "2026-11-16",
+      "time": "20:27",
+      "ticker": "000660.KS",
+      "type": "earnings",
+      "title": "SK하이닉스 3Q2026 실적",
+      "detail": "EPS $54454.00 vs 예상 $86216.03 (서프라이즈 -36.8%)",
+      "result": "miss",
+      "estimate": false,
+      "source": "Yahoo"
+    },
+    {
       "id": "2026-11-18-NVDA-earnings-24",
       "typeName": "실적 발표",
       "date": "2026-11-18",
@@ -262,6 +314,16 @@
       "source": "Yahoo"
     },
     {
+      "id": "2026-11-27-000660.KS-dividend-32",
+      "typeName": "배당",
+      "date": "2026-11-27",
+      "ticker": "000660.KS",
+      "type": "dividend",
+      "title": "SK하이닉스 배당락일",
+      "detail": "이 날 전까지 보유해야 배당 대상",
+      "source": "Yahoo"
+    },
+    {
       "id": "2026-12-02-NVDA-dividend-25",
       "typeName": "배당",
       "date": "2026-12-02",
@@ -272,7 +334,7 @@
       "source": "Yahoo"
     },
     {
-      "id": "2026-12-10-m-macro-28",
+      "id": "2026-12-10-m-macro-35",
       "typeName": "매크로",
       "date": "2026-12-10",
       "time": "04:00",
@@ -291,6 +353,30 @@
       "type": "dividend",
       "title": "NVIDIA 배당 지급일",
       "detail": "",
+      "source": "Yahoo"
+    },
+    {
+      "id": "2027-01-06-000660.KS-event-34",
+      "typeName": "기업 행사",
+      "date": "2027-01-06",
+      "ticker": "000660.KS",
+      "type": "event",
+      "title": "SK하이닉스 CES 2027 AI 메모리 공개",
+      "detail": "기사: Samsung, SK hynix to showcase latest AI memory chips at CES 2027",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ESDQ2RjJiVHJBZUJfLUI3UWNWOGpTNGplT0k3Wk1ZbjlHQXN1a25ucWsxWUEtMmY0aDBlZDdRWmlaRnJYeGNSeVRMUXNVQ1BRNjNBdmZZSQ?oc=5",
+      "source": "뉴스 추출",
+      "addedAt": "2026-12-09T07:20:04.000Z"
+    },
+    {
+      "id": "2027-01-27-000660.KS-earnings-27",
+      "typeName": "실적 발표",
+      "date": "2027-01-27",
+      "time": null,
+      "ticker": "000660.KS",
+      "type": "earnings",
+      "title": "SK하이닉스 4Q2026 실적 발표",
+      "detail": "날짜 추정(회사 미확정) · EPS 예상 $118318.30 ($109775.58~$133655.00) · 매출 예상 $130035.18B",
+      "estimate": true,
       "source": "Yahoo"
     },
     {
@@ -354,7 +440,7 @@
       "source": "Yahoo"
     },
     {
-      "id": "2027-03-15-AMPX-earnings-27",
+      "id": "2027-03-15-AMPX-earnings-33",
       "typeName": "실적 발표",
       "date": "2027-03-15",
       "ticker": "AMPX",
