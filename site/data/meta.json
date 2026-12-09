@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T04:57:36.457Z",
+  "updatedAt": "2026-12-09T06:20:11.993Z",
   "holdings": [
     {
       "ticker": "PLTR",
@@ -32,7 +32,6 @@
       "benchmarkName": "기술 섹터"
     }
   ],
-  "quoteApi": "https://my-stock-desk-quote.dnjs1592.workers.dev",
   "members": [
     {
       "name": "최종익",
@@ -88,6 +87,7 @@
       "stocks": []
     }
   ],
+  "quoteApi": "https://my-stock-desk-quote.dnjs1592.workers.dev",
   "form": null,
   "industries": [
     {
@@ -137,10 +137,10 @@
   "model": "분류 haiku-5-5 · 산업요약 haiku-5-5 · 브리핑 opus-5-5",
   "usage": {
     "2026-12": {
-      "calls": 11,
-      "inputTokens": 69359,
-      "outputTokens": 44867,
-      "usd": 0.4781
+      "calls": 14,
+      "inputTokens": 88311,
+      "outputTokens": 55506,
+      "usd": 0.5588
     }
   }
 }
