@@ -151,6 +151,43 @@ export function removeWatch(symbol, member) {
   return { ok: true, removed: symbol, member, untracked: !stillUsed };
 }
 
+/**
+ * 팀원 목록의 원본 = Cloudflare D1 (사이트에서 누르면 즉시 저장됨).
+ * 업데이트 시작 시 그 목록을 받아 config.members 로 맞추고, 처음 보는 종목은 종목 정보 등록, 아무도 안 보는 종목은 분석에서 제외.
+ * 실패하면(네트워크 등) 기존 config 그대로 진행.
+ */
+export async function syncMembersFromRemote() {
+  const cfg = readConfig();
+  if (!cfg.quoteApi) return { skipped: true };
+  let remote;
+  try {
+    const r = await fetch(`${cfg.quoteApi.replace(/\/$/, '')}/members`, { signal: AbortSignal.timeout(15000) });
+    remote = await r.json();
+    if (!Array.isArray(remote.members)) throw new Error(remote.error ?? '형식 오류');
+  } catch (e) { console.warn('  ⚠ 팀원 목록 동기화 실패(기존 목록 사용):', e.message); return { error: e.message }; }
+
+  const used = new Set(remote.members.flatMap((m) => m.stocks.map((s) => s.ticker)));
+  const added = [], removed = [];
+  for (const t of used) {
+    if (cfg.holdings.some((h) => h.ticker === t)) continue;
+    try {
+      const [q] = await yf.quote([t]);
+      if (!q?.regularMarketPrice) throw new Error('시세 없음');
+      const prof = q.quoteType === 'ETF' ? {} : await profile(t);
+      const [bSym, bName] = benchFor(t, prof, q.quoteType);
+      const en = cleanName(q.shortName ?? q.longName ?? t);
+      const display = (remote.names?.[t] || en).trim();
+      cfg.holdings.push({ ticker: t, name: display, benchmark: bSym, benchmarkName: bName, queryEn: isKr(t) ? `"${en}"` : `"${en}" stock`, queryKo: display });
+      added.push(t);
+    } catch (e) { console.warn(`  ⚠ ${t} 등록 실패: ${e.message}`); }
+  }
+  cfg.holdings = cfg.holdings.filter((h) => used.has(h.ticker) || !removed.push(h.ticker));
+  cfg.members = remote.members.map(({ name, stocks }) => ({ name, stocks: stocks.filter((s) => cfg.holdings.some((h) => h.ticker === s.ticker)) }));
+  saveConfig(cfg);
+  console.log(`▶ 팀원 목록 동기화: 분석 종목 ${cfg.holdings.length}개${added.length ? ` · 새로 추가 ${added.join(', ')}` : ''}${removed.length ? ` · 제외 ${removed.join(', ')}` : ''}`);
+  return { added, removed };
+}
+
 export function setOwned(symbol, owned, member) {
   const cfg = readConfig();
   const s = needMember(cfg, member).stocks.find((x) => x.ticker === symbol.toUpperCase());

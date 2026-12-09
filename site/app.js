@@ -121,12 +121,13 @@ function bindSparks(root, lookup) {
 const MEMBER_HUE = { 최종익: 212, 조경원: 28, 윤혜주: 150, 강예지: 330, 김경림: 268, 신채연: 95, 장윤서: 190, 홍지선: 0 };
 const hueOf = (n) => MEMBER_HUE[n] ?? ([...String(n)].reduce((a, c) => a + c.charCodeAt(0), 0) * 47) % 360;
 const mchip = (n) => `<span class="mchip" style="--h:${hueOf(n)}">${esc(n)}</span>`;
-const membersList = () => S.meta?.members ?? [];
+// 팀원 목록 원본 = Cloudflare D1 (누르면 즉시 저장) → S.live 가 있으면 그걸, 없으면 마지막 업데이트 기준(meta)
+const membersList = () => S.live?.members ?? S.meta?.members ?? [];
 const memberStocks = (n) => membersList().find((m) => m.name === n)?.stocks ?? [];
 const holdingsList = () => {
   const reg = S.meta?.holdings ?? (S.market?.holdings ?? []).map((q) => ({ ticker: q.symbol, name: q.label }));
   if (!S.meta?.members) return reg; // 팀원 구조 이전 데이터 호환
-  return memberStocks(S.member).map((x) => ({ ...(reg.find((r) => r.ticker === x.ticker) ?? { ticker: x.ticker, name: x.ticker }), owned: x.owned }));
+  return memberStocks(S.member).map((x) => ({ ...(reg.find((r) => r.ticker === x.ticker) ?? { ticker: x.ticker, name: S.live?.names?.[x.ticker] ?? x.ticker, fresh: true }), owned: x.owned }));
 };
 // 일정: 내 종목 일정 + 공통(매크로 등 종목 없는 일정)
 const myEvents = () => (S.cal?.events ?? []).filter((e) => !e.ticker || holdingsList().some((h) => h.ticker === e.ticker));
@@ -144,6 +145,7 @@ function renderMemberBar() {
   $('#member-chip').innerHTML = membersList().length ? picker('small') : '';
 }
 function setMember(name) {
+  setTimeout(ensureLookups, 0);
   S.member = name; localStorage.setItem('member', name);
   const u = new URL(location.href); u.searchParams.set('u', name); history.replaceState(null, '', u);
   S.sel = null; S.calTick = 'all'; S.feed.scope = 'all';
@@ -167,7 +169,8 @@ function needMember() {
   setTimeout(() => $('#member-bar .mpick')?.classList.add('open'), 120);
   return false;
 }
-const quoteOf = (t) => (S.market?.holdings ?? []).find((x) => x.symbol === t) ?? {};
+// 정기 수집 데이터에 아직 없는 종목(방금 추가)은 실시간 조회 결과로 대신 채움 (형식이 같음)
+const quoteOf = (t) => (S.market?.holdings ?? []).find((x) => x.symbol === t) ?? (S.lookups[t]?.price != null ? S.lookups[t] : {});
 const newsOf = (t) => S.news?.holdings?.[t] ?? { counts24h: { positive: 0, negative: 0, neutral: 0 }, items: [] };
 const sentBar = (c) => {
   const tot = c.positive + c.negative + c.neutral;
@@ -556,12 +559,37 @@ function openSetup() {
   }, 80);
   toast('📱 이 기기에서 관심종목 관리를 먼저 켜 주세요 (처음 한 번, 아래 안내대로 토큰 등록)');
 }
+/** 관심종목 즉시 반영: Cloudflare Worker → D1 저장 → 내 화면 바로 갱신 (폼·GitHub 대기 없음) */
+async function liveWatch(action, sym, name) {
+  S.busy = true; renderSearch(); renderTech();
+  const label = ACT_KO[action] ?? action;
+  try {
+    const r = await fetch(`${quoteApi()}/watch`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ member: S.member, action, symbol: sym, name }) });
+    const d = await r.json();
+    if (d.error) throw new Error(d.error);
+    S.live = { members: d.members, names: d.names };
+    if (action === 'add') { S.sel = d.symbol; ensureLookups(); }
+    toast(action === 'add' ? `⭐ ${d.symbol} 추가 완료 · 차트·지표는 바로, 호재/악재 뉴스 분석은 다음 정기 업데이트부터` : `✅ ${d.symbol} ${label} 완료`);
+  } catch (e) { toast(`⚠ ${label} 실패: ${e.message}`); }
+  S.busy = false; renderAll();
+}
+/** 방금 추가돼 정기 수집 데이터가 없는 내 종목은 실시간 조회로 채움 */
+let lookupRender;
+function ensureLookups() {
+  if (!canLookup()) return;
+  for (const h of holdingsList()) {
+    if ((S.market?.holdings ?? []).some((x) => x.symbol === h.ticker) || S.lookups[h.ticker] || pendingLookups.has(h.ticker)) continue;
+    pendingLookups.add(h.ticker);
+    fetchLookup(h.ticker).finally(() => { pendingLookups.delete(h.ticker); clearTimeout(lookupRender); lookupRender = setTimeout(renderAll, 150); });
+  }
+}
 async function watchAction(act, sym, extra) {
   if (act === 'setup' || !canWatch()) return openSetup();
   if (act !== 'analyze' && !needMember()) return;
   if (S.busy) return;
   if (S.pending) return toast(`⏳ 이전 요청(${S.pending.sym ?? ''} ${ACT_KO[S.pending.act]})을 반영하는 중이에요. 끝난 뒤 다시 눌러 주세요`);
   if (act === 'remove' && !confirm(`${sym}을(를) ${S.member}님 종목에서 제거할까요?\n다른 팀원 목록에는 영향이 없어요.`)) return;
+  if (quoteApi() && act !== 'analyze') return liveWatch(act === 'owned' ? (extra === '1' ? 'owned' : 'unowned') : act, sym, act === 'add' ? extra : '');
   if (!S.api) { // 공개 사이트(폰·PC): GitHub에서 실행
     if (act === 'owned') act = extra === '1' ? 'owned' : 'unowned';
     if (act === 'analyze' && !confirm('뉴스 수집 + Claude 호재/악재 분석을 실행할까요? (1~2분, 약 $0.01)')) return;
@@ -625,7 +653,9 @@ function profileBox(p = {}, d) {
 function renderSearch() {
   const root = $('#search-result');
   const pend = S.pending ? `<div class="gh-pending">⏳ <b>${esc(S.pending.sym ?? '')} ${ACT_KO[S.pending.act]}</b> 반영 중 · GitHub에서 처리하고 있어요 (보통 1~2분, 끝나면 화면이 자동으로 바뀌어요)</div>` : '';
-  $('#api-note').innerHTML = pend + (S.api
+  $('#api-note').innerHTML = pend + (quoteApi()
+    ? '⭐ 종목명·티커로 검색 → <b>☆ 관심종목 추가</b>를 누르면 바로 내 목록에 들어가요. 차트·지표는 즉시, 호재/악재 뉴스 분석은 다음 정기 업데이트부터 붙어요.'
+    : S.api
     ? '🟢 로컬 서버 연결됨 · 아무 종목이나 실시간 조회하고 관심종목으로 추가할 수 있어요. 국내 종목은 종목코드(예: 005930)로 검색하세요.'
     : S.gh
       ? '📱 이 기기에서 관심종목 관리 켜짐 · 티커(예: NVDA)나 국내 종목코드(예: 005930)를 입력하고 Enter → 관심종목 추가. 처음 보는 종목의 차트·지표는 추가한 뒤에 생겨요.'
@@ -673,7 +703,7 @@ function renderSearch() {
       ? `<article class="panel"><p class="empty">⏳ ${esc(S.selName ?? sym)} 시세·지표·뉴스를 실시간으로 불러오는 중…</p></article>`
       : known ? `<article class="panel"><p class="empty">${known ? `${esc(known.name)}은(는) 지수·섹터 항목이에요. 추세 스캐너에서 지표를 볼 수 있어요. <a class="more" href="#scan">추세 스캐너 →</a>` : `${esc(sym)}은(는) 아직 분석 중인 종목이 아니에요. 아래 📱 설정을 하면 이 화면에서 바로 관심종목으로 추가할 수 있어요.`}</p></article>`
       : `<article class="panel add-card"><div class="panel-head"><h2>${S.selName ? `${esc(S.selName)} <span class="tag tk">${esc(sym)}</span>` : esc(sym)}</h2><span class="hint">아직 분석 중인 종목이 아니에요</span></div>
-          <p class="hint">관심종목으로 추가하면 GitHub에서 종목을 확인한 뒤 시세·차트·지표·일정을 계산하고 최근 뉴스를 호재/악재로 분류해요 (1~2분, 약 $0.01). 티커가 틀리면 추가되지 않아요.${S.gh ? '' : S.meta?.form ? ' 버튼을 누르면 Google 폼이 열려요 → 제출.' : ' 버튼을 누르면 GitHub 요청서가 열려요 → Submit.'}</p>
+          <p class="hint">관심종목으로 추가하면 GitHub에서 종목을 확인한 뒤 시세·차트·지표·일정을 계산하고 최근 뉴스를 호재/악재로 분류해요 (약 $0.01). 티커가 틀리면 추가되지 않아요.${quoteApi() ? ' 누르면 바로 반영돼요.' : S.gh ? '' : S.meta?.form ? ' 버튼을 누르면 Google 폼이 열려요 → 제출.' : ' 버튼을 누르면 GitHub 요청서가 열려요 → Submit.'}</p>
           <div class="wb">${watchButtons(sym, S.selName)}</div></article>`;
     return;
   }
@@ -1249,8 +1279,10 @@ async function load() {
   const prev = S.market?.updatedAt;
   [S.market, S.news, S.briefs, S.meta, S.cal] = await Promise.all([get('market.json'), get('news.json'), get('briefings.json'), get('meta.json'), get('calendar.json')]);
   S.briefs ??= [];
+  if (quoteApi()) S.live = await fetch(`${quoteApi()}/members`).then((r) => r.json()).then((j) => (Array.isArray(j.members) ? j : S.live)).catch(() => S.live);
   if (S.member && S.meta?.members && !S.meta.members.some((m) => m.name === S.member)) S.member = null; // 없는 이름이면 선택 해제
   renderAll();
+  ensureLookups();
   return prev !== S.market?.updatedAt;
 }
 $('#btn-refresh').addEventListener('click', async (e) => {

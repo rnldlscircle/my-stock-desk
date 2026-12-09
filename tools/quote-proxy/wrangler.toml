@@ -2,3 +2,9 @@ name = "my-stock-desk-quote"
 main = "worker.js"
 compatibility_date = "2026-12-01"
 workers_dev = true
+
+[[d1_databases]]
+binding = "DB"
+database_name = "my-stock-desk"
+database_id = "1c2b7d56-f1fa-4270-b4fe-1675246f66b9"
+

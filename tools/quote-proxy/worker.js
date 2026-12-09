@@ -130,13 +130,76 @@ async function lookup(symbol) {
   };
 }
 
+// ---------- 팀원별 관심종목 (D1) : 누르면 즉시 저장, 동시에 여러 명이 눌러도 행 단위로 기록 ----------
+const MEMBERS = ['최종익', '조경원', '윤혜주', '강예지', '김경림', '신채연', '장윤서', '홍지선'];
+
+async function listMembers(env) {
+  const { results } = await env.DB.prepare('SELECT member, ticker, name, owned FROM stocks ORDER BY added_at').all();
+  const names = {};
+  const members = MEMBERS.map((name) => ({ name, stocks: [] }));
+  for (const r of results) {
+    const m = members.find((x) => x.name === r.member); if (!m) continue;
+    m.stocks.push({ ticker: r.ticker, owned: !!r.owned });
+    if (r.name && !names[r.ticker]) names[r.ticker] = r.name;
+  }
+  return { members, names, updatedAt: new Date().toISOString() };
+}
+
+/** 6자리 국내 코드 → .KS/.KQ 확인, 그 외는 실제 시세가 있는지 확인 */
+async function resolveSymbol(raw) {
+  const s = raw.trim().toUpperCase();
+  const cands = /^\d{6}$/.test(s) ? [`${s}.KS`, `${s}.KQ`] : [s];
+  for (const c of cands) {
+    if (!SYMBOL_RE.test(c)) continue;
+    const { meta } = await chart(c);
+    if (meta?.regularMarketPrice) return { symbol: c, name: meta.shortName ?? meta.longName ?? c };
+  }
+  return null;
+}
+
+async function watch(env, body, ip) {
+  const member = String(body.member ?? '');
+  const action = String(body.action ?? '');
+  if (!MEMBERS.includes(member)) throw new Error('팀원 이름이 아니에요');
+  if (!['add', 'remove', 'owned', 'unowned'].includes(action)) throw new Error('알 수 없는 작업이에요');
+  // 같은 곳에서 10분에 40번 넘게 바꾸면 잠시 막기 (장난·오작동 방지)
+  const { n } = await env.DB.prepare("SELECT count(*) AS n FROM log WHERE ip = ? AND at > datetime('now', '-10 minutes')").bind(ip).first();
+  if (n > 40) throw new Error('요청이 너무 많아요. 잠시 후 다시 해 주세요');
+
+  let symbol = String(body.symbol ?? '').trim().toUpperCase();
+  if (action === 'add') {
+    const r = await resolveSymbol(symbol);
+    if (!r) throw new Error(`'${symbol}' 시세를 찾을 수 없어요 (티커 확인)`);
+    symbol = r.symbol;
+    const name = String(body.name ?? '').replace(/[<>"'`\\]/g, '').trim().slice(0, 30) || cleanName(r.name);
+    await env.DB.prepare('INSERT OR IGNORE INTO stocks(member, ticker, name, owned) VALUES(?, ?, ?, 0)').bind(member, symbol, name).run();
+  } else {
+    if (!SYMBOL_RE.test(symbol)) throw new Error('티커 형식이 아니에요');
+    if (action === 'remove') await env.DB.prepare('DELETE FROM stocks WHERE member = ? AND ticker = ?').bind(member, symbol).run();
+    else await env.DB.prepare('UPDATE stocks SET owned = ? WHERE member = ? AND ticker = ?').bind(action === 'owned' ? 1 : 0, member, symbol).run();
+  }
+  await env.DB.prepare('INSERT INTO log(member, action, ticker, ip) VALUES(?, ?, ?, ?)').bind(member, action, symbol, ip).run();
+  return { ok: true, action, member, symbol, ...(await listMembers(env)) };
+}
+
 export default {
   async fetch(req, env, ctx) {
     const origin = req.headers.get('origin') ?? '';
     const cors = { 'access-control-allow-origin': ALLOW_ORIGINS.includes(origin) ? origin : ALLOW_ORIGINS[0], vary: 'origin' };
     const send = (status, body, extra = {}) => new Response(JSON.stringify(body), { status, headers: { 'content-type': 'application/json; charset=utf-8', ...cors, ...extra } });
-    if (req.method === 'OPTIONS') return new Response(null, { headers: { ...cors, 'access-control-allow-methods': 'GET' } });
+    if (req.method === 'OPTIONS') return new Response(null, { headers: { ...cors, 'access-control-allow-methods': 'GET, POST', 'access-control-allow-headers': 'content-type', 'access-control-max-age': '86400' } });
     const url = new URL(req.url);
+    if (origin && !ALLOW_ORIGINS.includes(origin)) return send(403, { error: 'origin not allowed' });
+    if (url.pathname === '/members' && req.method === 'GET') {
+      try { return send(200, await listMembers(env), { 'cache-control': 'no-store' }); } catch (e) { return send(500, { error: e.message }); }
+    }
+    if (url.pathname === '/watch' && req.method === 'POST') {
+      if (!origin) return send(403, { error: 'origin required' }); // 브라우저(사이트)에서만
+      try {
+        const body = await req.json().catch(() => ({}));
+        return send(200, await watch(env, body, req.headers.get('cf-connecting-ip') ?? ''), { 'cache-control': 'no-store' });
+      } catch (e) { return send(400, { error: e.message }); }
+    }
     if (req.method !== 'GET' || url.pathname !== '/lookup') return send(404, { error: 'not found' });
     // 다른 사이트에서 이 Worker를 무료 시세 API로 쓰지 못하게 (브라우저 요청 기준)
     if (origin && !ALLOW_ORIGINS.includes(origin)) return send(403, { error: 'origin not allowed' });
