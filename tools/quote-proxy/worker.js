@@ -66,6 +66,29 @@ async function news(query, lang) {
   } catch { return []; }
 }
 
+/** Google News가 막히면(클라우드 서버 IP 차단) Yahoo 뉴스로 대체 */
+async function yahooNews(symbol) {
+  try {
+    const j = await getJson(`https://query2.finance.yahoo.com/v1/finance/search?q=${encodeURIComponent(symbol)}&quotesCount=0&newsCount=12`);
+    return (j.news ?? []).filter((n) => /^https?:\/\//.test(n.link ?? '')).map((n) => ({
+      id: n.uuid, title: n.title, source: n.publisher ?? '', lang: 'en', link: n.link,
+      publishedAt: new Date((n.providerPublishTime ?? 0) * 1000).toISOString(),
+    })).sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
+  } catch { return []; }
+}
+
+/** 국내 종목 뉴스: 네이버 증권 종목 뉴스 (Google News가 막힐 때) */
+async function naverNews(symbol) {
+  try {
+    const j = await getJson(`https://m.stock.naver.com/api/news/stock/${symbol.slice(0, 6)}?pageSize=12&page=1`);
+    return j.flatMap((g) => g.items ?? []).filter((n) => /^https?:\/\//.test(n.mobileNewsUrl ?? '')).map((n) => {
+      const t = n.datetime ?? '';
+      return { id: n.id, title: (n.titleFull ?? n.title ?? '').replace(/&quot;/g, '"').replace(/&amp;/g, '&'), source: n.officeName ?? '', lang: 'ko', link: n.mobileNewsUrl,
+        publishedAt: new Date(`${t.slice(0, 4)}-${t.slice(4, 6)}-${t.slice(6, 8)}T${t.slice(8, 10)}:${t.slice(10, 12)}:00+09:00`).toISOString() };
+    }).slice(0, 12);
+  } catch { return []; }
+}
+
 async function lookup(symbol) {
   const [{ meta, rows }, info] = await Promise.all([chart(symbol), searchInfo(symbol)]);
   if (!meta?.regularMarketPrice) throw new Error(`'${symbol}' 시세를 찾을 수 없어요`);
@@ -77,6 +100,7 @@ async function lookup(symbol) {
     chart(bSym), chart('^GSPC'),
     news(isKr(symbol) ? cleanName(name) : `"${cleanName(name)}" stock`, isKr(symbol) ? 'ko' : 'en'),
   ]);
+  const heads2 = heads.length ? heads : isKr(symbol) ? await naverNews(symbol) : await yahooNews(symbol);
   const last = meta.regularMarketPrice;
   // 전일 종가: 마지막 봉이 오늘 거래분이면 그 앞 봉, 아니면 마지막 봉
   const lastDay = new Date((meta.regularMarketTime + (meta.gmtoffset ?? 0)) * 1000).toISOString().slice(0, 10);
@@ -93,7 +117,7 @@ async function lookup(symbol) {
     quoteType: type, exchange: meta.fullExchangeName ?? meta.exchangeName ?? info.exchDisp ?? null,
     high52: meta.fiftyTwoWeekHigh ?? null, low52: meta.fiftyTwoWeekLow ?? null,
     profile: type === 'ETF' ? {} : { sector: info.sectorDisp ?? info.sector ?? null, industry: info.industryDisp ?? info.industry ?? null },
-    benchmark: bSym, benchmarkName: bName, news: heads, events: [],
+    benchmark: bSym, benchmarkName: bName, news: heads2, events: [],
     fetchedAt: new Date().toISOString(), via: 'worker',
   };
 }
@@ -112,7 +136,7 @@ export default {
     if (!SYMBOL_RE.test(symbol)) return send(400, { error: '티커 형식이 아니에요' });
 
     const cache = caches.default;
-    const key = new Request(`https://cache.local/lookup/${symbol}`);
+    const key = new Request(`https://cache.local/v3/lookup/${symbol}`);
     const hit = await cache.match(key);
     if (hit) { const r = new Response(hit.body, hit); for (const [k, v] of Object.entries(cors)) r.headers.set(k, v); return r; }
     try {

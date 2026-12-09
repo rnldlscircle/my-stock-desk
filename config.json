@@ -32,6 +32,7 @@
     { "ticker": "AMPX", "name": "앰프리어스", "benchmark": "LIT", "benchmarkName": "배터리 ETF", "queryEn": "Amprius", "queryKo": "앰프리어스" },
     { "ticker": "NVDA", "name": "NVIDIA", "benchmark": "XLK", "benchmarkName": "기술 섹터", "queryEn": "\"NVIDIA\" stock", "queryKo": "NVIDIA" }
   ],
+  "quoteApi": "https://my-stock-desk-quote.dnjs1592.workers.dev",
   "members": [
     {
       "name": "최종익",
