@@ -394,7 +394,7 @@ document.addEventListener('visibilitychange', () => { if (!document.hidden && S.
 
 function renderGhSetup() {
   const el = $('#gh-setup'); if (!el) return;
-  if (S.api) { el.innerHTML = ''; return; } // PC 로컬 서버에선 필요 없음
+  if (S.api || (S.meta?.form && !S.gh)) { el.innerHTML = ''; return; } // PC 로컬 서버·Google 폼 사용 중이면 토큰 안내 불필요
   el.innerHTML = S.gh
     ? `<div class="gh-on">📱 이 기기에서 관심종목 관리 <b>켜짐</b> <span class="hint">· 추가/제거는 GitHub에서 1~2분 걸려 반영돼요</span>
         <button class="btn-ghost sm" id="gh-off">이 기기에서 끄기</button></div>`
