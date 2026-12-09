@@ -584,6 +584,7 @@ function ensureLookups() {
   }
 }
 async function watchAction(act, sym, extra) {
+  if (await checkVersion()) return; // 새 버전이 나왔으면 먼저 새로고침 (예전 방식으로 처리되지 않게)
   if (act === 'setup' || !canWatch()) return openSetup();
   if (act !== 'analyze' && !needMember()) return;
   if (S.busy) return;
@@ -1305,6 +1306,22 @@ Promise.all([apiReady, load()]).then(() => {
   if (!S.member && membersList().length) $('#member-bar .mpick')?.classList.add('open'); // 처음 방문: 이름 선택 유도
 });
 setInterval(load, 10 * 60 * 1000);
+
+// ---------- 새 버전 자동 적용 ----------
+// 앱·탭을 계속 열어 두면 예전 코드가 그대로 돌아요. 배포 때 만든 지문(version.txt)이 바뀌면 스스로 새로고침
+let appVer = null;
+async function checkVersion() {
+  try {
+    const v = (await fetch(`version.txt?t=${Date.now()}`, { cache: 'no-store' }).then((r) => (r.ok ? r.text() : '')))?.trim();
+    if (!v || v.length > 40) return false; // 로컬 PC(파일 없음) 등
+    if (appVer === null) { appVer = v; return false; }
+    if (v !== appVer && !S.busy) { location.reload(); return true; }
+  } catch {}
+  return false;
+}
+checkVersion();
+setInterval(checkVersion, 10 * 60 * 1000);
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') checkVersion(); });
 
 // 앱 설치(PWA)·오프라인: 서비스 워커 등록
 if ('serviceWorker' in navigator) window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
