@@ -522,3 +522,30 @@ mark { background: color-mix(in srgb, var(--warn) 35%, transparent); color: inhe
 .gh-on .btn-ghost { margin-left: auto; }
 .add-card .wb { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 8px; }
 @media (max-width: 768px) { .add-card .wb .name-in { flex: 1 1 100%; } .add-card .wb .btn-watch { flex: 1; padding: 10px; } }
+
+/* ---------- 팀원 선택 (칩 드롭다운) ---------- */
+/* 팀원마다 고정 색상(--h). 이름 글자가 함께 보이므로 색은 보조 식별 수단 */
+.mchip { display: inline-flex; align-items: center; padding: 3px 12px; border-radius: 999px; font-weight: 600; font-size: 13px; white-space: nowrap;
+  background: hsl(var(--h) 55% 30% / .45); color: hsl(var(--h) 85% 82%); border: 1px solid hsl(var(--h) 60% 55% / .45); }
+:root[data-theme="light"] .mchip { background: hsl(var(--h) 75% 90%); color: hsl(var(--h) 55% 28%); border-color: hsl(var(--h) 55% 78%); }
+.mchip.none { --h: 220; background: var(--surface2); color: var(--text-sub); border: 1px dashed var(--border); }
+.member-bar { display: flex; align-items: center; flex-wrap: wrap; gap: 10px 14px; margin: 0 0 16px; padding: 12px 16px;
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); }
+.mb-label { font-weight: 700; }
+.mb-sum { color: var(--text-sub); font-size: 13px; }
+.mpick { position: relative; }
+.mpick-btn { display: inline-flex; align-items: center; gap: 6px; padding: 4px 8px 4px 4px; background: var(--bg); border: 1px solid var(--border); border-radius: 8px; cursor: pointer; color: var(--text); }
+.mpick-btn:hover { border-color: var(--accent-tx); }
+.mpick.big .mpick-btn { padding: 6px 10px 6px 6px; border-width: 2px; border-color: var(--accent); }
+.mpick.big .mchip { font-size: 15px; padding: 4px 14px; }
+.caret { color: var(--text-sub); font-size: 12px; }
+.mpick-menu { display: none; position: absolute; top: calc(100% + 6px); left: 0; z-index: 60; min-width: 220px; max-height: 70vh; overflow: auto; padding: 6px;
+  background: var(--surface); border: 1px solid var(--border); border-radius: 10px; box-shadow: var(--shadow); }
+.mpick.small .mpick-menu { left: auto; right: 0; }
+.mpick.open .mpick-menu { display: block; }
+.mpick-opt { display: flex; align-items: center; gap: 10px; width: 100%; padding: 7px 10px; background: none; border: 0; border-radius: 6px; cursor: pointer; color: var(--text); text-align: left; }
+.mpick-opt:hover, .mpick-opt:focus-visible { background: var(--surface2); outline: none; }
+.mpick-opt.on { background: var(--surface2); }
+.mpick-opt small { color: var(--text-sub); margin-left: auto; font-size: 12px; }
+.mpick-opt .ck { color: var(--accent-tx); }
+@media (max-width: 768px) { #member-chip { display: none; } .member-bar { padding: 10px 12px; } .mb-sum { flex-basis: 100%; } }

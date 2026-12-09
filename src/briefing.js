@@ -53,7 +53,8 @@ function buildContext(type) {
   out.push('# 시장 지표', ...(m.overview ?? []).map((x) => `- ${x.label}: ${x.price} (${chg(x)})`));
   out.push('# 미국 섹터 ETF', ...(m.usSectors ?? []).map((x) => `- ${x.label}(${x.symbol}): ${chg(x)}`));
   out.push('# 국내 업종 ETF', ...(m.krSectors ?? []).map((x) => `- ${x.label}: ${chg(x)}`));
-  out.push('# 보유종목');
+  out.push('# 팀원 분석 종목 (팀원 전체 합집합)');
+  const perTicker = config.holdings.length > 12 ? 6 : 12; // 종목이 많아지면 종목당 기사 수를 줄여 입력 비용 관리
   for (const h of config.holdings) {
     const q = (m.holdings ?? []).find((x) => x.symbol === h.ticker) ?? {};
     out.push(`## ${h.name} (${h.ticker}) $${q.price} ${chg(q)}`);
@@ -62,7 +63,7 @@ function buildContext(type) {
       const TR = { 'strong-up': '강한 상승추세', up: '상승추세', side: '횡보·전환', down: '하락추세', 'strong-down': '강한 하락추세' };
       out.push(`- [기술적] ${TR[t.trend]}(점수 ${t.score}/6) · 20일선 대비 ${fmt(t.vsMa20)} · 50일선 ${fmt(t.vsMa50)} · 200일선 ${fmt(t.vsMa200)} · RSI ${t.rsi} · 52주 범위 위치 ${t.pos52}% · 평소 하루 변동폭(ATR) ±${t.atrPct}%${t.rs ? ` · ${t.rs.name} 대비 3개월 상대강도 ${fmt(t.rs.rs3m)}p` : ''}${t.signals.length ? ' · 신호: ' + t.signals.map((s) => s.text).join(', ') : ''}`);
     }
-    const items = (n.holdings?.[h.ticker]?.items ?? []).filter((i) => Date.parse(i.publishedAt) >= since).slice(0, 12);
+    const items = (n.holdings?.[h.ticker]?.items ?? []).filter((i) => Date.parse(i.publishedAt) >= since).slice(0, perTicker);
     out.push(...(items.length ? items.map((i) => `- [${i.sentiment}/${i.impact}/${i.category}] ${i.summary}`) : ['- (해당 기간 주요 기사 없음)']));
   }
   out.push('# 관심 산업');
@@ -90,12 +91,12 @@ export async function runBriefing(type) {
   const b = await askClaude({
     task: 'briefing',
     label: t.name,
-    system: `당신은 한국인 개인투자자(미국 주식 위주, 한국 주식 병행)의 전담 리서치 비서입니다.
+    system: `당신은 한국인 개인투자자 팀(8명, 미국 주식 위주·한국 주식 병행)의 공용 리서치 비서입니다.
 주어진 시장 데이터와 뉴스 분석만 근거로, 매일 아침·저녁에 읽는 짧은 브리핑을 한국어로 씁니다.
 - 숫자는 주어진 데이터만 사용하고 추측한 수치를 만들지 마세요.
 - 매수/매도 권유가 아니라 "무엇이 일어났고 왜 중요한지"를 정리하세요.
-- title: 그날 시장을 압축한 제목(25자 내외). summary: 2~3문장 총평.
-- market_points: 시장·섹터 핵심 3~5개. holdings: 보유종목 전부에 대해 signal과 1~2문장 코멘트.
+- title: 그날 시장을 압축한 제목(25자 내외). summary: 2~3문장 시장 총평(팀 공통이므로 특정 개인 종목 위주로 쓰지 말 것).
+- market_points: 시장·섹터 핵심 3~5개. holdings: 주어진 분석 종목 전부(빠짐없이)에 대해 signal과 1~2문장 코멘트. 팀원마다 자기 종목 코멘트만 보므로 코멘트끼리 서로 참조하지 마세요.
   뉴스가 핵심이고, [기술적] 줄은 추세가 뉴스와 같은 방향인지 엇갈리는지 짧게 덧붙이는 용도로만 쓰세요.
 - industries: 관심 산업 전부(id 그대로)에 대해 한 문장. watch: 다음에 지켜볼 일정·지표·이슈 2~4개.`,
     schema: SCHEMA,

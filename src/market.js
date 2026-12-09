@@ -49,7 +49,7 @@ export async function runMarket() {
     { symbol: i.etf, label: `${i.name} (미국 ETF)`, industry: i.id },
     ...(i.krEtf ? [{ symbol: i.krEtf, label: `${i.name} (국내 ETF)`, industry: i.id }] : []),
   ]);
-  const holdings = config.holdings.map((h) => ({ symbol: h.ticker, label: h.name, owned: h.owned !== false }));
+  const holdings = config.holdings.map((h) => ({ symbol: h.ticker, label: h.name }));
   const groups = { overview: config.overview, usSectors: config.usSectors, krSectors: config.krSectors, themes: industryEtfs, holdings };
 
   const benchSyms = config.holdings.map((h) => h.benchmark).filter(Boolean);

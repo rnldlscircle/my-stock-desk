@@ -27,6 +27,7 @@ const trendChip = (t) => (t ? `<span class="trend ${t.trend}" title="추세 점�
 const S = {
   market: null, news: null, briefs: [], meta: null, cal: null,
   api: false, sel: null, kw: null, lookups: {}, busy: false,
+  member: new URLSearchParams(location.search).get('u') || localStorage.getItem('member') || null,
   lastSub: {}, calMonth: null, calDay: null, calTick: 'all', calType: 'all',
   filter: 'all', heat: 'changePct', briefType: null,
   techRange: 130, scan: { group: 'all', key: 'score', asc: false },
@@ -115,7 +116,57 @@ function bindSparks(root, lookup) {
 }
 
 // ---------- 공통 데이터 헬퍼 ----------
-const holdingsList = () => S.meta?.holdings ?? (S.market?.holdings ?? []).map((q) => ({ ticker: q.symbol, name: q.label }));
+// ---------- 팀원 ----------
+// 팀원마다 고정 색(칩) · 종목 정보는 공통(meta.holdings), 내 종목·보유 여부는 팀원별(meta.members)
+const MEMBER_HUE = { 최종익: 212, 조경원: 28, 윤혜주: 150, 강예지: 330, 김경림: 268, 신채연: 95, 장윤서: 190, 홍지선: 0 };
+const hueOf = (n) => MEMBER_HUE[n] ?? ([...String(n)].reduce((a, c) => a + c.charCodeAt(0), 0) * 47) % 360;
+const mchip = (n) => `<span class="mchip" style="--h:${hueOf(n)}">${esc(n)}</span>`;
+const membersList = () => S.meta?.members ?? [];
+const memberStocks = (n) => membersList().find((m) => m.name === n)?.stocks ?? [];
+const holdingsList = () => {
+  const reg = S.meta?.holdings ?? (S.market?.holdings ?? []).map((q) => ({ ticker: q.symbol, name: q.label }));
+  if (!S.meta?.members) return reg; // 팀원 구조 이전 데이터 호환
+  return memberStocks(S.member).map((x) => ({ ...(reg.find((r) => r.ticker === x.ticker) ?? { ticker: x.ticker, name: x.ticker }), owned: x.owned }));
+};
+// 일정: 내 종목 일정 + 공통(매크로 등 종목 없는 일정)
+const myEvents = () => (S.cal?.events ?? []).filter((e) => !e.ticker || holdingsList().some((h) => h.ticker === e.ticker));
+
+function renderMemberBar() {
+  const bar = $('#member-bar'); if (!bar) return;
+  const cur = S.member, mine = holdingsList(), own = mine.filter((h) => h.owned).length;
+  const picker = (where) => `<div class="mpick ${where}">
+      <button class="mpick-btn" data-mp="toggle" aria-haspopup="listbox" aria-expanded="false" title="팀원 전환">${cur ? mchip(cur) : '<span class="mchip none">팀원 선택</span>'}<span class="caret">▾</span></button>
+      <div class="mpick-menu" role="listbox" aria-label="팀원 선택">
+        ${membersList().map((m) => `<button class="mpick-opt ${m.name === cur ? 'on' : ''}" data-mp="${esc(m.name)}" role="option" aria-selected="${m.name === cur}">${mchip(m.name)}<small>${m.stocks.length ? `종목 ${m.stocks.length}` : '비어 있음'}</small>${m.name === cur ? '<b class="ck">✓</b>' : ''}</button>`).join('')}
+      </div></div>`;
+  bar.innerHTML = `<span class="mb-label">👤 누구의 대시보드?</span>${picker('big')}
+    <span class="mb-sum">${cur ? (mine.length ? `종목 ${mine.length}개 · 보유 ${own} · 관심 ${mine.length - own}` : '아직 종목이 없어요 · 🔎 종목 검색에서 관심종목을 추가해 보세요') : '본인 이름을 고르면 내 종목만 모든 탭에 보여요 (이 기기에 기억돼요)'}</span>`;
+  $('#member-chip').innerHTML = membersList().length ? picker('small') : '';
+}
+function setMember(name) {
+  S.member = name; localStorage.setItem('member', name);
+  const u = new URL(location.href); u.searchParams.set('u', name); history.replaceState(null, '', u);
+  S.sel = null; S.calTick = 'all'; S.feed.scope = 'all';
+  renderAll();
+  toast(`👤 ${name}님의 대시보드로 전환했어요`);
+}
+document.addEventListener('click', (e) => {
+  const b = e.target.closest('[data-mp]');
+  $('.mpick.open').forEach((p) => { if (!b || !p.contains(b)) p.classList.remove('open'); });
+  if (!b) return;
+  const p = b.closest('.mpick');
+  if (b.dataset.mp === 'toggle') { p.classList.toggle('open'); b.setAttribute('aria-expanded', p.classList.contains('open')); return; }
+  p.classList.remove('open');
+  if (b.dataset.mp !== S.member) setMember(b.dataset.mp);
+});
+document.addEventListener('keydown', (e) => { if (e.key === 'Escape') $('.mpick.open').forEach((p) => p.classList.remove('open')); });
+function needMember() {
+  if (S.member && membersList().some((m) => m.name === S.member)) return true;
+  toast('👤 먼저 개요 맨 위에서 본인 이름을 선택해 주세요');
+  location.hash = 'home';
+  setTimeout(() => $('#member-bar .mpick')?.classList.add('open'), 120);
+  return false;
+}
 const quoteOf = (t) => (S.market?.holdings ?? []).find((x) => x.symbol === t) ?? {};
 const newsOf = (t) => S.news?.holdings?.[t] ?? { counts24h: { positive: 0, negative: 0, neutral: 0 }, items: [] };
 const sentBar = (c) => {
@@ -180,7 +231,7 @@ function renderHome() {
     <div class="hero-meta"><span class="tag">${esc(b.typeName)}</span><span>${b.date} · ${ago(b.createdAt)} 생성</span></div>
     <div class="hero-title">${esc(b.title)}</div>
     <p class="hero-sum">${esc(b.summary)}</p>
-    <div class="sig-row">${b.holdings.map((h) => `<span class="sig" data-t="${esc(h.ticker)}"><span class="badge ${h.signal}">${SENT[h.signal]}</span><b>${esc(h.ticker)}</b></span>`).join('')}</div>
+    <div class="sig-row">${b.holdings.filter((h) => isTracked(h.ticker)).map((h) => `<span class="sig" data-t="${esc(h.ticker)}"><span class="badge ${h.signal}">${SENT[h.signal]}</span><b>${esc(h.ticker)}</b></span>`).join('')}</div>
     ${b.watch?.length ? `<div class="watch-box"><b>👀 오늘의 체크포인트</b><ul>${b.watch.slice(0, 3).map((w) => `<li>${esc(w)}</li>`).join('')}</ul></div>` : ''}
     <button class="btn-link" onclick="location.hash='briefing'">브리핑 전체 보기 →</button>`
     : '<p class="empty">아직 생성된 브리핑이 없습니다. 미장 마감(07:00), 국장 마감(16:00), 토요일 위클리 리포트가 자동으로 만들어집니다.</p>';
@@ -208,7 +259,8 @@ function renderHome() {
 
   // 내 종목 요약
   const hroot = $('#home-holdings');
-  hroot.innerHTML = holdingsList().map((h) => {
+  hroot.innerHTML = holdingsList().length ? '' : `<p class="empty">${S.member ? '아직 종목이 없어요. <a href="#search">🔎 종목 검색</a>에서 관심종목을 추가해 보세요.' : '맨 위에서 본인 이름을 선택하면 내 종목이 보여요.'}</p>`;
+  hroot.innerHTML += holdingsList().map((h) => {
     const q = quoteOf(h.ticker), c = newsOf(h.ticker).counts24h;
     return `<a class="mh" href="#holdings" data-t="${esc(h.ticker)}">
       <div class="mh-name"><b>${esc(h.ticker)}</b> ${trendChip(q.tech)}<small>${esc(h.name)}</small></div>
@@ -263,24 +315,40 @@ async function ghDispatch(act, sym, name) {
   const id = `${Date.now().toString(36)}${Math.random().toString(36).slice(2, 6)}`;
   const [wf, inputs] = act === 'analyze'
     ? ['update.yml', { mode: 'update' }]
-    : ['watch.yml', { action: act, symbol: sym, name: name ?? '', request_id: id }];
+    : ['watch.yml', { action: act, symbol: sym, name: name ?? '', member: S.member ?? '조경원', request_id: id }];
   const r = await ghFetch(`/actions/workflows/${wf}/dispatches`, { method: 'POST', body: JSON.stringify({ ref: 'main', inputs }) });
   if (r.status === 401) throw new Error('토큰이 만료됐거나 올바르지 않아요. 아래 "폰에서 관리" 설정에서 다시 등록해 주세요.');
   if (r.status === 403 || r.status === 404) throw new Error('토큰 권한이 부족해요 (이 저장소의 Actions: Read and write 필요).');
   if (!r.ok) throw new Error(`GitHub 응답 ${r.status}`);
-  S.pending = { id, act, sym, wf, at: Date.now() };
+  S.pending = { id, act, sym, member: S.member, wf, at: Date.now() };
   localStorage.setItem('gh-pending', JSON.stringify(S.pending));
   pollPending();
 }
 
 // 토큰 없이: 제목이 채워진 GitHub 이슈 작성 화면을 열고, 사용자가 Submit → watch.yml이 처리 후 자동으로 닫음
 function issueRequest(act, sym, name) {
-  const title = ['watch', act, act === 'analyze' ? 'ALL' : sym, name].filter(Boolean).join(' ');
+  const title = ['watch', act, act === 'analyze' ? 'ALL' : sym, name, act === 'analyze' ? '' : `@${S.member}`].filter(Boolean).join(' ');
   const body = '내 주식 데스크에서 자동으로 만든 요청서예요.\n**Submit new issue** 를 누르면 1~2분 뒤 사이트에 반영되고, 이 이슈는 자동으로 닫혀요.\n\n(제목은 고치지 마세요)';
   window.open(`https://github.com/${GH_REPO}/issues/new?title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`, '_blank', 'noopener');
-  S.pending = { act, sym: act === 'analyze' ? '' : sym, wf: 'watch.yml', mode: 'issue', title: title.toLowerCase(), at: Date.now() };
+  S.pending = { act, sym: act === 'analyze' ? '' : sym, member: S.member, wf: 'watch.yml', mode: 'issue', title: title.toLowerCase(), at: Date.now() };
   localStorage.setItem('gh-pending', JSON.stringify(S.pending));
   toast('📝 GitHub 요청서가 열렸어요 → 초록색 Submit 버튼을 누르고 이 앱으로 돌아오세요');
+  pollT = setTimeout(pollPending, 20e3);
+  renderSearch(); renderTech();
+}
+
+// Google 폼(팀원 누구나): 팀원·작업·티커·이름·요청번호가 채워진 폼을 열고, 제출 → Apps Script가 watch.yml 실행
+function formRequest(act, sym, name) {
+  const f = S.meta.form;
+  const id = `${Date.now().toString(36)}${Math.random().toString(36).slice(2, 6)}`;
+  const u = new URL(f.url);
+  u.searchParams.set('usp', 'pp_url');
+  const val = { member: S.member, action: f.labels?.[act] ?? act, ticker: sym, name: name ?? '', request: id };
+  for (const [k, entry] of Object.entries(f.entries ?? {})) if (val[k]) u.searchParams.set(entry, val[k]);
+  window.open(u.toString(), '_blank', 'noopener');
+  S.pending = { id, act, sym, member: S.member, wf: 'watch.yml', mode: 'form', at: Date.now() };
+  localStorage.setItem('gh-pending', JSON.stringify(S.pending));
+  toast('📝 Google 폼이 열렸어요 → 내용 확인 후 [제출]을 누르고 이 앱으로 돌아오세요');
   pollT = setTimeout(pollPending, 20e3);
   renderSearch(); renderTech();
 }
@@ -304,14 +372,14 @@ async function pollPending() {
     const run = p.mode === 'issue' ? runs.find((x) => x.display_title?.toLowerCase().startsWith(p.title))
       : p.wf === 'watch.yml' ? runs.find((x) => x.display_title?.includes(p.id)) : runs[0]; // 최신순
     // 요청서를 제출하지 않고 돌아온 경우: 7분 동안 실행이 없으면 대기 해제
-    if (!run && p.mode === 'issue' && Date.now() - p.at > 7 * 60e3) return finishPending('ℹ 요청서가 제출되지 않은 것 같아요. 다시 하려면 버튼을 한 번 더 눌러 주세요');
+    if (!run && p.mode && Date.now() - p.at > 7 * 60e3) return finishPending(`ℹ ${p.mode === 'form' ? '폼이' : '요청서가'} 제출되지 않은 것 같아요. 다시 하려면 버튼을 한 번 더 눌러 주세요`);
     if (run?.status === 'completed') {
       if (run.conclusion !== 'success') {
         return finishPending(p.act === 'add' ? `⚠ ${p.sym} 추가 실패 · 티커가 맞는지 확인해 주세요 (국내는 종목코드 6자리)` : `⚠ ${ACT_KO[p.act]} 실패 (${run.conclusion})`);
       }
       // 배포 직후엔 GitHub Pages 캐시(최대 10분)로 예전 데이터가 올 수 있어 반영될 때까지 재확인
       await load();
-      const tracked = holdingsList().some((h) => h.ticker === p.sym || h.ticker === p.sym.replace(/\.KS$/, '.KQ'));
+      const tracked = memberStocks(p.member ?? S.member).some((h) => h.ticker === p.sym || h.ticker === p.sym.replace(/\.KS$/, '.KQ'));
       const done = p.act === 'add' ? tracked : p.act === 'remove' ? !tracked : true;
       if (done || Date.now() - p.at > 12 * 60e3) {
         if (p.act === 'add' && !isTracked(p.sym) && isTracked(p.sym.replace(/\.KS$/, '.KQ'))) S.sel = p.sym.replace(/\.KS$/, '.KQ');
@@ -459,13 +527,15 @@ function openSetup() {
 }
 async function watchAction(act, sym, extra) {
   if (act === 'setup' || !canWatch()) return openSetup();
+  if (act !== 'analyze' && !needMember()) return;
   if (S.busy) return;
   if (S.pending) return toast(`⏳ 이전 요청(${S.pending.sym ?? ''} ${ACT_KO[S.pending.act]})을 반영하는 중이에요. 끝난 뒤 다시 눌러 주세요`);
-  if (act === 'remove' && !confirm(`${sym}을(를) 분석 종목에서 제거할까요?\n제거하면 대시보드 모든 화면에서 사라지고 트래킹이 멈춥니다.`)) return;
+  if (act === 'remove' && !confirm(`${sym}을(를) ${S.member}님 종목에서 제거할까요?\n다른 팀원 목록에는 영향이 없어요.`)) return;
   if (!S.api) { // 공개 사이트(폰·PC): GitHub에서 실행
     if (act === 'owned') act = extra === '1' ? 'owned' : 'unowned';
     if (act === 'analyze' && !confirm('뉴스 수집 + Claude 호재/악재 분석을 실행할까요? (1~2분, 약 $0.01)')) return;
-    if (!S.gh) return issueRequest(act, sym, act === 'add' ? extra : ''); // 토큰 없음 → 요청서 (await 전에 열어야 팝업 차단 안 됨)
+    // 토큰 없음 → Google 폼(팀원 누구나) / 폼 미설정·뉴스분석은 GitHub 요청서. await 전에 열어야 팝업 차단 안 됨
+    if (!S.gh) return S.meta?.form && act !== 'analyze' ? formRequest(act, sym, act === 'add' ? extra : '') : issueRequest(act, sym, act === 'add' ? extra : '');
     try {
       await ghDispatch(act, sym, act === 'add' ? extra : '');
       toast(`📤 ${sym ?? ''} ${ACT_KO[act]} 요청 보냄 · GitHub에서 처리 후 1~2분 뒤 자동 반영돼요`);
@@ -476,16 +546,16 @@ async function watchAction(act, sym, extra) {
   try {
     if (act === 'add') {
       toast(`⏳ ${sym} 추가 중… 시세·지표·일정 계산`);
-      await apiSend('POST', '/api/watch', { symbol: sym, name: extra });
+      await apiSend('POST', '/api/watch', { symbol: sym, name: extra, member: S.member });
       await load();
       toast(`⭐ ${sym} 관심종목 추가 완료 · 호재/악재 분석은 다음 자동 업데이트부터 (지금 바로 하려면 "지금 뉴스 분석")`);
     } else if (act === 'remove') {
       toast(`⏳ ${sym} 제거 중…`);
-      await apiSend('DELETE', `/api/watch?symbol=${encodeURIComponent(sym)}`);
+      await apiSend('DELETE', `/api/watch?symbol=${encodeURIComponent(sym)}&member=${encodeURIComponent(S.member)}`);
       await load();
       toast(`🗑 ${sym} 분석 종목에서 제거했어요`);
     } else if (act === 'owned') {
-      await apiSend('POST', '/api/owned', { symbol: sym, owned: extra === '1' });
+      await apiSend('POST', '/api/owned', { symbol: sym, owned: extra === '1', member: S.member });
       await load();
     } else if (act === 'analyze') {
       toast('⏳ 뉴스 수집 + Claude 호재/악재 분석 중… (1~2분, 약 $0.01)');
@@ -528,7 +598,9 @@ function renderSearch() {
     ? '🟢 로컬 서버 연결됨 · 아무 종목이나 실시간 조회하고 관심종목으로 추가할 수 있어요. 국내 종목은 종목코드(예: 005930)로 검색하세요.'
     : S.gh
       ? '📱 이 기기에서 관심종목 관리 켜짐 · 티커(예: NVDA)나 국내 종목코드(예: 005930)를 입력하고 Enter → 관심종목 추가. 처음 보는 종목의 차트·지표는 추가한 뒤에 생겨요.'
-      : '⭐ 티커(예: NVDA)나 국내 종목코드(예: 005930)를 입력하고 Enter → 관심종목 추가. 버튼을 누르면 GitHub 요청서가 열리고, Submit 한 번이면 1~2분 뒤 반영돼요 (GitHub 로그인 필요).');
+      : S.meta?.form
+        ? '⭐ 티커(예: NVDA)나 국내 종목코드(예: 005930)를 입력하고 Enter → 관심종목 추가. 버튼을 누르면 Google 폼이 열리고 [제출] 한 번이면 1~2분 뒤 반영돼요.'
+        : '⭐ 티커(예: NVDA)나 국내 종목코드(예: 005930)를 입력하고 Enter → 관심종목 추가. 버튼을 누르면 GitHub 요청서가 열리고, Submit 한 번이면 1~2분 뒤 반영돼요 (GitHub 로그인 필요).');
   renderGhSetup();
   renderWatchList();
   if (S.kw) return renderKeyword(root, S.kw);
@@ -567,7 +639,7 @@ function renderSearch() {
       ? `<article class="panel"><p class="empty">⏳ ${esc(sym)} 시세·지표·뉴스를 불러오는 중…</p></article>`
       : known ? `<article class="panel"><p class="empty">${known ? `${esc(known.name)}은(는) 지수·섹터 항목이에요. 추세 스캐너에서 지표를 볼 수 있어요. <a class="more" href="#scan">추세 스캐너 →</a>` : `${esc(sym)}은(는) 아직 분석 중인 종목이 아니에요. 아래 📱 설정을 하면 이 화면에서 바로 관심종목으로 추가할 수 있어요.`}</p></article>`
       : `<article class="panel add-card"><div class="panel-head"><h2>${esc(sym)}</h2><span class="hint">아직 분석 중인 종목이 아니에요</span></div>
-          <p class="hint">관심종목으로 추가하면 GitHub에서 종목을 확인한 뒤 시세·차트·지표·일정을 계산하고 최근 뉴스를 호재/악재로 분류해요 (1~2분, 약 $0.01). 티커가 틀리면 추가되지 않아요.${S.gh ? '' : ' 버튼을 누르면 GitHub 요청서가 열려요 → Submit.'}</p>
+          <p class="hint">관심종목으로 추가하면 GitHub에서 종목을 확인한 뒤 시세·차트·지표·일정을 계산하고 최근 뉴스를 호재/악재로 분류해요 (1~2분, 약 $0.01). 티커가 틀리면 추가되지 않아요.${S.gh ? '' : S.meta?.form ? ' 버튼을 누르면 Google 폼이 열려요 → 제출.' : ' 버튼을 누르면 GitHub 요청서가 열려요 → Submit.'}</p>
           <div class="wb">${watchButtons(sym, S.selName)}</div></article>`;
     return;
   }
@@ -596,10 +668,10 @@ function renderKeyword(root, k) {
   const briefs = S.briefs.flatMap((b) => [
     ...(has(b.title, b.summary) ? [{ b, text: b.summary }] : []),
     ...b.market_points.filter((p) => has(p)).map((p) => ({ b, text: p })),
-    ...b.holdings.filter((h) => has(h.comment, h.ticker)).map((h) => ({ b, text: `${h.ticker}: ${h.comment}` })),
+    ...b.holdings.filter((h) => isTracked(h.ticker) && has(h.comment, h.ticker)).map((h) => ({ b, text: `${h.ticker}: ${h.comment}` })),
     ...b.watch.filter((w) => has(w)).map((w) => ({ b, text: `👀 ${w}` })),
   ]).slice(0, 15);
-  const evs = (S.cal?.events ?? []).filter((e) => has(e.title, e.detail));
+  const evs = myEvents().filter((e) => has(e.title, e.detail));
   const mark = (s) => esc(s).replace(new RegExp(k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'gi'), (m) => `<mark>${m}</mark>`);
   const total = news.length + inds.length + briefs.length + evs.length;
   root.innerHTML = `<article class="panel"><div class="panel-head"><h2>📄 “${esc(k)}” 사이트 내 검색 결과 ${total}건</h2></div>
@@ -635,7 +707,7 @@ function dday(d) {
 }
 const CAL_TYPES = [['all', '전체'], ['earnings', '📊 실적'], ['corp', '🏛️ 주총·행사'], ['dividend', '💵 배당'], ['macro', '🌐 매크로']];
 const typeMatch = (e, t) => t === 'all' || (t === 'corp' ? ['meeting', 'event', 'other'].includes(e.type) : e.type === t);
-const calEvents = () => (S.cal?.events ?? []).filter((e) => (S.calTick === 'all' || e.ticker === S.calTick || !e.ticker) && typeMatch(e, S.calType));
+const calEvents = () => myEvents().filter((e) => (S.calTick === 'all' || e.ticker === S.calTick || !e.ticker) && typeMatch(e, S.calType));
 
 function evRow(e, { showDate = true } = {}) {
   const d = new Date(e.date + 'T00:00:00');
@@ -667,7 +739,7 @@ function miniCalendar() {
   const t = todayKst();
   const [Y, M] = t.slice(0, 7).split('-').map(Number);
   const byDay = {};
-  (S.cal?.events ?? []).forEach((e) => (byDay[e.date] ??= []).push(e));
+  myEvents().forEach((e) => (byDay[e.date] ??= []).push(e));
   const first = new Date(Y, M - 1, 1);
   const start = new Date(Y, M - 1, 1 - first.getDay());
   let cells = '';
@@ -686,7 +758,7 @@ function renderUpcoming() {
   const t = todayKst();
   $('#home-minical').innerHTML = miniCalendar();
   $$('#home-minical .mc').forEach((b) => b.addEventListener('click', () => { S.calMonth = b.dataset.d.slice(0, 7); S.calDay = b.dataset.d; location.hash = 'calendar'; renderCalendar(); }));
-  const up = (S.cal?.events ?? []).filter((e) => e.date >= t && !e.result).slice(0, 4);
+  const up = myEvents().filter((e) => e.date >= t && !e.result).slice(0, 4);
   $('#home-upcoming').innerHTML = up.length ? up.map((e) => evRow(e)).join('') : '<p class="empty">예정된 일정이 없습니다.</p>';
 }
 function renderCalendar() {
@@ -735,7 +807,7 @@ function renderCalendar() {
   $('#cal-side').innerHTML = side.length ? side.map((e) => evRow(e, { showDate: !S.calDay })).join('') : '<p class="empty">일정이 없습니다.</p>';
 
   // 실적 성적표
-  const all = S.cal.events;
+  const all = myEvents();
   $('#cal-track').innerHTML = `<table class="track">${holdingsList().map((h) => {
     const past = all.filter((e) => e.ticker === h.ticker && e.type === 'earnings' && e.result).slice(-4);
     const next = all.find((e) => e.ticker === h.ticker && e.type === 'earnings' && !e.result && e.date >= t);
@@ -1107,7 +1179,7 @@ function renderBriefing() {
     <div class="brief-title">${esc(sel.title)}</div>
     <p class="brief-summary">${esc(sel.summary)}</p>
     <div class="brief-grid">
-      <div class="brief-box"><h4>💼 내 종목</h4><div class="brief-hold">${sel.holdings.map((h) => `<div class="bh"><div class="bh-l"><span class="badge ${h.signal}">${SENT[h.signal]}</span><b>${esc(h.ticker)}</b><span class="hint">${esc(hname[h.ticker] ?? '')}</span></div><div>${esc(h.comment)}</div></div>`).join('')}</div></div>
+      <div class="brief-box"><h4>💼 ${S.member ? esc(S.member) + '님 종목' : '내 종목'}</h4><div class="brief-hold">${sel.holdings.some((h) => isTracked(h.ticker)) ? '' : '<p class="empty">이 브리핑엔 내 종목 코멘트가 없어요 (브리핑 이후 추가한 종목은 다음 브리핑부터 들어가요)</p>'}${sel.holdings.filter((h) => isTracked(h.ticker)).map((h) => `<div class="bh"><div class="bh-l"><span class="badge ${h.signal}">${SENT[h.signal]}</span><b>${esc(h.ticker)}</b><span class="hint">${esc(hname[h.ticker] ?? '')}</span></div><div>${esc(h.comment)}</div></div>`).join('')}</div></div>
       <div class="brief-box"><h4>📊 시장 핵심</h4><ul>${sel.market_points.map((p) => `<li>${esc(p)}</li>`).join('')}</ul></div>
       <div class="brief-box" style="grid-column:1/-1"><h4>🏭 관심 산업</h4><ul>${sel.industries.map((i) => `<li><b>${esc(names[i.id] ?? i.id)}</b> — ${esc(i.comment)}</li>`).join('')}</ul></div>
     </div>
@@ -1135,12 +1207,16 @@ $('#theme-toggle').addEventListener('click', () => {
 });
 
 // ---------- 로드 ----------
+function renderAll() {
+  renderMemberBar(); renderHeader(); renderHome(); renderUpcoming(); renderCalendar(); renderHoldings(); renderTech(); renderScan(); renderFeedScope(); renderFeed(); renderHeat(); renderTiles(); renderIndustries(); renderBriefing(); renderFooter(); renderSearch();
+}
 async function load() {
   const get = (f) => fetch(`data/${f}?t=${Date.now()}`).then((r) => (r.ok ? r.json() : null)).catch(() => null);
   const prev = S.market?.updatedAt;
   [S.market, S.news, S.briefs, S.meta, S.cal] = await Promise.all([get('market.json'), get('news.json'), get('briefings.json'), get('meta.json'), get('calendar.json')]);
   S.briefs ??= [];
-  renderHeader(); renderHome(); renderUpcoming(); renderCalendar(); renderHoldings(); renderTech(); renderScan(); renderFeedScope(); renderFeed(); renderHeat(); renderTiles(); renderIndustries(); renderBriefing(); renderFooter(); renderSearch();
+  if (S.member && S.meta?.members && !S.meta.members.some((m) => m.name === S.member)) S.member = null; // 없는 이름이면 선택 해제
+  renderAll();
   return prev !== S.market?.updatedAt;
 }
 $('#btn-refresh').addEventListener('click', async (e) => {
@@ -1160,6 +1236,7 @@ Promise.all([apiReady, load()]).then(() => {
   else renderSearch();
   renderTech(); // API 연결 여부가 정해진 뒤 버튼 반영
   if (S.pending) pollPending(); // 앱을 닫았다 열어도 진행 중이던 요청을 이어서 확인
+  if (!S.member && membersList().length) $('#member-bar .mpick')?.classList.add('open'); // 처음 방문: 이름 선택 유도
 });
 setInterval(load, 10 * 60 * 1000);
 

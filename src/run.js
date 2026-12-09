@@ -19,7 +19,9 @@ function writeMeta() {
   const usage = readJson(path.join(STATE, 'usage.json'), { months: {} });
   writeJson(path.join(DATA, 'meta.json'), {
     updatedAt: nowIso(),
-    holdings: config.holdings.map(({ ticker, name, benchmark, benchmarkName, owned }) => ({ ticker, name, benchmark, benchmarkName, owned: owned !== false })),
+    holdings: config.holdings.map(({ ticker, name, benchmark, benchmarkName }) => ({ ticker, name, benchmark, benchmarkName })),
+    members: (config.members ?? []).map(({ name, stocks = [] }) => ({ name, stocks })), // 팀원별 내 종목·보유 여부
+    form: config.form ?? null, // 관심종목 요청 Google 폼(미리 채운 링크용)
     industries: config.industries.map(({ id, name, etf, krEtf, recommended }) => ({ id, name, etf, krEtf, recommended })),
     model: Object.entries(config.claude.tasks)
       .map(([k, v]) => `${{ classify: '분류', digest: '산업요약', briefing: '브리핑' }[k]} ${v.model.replace('claude-', '')}`)

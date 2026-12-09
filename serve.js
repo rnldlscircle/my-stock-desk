@@ -43,13 +43,13 @@ async function api(req, res, url) {
       return send(res, 200, r);
     }
     if (p === '/api/watch' && req.method === 'DELETE') {
-      const r = removeWatch(url.searchParams.get('symbol') ?? '');
+      const r = removeWatch(url.searchParams.get('symbol') ?? '', url.searchParams.get('member') ?? '');
       if (!r.missing) await runJob('market');
       return send(res, 200, r);
     }
     if (p === '/api/owned' && req.method === 'POST') {
       const b = await readBody(req);
-      const r = setOwned(b.symbol ?? '', b.owned);
+      const r = setOwned(b.symbol ?? '', b.owned, b.member ?? '');
       await runJob('market');
       return send(res, 200, r);
     }

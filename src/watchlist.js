@@ -97,43 +97,65 @@ function fmt(v, ind = '') {
   }
   return JSON.stringify(v);
 }
-const saveConfig = (cfg) => fs.writeFileSync(CONFIG_FILE, fmt(cfg) + '\n');
+export const saveConfig = (cfg) => fs.writeFileSync(CONFIG_FILE, fmt(cfg) + '\n');
+export { readConfig };
 
-export async function addWatch({ symbol, name }) {
+// ---------- 팀원별 종목 ----------
+// config.holdings = 전체 분석 종목(종목 정보·검색어, 팀원 전체 합집합 → 시세·뉴스는 한 번만 수집)
+// config.members  = [{ name, stocks: [{ ticker, owned }] }]  팀원별 내 종목·보유 여부
+function needMember(cfg, member) {
+  const m = (cfg.members ?? []).find((x) => x.name === member);
+  if (!m) throw new Error(`팀원 이름이 아니에요: ${member}`);
+  m.stocks ??= [];
+  return m;
+}
+
+/** 팀원 목록에 종목 추가. 처음 보는 종목이면 종목 정보도 등록(fresh=true → 뉴스 분석 필요) */
+export async function addWatch({ symbol, name, member }) {
   symbol = symbol.toUpperCase();
   const cfg = readConfig();
-  if (cfg.holdings.some((h) => h.ticker === symbol)) return { ok: true, already: true };
-  const [q] = await yf.quote([symbol]);
-  if (!q?.regularMarketPrice) throw new Error(`'${symbol}' 시세를 찾을 수 없어요`);
-  const prof = q.quoteType === 'ETF' ? {} : await profile(symbol);
-  const [bSym, bName] = benchFor(symbol, prof, q.quoteType);
-  const en = cleanName(q.shortName ?? q.longName ?? symbol);
-  const display = (name || en).trim();
-  cfg.holdings.push({
-    ticker: symbol, owned: false, name: display, benchmark: bSym, benchmarkName: bName,
-    queryEn: isKr(symbol) ? `"${en}"` : `"${en}" stock`,
-    queryKo: display,
-  });
+  const m = needMember(cfg, member);
+  if (m.stocks.some((s) => s.ticker === symbol)) return { ok: true, already: true };
+  let fresh = false;
+  if (!cfg.holdings.some((h) => h.ticker === symbol)) {
+    const [q] = await yf.quote([symbol]);
+    if (!q?.regularMarketPrice) throw new Error(`'${symbol}' 시세를 찾을 수 없어요`);
+    const prof = q.quoteType === 'ETF' ? {} : await profile(symbol);
+    const [bSym, bName] = benchFor(symbol, prof, q.quoteType);
+    const en = cleanName(q.shortName ?? q.longName ?? symbol);
+    const display = (name || en).trim();
+    cfg.holdings.push({
+      ticker: symbol, name: display, benchmark: bSym, benchmarkName: bName,
+      queryEn: isKr(symbol) ? `"${en}"` : `"${en}" stock`,
+      queryKo: display,
+    });
+    fresh = true;
+  }
+  m.stocks.push({ ticker: symbol, owned: false });
   saveConfig(cfg);
   cache.delete(symbol);
-  return { ok: true, added: symbol };
+  return { ok: true, added: symbol, member, fresh };
 }
 
-export function removeWatch(symbol) {
+/** 팀원 목록에서 제거. 아무도 안 보는 종목이 되면 분석 대상에서도 빼서 비용 절약 */
+export function removeWatch(symbol, member) {
   symbol = symbol.toUpperCase();
   const cfg = readConfig();
-  const before = cfg.holdings.length;
-  cfg.holdings = cfg.holdings.filter((h) => h.ticker !== symbol);
-  if (cfg.holdings.length === before) return { ok: true, missing: true };
+  const m = needMember(cfg, member);
+  const before = m.stocks.length;
+  m.stocks = m.stocks.filter((s) => s.ticker !== symbol);
+  if (m.stocks.length === before) return { ok: true, missing: true };
+  const stillUsed = cfg.members.some((x) => (x.stocks ?? []).some((s) => s.ticker === symbol));
+  if (!stillUsed) cfg.holdings = cfg.holdings.filter((h) => h.ticker !== symbol);
   saveConfig(cfg);
-  return { ok: true, removed: symbol };
+  return { ok: true, removed: symbol, member, untracked: !stillUsed };
 }
 
-export function setOwned(symbol, owned) {
+export function setOwned(symbol, owned, member) {
   const cfg = readConfig();
-  const h = cfg.holdings.find((x) => x.ticker === symbol.toUpperCase());
-  if (!h) throw new Error('분석 종목이 아니에요');
-  h.owned = !!owned;
+  const s = needMember(cfg, member).stocks.find((x) => x.ticker === symbol.toUpperCase());
+  if (!s) throw new Error(`${member}님의 종목이 아니에요`);
+  s.owned = !!owned;
   saveConfig(cfg);
   return { ok: true };
 }

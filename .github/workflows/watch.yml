@@ -1,5 +1,5 @@
 name: 관심종목 변경
-# 사이트의 관심종목 버튼 → ① GitHub 이슈 "watch add TSLA 테슬라" 제출(토큰 불필요) 또는 ② 토큰으로 직접 실행
+# 사이트의 관심종목 버튼 → ① Google 폼 제출 → Apps Script가 이 워크플로 실행(팀원 누구나) ② 저장소 주인 이슈 "watch add TSLA 테슬라 @조경원" ③ 토큰으로 직접 실행
 # → config.json 수정 → 분석 → 배포 → (이슈면) 자동으로 닫기
 run-name: "${{ github.event_name == 'issues' && github.event.issue.title || format('관심종목 {0} · {1}', inputs.action, inputs.request_id) }}"
 
@@ -21,6 +21,10 @@ on:
         description: 표시 이름 (선택)
         type: string
         default: ''
+      member:
+        description: 팀원 이름
+        type: string
+        default: 조경원
       request_id:
         description: 사이트가 진행 상황을 찾기 위한 요청 번호
         type: string
@@ -61,6 +65,7 @@ jobs:
           WATCH_ACTION: ${{ inputs.action }}
           WATCH_SYMBOL: ${{ inputs.symbol }}
           WATCH_NAME: ${{ inputs.name }}
+          WATCH_MEMBER: ${{ inputs.member }}
         run: node src/watch-cli.js
 
       - name: 시세·지표 (추가·분석 시 뉴스 분석까지)
@@ -73,12 +78,13 @@ jobs:
       - name: 저장
         env:
           SYM: ${{ steps.w.outputs.symbol }}
+          WHO: ${{ steps.w.outputs.member }}
         run: |
           git config user.name "dashboard-bot"
           git config user.email "actions@users.noreply.github.com"
           git add config.json site/data state
           git diff --cached --quiet && exit 0
-          git commit -m "watch: $SYM"
+          git commit -m "watch: $WHO $SYM"
           git pull --rebase
           git push
 

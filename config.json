@@ -26,11 +26,51 @@
     "earningsRemindDays": 1
   },
   "holdings": [
-    { "ticker": "PLTR", "owned": true, "name": "팔란티어", "benchmark": "QQQ", "benchmarkName": "나스닥100", "queryEn": "Palantir", "queryKo": "팔란티어" },
-    { "ticker": "MP", "owned": true, "name": "MP머티리얼즈", "benchmark": "REMX", "benchmarkName": "희토류 ETF", "queryEn": "\"MP Materials\"", "queryKo": "MP머티리얼즈" },
-    { "ticker": "DLTR", "owned": true, "name": "달러트리", "benchmark": "XRT", "benchmarkName": "리테일 ETF", "queryEn": "\"Dollar Tree\" stock", "queryKo": "달러트리" },
-    { "ticker": "AMPX", "owned": true, "name": "앰프리어스", "benchmark": "LIT", "benchmarkName": "배터리 ETF", "queryEn": "Amprius", "queryKo": "앰프리어스" },
-    { "ticker": "NVDA", "owned": false, "name": "NVIDIA", "benchmark": "XLK", "benchmarkName": "기술 섹터", "queryEn": "\"NVIDIA\" stock", "queryKo": "NVIDIA" }
+    { "ticker": "PLTR", "name": "팔란티어", "benchmark": "QQQ", "benchmarkName": "나스닥100", "queryEn": "Palantir", "queryKo": "팔란티어" },
+    { "ticker": "MP", "name": "MP머티리얼즈", "benchmark": "REMX", "benchmarkName": "희토류 ETF", "queryEn": "\"MP Materials\"", "queryKo": "MP머티리얼즈" },
+    { "ticker": "DLTR", "name": "달러트리", "benchmark": "XRT", "benchmarkName": "리테일 ETF", "queryEn": "\"Dollar Tree\" stock", "queryKo": "달러트리" },
+    { "ticker": "AMPX", "name": "앰프리어스", "benchmark": "LIT", "benchmarkName": "배터리 ETF", "queryEn": "Amprius", "queryKo": "앰프리어스" },
+    { "ticker": "NVDA", "name": "NVIDIA", "benchmark": "XLK", "benchmarkName": "기술 섹터", "queryEn": "\"NVIDIA\" stock", "queryKo": "NVIDIA" }
+  ],
+  "members": [
+    {
+      "name": "최종익",
+      "stocks": []
+    },
+    {
+      "name": "조경원",
+      "stocks": [
+        { "ticker": "PLTR", "owned": true },
+        { "ticker": "MP", "owned": true },
+        { "ticker": "DLTR", "owned": true },
+        { "ticker": "AMPX", "owned": true },
+        { "ticker": "NVDA", "owned": false }
+      ]
+    },
+    {
+      "name": "윤혜주",
+      "stocks": []
+    },
+    {
+      "name": "강예지",
+      "stocks": []
+    },
+    {
+      "name": "김경림",
+      "stocks": []
+    },
+    {
+      "name": "신채연",
+      "stocks": []
+    },
+    {
+      "name": "장윤서",
+      "stocks": []
+    },
+    {
+      "name": "홍지선",
+      "stocks": []
+    }
   ],
   "events": {
     "_설명": "직접 넣는 일정(날짜는 한국시간). date는 YYYY-MM-DD, time은 HH:MM(선택), ticker는 보유종목 티커(없으면 생략), type은 실적발표·주주총회·투자자행사·제품·출시·배당·기타 중 하나. 예: { \"date\": \"2027-06-10\", \"ticker\": \"PLTR\", \"type\": \"주주총회\", \"title\": \"정기 주주총회\", \"note\": \"온라인 개최\" }",
