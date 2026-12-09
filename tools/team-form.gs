@@ -26,9 +26,8 @@ function setup() {
   form.setDescription('내 주식 데스크에서 버튼을 누르면 내용이 자동으로 채워져요. 확인 후 [제출]만 누르면 1~2분 뒤 반영됩니다.');
   form.setConfirmationMessage('✅ 접수됐어요! 1~2분 뒤 내 주식 데스크에 반영돼요. 이 창은 닫고 앱으로 돌아가세요.');
   form.setShowLinkToRespondAgain(false);
-  // 회사 Google Workspace 계정이면 "같은 조직 사용자만 응답" 으로 제한 (개인 계정이면 건너뜀)
-  try { form.setRequireLogin(true); Logger.log('🔒 같은 조직 계정만 응답 가능하도록 설정'); }
-  catch (e) { Logger.log('ℹ 조직 계정이 아니라 응답 제한은 건너뜀 (링크를 아는 사람은 제출 가능)'); }
+  // 회사 계정이 아니어도(일반 Gmail·로그인 없이) 제출 가능 · 요청 내용은 onFormSubmit에서 팀원 이름·티커 형식으로 검사
+  try { form.setRequireLogin(false); } catch (e) {}
 
   const member = form.addListItem().setTitle(T.member).setChoiceValues(MEMBERS).setRequired(true);
   const action = form.addMultipleChoiceItem().setTitle(T.action).setChoiceValues(Object.keys(ACTIONS)).setRequired(true);
