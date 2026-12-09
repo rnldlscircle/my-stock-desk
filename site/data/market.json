@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T07:31:31.315Z",
+  "updatedAt": "2026-12-09T13:29:28.520Z",
   "overview": [
     {
       "symbol": "^GSPC",
@@ -10,7 +10,7 @@
       "changePct": 0.48,
       "weekPct": -1.99,
       "monthPct": -3.88,
-      "marketState": "PREPRE",
+      "marketState": "PRE",
       "currency": "USD",
       "spark": [
         {
@@ -176,7 +176,7 @@
       "changePct": 0.84,
       "weekPct": -3.12,
       "monthPct": -4.86,
-      "marketState": "PREPRE",
+      "marketState": "PRE",
       "currency": "USD",
       "spark": [
         {
@@ -337,7 +337,7 @@
       "changePct": -0.65,
       "weekPct": -9.61,
       "monthPct": -10.96,
-      "marketState": "PREPRE",
+      "marketState": "PRE",
       "currency": "USD",
       "spark": [
         {
@@ -503,7 +503,7 @@
       "changePct": -1.27,
       "weekPct": -1.64,
       "monthPct": -2.13,
-      "marketState": "POST",
+      "marketState": "POSTPOST",
       "currency": "KRW",
       "spark": [
         {
@@ -644,11 +644,11 @@
         "low52": 3920.37,
         "pos52": 26,
         "offHigh": -42.28,
-        "volRatio": 0.86,
+        "volRatio": 0.9,
         "atr": 241.83,
         "atrPct": 4.6,
         "moveVsAtr": 0.28,
-        "upDownVol": 1.03,
+        "upDownVol": 1.02,
         "score": -2,
         "trend": "down",
         "signals": [],
@@ -664,7 +664,7 @@
       "changePct": -0.67,
       "weekPct": -1.03,
       "monthPct": 2.77,
-      "marketState": "POST",
+      "marketState": "POSTPOST",
       "currency": "KRW",
       "spark": [
         {
@@ -805,7 +805,7 @@
         "low52": 635.45,
         "pos52": 15,
         "offHigh": -40.9,
-        "volRatio": 1.1,
+        "volRatio": 1.17,
         "atr": 31.1,
         "atrPct": 4.29,
         "moveVsAtr": 0.16,
@@ -822,10 +822,10 @@
       "region": "fx",
       "unit": "원",
       "name": "USD/KRW",
-      "price": 1320.08,
-      "changePct": 0.15,
-      "weekPct": -0.56,
-      "monthPct": -1.63,
+      "price": 1319.55,
+      "changePct": 0.11,
+      "weekPct": -0.6,
+      "monthPct": -1.67,
       "marketState": "REGULAR",
       "currency": "KRW",
       "spark": [
@@ -947,30 +947,30 @@
         },
         {
           "d": "2026-12-09",
-          "c": 1320.08
+          "c": 1319.55
         }
       ],
       "tech": {
-        "ma20": 1331.21,
-        "ma50": 1335.88,
+        "ma20": 1331.19,
+        "ma50": 1335.87,
         "ma200": 1431.58,
-        "vsMa20": -0.84,
-        "vsMa50": -1.18,
-        "vsMa200": -7.79,
-        "rsi": 41.34,
+        "vsMa20": -0.87,
+        "vsMa50": -1.22,
+        "vsMa200": -7.83,
+        "rsi": 40.9,
         "macd": {
-          "line": -6.14,
-          "signal": -4.07,
-          "hist": -2.07
+          "line": -6.18,
+          "signal": -4.08,
+          "hist": -2.1
         },
         "high52": 1554.48,
         "low52": 1311.71,
         "pos52": 3,
-        "offHigh": -15.08,
+        "offHigh": -15.11,
         "volRatio": null,
         "atr": 12.38,
         "atrPct": 0.94,
-        "moveVsAtr": 0.16,
+        "moveVsAtr": 0.12,
         "upDownVol": null,
         "score": -6,
         "trend": "strong-down",
@@ -993,7 +993,7 @@
       "changePct": 0,
       "weekPct": -0.99,
       "monthPct": 2.88,
-      "marketState": "PREPRE",
+      "marketState": "REGULAR",
       "currency": "USD",
       "spark": [
         {
@@ -1150,17 +1150,13 @@
       "label": "VIX 공포지수",
       "region": "us",
       "name": "CBOE Volatility Index",
-      "price": 21.83,
-      "changePct": -6.15,
-      "weekPct": 13.34,
-      "monthPct": 12.18,
-      "marketState": "PREPRE",
+      "price": 22.01,
+      "changePct": 0.82,
+      "weekPct": 19.75,
+      "monthPct": 25.84,
+      "marketState": "REGULAR",
       "currency": "USD",
       "spark": [
-        {
-          "d": "2026-10-28",
-          "c": 16.91
-        },
         {
           "d": "2026-10-29",
           "c": 17.2
@@ -1276,40 +1272,44 @@
         {
           "d": "2026-12-08",
           "c": 21.83
+        },
+        {
+          "d": "2026-12-09",
+          "c": 22.01
         }
       ],
       "tech": {
-        "ma20": 23.47,
-        "ma50": 20.19,
-        "ma200": 18.88,
-        "vsMa20": -7,
-        "vsMa50": 8.15,
-        "vsMa200": 15.65,
-        "rsi": 49.43,
+        "ma20": 23.7,
+        "ma50": 20.3,
+        "ma200": 18.89,
+        "vsMa20": -7.12,
+        "vsMa50": 8.43,
+        "vsMa200": 16.53,
+        "rsi": 49.73,
         "macd": {
-          "line": 0.17,
-          "signal": 0.84,
-          "hist": -0.67
+          "line": 0.13,
+          "signal": 0.7,
+          "hist": -0.57
         },
         "high52": 35.89,
         "low52": 13.47,
-        "pos52": 37,
-        "offHigh": -39.18,
+        "pos52": 38,
+        "offHigh": -38.67,
         "volRatio": null,
-        "atr": 4.37,
-        "atrPct": 20.04,
-        "moveVsAtr": 0.31,
+        "atr": 4.15,
+        "atrPct": 18.87,
+        "moveVsAtr": 0.04,
         "upDownVol": null,
         "score": 2,
         "trend": "up",
         "signals": [
           {
             "type": "pos",
-            "text": "골든크로스 50·200일선 (10거래일 전)"
+            "text": "골든크로스 50·200일선 (11거래일 전)"
           },
           {
             "type": "pos",
-            "text": "200일선 회복 (2거래일 전)"
+            "text": "200일선 회복 (3거래일 전)"
           }
         ],
         "freshCross": null
@@ -1321,10 +1321,10 @@
       "region": "cmd",
       "unit": "$",
       "name": "Crude Oil Jan 27",
-      "price": 82.44,
-      "changePct": 0.18,
-      "weekPct": -5.23,
-      "monthPct": -4.18,
+      "price": 82.5,
+      "changePct": 0.26,
+      "weekPct": -5.16,
+      "monthPct": -4.11,
       "marketState": "REGULAR",
       "currency": "USD",
       "spark": [
@@ -1446,31 +1446,31 @@
         },
         {
           "d": "2026-12-09",
-          "c": 82.44
+          "c": 82.51
         }
       ],
       "tech": {
         "ma20": 84.23,
         "ma50": 90.85,
         "ma200": 89.41,
-        "vsMa20": -2.13,
-        "vsMa50": -9.26,
-        "vsMa200": -7.8,
-        "rsi": 41.19,
+        "vsMa20": -2.06,
+        "vsMa50": -9.2,
+        "vsMa200": -7.73,
+        "rsi": 41.34,
         "macd": {
           "line": -2.38,
           "signal": -2.6,
-          "hist": 0.21
+          "hist": 0.22
         },
         "high52": 112.95,
         "low52": 55.27,
         "pos52": 47,
-        "offHigh": -27.01,
-        "volRatio": 0.06,
-        "atr": 3.39,
-        "atrPct": 4.11,
-        "moveVsAtr": 0.04,
-        "upDownVol": 1.14,
+        "offHigh": -26.96,
+        "volRatio": 0.2,
+        "atr": 3.41,
+        "atrPct": 4.14,
+        "moveVsAtr": 0.06,
+        "upDownVol": 1.15,
         "score": -2,
         "trend": "down",
         "signals": [],
@@ -1483,10 +1483,10 @@
       "region": "cmd",
       "unit": "$",
       "name": "Gold Feb 27",
-      "price": 3783.4,
-      "changePct": -0.36,
-      "weekPct": 2.82,
-      "monthPct": -6.12,
+      "price": 3803.3,
+      "changePct": 0.16,
+      "weekPct": 3.36,
+      "monthPct": -5.63,
       "marketState": "REGULAR",
       "currency": "USD",
       "spark": [
@@ -1608,31 +1608,31 @@
         },
         {
           "d": "2026-12-09",
-          "c": 3783.3999
+          "c": 3803.3
         }
       ],
       "tech": {
-        "ma20": 3735.66,
-        "ma50": 3957.63,
-        "ma200": 4363.19,
-        "vsMa20": 1.28,
-        "vsMa50": -4.4,
-        "vsMa200": -13.29,
-        "rsi": 47.75,
+        "ma20": 3736.66,
+        "ma50": 3958.03,
+        "ma200": 4363.29,
+        "vsMa20": 1.78,
+        "vsMa50": -3.91,
+        "vsMa200": -12.83,
+        "rsi": 49.16,
         "macd": {
-          "line": -61.39,
-          "signal": -92.5,
-          "hist": 31.11
+          "line": -59.8,
+          "signal": -92.18,
+          "hist": 32.38
         },
         "high52": 5318.4,
         "low52": 3515.4,
-        "pos52": 15,
-        "offHigh": -28.86,
-        "volRatio": 0.2,
-        "atr": 105.6,
-        "atrPct": 2.79,
-        "moveVsAtr": 0.13,
-        "upDownVol": 0.95,
+        "pos52": 16,
+        "offHigh": -28.49,
+        "volRatio": 0.32,
+        "atr": 105.84,
+        "atrPct": 2.78,
+        "moveVsAtr": 0.06,
+        "upDownVol": 1.01,
         "score": -2,
         "trend": "down",
         "signals": [],
@@ -1649,7 +1649,7 @@
       "changePct": 1.48,
       "weekPct": -3.62,
       "monthPct": -6.63,
-      "marketState": "PREPRE",
+      "marketState": "PRE",
       "currency": "USD",
       "spark": [
         {
@@ -1809,7 +1809,7 @@
       "changePct": 1.69,
       "weekPct": 0.79,
       "monthPct": 4.11,
-      "marketState": "PREPRE",
+      "marketState": "PRE",
       "currency": "USD",
       "spark": [
         {
@@ -1974,7 +1974,7 @@
       "changePct": -0.12,
       "weekPct": -3.48,
       "monthPct": -3.16,
-      "marketState": "PREPRE",
+      "marketState": "PRE",
       "currency": "USD",
       "spark": [
         {
@@ -2143,7 +2143,7 @@
       "changePct": -0.51,
       "weekPct": 1.61,
       "monthPct": 1.2,
-      "marketState": "PREPRE",
+      "marketState": "PRE",
       "currency": "USD",
       "spark": [
         {
@@ -2308,7 +2308,7 @@
       "changePct": 0.27,
       "weekPct": -0.68,
       "monthPct": 1.16,
-      "marketState": "PREPRE",
+      "marketState": "PRE",
       "currency": "USD",
       "spark": [
         {
@@ -2468,7 +2468,7 @@
       "changePct": 0.21,
       "weekPct": -0.83,
       "monthPct": -2.79,
-      "marketState": "PREPRE",
+      "marketState": "PRE",
       "currency": "USD",
       "spark": [
         {
@@ -2628,7 +2628,7 @@
       "changePct": -0.13,
       "weekPct": 2.38,
       "monthPct": -1.72,
-      "marketState": "PREPRE",
+      "marketState": "PRE",
       "currency": "USD",
       "spark": [
         {
@@ -2788,7 +2788,7 @@
       "changePct": -0.08,
       "weekPct": -1.91,
       "monthPct": -1.26,
-      "marketState": "PREPRE",
+      "marketState": "PRE",
       "currency": "USD",
       "spark": [
         {
@@ -2948,7 +2948,7 @@
       "changePct": -1.14,
       "weekPct": -1.1,
       "monthPct": -3.42,
-      "marketState": "PREPRE",
+      "marketState": "PRE",
       "currency": "USD",
       "spark": [
         {
@@ -3113,7 +3113,7 @@
       "changePct": -0.27,
       "weekPct": 1.17,
       "monthPct": -1.28,
-      "marketState": "PREPRE",
+      "marketState": "PRE",
       "currency": "USD",
       "spark": [
         {
@@ -3282,7 +3282,7 @@
       "changePct": -1,
       "weekPct": -0.39,
       "monthPct": -0.16,
-      "marketState": "PREPRE",
+      "marketState": "PRE",
       "currency": "USD",
       "spark": [
         {
@@ -3453,7 +3453,7 @@
       "changePct": -2.32,
       "weekPct": -6.04,
       "monthPct": -10.23,
-      "marketState": "POST",
+      "marketState": "POSTPOST",
       "currency": "KRW",
       "spark": [
         {
@@ -3594,7 +3594,7 @@
         "low52": 54205,
         "pos52": 27,
         "offHigh": -52.29,
-        "volRatio": 0.66,
+        "volRatio": 0.69,
         "atr": 6565.3,
         "atrPct": 7.31,
         "moveVsAtr": 0.32,
@@ -3618,7 +3618,7 @@
       "changePct": -0.21,
       "weekPct": 5.04,
       "monthPct": -0.15,
-      "marketState": "POST",
+      "marketState": "POSTPOST",
       "currency": "KRW",
       "spark": [
         {
@@ -3778,7 +3778,7 @@
       "changePct": -0.28,
       "weekPct": 0.47,
       "monthPct": 5.11,
-      "marketState": "POST",
+      "marketState": "POSTPOST",
       "currency": "KRW",
       "spark": [
         {
@@ -3938,7 +3938,7 @@
       "changePct": -1.65,
       "weekPct": 1.77,
       "monthPct": 8.65,
-      "marketState": "POST",
+      "marketState": "POSTPOST",
       "currency": "KRW",
       "spark": [
         {
@@ -4098,7 +4098,7 @@
       "changePct": 3.05,
       "weekPct": 5.82,
       "monthPct": 4.84,
-      "marketState": "POST",
+      "marketState": "POSTPOST",
       "currency": "KRW",
       "spark": [
         {
@@ -4258,7 +4258,7 @@
       "changePct": 0.74,
       "weekPct": 4.24,
       "monthPct": 4.71,
-      "marketState": "POST",
+      "marketState": "POSTPOST",
       "currency": "KRW",
       "spark": [
         {
@@ -4423,7 +4423,7 @@
       "changePct": -0.06,
       "weekPct": -0.35,
       "monthPct": 3.54,
-      "marketState": "POST",
+      "marketState": "POSTPOST",
       "currency": "KRW",
       "spark": [
         {
@@ -4583,7 +4583,7 @@
       "changePct": -1.73,
       "weekPct": 6.5,
       "monthPct": 1.18,
-      "marketState": "POST",
+      "marketState": "POSTPOST",
       "currency": "KRW",
       "spark": [
         {
@@ -4746,7 +4746,7 @@
       "changePct": 1.78,
       "weekPct": -2.31,
       "monthPct": -4.49,
-      "marketState": "PREPRE",
+      "marketState": "PRE",
       "currency": "USD",
       "spark": [
         {
@@ -4907,7 +4907,7 @@
       "changePct": -2.32,
       "weekPct": -6.04,
       "monthPct": -10.23,
-      "marketState": "POST",
+      "marketState": "POSTPOST",
       "currency": "KRW",
       "spark": [
         {
@@ -5048,7 +5048,7 @@
         "low52": 54205,
         "pos52": 27,
         "offHigh": -52.29,
-        "volRatio": 0.66,
+        "volRatio": 0.69,
         "atr": 6565.3,
         "atrPct": 7.31,
         "moveVsAtr": 0.32,
@@ -5073,7 +5073,7 @@
       "changePct": -1.3,
       "weekPct": -6.58,
       "monthPct": -16.55,
-      "marketState": "PREPRE",
+      "marketState": "PRE",
       "currency": "USD",
       "spark": [
         {
@@ -5239,7 +5239,7 @@
       "changePct": 0.44,
       "weekPct": -2.56,
       "monthPct": -13.48,
-      "marketState": "PREPRE",
+      "marketState": "PRE",
       "currency": "USD",
       "spark": [
         {
@@ -5400,7 +5400,7 @@
       "changePct": -1.65,
       "weekPct": 1.77,
       "monthPct": 8.65,
-      "marketState": "POST",
+      "marketState": "POSTPOST",
       "currency": "KRW",
       "spark": [
         {
@@ -5561,7 +5561,7 @@
       "changePct": 0.78,
       "weekPct": 0.51,
       "monthPct": 1.16,
-      "marketState": "PREPRE",
+      "marketState": "PRE",
       "currency": "USD",
       "spark": [
         {
@@ -5722,7 +5722,7 @@
       "changePct": -0.28,
       "weekPct": 0.47,
       "monthPct": 5.11,
-      "marketState": "POST",
+      "marketState": "POSTPOST",
       "currency": "KRW",
       "spark": [
         {
@@ -5883,7 +5883,7 @@
       "changePct": 0.85,
       "weekPct": -3.43,
       "monthPct": -10.58,
-      "marketState": "PREPRE",
+      "marketState": "PRE",
       "currency": "USD",
       "spark": [
         {
@@ -6044,7 +6044,7 @@
       "changePct": -0.21,
       "weekPct": 5.04,
       "monthPct": -0.15,
-      "marketState": "POST",
+      "marketState": "POSTPOST",
       "currency": "KRW",
       "spark": [
         {
@@ -6205,7 +6205,7 @@
       "changePct": -0.08,
       "weekPct": -2.83,
       "monthPct": -2.67,
-      "marketState": "PREPRE",
+      "marketState": "PRE",
       "currency": "USD",
       "spark": [
         {
@@ -6366,7 +6366,7 @@
       "changePct": -0.59,
       "weekPct": -2.8,
       "monthPct": -7.23,
-      "marketState": "PREPRE",
+      "marketState": "PRE",
       "currency": "USD",
       "spark": [
         {
@@ -6528,7 +6528,7 @@
       "changePct": 3.86,
       "weekPct": 2.14,
       "monthPct": 9,
-      "marketState": "PREPRE",
+      "marketState": "PRE",
       "currency": "USD",
       "spark": [
         {
@@ -8132,7 +8132,7 @@
       "changePct": -2.85,
       "weekPct": -7.09,
       "monthPct": -3.44,
-      "marketState": "PREPRE",
+      "marketState": "PRE",
       "currency": "USD",
       "spark": [
         {
@@ -9736,7 +9736,7 @@
       "changePct": -0.18,
       "weekPct": 5.13,
       "monthPct": 9.23,
-      "marketState": "PREPRE",
+      "marketState": "PRE",
       "currency": "USD",
       "spark": [
         {
@@ -11344,7 +11344,7 @@
       "changePct": 5.57,
       "weekPct": -10.24,
       "monthPct": -26.37,
-      "marketState": "PREPRE",
+      "marketState": "PRE",
       "currency": "USD",
       "spark": [
         {
@@ -12943,7 +12943,7 @@
       "changePct": -0.77,
       "weekPct": -17.11,
       "monthPct": -27.32,
-      "marketState": "PREPRE",
+      "marketState": "PRE",
       "currency": "USD",
       "spark": [
         {
@@ -14559,7 +14559,7 @@
       "changePct": -3.23,
       "weekPct": -4.8,
       "monthPct": -3.76,
-      "marketState": "POST",
+      "marketState": "POSTPOST",
       "currency": "KRW",
       "spark": [
         {
@@ -14700,11 +14700,11 @@
         "low52": 530000,
         "pos52": 29,
         "offHigh": -57.9,
-        "volRatio": 0.58,
+        "volRatio": 0.61,
         "atr": 96189.83,
         "atrPct": 7.83,
         "moveVsAtr": 0.41,
-        "upDownVol": 1.05,
+        "upDownVol": 1.04,
         "rs": {
           "symbol": "^KS11",
           "name": "코스피",
@@ -16024,8 +16024,8 @@
             "a20": 1183750,
             "a50": 1333920,
             "a200": 1550530,
-            "v": 2249722,
-            "va": 3841130,
+            "v": 2396270,
+            "va": 3848457,
             "rs": 233.611
           }
         ],
@@ -16163,7 +16163,7 @@
       "changePct": -0.93,
       "weekPct": -14.08,
       "monthPct": -3.53,
-      "marketState": "PREPRE",
+      "marketState": "PRE",
       "currency": "USD",
       "spark": [
         {
@@ -17769,7 +17769,7 @@
     }
   ],
   "marketState": {
-    "us": "PREPRE",
-    "kr": "POST"
+    "us": "PRE",
+    "kr": "POSTPOST"
   }
 }
