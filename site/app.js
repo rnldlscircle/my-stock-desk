@@ -1331,4 +1331,9 @@ setInterval(checkVersion, 10 * 60 * 1000);
 document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') checkVersion(); });
 
 // 앱 설치(PWA)·오프라인: 서비스 워커 등록
-if ('serviceWorker' in navigator) window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then((r) => r.update()).catch(() => {}));
+  // 새 서비스 워커가 자리 잡으면 한 번 새로고침 → 새 화면 코드로 바로 전환
+  let swReloaded = false; const hadSw = !!navigator.serviceWorker.controller; // 첫 방문(처음 설치)에는 새로고침 안 함
+  navigator.serviceWorker.addEventListener('controllerchange', () => { if (hadSw && !swReloaded) { swReloaded = true; location.reload(); } });
+}
