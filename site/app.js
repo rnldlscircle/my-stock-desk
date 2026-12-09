@@ -627,15 +627,18 @@ function renderSearch() {
   if (!S.sel) { root.innerHTML = ''; return; }
   const sym = S.sel;
 
-  if (isTracked(sym)) {
-    const h = holdingsList().find((x) => x.ticker === sym);
+  // 다른 팀원이 이미 분석 중인 종목이면 시세·지표·뉴스가 있으니 그대로 보여 주고 [☆ 추가] 버튼만 다르게
+  const reg = (S.meta?.holdings ?? []).find((x) => x.ticker === sym);
+  if (isTracked(sym) || reg) {
+    const h = holdingsList().find((x) => x.ticker === sym) ?? { ...reg, owned: false };
     const q = quoteOf(sym), n = newsOf(sym);
     const evs = (S.cal?.events ?? []).filter((e) => e.ticker === sym);
     const upcoming = evs.filter((e) => e.date >= todayKst() && !e.result);
     const past = evs.filter((e) => e.result).slice(-4).reverse();
     const bm = S.briefs.flatMap((b) => b.holdings.filter((x) => x.ticker === sym).map((x) => ({ ...x, b }))).slice(0, 4);
     root.innerHTML = `
-      ${techCard(h, q, { idPrefix: 's-', extra: `<span class="wb">${watchButtons(sym)}</span>` })}
+      ${isTracked(sym) ? '' : `<div class="gh-pending">👥 다른 팀원이 이미 분석 중인 종목이에요 · <b>☆ 관심종목 추가</b>를 누르면 ${esc(S.member ?? '')}님 목록에도 들어가요</div>`}
+      ${techCard(h, q, { idPrefix: 's-', extra: `<span class="wb">${watchButtons(sym, h.name)}</span>` })}
       <div class="search-grid">
         <article class="panel"><div class="panel-head"><h2>📰 호재·악재 기사</h2><span class="hint">최근 24시간 ▲${n.counts24h.positive} ●${n.counts24h.neutral} ▼${n.counts24h.negative}</span></div>
           ${n.items.length ? newsList(n.items.slice(0, 12)) : `<p class="empty">아직 분석된 기사가 없어요. ${canWatch() ? `<button class="btn-link" data-act="analyze" data-s="${esc(sym)}" ${S.busy || S.pending ? 'disabled' : ''}>지금 뉴스 분석 (약 $0.01) →</button>` : '다음 자동 업데이트 때 분석됩니다.'}</p>`}</article>
