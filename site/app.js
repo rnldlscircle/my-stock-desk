@@ -1309,13 +1309,20 @@ setInterval(load, 10 * 60 * 1000);
 
 // ---------- 새 버전 자동 적용 ----------
 // 앱·탭을 계속 열어 두면 예전 코드가 그대로 돌아요. 배포 때 만든 지문(version.txt)이 바뀌면 스스로 새로고침
-let appVer = null;
+// 이 페이지가 불러온 버전 = <script src="app.js?v=…"> 의 v (배포 때 붙음)
+let appVer = new URL(document.currentScript?.src ?? location.href).searchParams.get('v');
 async function checkVersion() {
   try {
     const v = (await fetch(`version.txt?t=${Date.now()}`, { cache: 'no-store' }).then((r) => (r.ok ? r.text() : '')))?.trim();
     if (!v || v.length > 40) return false; // 로컬 PC(파일 없음) 등
     if (appVer === null) { appVer = v; return false; }
-    if (v !== appVer && !S.busy) { location.reload(); return true; }
+    // 1분에 한 번까지만 (서버 반영이 덜 된 순간에 새로고침이 반복되지 않게)
+    const last = +sessionStorage.getItem('verReload') || 0;
+    if (v !== appVer && !S.busy && Date.now() - last > 60e3) {
+      sessionStorage.setItem('verReload', Date.now());
+      location.replace(`${location.pathname}${location.search}${location.hash}`);
+      return true;
+    }
   } catch {}
   return false;
 }

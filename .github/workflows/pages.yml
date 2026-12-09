@@ -27,7 +27,12 @@ jobs:
           ref: main   # 방금 커밋된 최신 데이터까지 포함
       - uses: actions/configure-pages@v6
       # 화면 파일 지문 → 열려 있는 앱이 새 버전을 알아채고 스스로 새로고침
-      - run: cat site/app.js site/index.html site/style.css site/sw.js | sha1sum | cut -c1-12 > site/version.txt
+      # + 화면 파일 주소에 버전을 붙여(app.js?v=…) 서버·브라우저에 남은 예전 파일이 섞이지 않게
+      - run: |
+          v=$(cat site/app.js site/index.html site/style.css site/sw.js | sha1sum | cut -c1-12)
+          echo "$v" > site/version.txt
+          sed -i "s#src=\"app.js\"#src=\"app.js?v=$v\"#; s#href=\"style.css\"#href=\"style.css?v=$v\"#" site/index.html
+          grep -c "?v=$v" site/index.html
       - uses: actions/upload-pages-artifact@v5
         with:
           path: site
