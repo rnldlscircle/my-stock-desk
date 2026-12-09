@@ -33,6 +33,15 @@ const KO = {
   REMX: '희토류 ETF', ITA: '방산 ETF', XLK: '기술 섹터 ETF', XLE: '에너지 섹터 ETF', XLF: '금융 섹터 ETF', XLV: '헬스케어 섹터 ETF',
 };
 
+// 국내 종목 흔히 부르는 이름 (KRX 공식명과 다른 경우)
+const KR_ALIAS = {
+  '005380': '현대차', '000660': '하이닉스 SK하이닉스', '035420': '네이버', '005490': '포스코', '207940': '삼바 삼성바이오',
+  '373220': 'LG엔솔 엘지에너지솔루션', '005930': '삼전', '012330': '모비스', '035720': '카톡', '034020': '두산에너지',
+  '009150': '삼성전기', '086790': '하나금융', '105560': 'KB금융 국민은행', '055550': '신한금융 신한은행', '066570': 'LG전자 엘지전자',
+  '003550': 'LG 엘지', '051910': '엘지화학', '096770': 'SK이노', '017670': 'SKT 에스케이텔레콤', '030200': 'KT', '032830': '삼성생명',
+  '010130': '고려아연', '012450': '한화에어로', '042660': '한화오션 대우조선', '329180': '현대중공업 HD현대중공업', '247540': '에코프로비엠',
+};
+
 const EXCH = { N: 'N', A: 'A', P: 'P', Z: 'Z', V: 'V' }; // NYSE · NYSE American · Arca · Cboe BZX · IEX
 const SKIP_NAME = /\b(warrants?|rights?|units?)\b|\bwt\b/i;
 const cleanUs = (n) => n
@@ -85,7 +94,7 @@ export async function runSymbols({ force = false } = {}) {
     const [us, kr] = await Promise.all([usSymbols(), krSymbols()]);
     const seen = new Set();
     const rows = [...us, ...kr].filter(([s]) => !seen.has(s) && seen.add(s)).map((r) => {
-      const ko = KO[r[0].replace('-', '_')];
+      const ko = KO[r[0].replace('-', '_')] ?? KR_ALIAS[r[0].slice(0, 6)];
       return ko ? [...r, ko] : r;
     });
     if (rows.length < 5000) throw new Error(`목록이 너무 적어요(${rows.length}건) · 원본 형식 변경 의심`);
