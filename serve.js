@@ -4,7 +4,7 @@
 import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
-import { spawn } from 'node:child_process';
+import { spawn, spawnSync } from 'node:child_process';
 import { search, lookup, addWatch, removeWatch, setOwned } from './src/watchlist.js';
 
 const dir = import.meta.dirname;
@@ -26,6 +26,34 @@ function runJob(mode) {
   return job;
 }
 
+// ---------- PC에서 바꾼 관심종목을 GitHub(공개 사이트·폰 앱)에도 바로 반영 ----------
+const REPO = 'rnldlscircle/my-stock-desk';
+const sh = (cmd, args) => {
+  const r = spawnSync(cmd, args, { cwd: dir, encoding: 'utf8', shell: false });
+  if (r.status !== 0) throw new Error(`${cmd} ${args[0]} 실패: ${(r.stderr || r.stdout || '').trim().split('\n').at(-1)}`);
+  return r.stdout;
+};
+/** 변경 전: 내 PC에서 만든 데이터 파일은 버리고(클라우드가 원본) GitHub 최신 상태를 받아옴 → 다른 팀원의 폼 요청을 덮어쓰지 않게 */
+function syncBefore() {
+  try {
+    sh('git', ['checkout', '--', 'site/data', 'state']);
+    sh('git', ['pull', '--rebase', '--autostash', '-q']);
+    return null;
+  } catch (e) { return e.message; }
+}
+/** 변경 후: config.json 올리고 클라우드 업데이트 실행 (새 종목이면 뉴스 분석까지 = update, 아니면 market) */
+function syncAfter(label, mode) {
+  try {
+    sh('git', ['add', 'config.json']);
+    if (!sh('git', ['diff', '--cached', '--name-only']).trim()) return { pushed: false };
+    sh('git', ['commit', '-q', '-m', `watch(PC): ${label}`]);
+    try { sh('git', ['push', '-q']); }
+    catch { sh('git', ['pull', '--rebase', '--autostash', '-q']); sh('git', ['push', '-q']); }
+    sh('gh', ['workflow', 'run', 'update.yml', '-R', REPO, '-f', `mode=${mode}`]);
+    return { pushed: true, mode };
+  } catch (e) { return { pushed: false, syncError: e.message }; }
+}
+
 const send = (res, code, body) => { res.writeHead(code, { 'content-type': types['.json'], 'cache-control': 'no-store' }); res.end(JSON.stringify(body)); };
 const readBody = (req) => new Promise((r) => { let b = ''; req.on('data', (d) => (b += d)); req.on('end', () => { try { r(JSON.parse(b || '{}')); } catch { r({}); } }); });
 
@@ -38,20 +66,27 @@ async function api(req, res, url) {
     if (p === '/api/search') return send(res, 200, await search(url.searchParams.get('q') ?? ''));
     if (p === '/api/lookup') return send(res, 200, await lookup(url.searchParams.get('symbol') ?? ''));
     if (p === '/api/watch' && req.method === 'POST') {
-      const r = await addWatch(await readBody(req));
-      if (!r.already) await runJob('market'); // 시세·지표·일정은 바로 반영 (API 비용 없음)
-      return send(res, 200, r);
+      const b = await readBody(req);
+      const pullError = syncBefore();
+      const r = await addWatch(b);
+      const sync = r.already ? {} : syncAfter(`${r.member} add ${r.added}`, r.fresh ? 'update' : 'market');
+      if (!r.already) await runJob('market'); // PC 화면엔 시세·지표·일정 즉시 반영 (API 비용 없음)
+      return send(res, 200, { ...r, ...sync, pullError });
     }
     if (p === '/api/watch' && req.method === 'DELETE') {
+      const pullError = syncBefore();
       const r = removeWatch(url.searchParams.get('symbol') ?? '', url.searchParams.get('member') ?? '');
+      const sync = r.missing ? {} : syncAfter(`${r.member} remove ${r.removed}`, 'market');
       if (!r.missing) await runJob('market');
-      return send(res, 200, r);
+      return send(res, 200, { ...r, ...sync, pullError });
     }
     if (p === '/api/owned' && req.method === 'POST') {
       const b = await readBody(req);
+      const pullError = syncBefore();
       const r = setOwned(b.symbol ?? '', b.owned, b.member ?? '');
+      const sync = syncAfter(`${b.member} ${b.owned ? 'owned' : 'unowned'} ${b.symbol}`, 'market');
       await runJob('market');
-      return send(res, 200, r);
+      return send(res, 200, { ...r, ...sync, pullError });
     }
     if (p === '/api/analyze' && req.method === 'POST') {
       await runJob('update'); // 뉴스 수집 + Claude 호재/악재 분류 (약 $0.01)

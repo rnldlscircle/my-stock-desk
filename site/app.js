@@ -577,9 +577,9 @@ async function watchAction(act, sym, extra) {
   try {
     if (act === 'add') {
       toast(`⏳ ${sym} 추가 중… 시세·지표·일정 계산`);
-      await apiSend('POST', '/api/watch', { symbol: sym, name: extra, member: S.member });
+      const r = await apiSend('POST', '/api/watch', { symbol: sym, name: extra, member: S.member });
       await load();
-      toast(`⭐ ${sym} 관심종목 추가 완료 · 호재/악재 분석은 다음 자동 업데이트부터 (지금 바로 하려면 "지금 뉴스 분석")`);
+      toast(r?.pushed ? `⭐ ${sym} 추가 완료 · 공개 사이트·앱에도 몇 분 안에 반영돼요` : `⭐ ${sym} 추가 완료 (PC만 반영 · GitHub 동기화 실패${r?.syncError ? ': ' + r.syncError : ''})`);
     } else if (act === 'remove') {
       toast(`⏳ ${sym} 제거 중…`);
       await apiSend('DELETE', `/api/watch?symbol=${encodeURIComponent(sym)}&member=${encodeURIComponent(S.member)}`);

@@ -20,7 +20,7 @@ const cleanName = (n = '') => n.replace(/,?\s+(Inc\.?|Corp\.?|Corporation|Holdin
 const pct = (a, b) => (a != null && b ? +(((a - b) / b) * 100).toFixed(2) : null);
 
 async function getJson(url) {
-  const r = await fetch(url, { headers: UA });
+  const r = await fetch(url, { headers: UA, signal: AbortSignal.timeout(6000) }); // 한 곳이 느려도 전체가 붙잡히지 않게
   if (!r.ok) throw new Error(`${r.status}`);
   return r.json();
 }
@@ -38,6 +38,15 @@ async function chart(symbol) {
     })).filter((r) => r.c != null);
     return { meta: res.meta, rows };
   } catch { return { meta: null, rows: [] }; }
+}
+/** 비교 지수·섹터 ETF 차트는 여러 종목이 같이 쓰므로 30분간 저장해 재사용 */
+async function sharedChart(symbol) {
+  const key = new Request(`https://cache.local/chart/v1/${symbol}`);
+  const hit = await caches.default.match(key);
+  if (hit) return hit.json();
+  const c = await chart(symbol);
+  if (c.rows.length) await caches.default.put(key, new Response(JSON.stringify(c), { headers: { 'cache-control': 'public, max-age=1800' } }));
+  return c;
 }
 const liveRows = (h = [], last) => (h.length && last != null ? [...h.slice(0, -1), { ...h.at(-1), c: last }] : h);
 
@@ -90,17 +99,16 @@ async function naverNews(symbol) {
 }
 
 async function lookup(symbol) {
-  const [{ meta, rows }, info] = await Promise.all([chart(symbol), searchInfo(symbol)]);
+  // 1차: 서로 기다릴 필요 없는 요청은 한꺼번에 (Google News는 Cloudflare에서 막혀 있어 제외 → 미국 Yahoo, 국내 네이버)
+  const [{ meta, rows }, info, spx, heads] = await Promise.all([
+    chart(symbol), searchInfo(symbol), sharedChart('^GSPC'), isKr(symbol) ? naverNews(symbol) : yahooNews(symbol),
+  ]);
   if (!meta?.regularMarketPrice) throw new Error(`'${symbol}' 시세를 찾을 수 없어요`);
   const type = meta.instrumentType ?? info.quoteType ?? 'EQUITY';
   const [bSym, bName] = isKr(symbol) ? (symbol.endsWith('.KQ') ? ['^KQ11', '코스닥'] : ['^KS11', '코스피'])
     : type === 'ETF' ? ['SPY', 'S&P500 ETF'] : SECTOR_ETF[info.sector] ?? ['SPY', 'S&P500 ETF'];
   const name = meta.shortName ?? meta.longName ?? info.shortname ?? symbol;
-  const [b, spx, heads] = await Promise.all([
-    chart(bSym), chart('^GSPC'),
-    news(isKr(symbol) ? cleanName(name) : `"${cleanName(name)}" stock`, isKr(symbol) ? 'ko' : 'en'),
-  ]);
-  const heads2 = heads.length ? heads : isKr(symbol) ? await naverNews(symbol) : await yahooNews(symbol);
+  const b = await sharedChart(bSym); // 2차: 업종을 알아야 정해지는 비교 기준
   const last = meta.regularMarketPrice;
   // 전일 종가: 마지막 봉이 오늘 거래분이면 그 앞 봉, 아니면 마지막 봉
   const lastDay = new Date((meta.regularMarketTime + (meta.gmtoffset ?? 0)) * 1000).toISOString().slice(0, 10);
@@ -117,7 +125,7 @@ async function lookup(symbol) {
     quoteType: type, exchange: meta.fullExchangeName ?? meta.exchangeName ?? info.exchDisp ?? null,
     high52: meta.fiftyTwoWeekHigh ?? null, low52: meta.fiftyTwoWeekLow ?? null,
     profile: type === 'ETF' ? {} : { sector: info.sectorDisp ?? info.sector ?? null, industry: info.industryDisp ?? info.industry ?? null },
-    benchmark: bSym, benchmarkName: bName, news: heads2, events: [],
+    benchmark: bSym, benchmarkName: bName, news: heads, events: [],
     fetchedAt: new Date().toISOString(), via: 'worker',
   };
 }
@@ -136,7 +144,7 @@ export default {
     if (!SYMBOL_RE.test(symbol)) return send(400, { error: '티커 형식이 아니에요' });
 
     const cache = caches.default;
-    const key = new Request(`https://cache.local/v3/lookup/${symbol}`);
+    const key = new Request(`https://cache.local/v4/lookup/${symbol}`);
     const hit = await cache.match(key);
     if (hit) { const r = new Response(hit.body, hit); for (const [k, v] of Object.entries(cors)) r.headers.set(k, v); return r; }
     try {
