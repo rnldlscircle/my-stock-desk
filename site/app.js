@@ -434,6 +434,21 @@ function knownSymbols() {
     .filter((x) => !seen.has(x.symbol) && seen.add(x.symbol));
 }
 let suggT, suggSeq = 0;
+// ---- 공개 사이트용 종목 검색: 전체 상장 목록(data/symbols.json, 미국+국내 약 1.5만)을 처음 검색할 때 한 번 내려받아 브라우저에서 검색
+const EXL = { Q: 'NASDAQ', N: 'NYSE', A: 'NYSE American', P: 'NYSE Arca', Z: 'Cboe', V: 'IEX', KS: '코스피', KQ: '코스닥' };
+let symLoad = null;
+const loadSymbols = () => (symLoad ??= fetch('data/symbols.json').then((r) => r.json()).then((j) => {
+  S.syms = j.rows.map(([symbol, name, ex, etf, ko]) => ({ symbol, name, ex, etf, ko, k: `${symbol} ${name} ${ko ?? ''}`.toLowerCase(), base: symbol.replace(/\.K[SQ]$/, '').toLowerCase() }));
+}).catch(() => { symLoad = null; }));
+function searchSymbols(q) {
+  if (!S.syms) return [];
+  const lq = q.trim().toLowerCase(); if (!lq) return [];
+  const score = (x) => (x.base === lq ? 0 : x.ko?.toLowerCase() === lq || x.name.toLowerCase() === lq ? 1 : x.base.startsWith(lq) ? 2
+    : x.ko?.toLowerCase().includes(lq) ? 3 : x.name.toLowerCase().startsWith(lq) ? 4 : x.k.includes(lq) ? 5 : 9);
+  return S.syms.filter((x) => x.k.includes(lq)).map((x) => [score(x), x]).filter(([sc]) => sc < 9)
+    .sort((a, b) => a[0] - b[0] || a[1].symbol.length - b[1].symbol.length).slice(0, 8)
+    .map(([, x]) => ({ symbol: x.symbol, name: x.ko ? `${x.ko} · ${x.name}` : x.name, pick: x.ko?.split(' ')[0] ?? x.name, exchange: EXL[x.ex] ?? x.ex, type: x.etf ? 'ETF' : 'EQUITY' }));
+}
 function suggest(q) {
   const box = $('#sugg');
   q = q.trim();
@@ -444,17 +459,22 @@ function suggest(q) {
     const rem = remote.filter((r) => !local.some((l) => l.symbol === r.symbol));
     box.innerHTML = [
       ...local.map((x) => `<button class="sg" data-s="${esc(x.symbol)}"><b>${esc(x.symbol)}</b><span>${esc(x.name)}</span><em class="${x.group === '분석 중' ? 'on' : ''}">${x.group}</em></button>`),
-      ...rem.map((x) => `<button class="sg" data-s="${esc(x.symbol)}" data-n="${esc(x.name)}"><b>${esc(x.symbol)}</b><span>${esc(x.name)}</span><em>${esc(x.exchange ?? '')} · ${x.type === 'ETF' ? 'ETF' : '주식'}</em></button>`),
+      ...rem.map((x) => `<button class="sg" data-s="${esc(x.symbol)}" data-n="${esc(x.pick ?? x.name)}"><b>${esc(x.symbol)}</b><span>${esc(x.name)}</span><em>${esc(x.exchange ?? '')} · ${x.type === 'ETF' ? 'ETF' : '주식'}</em></button>`),
       // 로컬 서버가 없으면 Yahoo 검색을 못 하므로, 티커처럼 생긴 입력은 그대로 열 수 있게
-      !S.api && /^[A-Za-z]{1,5}(\.[A-Za-z]{1,2})?$|^\d{6}$/.test(q) && !local.some((x) => x.symbol.toLowerCase() === lq)
+      !S.api && /^[A-Za-z]{1,5}(\.[A-Za-z]{1,2})?$|^\d{6}$/.test(q) && ![...local, ...rem].some((x) => x.symbol.toLowerCase() === lq || x.symbol.toLowerCase() === `${lq}.ks` || x.symbol.toLowerCase() === `${lq}.kq`)
         ? `<button class="sg" data-s="${esc(/^\d{6}$/.test(q) ? q + '.KS' : q.toUpperCase())}"><b>${esc(q.toUpperCase())}</b><span>티커로 열기</span><em>관심종목 추가 가능</em></button>` : '',
-      loading ? '<div class="sg-note">Yahoo에서 찾는 중…</div>' : '',
+      loading ? `<div class="sg-note">${S.api ? 'Yahoo에서' : '전체 종목 목록에서'} 찾는 중…</div>` : '',
       `<button class="sg kw" data-k="${esc(q)}">📄 사이트 안에서 “${esc(q)}” 검색 <span>기사 · 브리핑 · 일정</span></button>`,
     ].join('');
     box.classList.add('open');
   };
+  if (!S.api) { // 공개 사이트: 전체 상장 목록에서 검색
+    const my = ++suggSeq;
+    if (S.syms) draw(searchSymbols(q));
+    else { draw([], true); loadSymbols().then(() => { if (my === suggSeq) draw(searchSymbols(q)); }); }
+    return;
+  }
   draw([], S.api);
-  if (!S.api) return;
   clearTimeout(suggT);
   const my = ++suggSeq;
   suggT = setTimeout(async () => {
@@ -638,7 +658,7 @@ function renderSearch() {
     root.innerHTML = S.api
       ? `<article class="panel"><p class="empty">⏳ ${esc(sym)} 시세·지표·뉴스를 불러오는 중…</p></article>`
       : known ? `<article class="panel"><p class="empty">${known ? `${esc(known.name)}은(는) 지수·섹터 항목이에요. 추세 스캐너에서 지표를 볼 수 있어요. <a class="more" href="#scan">추세 스캐너 →</a>` : `${esc(sym)}은(는) 아직 분석 중인 종목이 아니에요. 아래 📱 설정을 하면 이 화면에서 바로 관심종목으로 추가할 수 있어요.`}</p></article>`
-      : `<article class="panel add-card"><div class="panel-head"><h2>${esc(sym)}</h2><span class="hint">아직 분석 중인 종목이 아니에요</span></div>
+      : `<article class="panel add-card"><div class="panel-head"><h2>${S.selName ? `${esc(S.selName)} <span class="tag tk">${esc(sym)}</span>` : esc(sym)}</h2><span class="hint">아직 분석 중인 종목이 아니에요</span></div>
           <p class="hint">관심종목으로 추가하면 GitHub에서 종목을 확인한 뒤 시세·차트·지표·일정을 계산하고 최근 뉴스를 호재/악재로 분류해요 (1~2분, 약 $0.01). 티커가 틀리면 추가되지 않아요.${S.gh ? '' : S.meta?.form ? ' 버튼을 누르면 Google 폼이 열려요 → 제출.' : ' 버튼을 누르면 GitHub 요청서가 열려요 → Submit.'}</p>
           <div class="wb">${watchButtons(sym, S.selName)}</div></article>`;
     return;
