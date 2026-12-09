@@ -514,8 +514,19 @@ function pickSymbol(sym, name) {
 function pickKeyword(k) {
   S.kw = k; S.sel = null; $('#sq').value = k; $('#sugg').classList.remove('open'); renderSearch();
 }
+// 실시간 조회: 로컬 서버가 있으면 /api/lookup, 공개 사이트는 Cloudflare Worker(meta.quoteApi)
+const quoteApi = () => (/^https:\/\//.test(S.meta?.quoteApi ?? '') ? S.meta.quoteApi.replace(/\/$/, '') : null);
+const canLookup = () => S.api || !!quoteApi();
 async function fetchLookup(sym) {
-  try { S.lookups[sym] = await apiGet(`/api/lookup?symbol=${encodeURIComponent(sym)}`); }
+  try {
+    if (S.api) S.lookups[sym] = await apiGet(`/api/lookup?symbol=${encodeURIComponent(sym)}`);
+    else {
+      const r = await fetch(`${quoteApi()}/lookup?symbol=${encodeURIComponent(sym)}`);
+      const d = await r.json();
+      if (d.error) throw new Error(d.error);
+      S.lookups[sym] = d;
+    }
+  }
   catch (e) { S.lookups[sym] = { error: e.message }; }
   if (S.sel === sym) renderSearch();
 }
@@ -656,10 +667,10 @@ function renderSearch() {
 
   const d = S.lookups[sym];
   if (!d) {
-    if (S.api && !pendingLookups.has(sym)) { pendingLookups.add(sym); fetchLookup(sym).finally(() => pendingLookups.delete(sym)); }
+    if (canLookup() && !pendingLookups.has(sym)) { pendingLookups.add(sym); fetchLookup(sym).finally(() => pendingLookups.delete(sym)); }
     const known = knownSymbols().find((x) => x.symbol === sym);
-    root.innerHTML = S.api
-      ? `<article class="panel"><p class="empty">⏳ ${esc(sym)} 시세·지표·뉴스를 불러오는 중…</p></article>`
+    root.innerHTML = canLookup()
+      ? `<article class="panel"><p class="empty">⏳ ${esc(S.selName ?? sym)} 시세·지표·뉴스를 실시간으로 불러오는 중…</p></article>`
       : known ? `<article class="panel"><p class="empty">${known ? `${esc(known.name)}은(는) 지수·섹터 항목이에요. 추세 스캐너에서 지표를 볼 수 있어요. <a class="more" href="#scan">추세 스캐너 →</a>` : `${esc(sym)}은(는) 아직 분석 중인 종목이 아니에요. 아래 📱 설정을 하면 이 화면에서 바로 관심종목으로 추가할 수 있어요.`}</p></article>`
       : `<article class="panel add-card"><div class="panel-head"><h2>${S.selName ? `${esc(S.selName)} <span class="tag tk">${esc(sym)}</span>` : esc(sym)}</h2><span class="hint">아직 분석 중인 종목이 아니에요</span></div>
           <p class="hint">관심종목으로 추가하면 GitHub에서 종목을 확인한 뒤 시세·차트·지표·일정을 계산하고 최근 뉴스를 호재/악재로 분류해요 (1~2분, 약 $0.01). 티커가 틀리면 추가되지 않아요.${S.gh ? '' : S.meta?.form ? ' 버튼을 누르면 Google 폼이 열려요 → 제출.' : ' 버튼을 누르면 GitHub 요청서가 열려요 → Submit.'}</p>

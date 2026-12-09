@@ -22,6 +22,7 @@ function writeMeta() {
     updatedAt: nowIso(),
     holdings: config.holdings.map(({ ticker, name, benchmark, benchmarkName }) => ({ ticker, name, benchmark, benchmarkName })),
     members: (config.members ?? []).map(({ name, stocks = [] }) => ({ name, stocks })), // 팀원별 내 종목·보유 여부
+    quoteApi: config.quoteApi ?? null, // 공개 사이트 실시간 조회(Cloudflare Worker) 주소
     form: config.form ?? null, // 관심종목 요청 Google 폼(미리 채운 링크용)
     industries: config.industries.map(({ id, name, etf, krEtf, recommended }) => ({ id, name, etf, krEtf, recommended })),
     model: Object.entries(config.claude.tasks)
