@@ -89,7 +89,11 @@
     },
     {
       "name": "김경림",
-      "stocks": []
+      "stocks": [
+        { "ticker": "005930.KS", "owned": false },
+        { "ticker": "000660.KS", "owned": false },
+        { "ticker": "INTC", "owned": false }
+      ]
     },
     {
       "name": "신채연",
