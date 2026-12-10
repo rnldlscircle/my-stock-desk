@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T04:33:03.330Z",
+  "updatedAt": "2026-12-10T04:53:07.009Z",
   "holdings": [
     {
       "ticker": "PLTR",
@@ -42,6 +42,12 @@
       "name": "테슬라",
       "benchmark": "XLY",
       "benchmarkName": "임의소비재 섹터"
+    },
+    {
+      "ticker": "INTC",
+      "name": "인텔",
+      "benchmark": "XLK",
+      "benchmarkName": "기술 섹터"
     }
   ],
   "members": [
@@ -50,6 +56,10 @@
       "stocks": [
         {
           "ticker": "TSLA",
+          "owned": false
+        },
+        {
+          "ticker": "INTC",
           "owned": false
         }
       ]
