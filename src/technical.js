@@ -1,4 +1,5 @@
 // 기술적 지표: 이동평균, RSI, MACD, 52주 범위, 거래량, 크로스 → 추세 점수와 신호
+const p6 = (x) => (x == null || !Number.isFinite(x) ? null : +x.toPrecision(6));
 const r2 = (x) => (x == null || !Number.isFinite(x) ? null : +x.toFixed(2));
 const pct = (a, b) => (a != null && b ? r2(((a - b) / b) * 100) : null);
 
@@ -174,7 +175,7 @@ export function computeTech(rows, { withChart = false, bench = null, spx = null,
     const rsMap = new Map((t._rsPairs ?? []).map((p) => [p.d, p.c / p.b]));
     t.chart = rows.slice(from).map((r, j) => {
       const i = from + j;
-      return { d: r.d, c: r.c, a20: r2(ma20[i]), a50: r2(ma50[i]), a200: r2(ma200[i]), v: r.v || 0, va: Math.round(vAvg[i] ?? 0), rs: rsMap.has(r.d) ? +rsMap.get(r.d).toPrecision(6) : null };
+      return { d: r.d, o: p6(r.o), h: p6(r.h), l: p6(r.l), c: r.c, a20: r2(ma20[i]), a50: r2(ma50[i]), a200: r2(ma200[i]), v: r.v || 0, va: Math.round(vAvg[i] ?? 0), rs: rsMap.has(r.d) ? +rsMap.get(r.d).toPrecision(6) : null };
     });
     t.histSeries = hist.slice(-60).map(r2);
     t.rsiSeries = rsi.slice(-60).map(r2);

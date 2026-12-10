@@ -931,11 +931,21 @@ $('#sent-filter').addEventListener('click', (e) => {
 const MA = [['a20', '20일선', 'var(--ma20)'], ['a50', '50일선', 'var(--ma50)'], ['a200', '200일선', 'var(--ma200)']];
 function priceChart(sym, rows, q = {}) {
   const w = 600, h = 190, pad = 6;
-  const vals = rows.flatMap((r) => [r.c, r.a20, r.a50, r.a200]).filter((v) => v != null);
+  const candle = rows.some((r) => r.o != null && r.h != null && r.l != null);
+  const vals = rows.flatMap((r) => [r.c, r.a20, r.a50, r.a200, ...(candle ? [r.h, r.l] : [])]).filter((v) => v != null);
   let min = Math.min(...vals), max = Math.max(...vals);
   const m = (max - min) * 0.06 || 1; min -= m; max += m;
-  const X = (i) => (i / (rows.length - 1)) * w;
+  // 봉차트는 막대 폭만큼 양끝 여백이 필요 → 칸 중앙에 배치
+  const bw = w / rows.length;
+  const X = candle ? (i) => i * bw + bw / 2 : (i) => (i / (rows.length - 1)) * w;
   const Y = (v) => pad + (1 - (v - min) / (max - min)) * (h - pad * 2);
+  // 한국식 색: 양봉(종가 ≥ 시가) 빨강, 음봉 파랑 · 심지 = 고가~저가
+  const candles = () => rows.map((r, i) => {
+    if (r.o == null || r.h == null || r.l == null) return '';
+    const up = r.c >= r.o, col = up ? 'var(--up)' : 'var(--down)';
+    const x = X(i), yt = Y(Math.max(r.o, r.c)), yb = Y(Math.min(r.o, r.c));
+    return `<line x1="${x.toFixed(1)}" x2="${x.toFixed(1)}" y1="${Y(r.h).toFixed(1)}" y2="${Y(r.l).toFixed(1)}" stroke="${col}" stroke-width="1" vector-effect="non-scaling-stroke"/><rect x="${(x - bw * 0.36).toFixed(1)}" width="${(bw * 0.72).toFixed(1)}" y="${yt.toFixed(1)}" height="${Math.max(yb - yt, 0.8).toFixed(1)}" fill="${col}"/>`;
+  }).join('');
   const path = (k) => {
     let d = '', on = false;
     rows.forEach((r, i) => { if (r[k] == null) { on = false; return; } d += `${on ? 'L' : 'M'}${X(i).toFixed(1)},${Y(r[k]).toFixed(1)}`; on = true; });
@@ -946,8 +956,8 @@ function priceChart(sym, rows, q = {}) {
   return `<div style="position:relative">
     <svg class="pchart" viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" data-sym="${esc(sym)}">
       ${ticks.map((v) => `<line x1="0" x2="${w}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--border)" stroke-dasharray="2 4" vector-effect="non-scaling-stroke"/>`).join('')}
-      ${MA.slice().reverse().map(([k, , col]) => `<path d="${path(k)}" fill="none" stroke="${col}" stroke-width="1.5" vector-effect="non-scaling-stroke"/>`).join('')}
-      <path d="${path('c')}" fill="none" stroke="var(--text)" stroke-width="2" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+      ${candle ? candles() : `<path d="${path('c')}" fill="none" stroke="var(--text)" stroke-width="2" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>`}
+      ${MA.slice().reverse().map(([k, , col]) => `<path d="${path(k)}" fill="none" stroke="${col}" stroke-width="1.4" stroke-opacity="0.9" vector-effect="non-scaling-stroke"/>`).join('')}
       <line class="xh" x1="0" x2="0" y1="0" y2="${h}" stroke="var(--text-sub)" vector-effect="non-scaling-stroke" visibility="hidden"/>
       <rect width="${w}" height="${h}" fill="transparent"/>
     </svg>
@@ -1016,7 +1026,7 @@ function techCard(h, q, { idPrefix = 't-', extra = '' } = {}) {
       <div class="tcard-head"><b style="font-size:16px">${esc(h.name)}</b><span class="tag tk">${esc(h.ticker)}</span>${h.owned === false ? '<span class="tag">관심</span>' : h.owned ? '<span class="tag own">보유</span>' : ''}${trendChip(t)}${extra}
         <span class="px num">${fmtPrice(q)} <small class="${cls(q.changePct)}" style="font-size:13px">${arrow(q.changePct)} ${sgn(q.changePct)}</small></span></div>
       <div class="score">추세 점수 ${scoreTrack(t.score)}<b class="num ${t.score > 0 ? 'up' : t.score < 0 ? 'down' : ''}">${t.score > 0 ? '+' : ''}${t.score}</b><span>/ 6</span></div>
-      <div class="ma-legend"><span><i style="background:var(--text);height:2px"></i>종가</span>${MA.map(([k, l, col]) => `<span><i style="background:${col}"></i>${l} <b class="num">${maVal[k][0] != null ? fmtPrice({ ...q, price: maVal[k][0] }) : '–'}</b> <span class="num ${cls(maVal[k][1])}">${maVal[k][1] != null ? `(${sgn(maVal[k][1], 1)})` : ''}</span></span>`).join('')}</div>
+      <div class="ma-legend">${t.chart.some((r) => r.o != null) ? '<span><i style="background:var(--up);height:8px;width:6px"></i>양봉 <i style="background:var(--down);height:8px;width:6px;margin-left:4px"></i>음봉</span>' : '<span><i style="background:var(--text);height:2px"></i>종가</span>'}${MA.map(([k, l, col]) => `<span><i style="background:${col}"></i>${l} <b class="num">${maVal[k][0] != null ? fmtPrice({ ...q, price: maVal[k][0] }) : '–'}</b> <span class="num ${cls(maVal[k][1])}">${maVal[k][1] != null ? `(${sgn(maVal[k][1], 1)})` : ''}</span></span>`).join('')}</div>
       ${priceChart(h.ticker, rows, q)}
       <div class="vol-head"><span>거래량</span><span><i class="vk up"></i>상승일 <i class="vk down"></i>하락일 <i class="vk avg"></i>20일 평균${q.marketState === 'REGULAR' ? ' · 오늘 막대는 집계 중' : ''}</span></div>
       ${volChart(rows, q.marketState === 'REGULAR' || /^PRE/.test(q.marketState ?? ''))}
@@ -1066,11 +1076,14 @@ function bindTechCharts(root, getQ) {
     const xh = svg.querySelector('.xh');
     svg.addEventListener('mousemove', (e) => {
       const r = svg.getBoundingClientRect();
-      const i = Math.max(0, Math.min(rows.length - 1, Math.round(((e.clientX - r.left) / r.width) * (rows.length - 1))));
-      const x = (i / (rows.length - 1)) * 600;
+      const candle = rows.some((p) => p.o != null);
+      const fx = (e.clientX - r.left) / r.width;
+      const i = Math.max(0, Math.min(rows.length - 1, candle ? Math.floor(fx * rows.length) : Math.round(fx * (rows.length - 1))));
+      const x = candle ? (i + 0.5) * (600 / rows.length) : (i / (rows.length - 1)) * 600;
       xh.setAttribute('x1', x); xh.setAttribute('x2', x); xh.setAttribute('visibility', 'visible');
       const p = rows[i];
-      showTip(e, `<b>${p.d}</b>종가 <b style="display:inline" class="num">${fmtPrice({ ...q, price: p.c })}</b>${MA.map(([k, l, col]) => p[k] != null ? `<br><span style="color:${col}">━</span> ${l} <span class="num">${fmtPrice({ ...q, price: p[k] })}</span>` : '').join('')}${p.v ? `<br>거래량 <span class="num">${fmtVol(p.v)}</span> <span class="hint">(평균의 ${(p.v / (p.va || p.v)).toFixed(1)}배)</span>` : ''}`);
+      const fp = (v) => fmtPrice({ ...q, price: v });
+      showTip(e, `<b>${p.d}</b>${p.o != null ? `시가 <span class="num">${fp(p.o)}</span> · 고가 <span class="num up">${fp(p.h)}</span><br>저가 <span class="num down">${fp(p.l)}</span> · ` : ''}종가 <b style="display:inline" class="num">${fp(p.c)}</b>${p.o != null ? ` <span class="num ${cls(p.c - p.o)}">(${p.c >= p.o ? '양봉' : '음봉'})</span>` : ''}${MA.map(([k, l, col]) => p[k] != null ? `<br><span style="color:${col}">━</span> ${l} <span class="num">${fmtPrice({ ...q, price: p[k] })}</span>` : '').join('')}${p.v ? `<br>거래량 <span class="num">${fmtVol(p.v)}</span> <span class="hint">(평균의 ${(p.v / (p.va || p.v)).toFixed(1)}배)</span>` : ''}`);
     });
     svg.addEventListener('mouseleave', () => { xh.setAttribute('visibility', 'hidden'); hideTip(); });
   });

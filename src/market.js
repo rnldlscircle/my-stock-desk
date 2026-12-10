@@ -12,7 +12,7 @@ export async function history(symbol) {
     const { quotes } = await yf.chart(symbol, { period1, interval: '1d' });
     return quotes
       .filter((q) => q.close != null)
-      .map((q) => ({ d: q.date.toISOString().slice(0, 10), c: +q.close.toFixed(4), h: q.high ?? null, l: q.low ?? null, v: q.volume ?? 0 }));
+      .map((q) => ({ d: q.date.toISOString().slice(0, 10), c: +q.close.toFixed(4), o: q.open ?? null, h: q.high ?? null, l: q.low ?? null, v: q.volume ?? 0 }));
   } catch (e) {
     console.warn(`  차트 실패 ${symbol}: ${e.message}`);
     return [];

@@ -34,7 +34,7 @@ async function chart(symbol) {
     const q = res.indicators?.quote?.[0] ?? {};
     const rows = (res.timestamp ?? []).map((t, i) => ({
       d: new Date((t + (res.meta?.gmtoffset ?? 0)) * 1000).toISOString().slice(0, 10),
-      c: q.close?.[i] != null ? +q.close[i].toFixed(4) : null, h: q.high?.[i] ?? null, l: q.low?.[i] ?? null, v: q.volume?.[i] ?? 0,
+      c: q.close?.[i] != null ? +q.close[i].toFixed(4) : null, o: q.open?.[i] ?? null, h: q.high?.[i] ?? null, l: q.low?.[i] ?? null, v: q.volume?.[i] ?? 0,
     })).filter((r) => r.c != null);
     return { meta: res.meta, rows };
   } catch { return { meta: null, rows: [] }; }
@@ -207,7 +207,7 @@ export default {
     if (!SYMBOL_RE.test(symbol)) return send(400, { error: '티커 형식이 아니에요' });
 
     const cache = caches.default;
-    const key = new Request(`https://cache.local/v4/lookup/${symbol}`);
+    const key = new Request(`https://cache.local/v5/lookup/${symbol}`);
     const hit = await cache.match(key);
     if (hit) { const r = new Response(hit.body, hit); for (const [k, v] of Object.entries(cors)) r.headers.set(k, v); return r; }
     try {
