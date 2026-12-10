@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>내 주식 데스크 이용 가이드</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+  @page { size: 1280px 720px; margin: 0; }
+  :root {
+    --blue: #4a6cf7; --blue-d: #2f4fd8; --blue-l: #eef2ff; --line: #d7def8;
+    --ink: #1d2233; --sub: #5b6275; --mute: #8a90a2; --navy: #1f2a6b;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { background: #e9ecf3; }
+  body { font-family: 'Pretendard', 'Malgun Gothic', sans-serif; color: var(--ink); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .page { width: 1280px; height: 720px; margin: 24px auto; background: #fff; position: relative; padding: 30px 44px 0; overflow: hidden; box-shadow: 0 8px 30px rgba(20, 30, 80, .12); }
+  @media print { html, body { background: #fff; } .page { margin: 0; box-shadow: none; } }
+
+  /* 머리글 */
+  .eyebrow { font-size: 12px; color: var(--sub); }
+  .brand { position: absolute; top: 26px; right: 44px; font-weight: 800; font-size: 17px; letter-spacing: .06em; color: var(--ink); }
+  .brand b { color: var(--blue); }
+  h1 { margin-top: 14px; font-size: 27px; font-weight: 800; color: var(--blue); letter-spacing: -.02em; }
+  .lead { margin-top: 8px; font-size: 13.5px; line-height: 1.6; color: var(--sub); }
+  .lead b { color: var(--ink); }
+
+  /* 3단 */
+  .grid { display: grid; grid-template-columns: 340px 1fr 392px; gap: 18px; margin-top: 22px; height: 448px; }
+  .grid > .card { height: 448px; }
+  .card { background: #fff; border: 1.5px solid var(--line); border-radius: 16px; box-shadow: 0 4px 16px rgba(74, 108, 247, .08); position: relative; }
+  .tab { position: absolute; top: -13px; left: 18px; background: var(--blue); color: #fff; font-size: 13px; font-weight: 700; padding: 4px 14px; border-radius: 8px; }
+  h2 { font-size: 16px; font-weight: 800; color: var(--ink); }
+  h2 .bar { color: var(--blue); margin-right: 6px; }
+
+  /* 시작하기 */
+  .start { display: flex; flex-direction: column; }
+  .start .in { padding: 26px 22px 0; flex: 1; }
+  .steps { list-style: none; margin-top: 12px; }
+  .steps li { display: grid; grid-template-columns: 30px 1fr; gap: 8px; padding: 8px 0; border-bottom: 1px dashed var(--line); }
+  .steps li:last-child { border-bottom: 0; }
+  .num { width: 26px; height: 26px; border-radius: 50%; background: var(--blue); color: #fff; font-weight: 800; font-size: 13px; display: grid; place-items: center; }
+  .steps b { font-size: 14px; }
+  .steps p { font-size: 12px; word-break: keep-all; color: var(--sub); line-height: 1.55; margin-top: 3px; }
+  .url { display: inline-block; margin-top: 5px; font-size: 13px; font-weight: 700; color: var(--blue-d); background: var(--blue-l); padding: 4px 9px; border-radius: 6px; }
+  .os { display: grid; grid-template-columns: 62px 1fr; word-break: keep-all; row-gap: 2px; margin-top: 4px; font-size: 11.8px; color: var(--sub); }
+  .os span:nth-child(odd) { font-weight: 700; color: var(--ink); }
+  .callout { background: var(--blue); color: #fff; padding: 14px 18px; border-radius: 0 0 14px 14px; font-size: 13px; line-height: 1.6; text-align: center; }
+  .callout b { font-size: 14.5px; display: block; margin-bottom: 2px; }
+
+  /* 기능 표 */
+  .feat { padding: 22px 22px 18px; }
+  .ticker { font-size: 12px; color: var(--sub); margin: 6px 0 10px; }
+  table { width: 100%; border-collapse: separate; border-spacing: 0; }
+  th { width: 104px; background: var(--blue); color: #fff; font-size: 13px; font-weight: 700; text-align: center; padding: 0 6px; height: 54px; border-bottom: 2px solid #fff; }
+  tr:first-child th { border-top-left-radius: 8px; }
+  tr:last-child th { border-bottom-left-radius: 8px; border-bottom: 0; }
+  td { font-size: 12.2px; line-height: 1.45; padding: 5px 0 5px 12px; word-break: keep-all; border-bottom: 1px dotted #b9c2e0; color: var(--ink); }
+  td small { display: block; color: var(--mute); font-size: 11.3px; }
+  tr:last-child td { border-bottom: 0; }
+
+  /* 관심종목 */
+  .watch { padding: 22px 20px 16px; display: flex; flex-direction: column; }
+  .acts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 10px; }
+  .act { border: 1px solid var(--line); border-radius: 10px; padding: 8px 8px; text-align: center; }
+  .act b { display: block; font-size: 13px; color: var(--blue-d); }
+  .act span { font-size: 11.2px; color: var(--sub); line-height: 1.4; display: block; margin-top: 2px; }
+  .when { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 10px; }
+  .w { border-radius: 10px; padding: 8px 10px; font-size: 11.4px; line-height: 1.5; word-break: keep-all; }
+  .w.now { background: var(--blue-l); border: 1.5px solid var(--blue); }
+  .w.later { border: 1px dashed #a9b3d6; color: var(--sub); }
+  .w b { display: block; font-size: 12.6px; color: var(--ink); margin-bottom: 2px; }
+  .trouble { margin-top: 12px; }
+  .trouble h3 { font-size: 13.5px; font-weight: 800; margin-bottom: 4px; }
+  .tr { display: grid; grid-template-columns: 148px 16px 1fr; word-break: keep-all; align-items: start; font-size: 11.3px; line-height: 1.4; padding: 4px 0; border-bottom: 1px dotted #c6cde6; }
+  .tr:last-child { border-bottom: 0; }
+  .tr .q { color: var(--ink); font-weight: 600; }
+  .tr .arrow { color: var(--blue); font-weight: 800; text-align: center; }
+  .tr .a { color: var(--sub); }
+
+  /* 하단 타임라인 */
+  .foot { position: absolute; left: 44px; right: 44px; bottom: 16px; display: flex; align-items: center; gap: 22px; }
+  .foot .label { font-size: 12.5px; font-weight: 800; color: var(--ink); white-space: nowrap; }
+  .foot .label small { display: block; font-weight: 500; color: var(--mute); font-size: 11px; }
+  .tl { flex: 1; display: flex; justify-content: space-between; position: relative; padding-top: 2px; }
+  .tl::before { content: ''; position: absolute; left: 6px; right: 6px; top: 8px; border-top: 2px dotted var(--blue); }
+  .tl div { position: relative; text-align: center; font-size: 12px; font-weight: 700; color: var(--blue-d); }
+  .tl div::before { content: ''; display: block; width: 12px; height: 12px; margin: 0 auto 4px; border-radius: 50%; background: #fff; border: 2.5px solid var(--blue); }
+  .note { font-size: 10.5px; color: var(--mute); text-align: right; line-height: 1.5; white-space: nowrap; }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="eyebrow">팀 공유 · 서비스 이용 가이드</div>
+  <div class="brand">MY STOCK <b>DESK</b></div>
+  <h1>내 주식 데스크 이용 가이드</h1>
+  <p class="lead">팀원 8명이 각자 관심종목의 <b>시세 · 차트 지표 · 호재/악재 뉴스</b>를 한 화면에서 보는 무료 대시보드입니다.<br>
+    설치·로그인 없이 PC와 휴대폰에서 바로 쓰고, 뉴스는 Claude AI가 기사마다 호재·악재·중립을 판정합니다.</p>
+
+  <div class="grid">
+    <!-- 1. 시작하기 -->
+    <section class="card start">
+      <span class="tab">START</span>
+      <div class="in">
+        <h2><span class="bar">|</span>시작하기 3단계</h2>
+        <ol class="steps">
+          <li><span class="num">1</span><div><b>접속</b>
+            <p>PC·휴대폰 브라우저로 아래 주소를 엽니다.</p>
+            <span class="url">rnldlscircle.github.io/my-stock-desk</span></div></li>
+          <li><span class="num">2</span><div><b>내 이름 선택</b>
+            <p>오른쪽 위 이름 버튼 → 내 이름. 모든 화면이 내 종목 기준으로 바뀌고 다음 방문에도 기억됩니다.</p></div></li>
+          <li><span class="num">3</span><div><b>앱으로 설치 <span style="font-weight:500;color:var(--mute);font-size:12px">(선택)</span></b>
+            <div class="os">
+              <span>아이폰</span><span>사파리 공유 버튼 → 홈 화면에 추가</span>
+              <span>안드로이드</span><span>크롬 ⋮ 메뉴 → 홈 화면에 추가</span>
+              <span>PC 크롬</span><span>주소창 끝 설치 아이콘</span>
+            </div></div></li>
+        </ol>
+      </div>
+      <div class="callout"><b>검색도, 관심종목 추가도 어디서나 즉시</b>로컬 컴퓨터 · 신청서 · 승인 절차가 필요 없습니다</div>
+    </section>
+
+    <!-- 2. 제공 기능 -->
+    <section class="card feat">
+      <span class="tab">FEATURES</span>
+      <h2><span class="bar">|</span>제공 기능 · 화면 위쪽 6개 탭</h2>
+      <p class="ticker">맨 위 띠: S&amp;P500 · 나스닥 · 코스피 · 환율 · 금리 · 유가 상시 표시</p>
+      <table>
+        <tr><th>개요 · 일정</th><td>AI 브리핑 요약, 내 종목 시세 · 호재/악재 개수<small>실적발표 · 배당 등 다가오는 일정까지 한눈에</small></td></tr>
+        <tr><th>차트 · 지표</th><td>가격 차트, RSI · MACD 등 기술 지표, 추세 점수<small>매수 · 매도 타이밍 참고 · 지표 설명 포함</small></td></tr>
+        <tr><th>뉴스 · 이슈</th><td>종목 · 산업 뉴스를 호재 / 악재 / 중립으로 분류<small>종목별 필터로 왜 오르고 내렸는지 확인</small></td></tr>
+        <tr><th>시장 · 산업</th><td>업종별 등락 히트맵, 관련 산업 동향<small>시장 전체 흐름을 볼 때</small></td></tr>
+        <tr><th>브리핑</th><td>Claude가 쓴 장 전 · 장 마감 브리핑 모음<small>하루 흐름을 글로 읽을 때</small></td></tr>
+        <tr><th>종목 검색 ·<br>관심종목</th><td>미국 · 국내 약 1만 4천 종목, 실시간 시세 · 지표<small>한글 · 별칭 · 티커 · 코드 (엔비디아, 현대차, 005380)</small></td></tr>
+      </table>
+    </section>
+
+    <!-- 3. 관심종목 · 문제 해결 -->
+    <section class="card watch">
+      <span class="tab">WATCHLIST</span>
+      <h2><span class="bar">|</span>관심종목 관리</h2>
+      <div class="acts">
+        <div class="act"><b>☆ 추가</b><span>검색 → 종목 선택<br>→ 관심종목 추가</span></div>
+        <div class="act"><b>보유 표시</b><span>차트 탭 종목 카드<br>다시 누르면 해제</span></div>
+        <div class="act"><b>★ 제거</b><span>같은 카드에서<br>누르고 확인</span></div>
+      </div>
+      <div class="when">
+        <div class="w now"><b>즉시 · 약 1초</b>내 목록 표시, 실시간 시세,<br>차트 · 기술 지표</div>
+        <div class="w later"><b>다음 정기 업데이트</b>호재/악재 뉴스 분석 · 브리핑<br>팀원이 보던 종목은 바로</div>
+      </div>
+      <div class="trouble">
+        <h3>이럴 땐 이렇게</h3>
+        <div class="tr"><span class="q">☆ 누르면 폼 창이 열림</span><span class="arrow">→</span><span class="a">예전 화면. Ctrl+Shift+R / 앱 완전히 닫았다 열기</span></div>
+        <div class="tr"><span class="q">새 종목 뉴스가 비어 있음</span><span class="arrow">→</span><span class="a">다음 갱신 후 확인 (차트는 바로 표시)</span></div>
+        <div class="tr"><span class="q">내 종목이 안 보임</span><span class="arrow">→</span><span class="a">오른쪽 위 이름 버튼에서 다시 선택</span></div>
+        <div class="tr"><span class="q">검색 결과가 없음</span><span class="arrow">→</span><span class="a">티커(NVDA)·6자리 코드로 검색</span></div>
+        <div class="tr"><span class="q">"잠시 후 다시" 오류</span><span class="arrow">→</span><span class="a">10분에 40번 초과 변경 시, 10분 뒤 재시도</span></div>
+      </div>
+    </section>
+  </div>
+
+  <div class="foot">
+    <div class="label">자동 갱신<small>평일 하루 7번 · KST</small></div>
+    <div class="tl"><div>07:00</div><div>10:30</div><div>13:30</div><div>16:00</div><div>19:30</div><div>22:30</div><div>00:30</div></div>
+    <div class="note">정보 제공용이며 투자 권유가 아닙니다. 매매 판단과 책임은 본인에게 있습니다.<br>문의 · 오류 제보: 조경원</div>
+  </div>
+</div>
+</body>
+</html>
