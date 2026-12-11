@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T11:20:10.506Z",
+  "updatedAt": "2026-12-11T21:19:33.684Z",
   "events": [
     {
       "id": "2024-08-07-INTC-dividend-43",
@@ -634,7 +634,7 @@
       "source": "Yahoo"
     },
     {
-      "id": "2026-12-10-m-macro-66",
+      "id": "2026-12-10-m-macro-67",
       "typeName": "매크로",
       "date": "2026-12-10",
       "time": "04:00",
@@ -656,6 +656,18 @@
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Ta0RkR0xYUnRFd1poQ3RHRUpSMjlucEZZSzZWUGxiUEZYS2JCZXByaEItVjlFOHhkVU43MDFxZmlwbjBXTDNJb2FxeXZjM2JFdVF5T1lOcEd2cER2U05tRG1SY1Bpdw?oc=5",
       "source": "뉴스 추출",
       "addedAt": "2026-12-09T21:56:44.390Z"
+    },
+    {
+      "id": "2026-12-15-TSLA-earnings-66",
+      "typeName": "실적 발표",
+      "date": "2026-12-15",
+      "ticker": "TSLA",
+      "type": "earnings",
+      "title": "테슬라 EU 테슬라 FSD 승인 표결",
+      "detail": "기사: Musk: “Tesla Has Superhuman Vision.” The EU Is Expected to Vote on Approving FSD December 15",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZFFNd01zNThXbEZ0aXJyd3N3Y2JzS3hlWkZ6aktmMGl0NVhCalIyNjdjUHJ5blV1TWRPU3ZULVppaDNvRURHanZDQ0lQRWN3NkhNQ25XdVNoOEluRV9lRXNXQ0pOdEtYNnlUT3hSeW82NkkyZ3hZS0FmZE9UN0VneVZQUDVLaXpac2dnWHg2LVBKZnlRR3BQbGVKVkFnV1hPbnY4V1Z6bjRuVzRFaW0tWlNMc1o?oc=5",
+      "source": "뉴스 추출",
+      "addedAt": "2026-12-11T21:19:33.683Z"
     },
     {
       "id": "2026-12-18-000660.KS-other-65",
