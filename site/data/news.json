@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-11T21:19:33.214Z",
+  "updatedAt": "2026-12-12T00:02:11.855Z",
   "holdings": {
     "PLTR": {
       "counts24h": {
-        "positive": 7,
-        "negative": 10,
-        "neutral": 9
+        "positive": 4,
+        "negative": 8,
+        "neutral": 8
       },
       "items": [
         {
@@ -789,7 +789,7 @@
     },
     "DLTR": {
       "counts24h": {
-        "positive": 2,
+        "positive": 0,
         "negative": 1,
         "neutral": 0
       },
@@ -1131,9 +1131,9 @@
     },
     "NVDA": {
       "counts24h": {
-        "positive": 7,
-        "negative": 36,
-        "neutral": 9
+        "positive": 6,
+        "negative": 21,
+        "neutral": 5
       },
       "items": [
         {
@@ -1620,9 +1620,9 @@
     },
     "000660.KS": {
       "counts24h": {
-        "positive": 11,
-        "negative": 9,
-        "neutral": 3
+        "positive": 9,
+        "negative": 5,
+        "neutral": 1
       },
       "items": [
         {
@@ -2109,8 +2109,8 @@
     },
     "TSLA": {
       "counts24h": {
-        "positive": 5,
-        "negative": 13,
+        "positive": 4,
+        "negative": 12,
         "neutral": 12
       },
       "items": [
@@ -2598,9 +2598,9 @@
     },
     "INTC": {
       "counts24h": {
-        "positive": 5,
-        "negative": 9,
-        "neutral": 4
+        "positive": 3,
+        "negative": 4,
+        "neutral": 3
       },
       "items": [
         {
@@ -2939,8 +2939,8 @@
     },
     "005930.KS": {
       "counts24h": {
-        "positive": 2,
-        "negative": 5,
+        "positive": 1,
+        "negative": 2,
         "neutral": 1
       },
       "items": [
@@ -3128,7 +3128,7 @@
     },
     "006400.KS": {
       "counts24h": {
-        "positive": 2,
+        "positive": 1,
         "negative": 0,
         "neutral": 0
       },
@@ -3259,63 +3259,98 @@
   "industries": {
     "ai": [
       {
-        "title": "Is Nvidia’s Selloff A Warning Sign For The Broader AI Market?",
-        "source": "Forbes Middle East",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWWhlYkZBeENGdE5aRGtiRnNka1RVeEY3WGlHZHI0TmZPNE9oeWFuNVhHejVKOGZSZkZDT1dxeWMxQkNCOHhtanBPcU9lbEJKaElWWEhPS0c1Um5iTW13V0EzUFRTaTlic2plbDA1MEJSYzRPR2NwbHBla2NYTWItOENic2FfMUxPR2g0dExUMjR6aUo2aGtkTVZua0dkd2UyMk1zN1ltOHEwZXV4TE1ncm1HOA?oc=5",
-        "publishedAt": "2026-12-11T20:54:54.000Z",
+        "title": "Will Nvidia and OpenAI Pop the AI Bubble? Here's What History Suggests.",
+        "source": "Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMmJuWFVMaVBXTzh2R2FTZ2xUZzE4UFVlTjRfSEJ1X3E1UXpOWkgtckp0eV9Ea0J6bVI0OFU4RkJUY2dQa1ZvcFg1SFJzQTdNOWtNUFNjRGV1b3hhWjVYbVl6bG1ZZkpMSHNoYWtkVDJHbUlPUk5kQW5mZFZRbndIS2ZUbFFqYjJTNmpBemIxb2Z0SktYb3c?oc=5",
+        "publishedAt": "2026-12-11T22:50:02.000Z",
         "lang": "en"
       },
       {
-        "title": "5 reasons investors are freaking out about AI and fleeing stocks",
-        "source": "CBS News",
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOM1NMVW9qNFowZjFHZnI0V0EwVEVfVm81SHRJWW9sVmFrTmRMV19qTTZZUm91SHVCT2pQcnJ1UThOTWxEZExlb2lmUXgzMnR5MzJzVzZMcDNER0JkVlgyVmFLdTRDMGFFNkhVQWh3UW5lYjIwVHR3blp5YzhuRHBpWjltVQ?oc=5",
-        "publishedAt": "2026-12-11T20:33:43.000Z",
+        "title": "Dell (NYSE:DELL) Stock Plunges Nearly 9% as Nvidia’s New AI Chip Strategy Raises Server Demand Concerns",
+        "source": "Stocks Down Under",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB6MHVXSEJlMzNHc0IzSEgtdlBKXzBaV2lUcEd2UFhkYk04OEFlTXd0Rm1nMVAxY3MwZTkxUTZRX041dFhhcW10T1pwYloxeEVuU2lxV1Z5and1V3dGU3ItRlFHWUVLeEQzd2Iwa2VFQTBVX1N3MG5UTXpEQQ?oc=5",
+        "publishedAt": "2026-12-11T22:34:43.000Z",
         "lang": "en"
       },
       {
-        "title": "If You'd Put $10,000 Into Nvidia in January, Here's How Much You'd Have Now",
-        "source": "The Globe and Mail",
-        "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNaFl4cjRGUEc0RTJJRUVldHdnYmxDMVZLbWV5ODVmb1NGSjRuaTRXa1pPWUptcjFQZTN1SDB5LTFVbUNjOVh5b3U1eXlJNU1JdWFpMmtwb1luUFljLXdoaFczckxHV2poSzBacWZBMDNfS3JuOVlWN0JoRHA3RW9oUDlaMWE3MllSdGM1d3NGRWhzWkpaRWp3TXQxVENaU2FNNU91V1N6THdXUndGS1Y1c0ZxLWdVTVdqTzREVnQyOGZKSFJCT0JLbHF5ejkySmJoaUlDcFlFUTI0elQzNjU0OFc3NlFoems?oc=5",
-        "publishedAt": "2026-12-11T20:32:41.000Z",
-        "lang": "en"
-      },
-      {
-        "title": "Coherent Soars 5% as Broadcom CEO Says AI Chip Revenue “Increased 245% Year-Over-Year”",
-        "source": "TIKR.com",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTXRnVS10YmdyT19BTC1HWXlYVV81dF9NdHoyblc4c3RGS2xUdHRGZFJGdGhFOTNWYnVjdlVKbjgtY2FMVG1oRHdmb05ydm9hbnlmRnFnSHNob2lNU3A2RWFMVTVsS0hURXF3ZXZ0eVFiMFQ5bWpPMFFXakt3X0FSWWNwUWl0Mk5sX1BqWXBaSDR5dndlV1psb0REcjl2amVrRWVLb0I0ZnoyLVUyNUpFbA?oc=5",
-        "publishedAt": "2026-12-11T20:30:21.000Z",
+        "title": "코스피 5064 급락 후 미 반도체 반등에 야간선물 2% 강세",
+        "source": "머니터링",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQd19DMHRDREEzam1Tdk45aGU1NTd1ZnBZaExuVWRZWno0Rk9yNjNNc01fanByZVQ1QzBDM0MzVXktNmQ0bi1JN0xDLWtHNEVDNUFCdmtjUW42OHRudlN2Wm1fXy10R0owVEZUS2JGaHpGU0F6cTh5emNtcFpydmZtRVNrM0ZnSG5UWTRnY0czeWZ3WURScWZhRGZR?oc=5",
+        "publishedAt": "2026-12-11T22:01:44.000Z",
         "lang": "ko"
       },
       {
-        "title": "What to Know as Nvidia Sends Dell Stock Plunging by Changing Its AI Server Model",
-        "source": "Barchart.com",
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVUhYX2EyQUVDQVRzSlp5UGhXaldmcUhNMG5faUcxeVMyeUNYaHZUSlBqSExybVlyOUs5TFNna3ZsV0doYWRrR3hpelQzZGlVYW5memhXVHBqQ0dJYXFtQ2ZXbkxsbW9PdDRWcFczYk8tZjhsem9XcUFheHRHUTNDOEE1bGVDdWdpN0NiZjVNdEp0a1FvYk9NM1FyRWlnd2IwdDI1OFZiZHhTUUoyNTNIcHBoTXVXSFZ6QjBUdUw2SXlWQQ?oc=5",
-        "publishedAt": "2026-12-11T20:29:40.000Z",
-        "lang": "en"
-      },
-      {
-        "title": "AMD Is Down 19% in a Month as NVIDIA's Turmoil Hits AI Chip Stocks. What Will It Take to Get AMD Stock Back to $500?",
-        "source": "24/7 Wall St.",
-        "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOa3ZPNDZueVM1STk4VWZLUGJ3eHZmbV92SUVvbHYtb1R4VlhfVDlqZzFHSmVBNDR4eTZOZzJTVjBySlZQNzlsTHpKWGlPZFhjNnBiQlUwMkZJQnFNRjM3dkNlTEpRMG82MWdhRFlNejNRUzFPWGFaTi01eG1fdGlNQjRfOEpsMDBkSVlRVnhpVjItdXQzMTNIcFBqSzFXdklyUlc2Xy1BYlBNYWsxdlZZWndfc2JqNHJqZ3p2VGJlZ1NqcjF6R0NsU1lTZExjT1o3WWZldTZIRXNtMWF4NFBocVdJcWI4ZkwtLXVN?oc=5",
-        "publishedAt": "2026-12-11T20:09:00.000Z",
-        "lang": "en"
-      },
-      {
-        "title": "[美특징주]브로드컴, 월가 AI 반도체 최선호주 부각에 주가 9%↑",
-        "source": "이데일리",
-        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdmdNWUtkR1RIckpySmRKVjRBLVo5YVhRR2pwV3c5VG9WRGhDZHRTMnhpTW04ZzhBaXdQSWlxNDJJZEh0SlN3UFJyQmJ4cVcxWWUwemg1UURiWkZHSGVuZVNueUhZNFFNRjR0aXF0NHVndmJUYVdMeDVrWWZUV3c2Mg?oc=5",
-        "publishedAt": "2026-12-11T19:58:32.000Z",
+        "title": "마이크론 6%·브로드컴 8% 급등…삼성전자·SK하이닉스, 월요일 반등할까",
+        "source": "데일리25",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBsZE1iallBemdMYmw1M3ZieV95MVVacFowYnJsc1NzMVFkS194S2x3T3hpVVdoVUI4cnE3UFBsWW9YUWVNX1pscHZzMTFLMmVRbG1BVnZKbjZCYVVoUWJYd2xMcmFDZmxGcDJ5d1ln?oc=5",
+        "publishedAt": "2026-12-11T22:00:24.000Z",
         "lang": "ko"
       },
       {
-        "title": "OpenAI's Revenue Growth Slowed Down, and AI Stocks Took a Big Hit. Here's Why It's a Buying Opportunity.",
-        "source": "The Globe and Mail",
-        "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNMk0yeWRaRU4ydlNBUWJHaVlmZXdidFBlQVhMalpZenVCcExhb0ZmQU0wck95VXFyR1ZSdTVqUnZQbWlGTUtzZ0hFNFI0MjR0WjlTcktzdU8xczFzUmVUdEhTVWtSckVLa3hRcmZsVkxwN0RlS09ORXJBd0lzMjlBdmVkLUNKaWNHYjl5YVhkVm9WeHVDZmprak1DdTFZb1p3am9Pa09WQmhnQndkdXVGVUtxdHlWY2NheUFuSXNwYkZYYkdoYWtMMnlKcWx0Q2tJOS12b3pDRkZoUWJfekFYNmFIaHg4dHdpdDM5Ykcydkg2Q2FoVnEyRTJUQ0FtaklEVjVWRXd1UnF2N2ZCV0E?oc=5",
-        "publishedAt": "2026-12-11T19:17:36.000Z",
+        "title": "Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize, at least for now",
+        "source": "AP News",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeW5RS2pLR2NvaFBYWFNHTlZmQ0hkQkx2SlQ5VFRfY2dfd3FRM1JWUWcwTnpGaHZUQUdGT1Y1b3BxbmUyVHRnc1lhelc1WEhYLUZ0Ylk0YWF4TWdpTFhPZWw0NmVZVlNCVHU1Y0dJSEJCbmJsTUlyNUF1MUgtWjgwZmltTkllMk52OGxBWWtaT25rSGFNRUtza3IyWVZWOHZ1eXA0?oc=5",
+        "publishedAt": "2026-12-11T21:47:00.000Z",
+        "lang": "en"
+      },
+      {
+        "title": "Dell shares drop 7% over Nscale exposure as AI data center build pauses",
+        "source": "Crypto Briefing",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5DNFMtZ0F1RkRyTDVvMmNYcktkY2FRSDRvYnBSSGVpVW9TMjdqaUh2Z0VGZkE3OE0tQWI3MUg4ck0ycWNJQTBFaXdISUl4LVF0Ukdzd2M0MUNMN2hYYVNGVEJkc1hNWVA4alRyNERjQzQyVGpIYVlsUEtR?oc=5",
+        "publishedAt": "2026-12-11T21:39:20.000Z",
+        "lang": "en"
+      },
+      {
+        "title": "Wall Street stocks stage partial rebound after AI-led rout",
+        "source": "Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcm5HQ0hpWVRUUmY2ZTVoTHVCd3VMZW5XRzN1RjlLTjNYZGxIU01CN3VoRklxN0N5QzNKYThNVm45eUVpc0JDbUkwZEtGVThUYXp1V3JIcmZIWERHOVh3UmNRUWQ2NVhtOGJmUnQwU2I5alhJMXZTUTJfM0hEWXJMUVZIcGlvTWR0NmhKZ0oyeWxMZ0FkYXJDZUJzeEp3U1MyWXc?oc=5",
+        "publishedAt": "2026-12-11T21:38:20.000Z",
+        "lang": "en"
+      },
+      {
+        "title": "Here’s how bad the Nvidia scandal could get",
+        "source": "Vox",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNa1ZkQjJjZ091bzJITjhjZGFKdzdkMy12VlozdEtySkQtWFF1V3V1RS1pLW56R0lHRjFJdDRvTC1ZMVNQWlJYbE9yeUtfcjFkRWppQmdVLUZQaFJiby1mdEc1NzN1aHhxZl9jamhyYkJnN21RZW1aRUh2U3VSZUUydTlHRzhRZw?oc=5",
+        "publishedAt": "2026-12-11T21:36:02.000Z",
         "lang": "en"
       }
     ],
     "rareearth": [
+      {
+        "title": "Critical Minerals Workforce Shortage: Scholarships Explained",
+        "source": "Rare Earth Exchanges",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4zYlN3cDRET2JUd3ZDRTIzT2tWVnBCdW1HeDlYVjBYUHNBbHRIRXk0bXdNVHZ6Mkt1NGFKNnlZSkJpT3I1SGF0N0RJZEgtek9vTEttS1N2UlFycmVmajd1NEdhUVQxWDdPelpYMldRQzg4X2doemtPMElCN3lTZw?oc=5",
+        "publishedAt": "2026-12-11T22:48:39.000Z",
+        "lang": "en"
+      },
+      {
+        "title": "USA Rare Earth (NASDAQ:USAR) Shares Down 2% - Time to Sell?",
+        "source": "MarketBeat",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZnRZOUpBaXIxUkR1MjJKOGZIeHBLdEwzLXNFS1VpS2ViaDZ2RU9KZmJUNkZZcks5TjJUbEl2ZWhkbjVmanNUb0hZYmRqM2F4VUxPbnFWdndqaDRIREtJLV9pLWxnWGpOcmNpSlo3SnVEZEkweGowVU8wT2dFMGVWYkRMaWQ0cUZVeGRrRWVkbTVtUF9XMjRxRkxQR1JqR3VjU1JPZ3lGUHNYTENIbG1xdVFRcw?oc=5",
+        "publishedAt": "2026-12-11T22:23:50.000Z",
+        "lang": "en"
+      },
+      {
+        "title": "Rare Earth Processing Companies: Who Separates and Refines",
+        "source": "Rare Earth Exchanges",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9RSFp4dEQtYlo2bnRjU0o2NkVZZklHWmI3U0J0dm9ZTGdvdU1hZ2FycklmMkt2V3pjY1dqYzF5Q3Vpbl9zdzNXZ0s2VlhMX0ctOF9NT01SUldjQnFZUXJVTW1odGlBSWpBeVhsXzFUa1I?oc=5",
+        "publishedAt": "2026-12-11T22:20:43.000Z",
+        "lang": "en"
+      },
+      {
+        "title": "Wicheeda Rare Earth Project Chosen as EU Strategic Project - News and Statistics",
+        "source": "IndexBox",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNV0JONEttWDFiNWNxYXFSOERENEdfTFNhR09ZR1YyZWZVOHVFQTJqNkQyV1FxaWxLbWEtOVBuY0duQ2RvRzUyNW5NMktnanpvMTNndERvNzh0dEYwd0VxLW5HR2NWQzJaN3p0SnlEcnhST2pScFpGNDB2RG9xUW51U2tkb0NqSTk1UEtkWFNzWGhnTUNxQU1JMDBRd2JfM3Nr?oc=5",
+        "publishedAt": "2026-12-11T22:11:58.000Z",
+        "lang": "en"
+      },
+      {
+        "title": "Search Minerals (TSXV:SMY) Updates Its Labrador Rare Earth Project Strategy",
+        "source": "Kalkine Media",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRm0teWFiUl9panJ6MDFuSS1kLUpSSzJMbmNqNGMwMTNNeWdmcklLY0lrUzJNU2tOeHg1ZW1vYVU1TERCWkNhWl8waWVJUEJ4Vzd2UWtISjJ6YkJ1WGFpRkdmWHVvWldFYXA4UnVtWjdrakpkOVpaRXp5YlFLWkFKX3FCRFlQX1plbTRjV2tQSDBnNGEzOXpSQjZWRzJoSUdFUE5FVkhacmVqQ1VIVlNsZVJObS05djZEVXUwdHJkTXh3dw?oc=5",
+        "publishedAt": "2026-12-11T21:25:00.000Z",
+        "lang": "en"
+      },
       {
         "title": "EU taps British Columbia rare earth project to diversify supply",
         "source": "Mining.com",
@@ -3324,56 +3359,63 @@
         "lang": "en"
       },
       {
+        "title": "Greenbrier Rare Earth Hub West Virginia Explained",
+        "source": "Rare Earth Exchanges",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9TSmRkX3hhNjZXWjY2RDhWNGZCUjFWSllEZU5GUVRrOGRRcEhxbGNVcG1IeUVEU2NWSUZ2ZjZkNVV1SW5uR25tMEthMVcwU0x4T01mYzNrQ2JSQ0hkVWZNQWJBVTR6bFFjUVB1ejVVYw?oc=5",
+        "publishedAt": "2026-12-11T20:54:50.000Z",
+        "lang": "en"
+      },
+      {
         "title": "India's Rare Earth Import Dependence on China Reaches Critical Point As Demand Set To Double By 2030",
         "source": "www.foreignpolicyjournal.com",
         "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPbWJYdnVUMGZXOVdmRGZMZHhKd3RYdENVY0U2STktQjlCUG9lTGpva0hMSXhSdVVseDBTVTBMSTVXX1hFN3R4QmtTU0thWVJFbHc4a3NydFc1aFNPMUVySy1SN2hncFhJaUhvaGNDdVhYSk8ycDE0R2J4azdFXzU4ajExcl9Ma0lvNHRqTG1XQU9zQldyUGxGVW5TTHVEVFRZLU5yMUZGYjFpSjVKWVExZnJ5MktQNmE3c3R5VWlXdTdsNDF1LUxGMmRacXJGX05hOHpnNWJPRERwMWxycVI5S0FB?oc=5",
         "publishedAt": "2026-12-11T20:44:00.000Z",
         "lang": "en"
-      },
-      {
-        "title": "Técnicas Reunidas and Osmond complete first phase of Spanish rare-earth processing project",
-        "source": "ChemEngOnline",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZjBpUEtUTEF6X2kxQUlSRHpZTVdXT2tNTlJRbjZ0RnB0QmVKZnhJQTZ3ZGp1Y0Q3MU1JVk52SUc0SjRCbm9XMVdnSlpxdXBPalVXMVZtTEdxeUQ5MWdGVDU4MHVZS0xzTDZfUGxzbDNhSHk5a0dPRXBRcEJreVRCbl9UVGkxMEhvRVpiQnlNUmo1SDN1VTNUajN0RGVSaW9UOVJIcE5xcVpwUmd2RkZ4T1lqNjNZbGRUcElvQmVR?oc=5",
-        "publishedAt": "2026-12-11T17:57:36.000Z",
-        "lang": "en"
-      },
-      {
-        "title": "GREATER PHOENIX INTELLIGENCE REPORT: MESA’S MAGNETIC APPEAL",
-        "source": "Site Selection Magazine",
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOLXBNalNORVg2bk9UZTA3RF9NcVNhVmJxaXdkeWJxSHRwSzdiWG9MV3EzWEhnemdraTdfdUR5R3BKRUFTbjFHZjZvRzNETlpNRjRyeThJem1uY0hwaXZJWVFTOGpXd1pUNkl0dlJHUk9UTE5tT1pRWklRQkhJTFBDU0c2NnI1U042UllQag?oc=5",
-        "publishedAt": "2026-12-11T16:05:45.000Z",
-        "lang": "en"
-      },
-      {
-        "title": "American Resources funds Kenya rare earth exploration",
-        "source": "Mining.com.au",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPN2dTSDVCN24wM2ZCUWJENmhtVmp2eEVUWTVDeUlFekQyakxybU94WG44MDM3QU5DX1VucE5FYVJkZ2lnUVpHMHR5T3AwYmJ2Z1dwUC1qTFFxNkFueFY2R19WVVZYSW5na1Awcmwyby1KV2d0U0VZblNCanpfRU5KS0x3?oc=5",
-        "publishedAt": "2026-12-11T16:05:19.000Z",
-        "lang": "en"
-      },
-      {
-        "title": "Northern Trust Launches Rare Earth ETF Tracking VettaFi Index",
-        "source": "ETF Database",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTkFyRHFtd1N6WGowUVpPTUpiekpqMDB0cFZHLUJ4X2pBSmNFVGpRNzNkU1Q4WnJLS0FlLWc3Tkx1WVFnQndIdHBzTXo4djU4VjBzUWxNdGFEWmdXbFFrTFhseWxuajJOVmZMcURvZ1YtOWRRTWxVSXlpWWxwb3hUaUhBLVdEZXJwNG9JUnJqWEJ5ZEdUWGE2QW9jU0tGeDRoTzd6cWxyRG5BLUNnVTBVeQ?oc=5",
-        "publishedAt": "2026-12-11T16:00:31.000Z",
-        "lang": "en"
-      },
-      {
-        "title": "Alta Resource Technologies Demonstrates Protein-Based Rare Earth Separation at Scale, Raises Additional Investment to Transform Mineral Refining",
-        "source": "Business Wire",
-        "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPSGw2akd4a2hjQ2hLNlRXTTFyeFZUc3FHb3lZakg2QkNISTBGczdocGZfUjNOUFJlT2xIX2ptcGNYX1hWSU8wY2p4TDFIcnlybXZDTWlVd2pvTjlyWnB3OXprVkdGMGNYS21IdVNQS3lCVXZsY1hRZENBLWNmODllanFvU3ZIY1F6YVF4NUpydi10WmZ3bGlUam1vWGdPMENKSDUwWEdfeDJZOUhjQmllb2xFQWhqbzBuWjJlbnZGdVBBLXlja2FCSFRWQVVqUkpIVE9DMHBTazY3OFYxOTk0cERKYVU1blpBSVlhTmdaZzFObkFPaUg0UGxSRUsxYU0td29qcnZ3VHRiVm1Xc3M1UFhHLXdyNEFSZEF1ejgwOHFEeDh3bEI0?oc=5",
-        "publishedAt": "2026-12-11T15:50:00.000Z",
-        "lang": "en"
-      },
-      {
-        "title": "솔루나·어플라이드 디지털, 텍사스 50MW 데이터센터 합작 계약",
-        "source": "데일리바이트",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOExxdG9vV1dMQXNLUldsWWhmcUJvZGJ6c19aZmloVm9MVlFOakc0NG1RdWZaaFhDUW5lMGFGVmlDeVctTk9SV0daV05uNnNDYWo1WDI5QXlLWmdKUUo5U09uZHlSdVRyNENYdUprWkRYWlhYQjI4czhqc3Z5bDFKdkhPdWhjTnFUb3pCbVJiZV9Ic1U?oc=5",
-        "publishedAt": "2026-12-11T15:14:15.000Z",
-        "lang": "ko"
       }
     ],
     "nuclear": [
+      {
+        "title": "두산에너빌리티, 신규 상무 13명 선임…그룹 절반 '원전 집중'",
+        "source": "에너지안전신문",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE14T3hoeDFuN3VidlpoR3Z5RkxkMTViUXE0OTEyXzNwX0dNeUdTU1ZkaTV0bTk4S1cxS0Y0R0gzUWlkTlVpRFN0Ykdpek15UVFwV2VSMFF2TS1rekF6ekdLSFlBTmw?oc=5",
+        "publishedAt": "2026-12-11T23:16:35.000Z",
+        "lang": "ko"
+      },
+      {
+        "title": "AI가 삼키는 전기…해결사로 떠오른 '미니 원전' SMR",
+        "source": "DongA Science",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5iaGxGWndGanV2U291UVRnX0xGb21LUy1SV3ZKSHJjQnlvTC1UNXZ2eWV3a20yY0dNeW1KcXlib003VDhqeDB6MFRLaEhXUWJLT3ZBMg?oc=5",
+        "publishedAt": "2026-12-11T23:01:24.000Z",
+        "lang": "ko"
+      },
+      {
+        "title": "중국 루펑 원전 5호기 고온시험 완료…2027년 가동 눈앞",
+        "source": "에너지안전신문",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1sUDl1U2c5S1pYQl9mcW1wRG9xY1hFNGZHX3NjYXNka1p3dUMzOC1NSjNLNkhwcXlvcTVFOVAyU2JMQkE0OVRnY2Q3SFlGclJrSFNubHo0NjluTjhQaVNFelY0Y24?oc=5",
+        "publishedAt": "2026-12-11T22:57:17.000Z",
+        "lang": "ko"
+      },
+      {
+        "title": "현대건설·웨스팅하우스, 불가리아 원전 2기 설계계약 연장",
+        "source": "에너지안전신문",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0zdnZLRzB6VjVUUW1uWDZWWUtoOWZLUjRpVEFKV215Vy1zTG9RdVBhdkx0WW9qbFNCbmtDdFpsUzBwakM5RzVYNHFyZUtjVHF3eWJVSXBxY3hDcmhvLTM1Y0R2SXY?oc=5",
+        "publishedAt": "2026-12-11T22:25:54.000Z",
+        "lang": "ko"
+      },
+      {
+        "title": "원전 콘크리트 연구자가 만든 로봇…건설 시간 50% 줄여",
+        "source": "에너지안전신문",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1jNWYza2dkd3ZoRXlMSl9NTWpVZlFBcENSQ1RIZjVJc2h4VzVTbDRlRmhDZWZueWNjTlhTWEo3RFlFRmJEajczRVVMZUhyMW00R0UycHBYNy1xWEdGR2kxTW8xeGE?oc=5",
+        "publishedAt": "2026-12-11T22:03:43.000Z",
+        "lang": "ko"
+      },
+      {
+        "title": "원자력 안전규제 바꾼다…OECD NEA, '책임·대응형' 논의",
+        "source": "에너지안전신문",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBYWmg2bjlFaWVfMl9mb3QzU2VxalUwbUhKT2dObGZxdFJjSjU4eDJvLVQxRzhZRnU3SGZTWU1MR1dZd3kyUDE1S3JVMmVWQUMybGR1WXJaUmZaQ1lvOWFPTkxLUFU?oc=5",
+        "publishedAt": "2026-12-11T21:20:42.000Z",
+        "lang": "ko"
+      },
       {
         "title": "Cameco (NYSE:CCJ) Eyes Global Reactor Growth Amid Market Headwinds",
         "source": "Kalkine Media",
@@ -3387,51 +3429,30 @@
         "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNZ2V2YUxTQ0xXbDhFaFJPWHVXQlpHV05YN05nMWlkbGk1c2habHFlTjZ2dGgtS3NRRzdzcnFLYVpKaUkzd09vUHZHQ3ZGSTNXd1VVRXFNbVhZMHBwdGJqWUJ3RFdXV3ozcXRkZmpOUzJETk03eEFrMXFfMWVKc1oxc0RmVVRIbEtIWU1lNElpVmlobXBkRWVBOUx3TG9SZm14X1l5SjZEakZjZHZZdjRkZ1NDc25RVS11MkJZejFxUzdmUnVvTUVZUW9JSUdLcjUtV2c0WFdTdE02N0R3VHQzLUtnRi1sTlJPUkdWcERPdzBkS0I3QWdSS21YaVFvY2VZLUtFQWRuc2NFNi1zb3p3SUdrNnF0cmo3b2ltUXd1RG9oRjRoMHlNVA?oc=5",
         "publishedAt": "2026-12-11T19:08:00.000Z",
         "lang": "en"
-      },
-      {
-        "title": "9 southern Ontario companies get $185.5M in provincial contracts to build small nuclear reactor",
-        "source": "CBC",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNUlRX19mZnZCMmJlMFpEX2JxV0Rtc2NhUnczMlFRbEhRNWFNSWFqU29Gb0xTQjVKTkxINnEzM2VCemx2RXljYV84MjY4VUkzUXRMX1RiUnd5T2IzbllJcVRFTE1IQ0Z3a3h0NTVZSkxsTVpxamNicWJEaFktN1MyMXJzcUFRVF9mMEV0QXpvcVhIdmhORkJ4Zm5DeUYtUUlIU0d1QWZhN1oyMGx0WllCS3lYMUUtaVpfZnE0?oc=5",
-        "publishedAt": "2026-12-11T18:30:35.000Z",
-        "lang": "en"
-      },
-      {
-        "title": "Oklo, Nvidia, and Los Alamos Are Teaming Up on Nuclear Fuel. Here's What It Means for Oklo Stock.",
-        "source": "The Motley Fool",
-        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPU00zcmZzbm5oZXNSamVFVzNZb0RIVkJfal9SQVA1akFiZ05DU2tySWZReTZVZ0FoYUl4V2M4TE10Nk5PUWU3QUtzMFBGTVppdDR3VEljcjU0U2ljQWRtM1pYZksxdk1Kdlk4UTVtZWhSbk1uMG1lODhzaUo1aV9XMHN6dlRlb2wySmhZU1ItRGFab2JXUHlVcUxtRnlteWpJS1NOOW5lVWVuUmpLWkpXVURDcy1ROUhzMDVkRUtGZmNMLUlMMkdmX0dBUk1nMDJh?oc=5",
-        "publishedAt": "2026-12-11T16:00:01.000Z",
-        "lang": "en"
-      },
-      {
-        "title": "Westinghouse and Hyundai E&C sign Kozloduy AP1000 engineering contract extension",
-        "source": "Mugglehead Investment Magazine",
-        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPX2c4T25sN2NKR1ZBcWpseWdfR1R5Wmw2V0JuYjFqV3lKSTA0dl9WTFlPaHB6WEx2RTItUko4S256cXJ2N1RQWVQ4M3Q5RXJEcG9MZjNIb29wSWVfX2N2U1F1QnMwdTgwTk5Id00xZ3o5WHAxUEF6Tk5OLTVxQ0lzdGI0SFJaNlJSamc?oc=5",
-        "publishedAt": "2026-12-11T15:07:06.000Z",
-        "lang": "en"
-      },
-      {
-        "title": "Advanced Reactor Fuel Market Size, Share | CAGR of 39.2%",
-        "source": "Market.us",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5yYl80bDE0Vko4MHVKM256MjZ1VFBTUzhMNnRtR3V6VjlYb0VtakF5WDNJanl2VkhTRkVTV01fTnBya29oQjhudnBzVmlHZHo0RUhib3R3c3p2LVpQNFNXNTFpZVk?oc=5",
-        "publishedAt": "2026-12-11T10:51:04.000Z",
-        "lang": "en"
-      },
-      {
-        "title": "‘SMR 디벨로퍼’ 꿈꾸는 한미글로벌, 돈줄은 아직 반도체 PM",
-        "source": "SR타임스",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBzOFdEdzBXTFFqTE1zMXlTMDA1cXpFSm54UFNreVE3a1pVbHdPS0tOQ0FSaWJpZmd0M3lKTjV3LUxfR0tPUWpxZXcxOU0yZEk2cEo2akg0MnRNUjhDTnRtVHVtNFlwYkkwSks40gFrQVVfeXFMUHM4V0R3MFdMUWpMTXMxeVMwMDVxekVKbnhQU2t5UTdrWlVsd09LS05DQVJpYmlmZ3QzeUpONXctTF9HS09RanFldzE5TTJkSTZwSjZqSDQydE1SOENOdG1UdW00WXBiSTBKSzg?oc=5",
-        "publishedAt": "2026-12-11T08:47:14.000Z",
-        "lang": "ko"
-      },
-      {
-        "title": "美, 두산에너빌 기자재 공급 ’테라파워 SMR 프로젝트’에 800만 달러 수수료 면제 By The Guru",
-        "source": "Investing.com 한국어",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ESXRZYmEwejR3VUNhMi1XbjB2T3dQY0lSTWVQR1lhNi1NYXp4M0g1bHpfRjlndUgydFFzMzlxbDNXNVpOMk9YNjZ6eWR4TUlmYW9EQnUwZ0EyMHZ6dW9WMmZJLXhHZlo4STlyWkVPMms?oc=5",
-        "publishedAt": "2026-12-11T04:46:00.000Z",
-        "lang": "ko"
       }
     ],
     "defense": [
+      {
+        "title": "[K-방산 AtoZ] 美 미사일 대체한 국산 '해궁'…세계 해상 방공시장 도전장",
+        "source": "더구루",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE14d2s2dzVOSHFZY0EyZFF2ZHhFVHlqOTJnTTN0SlRyXzgzRzJzRUdoUV9SemgtTjNtYzlPZ09VNHFpdmtGRXVfeHdLLUZGZkh4WmhLWmF5NmdnSmRuWktXdlBtaTJlQQ?oc=5",
+        "publishedAt": "2026-12-11T23:55:21.000Z",
+        "lang": "ko"
+      },
+      {
+        "title": "AeroVironment’s Anti-Drone Surge Could Fuel Long-Term Growth",
+        "source": "Clearance Jobs",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYzlaVU9jektMVmxtYWhScUUyMjNxVkpQbWttVHhwX1B6NF9YUUdCWWpEMjM1R3M1MmNtNXhyQ0tNNXVyaFRBelBRVXdNNUVGZDFZdkl5cHdBbVBUYzVYUTljYjFpM2cxaW1hM2VkN2tVeWs0NXZtZGptYzlqbDQxaDV1eFdwQWhOYlBRcng3SnVIYm11eUhGdUNRRWl6cFVWNXhCaw?oc=5",
+        "publishedAt": "2026-12-11T19:30:17.000Z",
+        "lang": "en"
+      },
+      {
+        "title": "Pentagon’s equity investment strategy in crosshairs on Capitol Hill",
+        "source": "Washington Times",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOT2haT1NjVVAtdVFRVUozZHMtRDFFWEk5am1kVzg0RWlmQTJmVW9odUVpZHU3czl6cTBCRzdGVnI2aXZKMFQ4TGVwNFA2ZzV2aWxKa0xfMU5sQ1VEdW9fanc1SWlFQzNiQ2x1N0U4djN5bkI4QkZvdE43cFV4U2ZneWJZOVQxckxpRExlMW05Q0c1d1lveFgwNUlCMHRfQnQwWXBweEt0X0xaUVRYcnBF?oc=5",
+        "publishedAt": "2026-12-11T18:32:00.000Z",
+        "lang": "en"
+      },
       {
         "title": "Davies Hints at CMMC Overhaul During Confirmation Hearing",
         "source": "BankInfoSecurity",
@@ -3466,30 +3487,16 @@
         "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNZTFLOUJZRG5JLXhyVEJYOTlWQUlRa3J5ekNkMHhwQ3hlU3hwaXFlMnlTbHdHbG15OHZMMDJQTUdRYnRBWF9TdGYwbnB1a3U4bXVZcXV5M0VERGY0bmdyNXd4YjZWaWhSMVlPcVlRM3ZmdUhsNlphZy1oNHFidFZCOTE2eFJSWDk1WTdfc3FYVHJoc3Rvc3VGTEt3YWVTa0d0YVdIUEtDSTd6ZXlMcmhIV1NCQlNyeEJkN2t5dmpyMGpnZXVjTGl3Nld2Zmszb2U3YlA1Vk9ycmMwV1ZhUkk1RndKUWF3QnljMGlPVm5XQTlCUlNVMU05Q2M2ejVFTHpHNTItaFdfeTJ4UQ?oc=5",
         "publishedAt": "2026-12-11T14:57:00.000Z",
         "lang": "en"
-      },
-      {
-        "title": "Cathie Wood Sells Nvidia and Palantir, Keeps Buying Kratos, a Drone Stock Down 75%",
-        "source": "24/7 Wall St.",
-        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYzRwUDF2YnhNWkhCX3BiQzJINFNwdUVZQjhrXzA4YTljUlBIbjlYXzBVWUZmS1dDR1FjbGpEcE1ySkRWQXl5TlhGbFZ1bWxpNm40clh5TnEyOTZXVjdZb0dUMlFkdnBkTVpnR1VCeEd0Wi16OHE5bWRYLWs3VlZuTVRYSWp5czhLUXdKbVlJNkV2OF93N2ZETzd4cU5CdEhoY085b0t1WWdWb1FSc0ZmMDBLMlEyUmtsSmhHSjB2UW0?oc=5",
-        "publishedAt": "2026-12-11T13:22:00.000Z",
-        "lang": "en"
-      },
-      {
-        "title": "RTX and Huntington Ingalls Have a Combined $426 Billion Backlog, but Their Dividends Tell Different Stories",
-        "source": "24/7 Wall St.",
-        "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOMkcxLXFUd2NSSi1uOWRHUjZGc2ltam1CRUM3TlU1M3RXZFRSMml6WWQxNmxDNmNiUFgtV3lCeEU5NDNYNDhCUFJQb0toRGZLbndoWWJ3ck96QllSLUFQT3ZrelNiMWF5SUtzeVlCakd1SENPQW9EeW5XckY1OHlMOFoydlNaeWNNRGcyeDZkM3k3bWt6b3c2R051TUlqLVBmTjhMR3hXUWpnUHlscTRCSXk3RE1CTXlCcnkxRWtlUEFoalo4a0E1X3dyemNOZzA1WmlTdEtPYzlwaVFHVWtIb1dfMA?oc=5",
-        "publishedAt": "2026-12-11T13:17:00.000Z",
-        "lang": "en"
-      },
-      {
-        "title": "레이더 공장 확장이 레이시온(RTX)의 투자 스토리를 바꾼 것일까?",
-        "source": "Simply Wall St",
-        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQkFSRDA4a3ktUDB6ZkFxbEZid3I2R2VJaGVQdXZyTzhvRGhaelQza1ZrRTNmb3htMnFXTllVQUZxTXRsZVNuUTVtYl90Mm01aEtMSEsxWHNaMnhDUGJhZC1GRXFsbkZhcmItaEJZNWY3RnFMNlRfSDE3dkNPcE5ld0JuUWhFdFRBMkVB0gGQAUFVX3lxTE80Y3RHUVR1U3ZWNXkycTJ5X1JFUWtVcUF6aENjZlBkcEF2MENfZzlyTlhZYXFCVEFDcHFiX0JzUDVTTW01Y0hTUVVvTmFja2R5S19UbE5aNTZGTy1HWExnZFdfTlhzY05YTU5GWjJoSlc5bndyNGhfYUV1eGk2aWplT3d0X01MbElCdDc5R3VfMg?oc=5",
-        "publishedAt": "2026-12-11T13:10:57.000Z",
-        "lang": "ko"
       }
     ],
     "battery": [
+      {
+        "title": "HPQ Silicon Inc. (TSXV:HPQ) Adds Another MiniMax Reservation",
+        "source": "Kalkine Media",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUDM4RnBUZk9DR3Y1a3FuS0xDVnVwVkFfUW52cTVmR0FVQUdabUlWbG45Y0VDUXlIYkdFaFlEbzhHY0hFOWNLNExhSzkxLUVZSGFIbGdhUmJYdnZ2S0ctZGJoamRQVThlTE54OTMyRGlCY0ktakEtamU3Q0NNTm1PZl9VbmROelRaNUdnTW1fMUdjbmpiTEF4RmJ5UXd3NEhfbkVyQQ?oc=5",
+        "publishedAt": "2026-12-11T22:35:00.000Z",
+        "lang": "en"
+      },
       {
         "title": "AnteoTech Presentation Addresses Silicon Anode and Cell Performance",
         "source": "TipRanks",
@@ -3538,16 +3545,30 @@
         "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5GOWxibDdScjQ5dWZLZUFTb0hLeXJvNkxzOVJLU29TbjlpTGhLS2ZrU0ZNM2xtTjE0VDFwd2lleF9HQkdBN0lOSkNvNA?oc=5",
         "publishedAt": "2026-12-11T07:19:15.000Z",
         "lang": "ko"
-      },
-      {
-        "title": "포항시, '이차전지산업육성위원회' 출범… K-배터리 재도약 전략 구체화",
-        "source": "글로벌경제신문",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE12bHVzcDZnRmpTUXcwek9kN1gwSVFrc3R3VGZqd3B2NFRYbHV4X1NndFRrNWFjZFlWU3VNcmJYcDA3R190ZHVCeUdLRkstck5ia0NrV3hHOGxnUDVTb0xzUHNlNVhxOWotNk1Ta1I2Q2LSAXBBVV95cUxNdmx1c3A2Z0ZqU1F3MHpPZDdYMElRa3N0d1RmandwdjRUWGx1eF9TZ3RUazVhY2RZVlN1TXJiWHAwN0dfdGR1QnlHS0ZLLXJOYmtDa1d4RzhsZ1A1U29Mc1BzZTVYcTlqLTZNU2tSNkNi?oc=5",
-        "publishedAt": "2026-12-11T07:05:20.000Z",
-        "lang": "ko"
       }
     ],
     "power": [
+      {
+        "title": "5 takeaways from ERCOT's data center audit",
+        "source": "Community Impact",
+        "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNVVlBOGx5ZVJGOERnYnJvZ1JnMnNhdzZmaXgzTVVjcUVEX1cyZXdlTmJ2a0F3NnhzdmJ6TUNHRG5xTkQzajJ1NmFxWVVvZDFWamVKcFZNSkRiRGVMRU43NTExNGJ3UF9RM0dERGpjVWw4Ym9ibDhrLWhtUWhjc0JuVTVzTXdiUGw0aTJhVEc4bFZWUUJYdW56d3dEMjVzWlM1bVA4N0hfYWdIWXJRbDF1TGw0RjNZM2hoemI4eWswOURDOVlkNVYwU0VOemFTMjE4NGpqR1Z3Z3VjYmNBT2VHdEx0dFkyYnNWc3RTcDZJeDRpSHh5QUV3ZmNn?oc=5",
+        "publishedAt": "2026-12-11T23:07:25.000Z",
+        "lang": "en"
+      },
+      {
+        "title": "Texas Data Center Review Rejects 18 Projects as Power Needs Rise",
+        "source": "cwibc.co.id",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9KUjZVWUx0UDF4alRTSGlQLS1EdmhnZkZyUl9PWFdpTFpHb0lVTjB0OEU5ekdUSWlNbjB4U0V6ZV9UR1h6MGRRd2hNeG5GS2ZOWVJGRzJkMUFnTm1uNGtob3JGYldJRXowdEtwY3d3YWZ5dw?oc=5",
+        "publishedAt": "2026-12-11T22:44:00.000Z",
+        "lang": "en"
+      },
+      {
+        "title": "BAAJA 서명 발효: 미국, 전력망 허가 절차 대폭 단축… AI·제조업 전력 수요 충족 본격화",
+        "source": "얼리어답터뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9JS2RxLXhNdnhiQjN5aUtZMERzeEVaT3hZRC05ZlNlT2QwcFYwX3FsN01LdVYtdktXbkhfNVRvZUcxeDlMZzl2a25R?oc=5",
+        "publishedAt": "2026-12-11T21:47:30.000Z",
+        "lang": "ko"
+      },
       {
         "title": "Data center boom could triple Texas electricity demand",
         "source": "Oil & Gas 360",
@@ -3582,27 +3603,6 @@
         "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQLUNsdjh3LS1CWjc5ZkJsenBqYU5fNjBydWswYnQ1X1MzdFJJSjRyemRRYS1oRDB4cndNSzAyRm9UODU1TmNoTEcxbHlKZVRqYlB3a2FJQktjM2gwS2c2aFNIX05BRzNuWDBwc0tNLW5ORW41MU5YZkZmRnZNWFVtd1E1MXFyWkJxTTRzQTBYZDhTREV2SjhF?oc=5",
         "publishedAt": "2026-12-11T17:55:00.000Z",
         "lang": "en"
-      },
-      {
-        "title": "Report: Texas’ AI Data Center Boom Could Nearly Double Grid’s All-Time Peak, Tripling Load Demand by 2032",
-        "source": "TD World",
-        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNGd2eUNZbWpMaUU4QlZLWDBURnNCNW9NZU5ndmwyUHZmRnJnYXo1VlRIVW1XaG5zRERNWWVZU3VDRzVPaFpDR2tJbHBlOGRBSloxNGNuSl9NTnRsbmpUQlZobnU0RVNHSWlqaThaeEMxLW9sSExhOEJ0RGtCczJvUm5qNWNSS2lOc2oyQ2JsOWllVUpvcDc0YWtNWUZ3ZEY0cFJtUWNiNFNpQmd6VTZoeWs4UUdFSGxnVTR3N0NyZkVDZzNrcldxc3RPUEV3Y2t5S2tVVEVEajBOU3k2ZDBv?oc=5",
-        "publishedAt": "2026-12-11T17:50:10.000Z",
-        "lang": "en"
-      },
-      {
-        "title": "ERCOT projects Texas power demand could double by 2032, driven by data centers",
-        "source": "Data Center Dynamics",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNb0RzV0h1U3lmLWkwS09sWVlia2pnWVhwMU9rLVNnc0p5TWVMZVhmT2tzOUpKQzR1d3ZLOTdvZFc2Z25IWlBBNzZ2OVJLR0JNeDdmU2tSb1FqUnFEbjZ0aF9YVWxSamNya1RWRmdyQjlqQnhDOERmY0o0ME9WOE5vbDZ2blBiWjc1dXdHdDQ5aHpwNUVlVElDYXVJTi02MW1RdUJKcG1yemJ4TFZFU3A5MDlzVUtfbkRlaWNtY1pR?oc=5",
-        "publishedAt": "2026-12-11T17:36:14.000Z",
-        "lang": "en"
-      },
-      {
-        "title": "What Your Town Should Ask Before It Approves a Data Center | Opinion",
-        "source": "Newsweek",
-        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0weFV1T01EWkswa2l5aDZFejA5VVI1S09obHpYM3llUHlrT0hQenBjRnRHQ25lSEN1V3ViT2tSNWRwQ3RmaU5LZVh5RFlQX1VabjRQUHdBamE2d1NSTWxQV3JmVllIeEVBRGpldmlzNTRLYjVMNHp0Qi1Lcw?oc=5",
-        "publishedAt": "2026-12-11T16:34:00.000Z",
-        "lang": "en"
       }
     ],
     "consumer": [
@@ -3621,10 +3621,24 @@
         "lang": "en"
       },
       {
+        "title": "Funko (NASDAQ:FNKO) Trades Up 5.35% Today: What Lies Behind the Advance?",
+        "source": "kalkine.ca",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNjZ4dTRjNnF6M1JLaWZvbmVvLUY1MEp2NWkyRmludm5qVXpBbjU0V25CcGJ6ZWVxUC1yWGtVVjV0NmlWZ1h2ajMyWGJMQjM1ZjM0WHcxUUJGNHNkZElXYzFfRlhWR25fS1Azb1VJNTIwbThsbWdxWkcxa1MwV24yN2ZQejNpWVlRckV5ZjZNMTRncU53Z1gtM19USnJaMWs?oc=5",
+        "publishedAt": "2026-12-11T18:32:00.000Z",
+        "lang": "en"
+      },
+      {
         "title": "Fed Chair Kevin Warsh Views Strong Dollar as Key Inflation Curb",
         "source": "FF News",
         "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5iQ1Jud0MtbE5zNTBhWlpzYzMzS3l2VWlPb2tFaVpBZnVFXzlaa1p2LU00Tk9haVpaN0JvbmdYZFZIZlBoWHMyay1aMmlGdU52ZDVkM21JWWZiWEJCVkpPVkRTeDA3SW1fcFJLZXcwcTltVUxBb0pJQWt5UQ?oc=5",
         "publishedAt": "2026-12-11T18:22:39.000Z",
+        "lang": "en"
+      },
+      {
+        "title": "Spending at Brazil’s Bars and Restaurants Rose 13.6% in October From a Year Earlier",
+        "source": "Vinetur",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWXdqQ1NRNGNJLW5IY1BNVnR1eHB5T1JoTG1McUdoc3Y5RW5hTWw4NWNHNTNSTW5fc3RNRFUzV1RvSlRqMk5yM2x0TDBXeVNTbHJ5bGNJbWY1MWRhV2xJa1NfV1RsZDdxOUpXTlRXa1hFTy1RdEY4SlBGSGI0OHd5WktuRE9hVUpwYmZuSEdUbGVYci0yekR5aUI5NEt1bS1UcjlEczRyYkNOemRfci1lSVZHS1pEbl82SXBVZHlBVEx2UUFsNlHSAcsBQVVfeXFMTmF2c05HblAtY1I1ejR4S3p6Q2poOVJtRWtGYWo3UWZ5VUdBbGN6WVo2Q011b290ME5pVWh4Y09QWWIwLWNhbEJHaWJjYjlOY1ltV3ljalhZLWNseTl2T1NLRERZUUNUX2J3SDNOMDg5MFpHeWlaak16ZWo2anlpcklHSmoxZGFycmp4b2c3dkNyQkVqN3pRZldPbkVFa2RRSGtWUFZnQUFEMjVuMGxBRk5XdWdRcjYxOEVSRzliUWNBaThNTXJFaEItLWM?oc=5",
+        "publishedAt": "2026-12-11T18:07:04.000Z",
         "lang": "en"
       },
       {
@@ -3635,31 +3649,17 @@
         "lang": "en"
       },
       {
+        "title": "Sales of Italian Traditional-Method Sparkling Wine Rose 14% by Volume at Italy’s Large Retailers",
+        "source": "Vinetur",
+        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSVpHRTg5MmlwdlZINHNMUkxETUlXSWVpaWtBbGc1b0RMbzJCMnNSMkh1MWkzTEVqWXJxN0FYZVpxc1hqSlBZWXhhQXNndFBlQTZxS3liR2ItaTk4Wm9fblFXTk83S3VfWVVOMjZYUF9vRHVzNFRUMVdpVVUtbWp0MWVRRlgzV1BuTXBqSWI2Undnd0lWT0lJU1ZjWnZqWW5qTXFQRkVUeWs5SUpkSFM1azBlVWVka3B6MWtHLXBtaXBvVzF6SVhWemVrT2EzcDdPeENKS1pGa03SAd4BQVVfeXFMUFBibUI1b1RVcUlDRVZYRENpY1FpNmNmYkFoNFhUclBQU3VDRE9SZUZ3SzJXdUVkS0tOWWE0X2JBbTFlai1odVJoY201bmVYSDZ1VDhkM05XeWtSdTNOR0hwaFRFc1hob0pUbFp0NlVoY2l6OGdFaV9LdEJlRUJtWFNhRlNlbXZTcWZyWWpWSkZRYzh0Uk5lN0hRR2w2NVo3N09rNnpMSVpYOTJIOUV1M0Fkbi03bmVKOVRTWl9kSVRYeDZHdzlYc1VSUEZtWkliOUVPWFlJUTRVdTU4SGdn?oc=5",
+        "publishedAt": "2026-12-11T17:10:57.000Z",
+        "lang": "en"
+      },
+      {
         "title": "The Fed will hike rates just once more in January – JPMorgan’s Phil Camporeale",
         "source": "Seeking Alpha",
         "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbVEtYmNHZmJKdktld29OTC0tNnN2azVvd2xCTUw5T1VkSjdmS2JnVVRqV0gycUswbno1OUVIQW5ONlJNemNURTZwbUN3RzQtV1ViVUZxeUMzaGRkQlFkajlsWjhtZm5FY2MwSmVld0dOZnJmUUFRWlpzc09oTVl1blpncV9rbTVZRzVqcndzZ3ZGVDV5VWpqeXRUTVlLQWVBRnh1YVBWMkNwV1FQWTF2YUt0bzc?oc=5",
         "publishedAt": "2026-12-11T17:07:02.000Z",
-        "lang": "en"
-      },
-      {
-        "title": "Fed Raises Interest Rates As Inflation Persists - Wall Street Tumbles And The U.S. Dollar Strengthens",
-        "source": "Seeking Alpha",
-        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVlhfb1NGOUc0eXdFY0xxVXpQbmV6TTYwMDZFX2JjUmZGQXlyWjRwYU5ZRk1JdzduNThnLThSYWRPQ2ZXZU1TYnZvS2pvdzhaWlNvN3otd1BVNXY2a3FYTDdEQTVZUkFjT3lGa2ZtQmhXTG56U21DVDBZZWZYaW55ZG1zUkRGTksxRHp3X2JEa1BRQURBN2JwUU9fQWg0U1d4bFBFUElxZVI1YV9seC15NVBKUUtiZ3ZuYmdOWHhLQmpwcTRubndXNlF3?oc=5",
-        "publishedAt": "2026-12-11T16:05:00.000Z",
-        "lang": "en"
-      },
-      {
-        "title": "U.S. Cognac Sales Are Projected to Fall Again in 2026 to About 4.5 Million Cases",
-        "source": "Vinetur",
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQb2Q0UGhZYlNfRjV5WDhMWkNkUk5maTFJN0ljbXo2T0wzWU9aZkdvSDduX0E1LTIyaUFfeVdjdEFQRFF1YTZDVVB6aEg3emlRdW4tR001dGQtbHFBSWJOSmFsbW1fRjVxMkJ6VjdBLVkyZmxqUmdrckxTWjB0T0NCLVhWVElXT0RlWUZ6UnVWMUJ0R3RJVWxDSlhQN3pkRzRybUUyY3ZqTjVQZHBxT3lHS1B6V1IzMXZiLU9yWVg5aGQxd9IBxwFBVV95cUxOMC0yU0F3bDVSenRwbHR1S3VHVHc0d3BpRjVLVTctTzhEVDhpaGJsdkx4LTZMODlGOTNsV0tuTF8tdlF2VTY5eGVpaHdmV095ZTRRV3VQbVBPUFI4LUJOREVEaklIclFXY2NMNjdKV0t1UjJ2VC1EXzNrVG54MlZpdFRuWHA3WnI0UEt5SDFMX3JqcnRZXzRCSGJ2SFo4MTR3ZWlNd0taM0tPNzNtRUdCSkpTT0doZ3JyVWJhcnJxb1BVNTBfQnhn?oc=5",
-        "publishedAt": "2026-12-11T15:11:46.000Z",
-        "lang": "en"
-      },
-      {
-        "title": "Bets on Trump tariff U-turn slash cost of aluminum for US buyers",
-        "source": "Mining.com",
-        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbUhrQ0Y5ZkZPUTE5alY5bmtleDBrcTVDbVhaTVY2cUhaNGtTODlhT1FiY2dhRmQ5SjdBMFVpU0p6NVRTWVJhak94aFNGcUJzNVJ5d0I4SE5LcHV1TFZfcWRfbV9pWDhDUTAxVTdoTFJCYV9JODlhN09KSHBJcW1KenB6Z2kybFhIcEVDd2NULTJ1UHQ0enFJ?oc=5",
-        "publishedAt": "2026-12-11T15:08:00.000Z",
         "lang": "en"
       }
     ]
