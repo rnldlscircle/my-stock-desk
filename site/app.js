@@ -17,6 +17,7 @@ const GROUPS = {
   market: [['sectors', '🔥 섹터 히트맵'], ['industries', '🏭 관심 산업']],
   briefing: [['briefing', '📝 브리핑']],
   search: [['search', '🔎 종목 검색']],
+  investors: [['inv', '📌 프로젝트 개요'], ['inv-druck', '🌍 드러켄밀러'], ['inv-minervini', '📈 미너비니'], ['inv-livermore', '🎩 리버모어']],
 };
 const VIEWS = Object.values(GROUPS).flat().map(([v]) => v);
 const groupOf = (v) => Object.keys(GROUPS).find((g) => GROUPS[g].some(([x]) => x === v));
@@ -1284,9 +1285,177 @@ $('#theme-toggle').addEventListener('click', () => {
   document.documentElement.dataset.theme = t; localStorage.setItem('theme', t); syncThemeColor();
 });
 
+// ---------- (프로젝트) 투자자 분석 ----------
+// 조 편성: 정해지면 members에 이름만 넣으면 돼요 (예: ['조경원', '윤혜주', '강예지'])
+const INV_TEAMS = { druck: [], minervini: [], livermore: [] };
+// 스킬 상태: 'plan'(분석 중) → 'draft'(초안) → 'live'(사이트 적용)
+const INV_STATUS = { druck: 'plan', minervini: 'plan', livermore: 'plan' };
+const INV_STATUS_LABEL = { plan: '🔍 패턴 분석 중', draft: '🛠 스킬 초안', live: '✅ 사이트 적용' };
+
+// 자동 체크: true / false / null(데이터 없음). t = 지표, q = 시세
+const ma200Rising = (t) => { const c = t.chart ?? []; const a = c.at(-1)?.a200, b = c.at(-22)?.a200; return a != null && b != null ? a > b : null; };
+const gt = (a, b) => (a == null || b == null ? null : a > b);
+const INVESTORS = {
+  druck: {
+    view: 'inv-druck', icon: '🌍', name: '스탠리 드러켄밀러', en: 'Stanley Druckenmiller', color: '#4a6cf7',
+    style: '매크로 · 유동성 · 집중 투자', horizon: '수개월 ~ 2년',
+    bio: '듀케인 캐피털 설립(1981), 소로스 퀀텀펀드 운용(1988~2000). 1992년 영국 파운드화 공매도로 유명하며, 약 30년간 손실 연도 없이 운용한 것으로 알려져 있어요.',
+    patterns: [
+      ['금리·유동성이 먼저', '주가를 움직이는 가장 큰 힘은 실적보다 중앙은행 정책과 시중 유동성이라고 봐요.'],
+      ['18~24개월 뒤를 본다', '지금 상황이 아니라 1~2년 뒤 경제·산업 그림을 먼저 그리고 종목을 고릅니다.'],
+      ['확신이 크면 크게', '분산보다 집중. 근거가 맞아떨어지는 소수의 아이디어에 비중을 크게 싣습니다.'],
+      ['틀리면 바로 나온다', '처음 판단이 틀렸다는 신호가 오면 손실이 작을 때 빠르게 정리해요.'],
+      ['주도 산업에 올라탄다', '유동성이 흘러가는 산업·테마의 1등 종목에 집중합니다.'],
+    ],
+    checks: [
+      ['장기 추세 상승 (200일선 위)', (t) => gt(t.vsMa200, 0)],
+      ['S&P 500보다 3개월 강함', (t) => gt(t.rsSpx?.rs3m, 0)],
+      ['업종 ETF보다 3개월 강함 (주도주)', (t) => gt(t.rs?.rs3m, 0)],
+      ['모멘텀 살아 있음 (MACD 히스토그램 > 0)', (t) => gt(t.macd?.hist, 0)],
+    ],
+    manual: ['연준 금리 방향 · 유동성 판단', '1~2년 뒤 산업 시나리오', '확신도에 따른 비중'],
+  },
+  minervini: {
+    view: 'inv-minervini', icon: '📈', name: '마크 미너비니', en: 'Mark Minervini', color: '#e5534b',
+    style: '성장주 모멘텀 · 추세 템플릿 · VCP', horizon: '수주 ~ 수개월',
+    bio: '1997년 미국 투자 챔피언십 우승(연 155%). 『Trade Like a Stock Market Wizard』 저자로, SEPA 전략과 추세 템플릿(Trend Template)으로 알려져 있어요.',
+    patterns: [
+      ['2단계(상승 국면)만 산다', '바닥 다지기·고점·하락 국면은 피하고, 이동평균이 정배열된 상승 국면에서만 매수해요.'],
+      ['추세 템플릿 8개 조건', '현재가 > 50·150·200일선, 200일선 우상향, 52주 고점 근처 등 기계적 조건으로 거릅니다.'],
+      ['VCP (변동성 수축 패턴)', '조정 폭이 점점 줄어들며(예: -25% → -12% → -6%) 거래량이 마르다가 돌파할 때 매수해요.'],
+      ['손절은 최대 7~8%', '손실은 짧게, 수익은 길게. 손절선은 매수 전에 미리 정해 둡니다.'],
+      ['실적이 받쳐 주는 종목', '매출·이익 성장 가속, 업종 내 상대강도 상위 종목에 집중해요.'],
+    ],
+    checks: [
+      ['현재가 > 50일선', (t) => gt(t.vsMa50, 0)],
+      ['현재가 > 200일선', (t) => gt(t.vsMa200, 0)],
+      ['50일선 > 200일선 (정배열)', (t) => gt(t.ma50, t.ma200)],
+      ['200일선이 1개월 전보다 높음', (t) => ma200Rising(t)],
+      ['52주 저점보다 30% 이상 위', (t, q) => (q.price != null && t.low52 ? q.price / t.low52 - 1 >= 0.3 : null)],
+      ['52주 고점에서 25% 이내', (t) => (t.offHigh == null ? null : t.offHigh >= -25)],
+      ['S&P 500보다 3개월 강함 (상대강도)', (t) => gt(t.rsSpx?.rs3m, 0)],
+    ],
+    manual: ['150일선 조건 (현재 사이트 미계산)', 'VCP 수축 패턴 확인', '매출·이익 성장 가속'],
+  },
+  livermore: {
+    view: 'inv-livermore', icon: '🎩', name: '제시 리버모어', en: 'Jesse Livermore', color: '#d29922',
+    style: '추세 추종 · 피벗 돌파 · 피라미딩', horizon: '수주 ~ 수개월',
+    bio: '1877~1940. 1907년·1929년 대폭락 때 공매도로 큰돈을 번 전설적 트레이더. 『어느 주식투자자의 회상』의 실제 모델이며 『How to Trade in Stocks』(1940)를 남겼어요.',
+    patterns: [
+      ['최소 저항선을 따라간다', '가격이 가장 쉽게 움직이는 방향(추세)에 맞서지 않고 같은 방향으로 베팅해요.'],
+      ['피벗 포인트 돌파', '오래 막혀 있던 핵심 가격대(신고가 등)를 거래량과 함께 뚫을 때 들어갑니다.'],
+      ['피라미딩', '첫 매수가 수익일 때만 추가 매수. 손실 중인 포지션에 물타기는 하지 않아요.'],
+      ['손실은 10% 안에서 끊는다', '예상과 다르게 움직이면 이유를 따지지 않고 먼저 정리합니다.'],
+      ['기다림이 돈을 번다', '큰 추세가 끝날 때까지 앉아서 버티는 것, 그리고 신호가 없을 땐 쉬는 것을 강조해요.'],
+    ],
+    checks: [
+      ['52주 신고가 부근 (피벗 돌파 후보)', (t) => (t.offHigh == null ? null : t.offHigh >= -5)],
+      ['추세가 위쪽 (추세 점수 +2 이상)', (t) => (t.score == null ? null : t.score >= 2)],
+      ['상승일 거래량이 하락일보다 많음', (t) => gt(t.upDownVol, 1)],
+      ['오늘 거래량이 평소의 1.5배 이상', (t) => (t.volRatio == null ? null : t.volRatio >= 1.5)],
+    ],
+    manual: ['피벗 가격대 직접 표시', '시장 전체 방향 (주도주가 함께 움직이는지)', '피라미딩 추가 매수 시점'],
+  },
+};
+const INV_KEYS = Object.keys(INVESTORS);
+const invMark = (v) => (v === true ? '<span class="ck ok">✔</span>' : v === false ? '<span class="ck no">✕</span>' : '<span class="ck na">–</span>');
+const invTeam = (k) => (INV_TEAMS[k].length ? INV_TEAMS[k].map((n) => `<span class="tag">${esc(n)}</span>`).join(' ') : '<span class="hint">조 편성 전</span>');
+
+function invEval(k) {
+  const inv = INVESTORS[k];
+  return holdingsList().map((h) => {
+    const q = quoteOf(h.ticker), t = q.tech;
+    const res = t ? inv.checks.map(([, f]) => { try { return f(t, q); } catch { return null; } }) : inv.checks.map(() => null);
+    const known = res.filter((v) => v != null).length, pass = res.filter((v) => v === true).length;
+    return { h, q, res, known, pass, ratio: known ? pass / known : -1 };
+  }).sort((a, b) => b.ratio - a.ratio || b.pass - a.pass);
+}
+
+function renderInvestors() {
+  const root = $('#view-inv'); if (!root) return;
+  const rate = (S.market?.overview ?? []).find((x) => /10년/.test(x.label ?? ''));
+  root.innerHTML = `
+    <article class="panel inv-hero">
+      <div class="inv-kicker">TEAM PROJECT</div>
+      <h2>전설적 투자자 3인의 투자 패턴을 <b>스킬</b>로 만들어, 우리 종목 분석에 적용해요</h2>
+      <p class="hint">조별로 투자자 한 명씩 맡아 매수·매도 원칙을 분석하고 → Claude 스킬(체크리스트)로 만든 뒤 → 이 탭에서 팀원들의 관심종목에 자동으로 적용합니다.</p>
+      <div class="inv-flow">${[['1', '조 편성', '투자자별 담당 조'], ['2', '패턴 분석', '저서·인터뷰·실제 매매'], ['3', '스킬 제작', '체크리스트 · 판단 규칙'], ['4', '사이트 적용', '종목별 자동 점검']].map(([n, a, b]) => `<div class="step"><i>${n}</i><b>${a}</b><span>${b}</span></div>`).join('<span class="arr">→</span>')}</div>
+    </article>
+    <div class="inv-cards">${INV_KEYS.map((k) => { const v = INVESTORS[k]; return `
+      <a class="panel inv-card" href="#${v.view}" style="--ic:${v.color}">
+        <div class="inv-ic">${v.icon}</div>
+        <div class="inv-nm"><b>${v.name}</b><small>${v.en}</small></div>
+        <div class="inv-style">${v.style}</div>
+        <div class="inv-row"><span>담당 조</span><div>${invTeam(k)}</div></div>
+        <div class="inv-row"><span>스킬</span><div>${INV_STATUS_LABEL[INV_STATUS[k]]}</div></div>
+        <div class="inv-go">패턴 · 체크리스트 보기 →</div>
+      </a>`; }).join('')}</div>
+    <div class="inv-2col">
+      <article class="panel"><div class="panel-head"><h2>⚖️ 세 투자자 한눈에 비교</h2></div>
+        <table class="inv-cmp"><thead><tr><th></th>${INV_KEYS.map((k) => `<th style="color:${INVESTORS[k].color}">${INVESTORS[k].name}</th>`).join('')}</tr></thead><tbody>
+          <tr><th>스타일</th>${INV_KEYS.map((k) => `<td>${INVESTORS[k].style}</td>`).join('')}</tr>
+          <tr><th>보유 기간</th>${INV_KEYS.map((k) => `<td>${INVESTORS[k].horizon}</td>`).join('')}</tr>
+          <tr><th>먼저 보는 것</th><td>금리 · 유동성 · 산업 사이클</td><td>이동평균 정배열 · 실적 성장</td><td>추세 방향 · 신고가 돌파</td></tr>
+          <tr><th>손절</th><td>판단이 틀리면 즉시</td><td>최대 7~8%</td><td>약 10%</td></tr>
+          <tr><th>자동 점검 항목</th>${INV_KEYS.map((k) => `<td>${INVESTORS[k].checks.length}개</td>`).join('')}</tr>
+        </tbody></table>
+        ${rate ? `<p class="hint" style="margin-top:10px">🌐 오늘의 매크로 참고 · ${esc(rate.label)} <b class="num">${(+rate.price).toFixed(2)}%</b> <span class="${cls(rate.changePct)}">${arrow(rate.changePct)} ${sgn(rate.changePct)}</span> (드러켄밀러 조 분석용)</p>` : ''}
+      </article>
+      <article class="panel"><div class="panel-head"><h2>🧩 조별 스킬 산출물 양식</h2></div>
+        <ol class="inv-tpl">
+          <li><b>투자 철학 한 줄</b> — 이 사람은 무엇으로 돈을 버는가</li>
+          <li><b>매수 조건</b> — 언제 사는가 (숫자로 표현할 수 있게)</li>
+          <li><b>매도 · 손절 조건</b> — 언제 파는가, 얼마나 잃으면 끊는가</li>
+          <li><b>비중 조절</b> — 얼마나 사고, 언제 늘리는가</li>
+          <li><b>종목 체크리스트</b> — ① 사이트 데이터로 자동 확인 ② 사람이 판단</li>
+          <li><b>실제 사례 2~3개</b> — 대표 매매와 그때 조건이 어땠는지</li>
+        </ol>
+        <p class="hint">⑤번 중 ①은 이 사이트에 그대로 들어가 팀원 종목을 자동 점검해요. 지금 각 투자자 화면의 체크리스트는 <b>조 분석 전 임시 초안</b>이에요.</p>
+      </article>
+    </div>
+    <p class="hint inv-disc">※ 교육·연구용 팀 프로젝트입니다. 체크리스트 결과는 매수·매도 추천이 아니에요.</p>`;
+
+  for (const k of INV_KEYS) {
+    const v = INVESTORS[k], el = $(`#view-${v.view}`); if (!el) continue;
+    const rows = invEval(k);
+    el.innerHTML = `
+      <article class="panel inv-head" style="--ic:${v.color}">
+        <div class="inv-ic">${v.icon}</div>
+        <div class="inv-hd">
+          <div class="inv-nm"><b>${v.name}</b><small>${v.en}</small><span class="badge neutral">${INV_STATUS_LABEL[INV_STATUS[k]]}</span></div>
+          <div class="inv-style">${v.style} · 보유 기간 ${v.horizon}</div>
+          <p>${v.bio}</p>
+          <div class="inv-row"><span>담당 조</span><div>${invTeam(k)}</div></div>
+        </div>
+      </article>
+      <div class="inv-2col">
+        <article class="panel"><div class="panel-head"><h2>🧠 핵심 투자 패턴</h2><span class="hint">조 분석으로 보완 예정</span></div>
+          <ol class="inv-pat">${v.patterns.map(([a, b]) => `<li><b>${a}</b><span>${b}</span></li>`).join('')}</ol></article>
+        <article class="panel"><div class="panel-head"><h2>✅ 스킬 체크리스트 (초안)</h2></div>
+          <h4 class="sub-h">🤖 사이트 데이터로 자동 확인</h4>
+          <ul class="inv-ck">${v.checks.map(([l]) => `<li>${l}</li>`).join('')}</ul>
+          <h4 class="sub-h">🙋 조에서 판단할 항목</h4>
+          <ul class="inv-ck man">${v.manual.map((l) => `<li>${l}</li>`).join('')}</ul></article>
+      </div>
+      <article class="panel">
+        <div class="panel-head"><h2>🔬 ${esc(S.member ? `${S.member}님 종목` : '분석 중인 종목')}에 적용해 보기</h2><span class="hint">자동 확인 항목 기준 · 통과율 높은 순</span></div>
+        ${rows.length ? `<div class="tbl-wrap"><table class="inv-tbl"><thead><tr><th>종목</th>${v.checks.map(([l], i) => `<th title="${esc(l)}">${i + 1}</th>`).join('')}<th>통과</th></tr></thead><tbody>
+          ${rows.map((r) => `<tr><td><a href="#tech" data-goto="${esc(r.h.ticker)}"><b>${esc(r.h.name)}</b></a> <span class="tag tk">${esc(r.h.ticker)}</span></td>${r.res.map((v) => `<td>${invMark(v)}</td>`).join('')}
+            <td class="num"><b class="${r.known && r.pass / r.known >= 0.75 ? 'up' : ''}">${r.known ? `${r.pass}/${r.known}` : '데이터 대기'}</b></td></tr>`).join('')}
+        </tbody></table></div>
+        <p class="hint inv-legend">${v.checks.map(([l], i) => `<b>${i + 1}</b> ${l}`).join(' · ')}</p>` : `<p class="empty">${S.member ? '아직 종목이 없어요. 🔎 종목 검색에서 관심종목을 추가해 보세요.' : '맨 위 개요 탭에서 본인 이름을 고르면 내 종목에 적용돼요.'}</p>`}
+      </article>
+      <p class="hint inv-disc">※ 교육·연구용 팀 프로젝트입니다. 체크리스트 결과는 매수·매도 추천이 아니에요.</p>`;
+  }
+}
+document.addEventListener('click', (e) => {
+  const a = e.target.closest('.inv-tbl [data-goto]'); if (!a) return;
+  e.preventDefault(); goTo('tech', `t-${a.dataset.goto}`);
+});
+
 // ---------- 로드 ----------
 function renderAll() {
-  renderMemberBar(); renderHeader(); renderHome(); renderUpcoming(); renderCalendar(); renderHoldings(); renderTech(); renderScan(); renderFeedScope(); renderFeed(); renderHeat(); renderTiles(); renderIndustries(); renderBriefing(); renderFooter(); renderSearch();
+  renderMemberBar(); renderHeader(); renderHome(); renderUpcoming(); renderCalendar(); renderHoldings(); renderTech(); renderScan(); renderFeedScope(); renderFeed(); renderHeat(); renderTiles(); renderIndustries(); renderBriefing(); renderFooter(); renderSearch(); renderInvestors();
 }
 async function load() {
   const get = (f) => fetch(`data/${f}?t=${Date.now()}`).then((r) => (r.ok ? r.json() : null)).catch(() => null);
