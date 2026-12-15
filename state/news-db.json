@@ -48309,7 +48309,14 @@
       "publishedAt": "2026-12-15T15:34:03.000Z",
       "key": "h:PLTR",
       "collectedAt": "2026-12-15T15:54:02.969Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "positive",
+      "impact": "low",
+      "category": "수주·계약",
+      "summary": "Zeta Global과 Tealium 데이터 연동 확대, 팔란티어 AI 파트너십 강화",
+      "dupOf": "4a919735a167",
+      "event": null
     },
     "h:PLTR:a2347dffc664": {
       "id": "a2347dffc664",
@@ -48320,7 +48327,14 @@
       "publishedAt": "2026-12-15T15:09:00.000Z",
       "key": "h:PLTR",
       "collectedAt": "2026-12-15T15:54:02.969Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": false,
+      "sentiment": "neutral",
+      "impact": "low",
+      "category": "기타",
+      "summary": "정치 행사 참석 기사로 팔란티어 사업과 직접 관련 없음",
+      "dupOf": null,
+      "event": null
     },
     "h:PLTR:2d2c183ee5ba": {
       "id": "2d2c183ee5ba",
@@ -48331,7 +48345,14 @@
       "publishedAt": "2026-12-15T15:08:02.000Z",
       "key": "h:PLTR",
       "collectedAt": "2026-12-15T15:54:02.969Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "positive",
+      "impact": "low",
+      "category": "제품·기술",
+      "summary": "팔란티어 Foundry에 Tealium 데이터 연동 제공, 고객 확대 기대",
+      "dupOf": "4a919735a167",
+      "event": null
     },
     "h:PLTR:759c76161def": {
       "id": "759c76161def",
@@ -48342,7 +48363,14 @@
       "publishedAt": "2026-12-15T15:06:19.000Z",
       "key": "h:PLTR",
       "collectedAt": "2026-12-15T15:54:02.969Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "positive",
+      "impact": "low",
+      "category": "수주·계약",
+      "summary": "Zeta와 팔란티어 AI 파트너십 확대, Tealium 연동 포함",
+      "dupOf": "4a919735a167",
+      "event": null
     },
     "h:PLTR:4327e79487c6": {
       "id": "4327e79487c6",
@@ -48353,7 +48381,14 @@
       "publishedAt": "2026-12-15T14:34:46.000Z",
       "key": "h:PLTR",
       "collectedAt": "2026-12-15T15:54:02.969Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": false,
+      "sentiment": "neutral",
+      "impact": "low",
+      "category": "기타",
+      "summary": "백악관 연회장 기부 관련 정치 기사로 팔란티어와 무관",
+      "dupOf": null,
+      "event": null
     },
     "h:PLTR:0a92088afac0": {
       "id": "0a92088afac0",
@@ -48364,7 +48399,14 @@
       "publishedAt": "2026-12-15T14:11:58.000Z",
       "key": "h:PLTR",
       "collectedAt": "2026-12-15T15:54:02.969Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "positive",
+      "impact": "low",
+      "category": "수주·계약",
+      "summary": "Zeta와 팔란티어 파트너십에 Tealium 포함, 데이터 AI 협업 확대",
+      "dupOf": "4a919735a167",
+      "event": null
     },
     "h:PLTR:568c1d327ce0": {
       "id": "568c1d327ce0",
@@ -48375,7 +48417,14 @@
       "publishedAt": "2026-12-15T14:00:18.000Z",
       "key": "h:PLTR",
       "collectedAt": "2026-12-15T15:54:02.969Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": false,
+      "sentiment": "neutral",
+      "impact": "low",
+      "category": "기타",
+      "summary": "백악관 연회장 기부자 상원 조사 기사로 팔란티어와 무관",
+      "dupOf": null,
+      "event": null
     },
     "h:PLTR:309b052665fc": {
       "id": "309b052665fc",
@@ -48386,7 +48435,14 @@
       "publishedAt": "2026-12-15T13:49:00.000Z",
       "key": "h:PLTR",
       "collectedAt": "2026-12-15T15:54:02.969Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "positive",
+      "impact": "low",
+      "category": "실적",
+      "summary": "팔란티어 룰of40 점수 158%로 고성장 효율성 입증",
+      "dupOf": null,
+      "event": null
     },
     "h:PLTR:4a919735a167": {
       "id": "4a919735a167",
@@ -48397,7 +48453,14 @@
       "publishedAt": "2026-12-15T13:47:53.000Z",
       "key": "h:PLTR",
       "collectedAt": "2026-12-15T15:54:02.969Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "positive",
+      "impact": "medium",
+      "category": "수주·계약",
+      "summary": "Zeta·팔란티어 전략적 파트너십, Tealium 연동으로 고객 데이터 AI 확대",
+      "dupOf": null,
+      "event": null
     },
     "h:PLTR:f2d39ac0adc8": {
       "id": "f2d39ac0adc8",
@@ -48408,7 +48471,14 @@
       "publishedAt": "2026-12-15T13:30:00.000Z",
       "key": "h:PLTR",
       "collectedAt": "2026-12-15T15:54:02.969Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "positive",
+      "impact": "low",
+      "category": "수주·계약",
+      "summary": "Zeta의 팔란티어 파트너십 확대, Tealium 포함 발표",
+      "dupOf": "4a919735a167",
+      "event": null
     },
     "h:PLTR:3e464eb0234a": {
       "id": "3e464eb0234a",
@@ -48419,7 +48489,14 @@
       "publishedAt": "2026-12-15T13:15:00.000Z",
       "key": "h:PLTR",
       "collectedAt": "2026-12-15T15:54:02.969Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "neutral",
+      "impact": "low",
+      "category": "기타",
+      "summary": "G20에서 트럼프가 시진핑에게 카프 CEO를 소개한 소식",
+      "dupOf": null,
+      "event": null
     },
     "h:PLTR:39c6d74c0053": {
       "id": "39c6d74c0053",
@@ -48430,7 +48507,14 @@
       "publishedAt": "2026-12-15T13:00:08.000Z",
       "key": "h:PLTR",
       "collectedAt": "2026-12-15T15:54:02.969Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "neutral",
+      "impact": "low",
+      "category": "주가·수급",
+      "summary": "팔란티어 투자자 관심 증가, 일반 시황성 정보",
+      "dupOf": null,
+      "event": null
     },
     "h:PLTR:815d71f86714": {
       "id": "815d71f86714",
@@ -48441,7 +48525,14 @@
       "publishedAt": "2026-12-15T12:08:57.000Z",
       "key": "h:PLTR",
       "collectedAt": "2026-12-15T15:54:02.969Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "positive",
+      "impact": "low",
+      "category": "애널리스트",
+      "summary": "팔란티어에 증권사 매수 의견 2건 추가, AI 관심 재부각",
+      "dupOf": null,
+      "event": null
     },
     "h:PLTR:d79222b36a63": {
       "id": "d79222b36a63",
@@ -48452,7 +48543,14 @@
       "publishedAt": "2026-12-15T11:59:34.000Z",
       "key": "h:PLTR",
       "collectedAt": "2026-12-15T15:54:02.969Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "positive",
+      "impact": "medium",
+      "category": "수주·계약",
+      "summary": "안두릴·팔란티어·스페이스X, 혼합 무인함대 미 해군 계약 수주",
+      "dupOf": null,
+      "event": null
     },
     "h:PLTR:798aa4088f83": {
       "id": "798aa4088f83",
@@ -48551,7 +48649,14 @@
       "publishedAt": "2026-12-15T13:30:34.000Z",
       "key": "h:PLTR",
       "collectedAt": "2026-12-15T15:54:03.889Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": false,
+      "sentiment": "neutral",
+      "impact": "low",
+      "category": "기타",
+      "summary": "G20 정상 선물 관련 기사로 팔란티어 사업과 무관",
+      "dupOf": null,
+      "event": null
     },
     "h:PLTR:e9a1222fae32": {
       "id": "e9a1222fae32",
@@ -48562,7 +48667,14 @@
       "publishedAt": "2026-12-15T13:04:05.000Z",
       "key": "h:PLTR",
       "collectedAt": "2026-12-15T15:54:03.889Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "positive",
+      "impact": "low",
+      "category": "주가·수급",
+      "summary": "팔란티어 소버린 AI 기업 공략, 프리마켓 주가 상승",
+      "dupOf": null,
+      "event": null
     },
     "h:PLTR:6fe62d0dd7db": {
       "id": "6fe62d0dd7db",
@@ -48573,7 +48685,14 @@
       "publishedAt": "2026-12-15T12:30:00.000Z",
       "key": "h:PLTR",
       "collectedAt": "2026-12-15T15:54:03.889Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "positive",
+      "impact": "medium",
+      "category": "수주·계약",
+      "summary": "미 국방부 무인기 함대 통제 계약에 팔란티어 선정",
+      "dupOf": "d79222b36a63",
+      "event": null
     },
     "h:PLTR:57c729edcb7b": {
       "id": "57c729edcb7b",
@@ -48639,7 +48758,14 @@
       "publishedAt": "2026-12-15T13:15:31.000Z",
       "key": "h:MP",
       "collectedAt": "2026-12-15T15:54:04.836Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": false,
+      "sentiment": "neutral",
+      "impact": "low",
+      "category": "기타",
+      "summary": "희토류 기업 USA Rare Earth 기사로 MP머티리얼즈와 무관",
+      "dupOf": null,
+      "event": null
     },
     "h:MP:cdffb3fe47bc": {
       "id": "cdffb3fe47bc",
@@ -48672,7 +48798,14 @@
       "publishedAt": "2026-12-15T13:47:32.000Z",
       "key": "h:DLTR",
       "collectedAt": "2026-12-15T15:54:06.622Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": false,
+      "sentiment": "neutral",
+      "impact": "low",
+      "category": "애널리스트",
+      "summary": "Dollar General 목표가 조정 기사로 달러트리와 무관",
+      "dupOf": null,
+      "event": null
     },
     "h:DLTR:cce322df7da1": {
       "id": "cce322df7da1",
@@ -48683,7 +48816,14 @@
       "publishedAt": "2026-12-15T12:20:50.000Z",
       "key": "h:DLTR",
       "collectedAt": "2026-12-15T15:54:06.622Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": false,
+      "sentiment": "neutral",
+      "impact": "low",
+      "category": "기타",
+      "summary": "뉴욕 달러트리 매장 차량 충돌 사고 사건 기사",
+      "dupOf": null,
+      "event": null
     },
     "h:DLTR:2547af5f333e": {
       "id": "2547af5f333e",
@@ -48782,7 +48922,14 @@
       "publishedAt": "2026-12-15T15:48:10.000Z",
       "key": "h:NVDA",
       "collectedAt": "2026-12-15T15:54:10.409Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "negative",
+      "impact": "medium",
+      "category": "애널리스트",
+      "summary": "월가 목표가 하향 속 엔비디아 52주 신저가 경신, 투자심리 약화",
+      "dupOf": null,
+      "event": null
     },
     "h:NVDA:729ef6bb1a0c": {
       "id": "729ef6bb1a0c",
@@ -48793,7 +48940,14 @@
       "publishedAt": "2026-12-15T15:33:08.000Z",
       "key": "h:NVDA",
       "collectedAt": "2026-12-15T15:54:10.409Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "negative",
+      "impact": "low",
+      "category": "주가·수급",
+      "summary": "엔비디아 주가 부진으로 투자자 확신 시험대, 밸류에이션 정당화 논란",
+      "dupOf": null,
+      "event": null
     },
     "h:NVDA:13403ea2b6b7": {
       "id": "13403ea2b6b7",
@@ -48804,7 +48958,14 @@
       "publishedAt": "2026-12-15T15:20:47.000Z",
       "key": "h:NVDA",
       "collectedAt": "2026-12-15T15:54:10.409Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "negative",
+      "impact": "low",
+      "category": "주가·수급",
+      "summary": "황젠슨 랠리분 모두 반납한 엔비디아, 반등 전략 주목",
+      "dupOf": null,
+      "event": null
     },
     "h:NVDA:93a21f02f9b4": {
       "id": "93a21f02f9b4",
@@ -48815,7 +48976,14 @@
       "publishedAt": "2026-12-15T15:17:23.000Z",
       "key": "h:NVDA",
       "collectedAt": "2026-12-15T15:54:10.409Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "neutral",
+      "impact": "low",
+      "category": "기타",
+      "summary": "70세 투자자의 엔비디아 장기 매수 의견, 개인 관점 칼럼",
+      "dupOf": null,
+      "event": null
     },
     "h:NVDA:fea88284e508": {
       "id": "fea88284e508",
@@ -48826,7 +48994,14 @@
       "publishedAt": "2026-12-15T15:02:51.000Z",
       "key": "h:NVDA",
       "collectedAt": "2026-12-15T15:54:10.409Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "neutral",
+      "impact": "low",
+      "category": "경영·지배구조",
+      "summary": "젠슨 황 CEO 교체 가능성 언급, 엔비디아 24% 하락 배경",
+      "dupOf": null,
+      "event": null
     },
     "h:NVDA:a22fc138826c": {
       "id": "a22fc138826c",
@@ -48837,7 +49012,14 @@
       "publishedAt": "2026-12-15T14:50:02.000Z",
       "key": "h:NVDA",
       "collectedAt": "2026-12-15T15:54:10.409Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "positive",
+      "impact": "medium",
+      "category": "수주·계약",
+      "summary": "오라클 실적 호조가 AI 인프라 수요 확인, 엔비디아에 호재",
+      "dupOf": null,
+      "event": null
     },
     "h:NVDA:be84dff2f59d": {
       "id": "be84dff2f59d",
@@ -48848,7 +49030,14 @@
       "publishedAt": "2026-12-15T14:44:18.000Z",
       "key": "h:NVDA",
       "collectedAt": "2026-12-15T15:54:10.409Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "positive",
+      "impact": "low",
+      "category": "주가·수급",
+      "summary": "오라클 실적 상회로 반도체주 반등 시도, AI 거래 재개",
+      "dupOf": null,
+      "event": null
     },
     "h:NVDA:b43b00ef7be4": {
       "id": "b43b00ef7be4",
@@ -48859,7 +49048,14 @@
       "publishedAt": "2026-12-15T14:29:28.000Z",
       "key": "h:NVDA",
       "collectedAt": "2026-12-15T15:54:10.409Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "negative",
+      "impact": "medium",
+      "category": "규제·정책",
+      "summary": "12월 엔비디아 19% 하락, 중국 대응이 추가 악재 가능성",
+      "dupOf": null,
+      "event": null
     },
     "h:NVDA:16131a2b69a3": {
       "id": "16131a2b69a3",
@@ -48870,7 +49066,14 @@
       "publishedAt": "2026-12-15T14:27:00.000Z",
       "key": "h:NVDA",
       "collectedAt": "2026-12-15T15:54:10.409Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "negative",
+      "impact": "low",
+      "category": "애널리스트",
+      "summary": "크래머 발언, 월가가 엔비디아를 더 이상 신뢰하지 않는다는 평가",
+      "dupOf": null,
+      "event": null
     },
     "h:NVDA:b985d3c8c08e": {
       "id": "b985d3c8c08e",
@@ -48881,7 +49084,14 @@
       "publishedAt": "2026-12-15T14:15:37.000Z",
       "key": "h:NVDA",
       "collectedAt": "2026-12-15T15:54:10.409Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": false,
+      "sentiment": "neutral",
+      "impact": "low",
+      "category": "업황·거시",
+      "summary": "유럽 증시 조정과 물가 지표 대기 시황 기사",
+      "dupOf": null,
+      "event": null
     },
     "h:NVDA:aaa222272042": {
       "id": "aaa222272042",
@@ -48892,7 +49102,14 @@
       "publishedAt": "2026-12-15T14:01:40.000Z",
       "key": "h:NVDA",
       "collectedAt": "2026-12-15T15:54:10.409Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "neutral",
+      "impact": "low",
+      "category": "애널리스트",
+      "summary": "캐시 우드, 엔비디아 48% 하락 후 공격적 매매 행보",
+      "dupOf": null,
+      "event": null
     },
     "h:NVDA:7684964873eb": {
       "id": "7684964873eb",
@@ -48903,7 +49120,14 @@
       "publishedAt": "2026-12-15T13:53:29.000Z",
       "key": "h:NVDA",
       "collectedAt": "2026-12-15T15:54:10.409Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "negative",
+      "impact": "medium",
+      "category": "실적",
+      "summary": "고객사 미수금 810억 달러, 결제 지연 심화로 엔비디아 리스크 부각",
+      "dupOf": null,
+      "event": null
     },
     "h:NVDA:0be77cef18a4": {
       "id": "0be77cef18a4",
@@ -48914,7 +49138,14 @@
       "publishedAt": "2026-12-15T13:27:00.000Z",
       "key": "h:NVDA",
       "collectedAt": "2026-12-15T15:54:10.409Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "neutral",
+      "impact": "low",
+      "category": "주가·수급",
+      "summary": "엔비디아 52주 신저가, 매수 근거 5가지 제시",
+      "dupOf": null,
+      "event": null
     },
     "h:NVDA:96ec98bff2a6": {
       "id": "96ec98bff2a6",
@@ -48925,7 +49156,14 @@
       "publishedAt": "2026-12-15T13:26:00.000Z",
       "key": "h:NVDA",
       "collectedAt": "2026-12-15T15:54:10.409Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "negative",
+      "impact": "low",
+      "category": "경영·지배구조",
+      "summary": "젠슨 황 CEO 관련 조사 지속으로 엔비디아 주가 변동성 확대",
+      "dupOf": null,
+      "event": null
     },
     "h:NVDA:c99f5c3c31d2": {
       "id": "c99f5c3c31d2",
@@ -48936,7 +49174,14 @@
       "publishedAt": "2026-12-15T13:21:33.000Z",
       "key": "h:NVDA",
       "collectedAt": "2026-12-15T15:54:10.409Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "neutral",
+      "impact": "low",
+      "category": "주가·수급",
+      "summary": "화요일 엔비디아 주가 움직임 요인 점검 시황 기사",
+      "dupOf": null,
+      "event": null
     },
     "h:NVDA:6abcb7bbedea": {
       "id": "6abcb7bbedea",
@@ -48947,7 +49192,14 @@
       "publishedAt": "2026-12-15T13:03:11.000Z",
       "key": "h:NVDA",
       "collectedAt": "2026-12-15T15:54:10.409Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "negative",
+      "impact": "medium",
+      "category": "주가·수급",
+      "summary": "엔비디아 2025년 5월 이후 최저 종가, 황젠슨 복귀 상승분 반납",
+      "dupOf": null,
+      "event": null
     },
     "h:NVDA:0dd16c91982a": {
       "id": "0dd16c91982a",
@@ -48958,7 +49210,14 @@
       "publishedAt": "2026-12-15T13:00:09.000Z",
       "key": "h:NVDA",
       "collectedAt": "2026-12-15T15:54:10.409Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "neutral",
+      "impact": "low",
+      "category": "애널리스트",
+      "summary": "트렌드 종목 엔비디아 매수 여부를 묻는 일반 분석 기사",
+      "dupOf": null,
+      "event": null
     },
     "h:NVDA:72e9f543bc40": {
       "id": "72e9f543bc40",
@@ -48969,7 +49228,14 @@
       "publishedAt": "2026-12-15T12:43:00.000Z",
       "key": "h:NVDA",
       "collectedAt": "2026-12-15T15:54:10.409Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "neutral",
+      "impact": "low",
+      "category": "업황·거시",
+      "summary": "엔비디아 성장 속도 관련 분석 기사로 영향은 제한적",
+      "dupOf": null,
+      "event": null
     },
     "h:NVDA:9baba1f5d4f8": {
       "id": "9baba1f5d4f8",
@@ -48980,7 +49246,14 @@
       "publishedAt": "2026-12-15T12:40:57.000Z",
       "key": "h:NVDA",
       "collectedAt": "2026-12-15T15:54:10.409Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "negative",
+      "impact": "high",
+      "category": "규제·정책",
+      "summary": "엔비디아, 중국向 여러 AI칩 출하 중단 보도, 매출 리스크 확대",
+      "dupOf": null,
+      "event": null
     },
     "h:NVDA:f1575462f435": {
       "id": "f1575462f435",
@@ -48991,7 +49264,14 @@
       "publishedAt": "2026-12-15T12:37:00.000Z",
       "key": "h:NVDA",
       "collectedAt": "2026-12-15T15:54:10.409Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "neutral",
+      "impact": "low",
+      "category": "업황·거시",
+      "summary": "오라클 테스트 통과 후 앤트로픽이 다음 관심 대상이라는 분석",
+      "dupOf": null,
+      "event": null
     },
     "h:NVDA:cb05a2d0e24b": {
       "id": "cb05a2d0e24b",
@@ -49002,7 +49282,14 @@
       "publishedAt": "2026-12-15T12:17:52.000Z",
       "key": "h:NVDA",
       "collectedAt": "2026-12-15T15:54:10.409Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "negative",
+      "impact": "low",
+      "category": "주가·수급",
+      "summary": "브로드컴 강세 속 엔비디아 주간 약세, AI 리더십 이동 우려",
+      "dupOf": null,
+      "event": null
     },
     "h:NVDA:ca9a9987ecce": {
       "id": "ca9a9987ecce",
@@ -49013,7 +49300,14 @@
       "publishedAt": "2026-12-15T14:57:17.000Z",
       "key": "h:NVDA",
       "collectedAt": "2026-12-15T15:54:11.508Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "negative",
+      "impact": "medium",
+      "category": "규제·정책",
+      "summary": "중국 군 연계 기관의 엔비디아 칩 조달 시도 304건, 수출 규제 리스크",
+      "dupOf": null,
+      "event": null
     },
     "h:NVDA:369efd8f737f": {
       "id": "369efd8f737f",
@@ -49024,7 +49318,14 @@
       "publishedAt": "2026-12-15T12:51:02.000Z",
       "key": "h:NVDA",
       "collectedAt": "2026-12-15T15:54:11.508Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "neutral",
+      "impact": "medium",
+      "category": "수주·계약",
+      "summary": "엔비디아, 아마존에 GPU 대금 364일 결제 기한 제공 보도",
+      "dupOf": null,
+      "event": null
     },
     "h:NVDA:e396708a8cad": {
       "id": "e396708a8cad",
@@ -49035,7 +49336,14 @@
       "publishedAt": "2026-12-15T12:34:00.000Z",
       "key": "h:NVDA",
       "collectedAt": "2026-12-15T15:54:11.508Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "negative",
+      "impact": "medium",
+      "category": "업황·거시",
+      "summary": "골드만 컴퓨팅 부채 우려, Nscale 부실 시 AI 업계 추가 하락 경고",
+      "dupOf": null,
+      "event": null
     },
     "h:NVDA:30ced7d4465e": {
       "id": "30ced7d4465e",
@@ -49046,7 +49354,14 @@
       "publishedAt": "2026-12-15T11:42:03.000Z",
       "key": "h:NVDA",
       "collectedAt": "2026-12-15T15:54:11.508Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": false,
+      "sentiment": "neutral",
+      "impact": "low",
+      "category": "기타",
+      "summary": "중국 Lettall 전 회장 기소 기사로 엔비디아 사업과 무관",
+      "dupOf": null,
+      "event": null
     },
     "h:NVDA:0ca9277f91e4": {
       "id": "0ca9277f91e4",
@@ -49057,7 +49372,14 @@
       "publishedAt": "2026-12-15T11:37:19.000Z",
       "key": "h:NVDA",
       "collectedAt": "2026-12-15T15:54:11.508Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "negative",
+      "impact": "medium",
+      "category": "규제·정책",
+      "summary": "중국행 출하 중단으로 엔비디아 125달러 회복 여부 주목",
+      "dupOf": "9baba1f5d4f8",
+      "event": null
     },
     "h:NVDA:f04aa6f4e599": {
       "id": "f04aa6f4e599",
@@ -49145,7 +49467,14 @@
       "publishedAt": "2026-12-15T15:14:18.000Z",
       "key": "h:000660.KS",
       "collectedAt": "2026-12-15T15:54:12.576Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "neutral",
+      "impact": "medium",
+      "category": "업황·거시",
+      "summary": "삼성은 사고 SK는 짓는 AI 반도체 경쟁, 메모리 밖으로 확대",
+      "dupOf": null,
+      "event": null
     },
     "h:000660.KS:12acf2825cfc": {
       "id": "12acf2825cfc",
@@ -49156,7 +49485,14 @@
       "publishedAt": "2026-12-15T15:01:12.000Z",
       "key": "h:000660.KS",
       "collectedAt": "2026-12-15T15:54:12.576Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "neutral",
+      "impact": "medium",
+      "category": "실적",
+      "summary": "SK하이닉스 일본 공장 검토, 노동·원전 개혁과 맞물린 투자 변수",
+      "dupOf": null,
+      "event": null
     },
     "h:000660.KS:f88ebe1f8af2": {
       "id": "f88ebe1f8af2",
@@ -49167,7 +49503,14 @@
       "publishedAt": "2026-12-15T14:53:04.000Z",
       "key": "h:000660.KS",
       "collectedAt": "2026-12-15T15:54:12.576Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "positive",
+      "impact": "high",
+      "category": "수주·계약",
+      "summary": "SK하이닉스 DRAM·HBM 2029년까지 수요 확보, 실적 가시성 높음",
+      "dupOf": null,
+      "event": null
     },
     "h:000660.KS:2fef361be85e": {
       "id": "2fef361be85e",
@@ -49178,7 +49521,14 @@
       "publishedAt": "2026-12-15T14:51:00.000Z",
       "key": "h:000660.KS",
       "collectedAt": "2026-12-15T15:54:12.576Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "negative",
+      "impact": "low",
+      "category": "기타",
+      "summary": "용인 SK하이닉스 공사 현장 11시간 정전, 공정 차질 우려 제한적",
+      "dupOf": "e7eef777be4d",
+      "event": null
     },
     "h:000660.KS:3558e607bdbd": {
       "id": "3558e607bdbd",
@@ -49189,7 +49539,14 @@
       "publishedAt": "2026-12-15T14:44:56.000Z",
       "key": "h:000660.KS",
       "collectedAt": "2026-12-15T15:54:12.576Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "negative",
+      "impact": "medium",
+      "category": "주가·수급",
+      "summary": "자사주 매입 지지 종료 임박, SK하이닉스 8% 급락",
+      "dupOf": null,
+      "event": null
     },
     "h:000660.KS:a1dd94f51b85": {
       "id": "a1dd94f51b85",
@@ -49200,7 +49557,14 @@
       "publishedAt": "2026-12-15T14:25:02.000Z",
       "key": "h:000660.KS",
       "collectedAt": "2026-12-15T15:54:12.576Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "neutral",
+      "impact": "low",
+      "category": "애널리스트",
+      "summary": "삼성 저평가 원인은 자본 수익성 열위, SK하이닉스와 비교 분석",
+      "dupOf": null,
+      "event": null
     },
     "h:000660.KS:11662d0baaca": {
       "id": "11662d0baaca",
@@ -49211,7 +49575,14 @@
       "publishedAt": "2026-12-15T14:21:00.000Z",
       "key": "h:000660.KS",
       "collectedAt": "2026-12-15T15:54:12.576Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "negative",
+      "impact": "low",
+      "category": "업황·거시",
+      "summary": "Omdia, 2028년 DRAM 가격 하락 전망으로 메모리 업황 우려",
+      "dupOf": null,
+      "event": null
     },
     "h:000660.KS:44640386bd60": {
       "id": "44640386bd60",
@@ -49222,7 +49593,14 @@
       "publishedAt": "2026-12-15T12:30:00.000Z",
       "key": "h:000660.KS",
       "collectedAt": "2026-12-15T15:54:12.576Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "neutral",
+      "impact": "low",
+      "category": "업황·거시",
+      "summary": "삼성 AI 메모리 가속과 SK하이닉스 일본 진출 검토 비교",
+      "dupOf": null,
+      "event": null
     },
     "h:000660.KS:0a0ec6f7a3ce": {
       "id": "0a0ec6f7a3ce",
@@ -49233,7 +49611,14 @@
       "publishedAt": "2026-12-15T12:05:05.000Z",
       "key": "h:000660.KS",
       "collectedAt": "2026-12-15T15:54:12.576Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "negative",
+      "impact": "low",
+      "category": "기타",
+      "summary": "용인 SK하이닉스 현장 정전, 작업자 8명 구조",
+      "dupOf": "e7eef777be4d",
+      "event": null
     },
     "h:000660.KS:63cb9f5d0abe": {
       "id": "63cb9f5d0abe",
@@ -49244,7 +49629,14 @@
       "publishedAt": "2026-12-15T12:03:09.000Z",
       "key": "h:000660.KS",
       "collectedAt": "2026-12-15T15:54:12.576Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "neutral",
+      "impact": "low",
+      "category": "제품·기술",
+      "summary": "SK하이닉스, AI 플랫폼 중심으로 차세대 메모리 우위 추구",
+      "dupOf": null,
+      "event": null
     },
     "h:000660.KS:f9da9f18cea4": {
       "id": "f9da9f18cea4",
@@ -49255,7 +49647,14 @@
       "publishedAt": "2026-12-15T11:58:09.000Z",
       "key": "h:000660.KS",
       "collectedAt": "2026-12-15T15:54:12.576Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "negative",
+      "impact": "medium",
+      "category": "업황·거시",
+      "summary": "2028년 메모리 가격과 판매 경고, 마이크론·삼성·SK하이닉스 공통 리스크",
+      "dupOf": null,
+      "event": null
     },
     "h:000660.KS:dc6308d82a5c": {
       "id": "dc6308d82a5c",
@@ -49266,7 +49665,14 @@
       "publishedAt": "2026-12-15T11:52:00.000Z",
       "key": "h:000660.KS",
       "collectedAt": "2026-12-15T15:54:12.576Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": false,
+      "sentiment": "neutral",
+      "impact": "low",
+      "category": "기타",
+      "summary": "AP시스템 인수 기사로 SK하이닉스 사업과 직접 관련 없음",
+      "dupOf": null,
+      "event": null
     },
     "h:000660.KS:657709eb7800": {
       "id": "657709eb7800",
@@ -49277,7 +49683,14 @@
       "publishedAt": "2026-12-15T11:35:00.000Z",
       "key": "h:000660.KS",
       "collectedAt": "2026-12-15T15:54:12.576Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "negative",
+      "impact": "medium",
+      "category": "제품·기술",
+      "summary": "삼성, HBM4E 48GB 조기 양산 추진, SK하이닉스 기술 우위 약화 우려",
+      "dupOf": null,
+      "event": null
     },
     "h:000660.KS:0a49dfa7fdf9": {
       "id": "0a49dfa7fdf9",
@@ -49420,7 +49833,14 @@
       "publishedAt": "2026-12-15T14:51:00.000Z",
       "key": "h:000660.KS",
       "collectedAt": "2026-12-15T15:54:13.638Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "negative",
+      "impact": "medium",
+      "category": "기타",
+      "summary": "용인 반도체 건설 현장 정전 11시간, 공사 일정 리스크 부각",
+      "dupOf": null,
+      "event": null
     },
     "h:000660.KS:d12a797c07fe": {
       "id": "d12a797c07fe",
@@ -49431,7 +49851,14 @@
       "publishedAt": "2026-12-15T13:07:15.000Z",
       "key": "h:000660.KS",
       "collectedAt": "2026-12-15T15:54:13.638Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "neutral",
+      "impact": "low",
+      "category": "경영·지배구조",
+      "summary": "SK하이닉스 2027년 조직개편과 임원인사 단행",
+      "dupOf": null,
+      "event": null
     },
     "h:000660.KS:8a2dfec89dbf": {
       "id": "8a2dfec89dbf",
@@ -49453,7 +49880,14 @@
       "publishedAt": "2026-12-15T15:28:00.000Z",
       "key": "h:TSLA",
       "collectedAt": "2026-12-15T15:54:14.726Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "positive",
+      "impact": "medium",
+      "category": "규제·정책",
+      "summary": "유럽 자율주행 승인은 테슬라 FSD 해외 확장의 핵심 호재",
+      "dupOf": "fbea22aed49e",
+      "event": null
     },
     "h:TSLA:b87d8bcc44c7": {
       "id": "b87d8bcc44c7",
@@ -49464,7 +49898,14 @@
       "publishedAt": "2026-12-15T15:19:00.000Z",
       "key": "h:TSLA",
       "collectedAt": "2026-12-15T15:54:14.726Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "positive",
+      "impact": "medium",
+      "category": "규제·정책",
+      "summary": "EU 자율주행 소프트웨어 승인으로 테슬라 주가 상승",
+      "dupOf": "fbea22aed49e",
+      "event": null
     },
     "h:TSLA:a5eb97cdd17f": {
       "id": "a5eb97cdd17f",
@@ -49475,7 +49916,14 @@
       "publishedAt": "2026-12-15T15:01:10.000Z",
       "key": "h:TSLA",
       "collectedAt": "2026-12-15T15:54:14.726Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "positive",
+      "impact": "medium",
+      "category": "규제·정책",
+      "summary": "EU 자율주행 승인 소식에 테슬라 4% 상승",
+      "dupOf": "fbea22aed49e",
+      "event": null
     },
     "h:TSLA:26636a322b73": {
       "id": "26636a322b73",
@@ -49486,7 +49934,14 @@
       "publishedAt": "2026-12-15T14:55:00.000Z",
       "key": "h:TSLA",
       "collectedAt": "2026-12-15T15:54:14.726Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "positive",
+      "impact": "low",
+      "category": "규제·정책",
+      "summary": "EU 국가들의 자율주행 승인 투표로 테슬라 상승",
+      "dupOf": "fbea22aed49e",
+      "event": null
     },
     "h:TSLA:fbea22aed49e": {
       "id": "fbea22aed49e",
@@ -49497,7 +49952,14 @@
       "publishedAt": "2026-12-15T14:52:49.000Z",
       "key": "h:TSLA",
       "collectedAt": "2026-12-15T15:54:14.726Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "positive",
+      "impact": "high",
+      "category": "규제·정책",
+      "summary": "EU 자율주행 기술 승인, 테슬라 유럽 FSD 확대의 핵심 계기",
+      "dupOf": null,
+      "event": null
     },
     "h:TSLA:211753990c44": {
       "id": "211753990c44",
@@ -49508,7 +49970,14 @@
       "publishedAt": "2026-12-15T14:47:17.000Z",
       "key": "h:TSLA",
       "collectedAt": "2026-12-15T15:54:14.726Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "positive",
+      "impact": "low",
+      "category": "주가·수급",
+      "summary": "테슬라 12월 15일 시가 3.96% 상승, 단기 수급 개선",
+      "dupOf": null,
+      "event": null
     },
     "h:TSLA:cc12a74ad656": {
       "id": "cc12a74ad656",
@@ -49519,7 +49988,14 @@
       "publishedAt": "2026-12-15T14:46:00.000Z",
       "key": "h:TSLA",
       "collectedAt": "2026-12-15T15:54:14.726Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "positive",
+      "impact": "medium",
+      "category": "규제·정책",
+      "summary": "EU 자율주행 승인과 소프트웨어 확장 기대로 테슬라 상승",
+      "dupOf": "fbea22aed49e",
+      "event": null
     },
     "h:TSLA:ffcf4fd36952": {
       "id": "ffcf4fd36952",
@@ -49530,7 +50006,14 @@
       "publishedAt": "2026-12-15T13:51:46.000Z",
       "key": "h:TSLA",
       "collectedAt": "2026-12-15T15:54:14.726Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "positive",
+      "impact": "medium",
+      "category": "규제·정책",
+      "summary": "EU 27개국 전역 자율주행 승인, 테슬라 FSD 시장 확대",
+      "dupOf": "fbea22aed49e",
+      "event": null
     },
     "h:TSLA:13c2edf239ee": {
       "id": "13c2edf239ee",
@@ -49541,7 +50024,14 @@
       "publishedAt": "2026-12-15T13:45:00.000Z",
       "key": "h:TSLA",
       "collectedAt": "2026-12-15T15:54:14.726Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": false,
+      "sentiment": "neutral",
+      "impact": "low",
+      "category": "기타",
+      "summary": "애크먼의 우버 보유 기사로 테슬라와 직접 관련 없음",
+      "dupOf": null,
+      "event": null
     },
     "h:TSLA:2a9c9dfe60ce": {
       "id": "2a9c9dfe60ce",
@@ -49552,7 +50042,14 @@
       "publishedAt": "2026-12-15T13:38:17.000Z",
       "key": "h:TSLA",
       "collectedAt": "2026-12-15T15:54:14.726Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "positive",
+      "impact": "medium",
+      "category": "규제·정책",
+      "summary": "EU 자율주행 승인으로 테슬라 프리마켓 상승",
+      "dupOf": "fbea22aed49e",
+      "event": null
     },
     "h:TSLA:8e8b72bb7673": {
       "id": "8e8b72bb7673",
@@ -49563,7 +50060,14 @@
       "publishedAt": "2026-12-15T13:34:57.000Z",
       "key": "h:TSLA",
       "collectedAt": "2026-12-15T15:54:14.726Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "positive",
+      "impact": "medium",
+      "category": "규제·정책",
+      "summary": "EU 유럽 전역 자율주행 소프트웨어 승인에 테슬라 상승",
+      "dupOf": "fbea22aed49e",
+      "event": null
     },
     "h:TSLA:c5e35e5ae996": {
       "id": "c5e35e5ae996",
@@ -49574,7 +50078,14 @@
       "publishedAt": "2026-12-15T13:29:10.000Z",
       "key": "h:TSLA",
       "collectedAt": "2026-12-15T15:54:14.726Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "positive",
+      "impact": "low",
+      "category": "주가·수급",
+      "summary": "머스크, 테슬라 유지비 대폭 감소 언급, EU 승인과 함께 주가 상승",
+      "dupOf": "fbea22aed49e",
+      "event": null
     },
     "h:TSLA:b70ffa0905ad": {
       "id": "b70ffa0905ad",
@@ -49585,7 +50096,14 @@
       "publishedAt": "2026-12-15T13:29:00.000Z",
       "key": "h:TSLA",
       "collectedAt": "2026-12-15T15:54:14.726Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "positive",
+      "impact": "medium",
+      "category": "규제·정책",
+      "summary": "EU 자율주행 소프트웨어 승인에 테슬라 주가 상승",
+      "dupOf": "fbea22aed49e",
+      "event": null
     },
     "h:TSLA:ad3e1fde2833": {
       "id": "ad3e1fde2833",
@@ -49596,7 +50114,14 @@
       "publishedAt": "2026-12-15T13:13:46.000Z",
       "key": "h:TSLA",
       "collectedAt": "2026-12-15T15:54:14.726Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "neutral",
+      "impact": "low",
+      "category": "제품·기술",
+      "summary": "머스크, AI4 테슬라 로보택시 가능 발언, 사이버캡 역할 의문",
+      "dupOf": null,
+      "event": null
     },
     "h:TSLA:f8b5ab0ffc06": {
       "id": "f8b5ab0ffc06",
@@ -49607,7 +50132,14 @@
       "publishedAt": "2026-12-15T13:10:55.000Z",
       "key": "h:TSLA",
       "collectedAt": "2026-12-15T15:54:14.726Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "positive",
+      "impact": "low",
+      "category": "주가·수급",
+      "summary": "EU 자율주행 승인 소식에 테슬라 프리마켓 상승",
+      "dupOf": "fbea22aed49e",
+      "event": null
     },
     "h:TSLA:b53bd2381541": {
       "id": "b53bd2381541",
@@ -49618,7 +50150,14 @@
       "publishedAt": "2026-12-15T13:02:07.000Z",
       "key": "h:TSLA",
       "collectedAt": "2026-12-15T15:54:14.726Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": false,
+      "sentiment": "neutral",
+      "impact": "low",
+      "category": "주가·수급",
+      "summary": "프리마켓 주요 종목 목록 기사로 개별 영향 제한적",
+      "dupOf": null,
+      "event": null
     },
     "h:TSLA:c5f0dd5c9883": {
       "id": "c5f0dd5c9883",
@@ -49629,7 +50168,14 @@
       "publishedAt": "2026-12-15T12:59:02.000Z",
       "key": "h:TSLA",
       "collectedAt": "2026-12-15T15:54:14.726Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "positive",
+      "impact": "medium",
+      "category": "규제·정책",
+      "summary": "EU 자율주행 승인 표결 통과로 테슬라 주가 상승",
+      "dupOf": "fbea22aed49e",
+      "event": null
     },
     "h:TSLA:9231d8203ae9": {
       "id": "9231d8203ae9",
@@ -49640,7 +50186,14 @@
       "publishedAt": "2026-12-15T12:57:05.000Z",
       "key": "h:TSLA",
       "collectedAt": "2026-12-15T15:54:14.726Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "positive",
+      "impact": "medium",
+      "category": "규제·정책",
+      "summary": "테슬라 EU 전역 운전자 보조 시스템 출시 허용, 주가 영향 분석",
+      "dupOf": "fbea22aed49e",
+      "event": null
     },
     "h:TSLA:e75a6f4d421b": {
       "id": "e75a6f4d421b",
@@ -49651,7 +50204,14 @@
       "publishedAt": "2026-12-15T12:56:50.000Z",
       "key": "h:TSLA",
       "collectedAt": "2026-12-15T15:54:14.726Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "positive",
+      "impact": "medium",
+      "category": "규제·정책",
+      "summary": "EU 자율주행 확대 승인에 테슬라 2% 상승",
+      "dupOf": "fbea22aed49e",
+      "event": null
     },
     "h:TSLA:5e45565d3ec9": {
       "id": "5e45565d3ec9",
@@ -49662,7 +50222,14 @@
       "publishedAt": "2026-12-15T12:43:14.000Z",
       "key": "h:TSLA",
       "collectedAt": "2026-12-15T15:54:14.726Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "negative",
+      "impact": "low",
+      "category": "주가·수급",
+      "summary": "테슬라 15% 하락 등 테슬라와 스페이스X 투자 논쟁",
+      "dupOf": null,
+      "event": null
     },
     "h:TSLA:1aafc3fb2080": {
       "id": "1aafc3fb2080",
@@ -49673,7 +50240,14 @@
       "publishedAt": "2026-12-15T12:39:49.000Z",
       "key": "h:TSLA",
       "collectedAt": "2026-12-15T15:54:14.726Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "positive",
+      "impact": "medium",
+      "category": "규제·정책",
+      "summary": "EU 자율주행 승인 소식으로 테슬라 주가 상승",
+      "dupOf": "fbea22aed49e",
+      "event": null
     },
     "h:TSLA:c37539fa1cf1": {
       "id": "c37539fa1cf1",
@@ -49684,7 +50258,14 @@
       "publishedAt": "2026-12-15T12:37:17.000Z",
       "key": "h:TSLA",
       "collectedAt": "2026-12-15T15:54:14.726Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "positive",
+      "impact": "low",
+      "category": "제품·기술",
+      "summary": "테슬라 모델Y L 가격 인상, 경쟁사 인하 속 가격결정력 회복 신호",
+      "dupOf": null,
+      "event": null
     },
     "h:TSLA:12ccc5acddac": {
       "id": "12ccc5acddac",
@@ -49695,7 +50276,14 @@
       "publishedAt": "2026-12-15T12:26:24.000Z",
       "key": "h:TSLA",
       "collectedAt": "2026-12-15T15:54:14.726Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "positive",
+      "impact": "medium",
+      "category": "규제·정책",
+      "summary": "EU 자율주행 승인과 함께 테슬라 주가 상승",
+      "dupOf": "fbea22aed49e",
+      "event": null
     },
     "h:TSLA:8483a8eeac2b": {
       "id": "8483a8eeac2b",
@@ -49706,7 +50294,14 @@
       "publishedAt": "2026-12-15T15:16:05.000Z",
       "key": "h:TSLA",
       "collectedAt": "2026-12-15T15:54:15.801Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "positive",
+      "impact": "medium",
+      "category": "규제·정책",
+      "summary": "EU 전역 FSD 승인, 유럽판은 과속 허용 범위 제한 조건",
+      "dupOf": "fbea22aed49e",
+      "event": null
     },
     "h:TSLA:1ea51bf32497": {
       "id": "1ea51bf32497",
@@ -49717,7 +50312,14 @@
       "publishedAt": "2026-12-15T15:02:19.000Z",
       "key": "h:TSLA",
       "collectedAt": "2026-12-15T15:54:15.801Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": false,
+      "sentiment": "neutral",
+      "impact": "low",
+      "category": "기타",
+      "summary": "테슬라 차량 데이터 관리 연재물로 주가 영향 미미",
+      "dupOf": null,
+      "event": null
     },
     "h:TSLA:4df37029dc3f": {
       "id": "4df37029dc3f",
@@ -49728,7 +50330,14 @@
       "publishedAt": "2026-12-15T15:00:00.000Z",
       "key": "h:TSLA",
       "collectedAt": "2026-12-15T15:54:15.801Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "neutral",
+      "impact": "low",
+      "category": "주가·수급",
+      "summary": "뉴욕증시 급등락 속 테슬라 상승, 엔비디아 약세 시황",
+      "dupOf": null,
+      "event": null
     },
     "h:TSLA:2b0730a01e26": {
       "id": "2b0730a01e26",
@@ -49739,7 +50348,14 @@
       "publishedAt": "2026-12-15T13:55:51.000Z",
       "key": "h:TSLA",
       "collectedAt": "2026-12-15T15:54:15.801Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": false,
+      "sentiment": "neutral",
+      "impact": "low",
+      "category": "기타",
+      "summary": "GM의 자율주행 인사 기사로 테슬라 사업 영향 없음",
+      "dupOf": null,
+      "event": null
     },
     "h:TSLA:54fbb3f86c9a": {
       "id": "54fbb3f86c9a",
@@ -49750,7 +50366,14 @@
       "publishedAt": "2026-12-15T13:49:09.000Z",
       "key": "h:TSLA",
       "collectedAt": "2026-12-15T15:54:15.801Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "positive",
+      "impact": "medium",
+      "category": "규제·정책",
+      "summary": "EU 자율주행 승인안 통과로 테슬라 27개국 확대 가능",
+      "dupOf": "fbea22aed49e",
+      "event": null
     },
     "h:TSLA:691a77cd21a3": {
       "id": "691a77cd21a3",
@@ -49761,7 +50384,14 @@
       "publishedAt": "2026-12-15T13:33:00.000Z",
       "key": "h:TSLA",
       "collectedAt": "2026-12-15T15:54:15.801Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "neutral",
+      "impact": "low",
+      "category": "주가·수급",
+      "summary": "개장 전 특징주로 오라클·테슬라 상승, 시장 수급 흐름 참고",
+      "dupOf": null,
+      "event": null
     },
     "h:INTC:0f4768931059": {
       "id": "0f4768931059",
@@ -49772,7 +50402,14 @@
       "publishedAt": "2026-12-15T14:48:07.000Z",
       "key": "h:INTC",
       "collectedAt": "2026-12-15T15:54:16.816Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": false,
+      "sentiment": "neutral",
+      "impact": "low",
+      "category": "업황·거시",
+      "summary": "미국 증시 상승 시황 기사로 인텔 개별 영향 제한적",
+      "dupOf": null,
+      "event": null
     },
     "h:INTC:4879570a7f20": {
       "id": "4879570a7f20",
@@ -49783,7 +50420,14 @@
       "publishedAt": "2026-12-15T14:47:00.000Z",
       "key": "h:INTC",
       "collectedAt": "2026-12-15T15:54:16.816Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "neutral",
+      "impact": "medium",
+      "category": "경영·지배구조",
+      "summary": "인텔 파운드리 사업 성공은 TSMC 추월이 필수는 아니라는 분석",
+      "dupOf": null,
+      "event": null
     },
     "h:INTC:0fad4a1b6099": {
       "id": "0fad4a1b6099",
@@ -49794,7 +50438,14 @@
       "publishedAt": "2026-12-15T14:15:46.000Z",
       "key": "h:INTC",
       "collectedAt": "2026-12-15T15:54:16.816Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "positive",
+      "impact": "medium",
+      "category": "수주·계약",
+      "summary": "인텔, 수요가 공급을 앞선다고 밝혀 실적 개선 기대 확대",
+      "dupOf": null,
+      "event": null
     },
     "h:INTC:0b5ca2f8d261": {
       "id": "0b5ca2f8d261",
@@ -49805,7 +50456,14 @@
       "publishedAt": "2026-12-15T12:30:02.000Z",
       "key": "h:INTC",
       "collectedAt": "2026-12-15T15:54:16.816Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": false,
+      "sentiment": "neutral",
+      "impact": "low",
+      "category": "기타",
+      "summary": "마이크론과 인텔 비교 기사로 개별 실적 영향 제한적",
+      "dupOf": null,
+      "event": null
     },
     "h:INTC:2335bf618158": {
       "id": "2335bf618158",
@@ -49816,7 +50474,14 @@
       "publishedAt": "2026-12-15T12:12:25.000Z",
       "key": "h:INTC",
       "collectedAt": "2026-12-15T15:54:16.816Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "positive",
+      "impact": "low",
+      "category": "애널리스트",
+      "summary": "현금흐름 기준 인텔 주가 저평가 가능성 제기",
+      "dupOf": null,
+      "event": null
     },
     "h:INTC:feb4ad3c38d6": {
       "id": "feb4ad3c38d6",
@@ -49827,7 +50492,14 @@
       "publishedAt": "2026-12-15T11:38:55.000Z",
       "key": "h:INTC",
       "collectedAt": "2026-12-15T15:54:16.816Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": false,
+      "sentiment": "neutral",
+      "impact": "low",
+      "category": "업황·거시",
+      "summary": "나스닥 강보합 시황 기사로 인텔 개별 영향 낮음",
+      "dupOf": null,
+      "event": null
     },
     "h:INTC:b75a05b7821f": {
       "id": "b75a05b7821f",
@@ -49904,7 +50576,14 @@
       "publishedAt": "2026-12-15T13:02:30.000Z",
       "key": "h:INTC",
       "collectedAt": "2026-12-15T15:54:17.809Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "positive",
+      "impact": "low",
+      "category": "제품·기술",
+      "summary": "인텔, AI 추론에서 CPU와 GPU 1대1 비율 언급",
+      "dupOf": null,
+      "event": null
     },
     "h:INTC:0d185b73fd42": {
       "id": "0d185b73fd42",
@@ -49915,7 +50594,14 @@
       "publishedAt": "2026-12-15T12:12:25.000Z",
       "key": "h:INTC",
       "collectedAt": "2026-12-15T15:54:17.809Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "positive",
+      "impact": "low",
+      "category": "애널리스트",
+      "summary": "현금흐름 기준 인텔 주가 저평가 가능성 제기",
+      "dupOf": "2335bf618158",
+      "event": null
     },
     "h:INTC:bcd3eab618e6": {
       "id": "bcd3eab618e6",
@@ -49992,7 +50678,14 @@
       "publishedAt": "2026-12-15T15:11:15.000Z",
       "key": "h:FSLR",
       "collectedAt": "2026-12-15T15:54:18.696Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": false,
+      "sentiment": "neutral",
+      "impact": "low",
+      "category": "기타",
+      "summary": "청정에너지 종목 비교 기사로 개별 종목 실적 영향 낮음",
+      "dupOf": null,
+      "event": null
     },
     "h:005930.KS:016f7069865d": {
       "id": "016f7069865d",
@@ -50003,7 +50696,14 @@
       "publishedAt": "2026-12-15T12:30:59.000Z",
       "key": "h:005930.KS",
       "collectedAt": "2026-12-15T15:54:21.471Z",
-      "analyzed": false
+      "analyzed": true,
+      "relevant": true,
+      "sentiment": "positive",
+      "impact": "low",
+      "category": "애널리스트",
+      "summary": "맥쿼리, 삼성전자와 SK하이닉스 목표가 상향 제시",
+      "dupOf": null,
+      "event": null
     },
     "h:005930.KS:a2d51ddff74d": {
       "id": "a2d51ddff74d",
