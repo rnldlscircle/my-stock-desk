@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T07:05:30.030Z",
+  "updatedAt": "2026-12-18T13:31:42.874Z",
   "holdings": [
     {
       "ticker": "PLTR",
@@ -231,10 +231,10 @@
   "model": "분류 haiku-5-5 · 산업요약 haiku-5-5 · 브리핑 opus-5-5",
   "usage": {
     "2026-12": {
-      "calls": 81,
-      "inputTokens": 635950,
-      "outputTokens": 491127,
-      "usd": 2.2934
+      "calls": 84,
+      "inputTokens": 662092,
+      "outputTokens": 506779,
+      "usd": 2.4044
     }
   }
 }
