@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T13:31:14.278Z",
+  "updatedAt": "2026-12-18T16:29:08.182Z",
   "events": [
     {
       "id": "2024-08-07-INTC-dividend-43",
@@ -118,6 +118,19 @@
       "type": "earnings",
       "title": "First Solar 4Q2025 실적",
       "detail": "EPS $4.84 vs 예상 $5.17 (서프라이즈 -6.3%)",
+      "result": "miss",
+      "estimate": false,
+      "source": "Yahoo"
+    },
+    {
+      "id": "2026-02-25-207940.KS-earnings-63",
+      "typeName": "실적 발표",
+      "date": "2026-02-25",
+      "time": "18:14",
+      "ticker": "207940.KS",
+      "type": "earnings",
+      "title": "삼바 4Q2025 실적",
+      "detail": "EPS $8723.00 vs 예상 $11382.97 (서프라이즈 -23.4%)",
       "result": "miss",
       "estimate": false,
       "source": "Yahoo"
@@ -279,6 +292,19 @@
       "source": "Yahoo"
     },
     {
+      "id": "2026-05-15-207940.KS-earnings-64",
+      "typeName": "실적 발표",
+      "date": "2026-05-15",
+      "time": "16:11",
+      "ticker": "207940.KS",
+      "type": "earnings",
+      "title": "삼바 1Q2026 실적",
+      "detail": "EPS $10148.00 vs 예상 $9544.89 (서프라이즈 +6.3%)",
+      "result": "beat",
+      "estimate": false,
+      "source": "Yahoo"
+    },
+    {
       "id": "2026-05-15-006400.KS-earnings-58",
       "typeName": "실적 발표",
       "date": "2026-05-15",
@@ -313,6 +339,19 @@
       "type": "earnings",
       "title": "달러트리 1Q2026 실적",
       "detail": "EPS $1.74 vs 예상 $1.54 (서프라이즈 +12.9%)",
+      "result": "beat",
+      "estimate": false,
+      "source": "Yahoo"
+    },
+    {
+      "id": "2026-06-24-CBRS-earnings-68",
+      "typeName": "실적 발표",
+      "date": "2026-06-24",
+      "time": "05:43",
+      "ticker": "CBRS",
+      "type": "earnings",
+      "title": "Cerebras Systems 1Q2026 실적",
+      "detail": "EPS -$0.04 vs 예상 -$0.15 (서프라이즈 +74.0%)",
       "result": "beat",
       "estimate": false,
       "source": "Yahoo"
@@ -417,6 +456,32 @@
       "type": "earnings",
       "title": "MP머티리얼즈 2Q2026 실적",
       "detail": "EPS -$0.01 vs 예상 -$0.00 (서프라이즈 -173.2%)",
+      "result": "miss",
+      "estimate": false,
+      "source": "Yahoo"
+    },
+    {
+      "id": "2026-08-13-CBRS-earnings-69",
+      "typeName": "실적 발표",
+      "date": "2026-08-13",
+      "time": "05:09",
+      "ticker": "CBRS",
+      "type": "earnings",
+      "title": "Cerebras Systems 2Q2026 실적",
+      "detail": "EPS -$0.05 vs 예상 -$0.18 (서프라이즈 +74.6%)",
+      "result": "beat",
+      "estimate": false,
+      "source": "Yahoo"
+    },
+    {
+      "id": "2026-08-14-207940.KS-earnings-65",
+      "typeName": "실적 발표",
+      "date": "2026-08-14",
+      "time": "16:37",
+      "ticker": "207940.KS",
+      "type": "earnings",
+      "title": "삼바 2Q2026 실적",
+      "detail": "EPS $9314.00 vs 예상 $9873.53 (서프라이즈 -5.7%)",
       "result": "miss",
       "estimate": false,
       "source": "Yahoo"
@@ -562,6 +627,32 @@
       "source": "Yahoo"
     },
     {
+      "id": "2026-11-13-CBRS-earnings-70",
+      "typeName": "실적 발표",
+      "date": "2026-11-13",
+      "time": "06:05",
+      "ticker": "CBRS",
+      "type": "earnings",
+      "title": "Cerebras Systems 3Q2026 실적",
+      "detail": "EPS $0.12 vs 예상 -$0.14 (서프라이즈 +187.0%)",
+      "result": "beat",
+      "estimate": false,
+      "source": "Yahoo"
+    },
+    {
+      "id": "2026-11-16-207940.KS-earnings-66",
+      "typeName": "실적 발표",
+      "date": "2026-11-16",
+      "time": "16:34",
+      "ticker": "207940.KS",
+      "type": "earnings",
+      "title": "삼바 3Q2026 실적",
+      "detail": "EPS $8458.00 vs 예상 $9799.29 (서프라이즈 -13.7%)",
+      "result": "miss",
+      "estimate": false,
+      "source": "Yahoo"
+    },
+    {
       "id": "2026-11-16-006400.KS-earnings-60",
       "typeName": "실적 발표",
       "date": "2026-11-16",
@@ -634,7 +725,7 @@
       "source": "Yahoo"
     },
     {
-      "id": "2026-12-10-m-macro-68",
+      "id": "2026-12-10-m-macro-77",
       "typeName": "매크로",
       "date": "2026-12-10",
       "time": "04:00",
@@ -646,7 +737,7 @@
       "source": "매크로"
     },
     {
-      "id": "2026-12-15-TSLA-event-64",
+      "id": "2026-12-15-TSLA-event-73",
       "typeName": "기업 행사",
       "date": "2026-12-15",
       "ticker": "TSLA",
@@ -658,7 +749,7 @@
       "addedAt": "2026-12-09T21:56:44.390Z"
     },
     {
-      "id": "2026-12-15-TSLA-earnings-66",
+      "id": "2026-12-15-TSLA-earnings-75",
       "typeName": "실적 발표",
       "date": "2026-12-15",
       "ticker": "TSLA",
@@ -670,7 +761,7 @@
       "addedAt": "2026-12-11T21:19:33.683Z"
     },
     {
-      "id": "2026-12-15-000660.KS-other-67",
+      "id": "2026-12-15-000660.KS-other-76",
       "typeName": "기타",
       "date": "2026-12-15",
       "ticker": "000660.KS",
@@ -682,7 +773,7 @@
       "addedAt": "2026-12-12T11:42:22.798Z"
     },
     {
-      "id": "2026-12-18-000660.KS-other-65",
+      "id": "2026-12-18-000660.KS-other-74",
       "typeName": "기타",
       "date": "2026-12-18",
       "ticker": "000660.KS",
@@ -704,7 +795,7 @@
       "source": "Yahoo"
     },
     {
-      "id": "2027-01-06-000660.KS-event-63",
+      "id": "2027-01-06-000660.KS-event-72",
       "typeName": "기업 행사",
       "date": "2027-01-06",
       "ticker": "000660.KS",
@@ -714,6 +805,18 @@
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ESDQ2RjJiVHJBZUJfLUI3UWNWOGpTNGplT0k3Wk1ZbjlHQXN1a25ucWsxWUEtMmY0aDBlZDdRWmlaRnJYeGNSeVRMUXNVQ1BRNjNBdmZZSQ?oc=5",
       "source": "뉴스 추출",
       "addedAt": "2026-12-09T07:20:04.000Z"
+    },
+    {
+      "id": "2027-01-20-207940.KS-earnings-62",
+      "typeName": "실적 발표",
+      "date": "2027-01-20",
+      "time": null,
+      "ticker": "207940.KS",
+      "type": "earnings",
+      "title": "삼바 4Q2026 실적 발표",
+      "detail": "날짜 추정(회사 미확정) · EPS 예상 $10195.26 ($9302.47~$10589.59) · 매출 예상 $1530.09B",
+      "estimate": true,
+      "source": "Yahoo"
     },
     {
       "id": "2027-01-27-000660.KS-earnings-27",
@@ -848,7 +951,7 @@
       "source": "Yahoo"
     },
     {
-      "id": "2027-03-15-AMPX-earnings-62",
+      "id": "2027-03-15-AMPX-earnings-71",
       "typeName": "실적 발표",
       "date": "2027-03-15",
       "ticker": "AMPX",
@@ -858,6 +961,18 @@
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZUxCZkszN2VDdVNmZ0JXTGxISGZTc2ZGRVpZSlFnYWlxdDQ1aGZ4cGxIRHM4ZnhJUnBIMDdMdGhfaUNEdEhZaDM4M1E4akFzbk5ib3FRVTNhcjZWaW5fSDh4R3VEd0Vhdk50V2pnUmlwSzRQcC03elMtMUNmNFNWYkRUU2t2eU50TW5JcDE5MGt1RTdJOTFjb0s5UGpjZ1dqVDZaNVR3YWRzSkNmWTQ2c296anB1SjA1enpV?oc=5",
       "source": "뉴스 추출",
       "addedAt": "2026-12-08T22:03:34.902Z"
+    },
+    {
+      "id": "2027-03-19-CBRS-earnings-67",
+      "typeName": "실적 발표",
+      "date": "2027-03-19",
+      "time": null,
+      "ticker": "CBRS",
+      "type": "earnings",
+      "title": "Cerebras Systems 4Q2026 실적 발표",
+      "detail": "날짜 추정(회사 미확정) · EPS 예상 $0.07 (-$0.06~$0.22) · 매출 예상 $320.4M",
+      "estimate": true,
+      "source": "Yahoo"
     }
   ]
 }

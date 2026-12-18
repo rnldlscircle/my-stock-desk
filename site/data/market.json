@@ -1,22 +1,18 @@
 {
-  "updatedAt": "2026-12-18T13:29:45.122Z",
+  "updatedAt": "2026-12-18T16:27:38.812Z",
   "overview": [
     {
       "symbol": "^GSPC",
       "label": "S&P 500",
       "region": "us",
       "name": "S&P 500",
-      "price": 7196.6,
-      "changePct": 3.19,
-      "weekPct": 2.13,
-      "monthPct": -1.73,
-      "marketState": "PRE",
+      "price": 7292.17,
+      "changePct": 1.33,
+      "weekPct": 3.2,
+      "monthPct": 1.62,
+      "marketState": "REGULAR",
       "currency": "USD",
       "spark": [
-        {
-          "d": "2026-11-05",
-          "c": 7353.73
-        },
         {
           "d": "2026-11-06",
           "c": 7376.8599
@@ -132,33 +128,42 @@
         {
           "d": "2026-12-17",
           "c": 7196.6001
+        },
+        {
+          "d": "2026-12-18",
+          "c": 7292.1699
         }
       ],
       "tech": {
-        "ma20": 7187.86,
-        "ma50": 7448.3,
-        "ma200": 7377.06,
-        "vsMa20": 0.12,
-        "vsMa50": -3.38,
-        "vsMa200": -2.45,
-        "rsi": 47.61,
+        "ma20": 7193.67,
+        "ma50": 7438.84,
+        "ma200": 7379.37,
+        "vsMa20": 1.37,
+        "vsMa50": -1.97,
+        "vsMa200": -1.18,
+        "rsi": 51.61,
         "macd": {
-          "line": -112.3,
-          "signal": -103.7,
-          "hist": -8.59
+          "line": -91.26,
+          "signal": -101.22,
+          "hist": 9.96
         },
         "high52": 7818.93,
         "low52": 6343.72,
-        "pos52": 58,
-        "offHigh": -7.96,
-        "volRatio": 1.07,
-        "atr": 135.35,
-        "atrPct": 1.88,
-        "moveVsAtr": 1.7,
-        "upDownVol": 1,
-        "score": -2,
-        "trend": "down",
-        "signals": [],
+        "pos52": 64,
+        "offHigh": -6.74,
+        "volRatio": 0.23,
+        "atr": 133.67,
+        "atrPct": 1.83,
+        "moveVsAtr": 0.73,
+        "upDownVol": 1.14,
+        "score": 0,
+        "trend": "side",
+        "signals": [
+          {
+            "type": "pos",
+            "text": "MACD 시그널 상향 돌파 (오늘)"
+          }
+        ],
         "freshCross": null
       }
     },
@@ -167,17 +172,13 @@
       "label": "나스닥",
       "region": "us",
       "name": "NASDAQ Composite",
-      "price": 24420.176,
-      "changePct": 4.14,
-      "weekPct": 4.65,
-      "monthPct": -0.04,
-      "marketState": "PRE",
+      "price": 24722.033,
+      "changePct": 1.24,
+      "weekPct": 4.81,
+      "monthPct": 3.53,
+      "marketState": "REGULAR",
       "currency": "USD",
       "spark": [
-        {
-          "d": "2026-11-05",
-          "c": 24315
-        },
         {
           "d": "2026-11-06",
           "c": 24579.4297
@@ -293,40 +294,44 @@
         {
           "d": "2026-12-17",
           "c": 24420.1797
+        },
+        {
+          "d": "2026-12-18",
+          "c": 24722.0332
         }
       ],
       "tech": {
-        "ma20": 23904.25,
-        "ma50": 25074.1,
-        "ma200": 25261.67,
-        "vsMa20": 2.16,
-        "vsMa50": -2.61,
-        "vsMa200": -3.33,
-        "rsi": 51.72,
+        "ma20": 23946.4,
+        "ma50": 25024.68,
+        "ma200": 25271.54,
+        "vsMa20": 3.24,
+        "vsMa50": -1.21,
+        "vsMa200": -2.17,
+        "rsi": 54.35,
         "macd": {
-          "line": -371.58,
-          "signal": -421.27,
-          "hist": 49.69
+          "line": -273.72,
+          "signal": -391.76,
+          "hist": 118.04
         },
         "high52": 27599.79,
         "low52": 20794.64,
-        "pos52": 53,
-        "offHigh": -11.52,
-        "volRatio": 1,
-        "atr": 607.48,
-        "atrPct": 2.49,
-        "moveVsAtr": 1.66,
-        "upDownVol": 1,
+        "pos52": 58,
+        "offHigh": -10.43,
+        "volRatio": 0.36,
+        "atr": 594.49,
+        "atrPct": 2.4,
+        "moveVsAtr": 0.52,
+        "upDownVol": 1.16,
         "score": -2,
         "trend": "down",
         "signals": [
           {
             "type": "neg",
-            "text": "데드크로스 50·200일선 (2거래일 전)"
+            "text": "데드크로스 50·200일선 (3거래일 전)"
           },
           {
             "type": "pos",
-            "text": "MACD 시그널 상향 돌파 (오늘)"
+            "text": "MACD 시그널 상향 돌파 (1거래일 전)"
           }
         ],
         "freshCross": null
@@ -337,17 +342,13 @@
       "label": "필라델피아 반도체",
       "region": "us",
       "name": "PHLX Semiconductor",
-      "price": 10180.034,
-      "changePct": 8.65,
-      "weekPct": 15.75,
-      "monthPct": 5.46,
-      "marketState": "PRE",
+      "price": 10030.131,
+      "changePct": -1.47,
+      "weekPct": 9.41,
+      "monthPct": 6.48,
+      "marketState": "REGULAR",
       "currency": "USD",
       "spark": [
-        {
-          "d": "2026-11-05",
-          "c": 9011.1396
-        },
         {
           "d": "2026-11-06",
           "c": 9390.25
@@ -463,36 +464,40 @@
         {
           "d": "2026-12-17",
           "c": 10180.0303
+        },
+        {
+          "d": "2026-12-18",
+          "c": 10030.1309
         }
       ],
       "tech": {
-        "ma20": 9245.84,
-        "ma50": 10215.8,
-        "ma200": 11022.95,
-        "vsMa20": 10.1,
-        "vsMa50": -0.35,
-        "vsMa200": -7.65,
-        "rsi": 55.9,
+        "ma20": 9276.36,
+        "ma50": 10163.93,
+        "ma200": 11033.99,
+        "vsMa20": 8.13,
+        "vsMa50": -1.32,
+        "vsMa200": -9.1,
+        "rsi": 54.32,
         "macd": {
-          "line": -218.18,
-          "signal": -343.35,
-          "hist": 125.17
+          "line": -146.4,
+          "signal": -303.96,
+          "hist": 157.55
         },
         "high52": 14634.72,
-        "low52": 6695.31,
-        "pos52": 44,
-        "offHigh": -30.44,
+        "low52": 6863.63,
+        "pos52": 41,
+        "offHigh": -31.46,
         "volRatio": null,
-        "atr": 553.18,
-        "atrPct": 5.43,
-        "moveVsAtr": 1.59,
+        "atr": 537.63,
+        "atrPct": 5.36,
+        "moveVsAtr": 0.27,
         "upDownVol": null,
         "score": -2,
         "trend": "down",
         "signals": [
           {
             "type": "neg",
-            "text": "데드크로스 50·200일선 (10거래일 전)"
+            "text": "데드크로스 50·200일선 (11거래일 전)"
           }
         ],
         "freshCross": null
@@ -505,11 +510,15 @@
       "name": "KOSPI Composite Index",
       "price": 5150.48,
       "changePct": -0.06,
-      "weekPct": 1.7,
-      "monthPct": 5.76,
-      "marketState": "POSTPOST",
+      "weekPct": -3.75,
+      "monthPct": 0.25,
+      "marketState": "CLOSED",
       "currency": "KRW",
       "spark": [
+        {
+          "d": "2026-11-06",
+          "c": 5059.6899
+        },
         {
           "d": "2026-11-09",
           "c": 5018.8501
@@ -625,34 +634,30 @@
         {
           "d": "2026-12-17",
           "c": 5153.6602
-        },
-        {
-          "d": "2026-12-18",
-          "c": 5150.48
         }
       ],
       "tech": {
-        "ma20": 5118.36,
-        "ma50": 5359.86,
-        "ma200": 6490.55,
-        "vsMa20": 0.63,
-        "vsMa50": -3.91,
-        "vsMa200": -20.65,
+        "ma20": 5104.17,
+        "ma50": 5389.3,
+        "ma200": 6496.32,
+        "vsMa20": 0.91,
+        "vsMa50": -4.43,
+        "vsMa200": -20.72,
         "rsi": 47.71,
         "macd": {
-          "line": -67.68,
-          "signal": -85.17,
-          "hist": 17.48
+          "line": -73.43,
+          "signal": -89.59,
+          "hist": 16.16
         },
         "high52": 9114.55,
         "low52": 3994.51,
         "pos52": 23,
         "offHigh": -43.49,
-        "volRatio": 1.01,
-        "atr": 218.9,
-        "atrPct": 4.25,
+        "volRatio": 0.94,
+        "atr": 226.3,
+        "atrPct": 4.39,
         "moveVsAtr": 0.01,
-        "upDownVol": 1.56,
+        "upDownVol": 1.58,
         "score": -2,
         "trend": "down",
         "signals": [],
@@ -666,11 +671,15 @@
       "name": "Kosdaq Composite Index",
       "price": 746.92,
       "changePct": 0.47,
-      "weekPct": 5.52,
-      "monthPct": 15.68,
-      "marketState": "POSTPOST",
+      "weekPct": 1.79,
+      "monthPct": 9.07,
+      "marketState": "CLOSED",
       "currency": "KRW",
       "spark": [
+        {
+          "d": "2026-11-06",
+          "c": 644.27
+        },
         {
           "d": "2026-11-09",
           "c": 638.97
@@ -786,34 +795,30 @@
         {
           "d": "2026-12-17",
           "c": 743.46
-        },
-        {
-          "d": "2026-12-18",
-          "c": 746.92
         }
       ],
       "tech": {
-        "ma20": 714.27,
-        "ma50": 723.27,
-        "ma200": 909.44,
-        "vsMa20": 4.57,
-        "vsMa50": 3.27,
-        "vsMa200": -17.87,
-        "rsi": 55.86,
+        "ma20": 709.38,
+        "ma50": 726.25,
+        "ma200": 911.66,
+        "vsMa20": 5.29,
+        "vsMa50": 2.85,
+        "vsMa200": -18.07,
+        "rsi": 55.82,
         "macd": {
-          "line": 7.75,
-          "signal": 2.61,
-          "hist": 5.14
+          "line": 6.85,
+          "signal": 1.39,
+          "hist": 5.46
         },
         "high52": 1226.18,
         "low52": 635.45,
         "pos52": 19,
         "offHigh": -39.09,
-        "volRatio": 0.96,
-        "atr": 27.09,
-        "atrPct": 3.63,
+        "volRatio": 0.94,
+        "atr": 28.03,
+        "atrPct": 3.75,
         "moveVsAtr": 0.13,
-        "upDownVol": 1.48,
+        "upDownVol": 1.25,
         "score": 0,
         "trend": "side",
         "signals": [],
@@ -826,10 +831,10 @@
       "region": "fx",
       "unit": "원",
       "name": "USD/KRW",
-      "price": 1344.72,
-      "changePct": 0.36,
-      "weekPct": 1.42,
-      "monthPct": 0.74,
+      "price": 1341.7,
+      "changePct": 0.14,
+      "weekPct": 1.19,
+      "monthPct": 0.52,
       "marketState": "REGULAR",
       "currency": "KRW",
       "spark": [
@@ -951,30 +956,30 @@
         },
         {
           "d": "2026-12-18",
-          "c": 1344.72
+          "c": 1341.7
         }
       ],
       "tech": {
-        "ma20": 1330.63,
-        "ma50": 1333.88,
-        "ma200": 1426.67,
-        "vsMa20": 1.06,
-        "vsMa50": 0.81,
-        "vsMa200": -5.74,
-        "rsi": 57.75,
+        "ma20": 1330.48,
+        "ma50": 1333.82,
+        "ma200": 1426.66,
+        "vsMa20": 0.84,
+        "vsMa50": 0.59,
+        "vsMa200": -5.96,
+        "rsi": 55.75,
         "macd": {
-          "line": 0.25,
-          "signal": -3.08,
-          "hist": 3.33
+          "line": 0.01,
+          "signal": -3.13,
+          "hist": 3.14
         },
         "high52": 1554.48,
         "low52": 1311.71,
-        "pos52": 14,
-        "offHigh": -13.49,
+        "pos52": 12,
+        "offHigh": -13.69,
         "volRatio": null,
         "atr": 15.1,
-        "atrPct": 1.12,
-        "moveVsAtr": 0.32,
+        "atrPct": 1.13,
+        "moveVsAtr": 0.12,
         "upDownVol": null,
         "score": 0,
         "trend": "side",
@@ -993,17 +998,13 @@
       "region": "rate",
       "unit": "%",
       "name": "10-Year Bond",
-      "price": 4.9709997,
-      "changePct": 1.55,
-      "weekPct": 0.85,
-      "monthPct": -1.88,
+      "price": 4.9830003,
+      "changePct": 0.24,
+      "weekPct": 2.05,
+      "monthPct": -1.37,
       "marketState": "REGULAR",
       "currency": "USD",
       "spark": [
-        {
-          "d": "2026-11-05",
-          "c": 4.837
-        },
         {
           "d": "2026-11-06",
           "c": 4.859
@@ -1119,33 +1120,42 @@
         {
           "d": "2026-12-17",
           "c": 4.971
+        },
+        {
+          "d": "2026-12-18",
+          "c": 4.983
         }
       ],
       "tech": {
         "ma20": 4.95,
-        "ma50": 5.01,
-        "ma200": 4.68,
-        "vsMa20": 0.38,
-        "vsMa50": -0.76,
-        "vsMa200": 6.19,
-        "rsi": 50.7,
+        "ma50": 5,
+        "ma200": 4.69,
+        "vsMa20": 0.69,
+        "vsMa50": -0.42,
+        "vsMa200": 6.35,
+        "rsi": 51.75,
         "macd": {
-          "line": -0.03,
+          "line": -0.02,
           "signal": -0.02,
-          "hist": -0.01
+          "hist": 0
         },
         "high52": 5.31,
         "low52": 3.96,
-        "pos52": 75,
-        "offHigh": -6.4,
+        "pos52": 76,
+        "offHigh": -6.18,
         "volRatio": null,
         "atr": 0.07,
-        "atrPct": 1.49,
-        "moveVsAtr": 1.04,
+        "atrPct": 1.41,
+        "moveVsAtr": 0.17,
         "upDownVol": null,
-        "score": 0,
-        "trend": "side",
-        "signals": [],
+        "score": 2,
+        "trend": "up",
+        "signals": [
+          {
+            "type": "pos",
+            "text": "MACD 시그널 상향 돌파 (오늘)"
+          }
+        ],
         "freshCross": null
       }
     },
@@ -1154,10 +1164,10 @@
       "label": "VIX 공포지수",
       "region": "us",
       "name": "CBOE Volatility Index",
-      "price": 20.82,
-      "changePct": 2.16,
-      "weekPct": -10.45,
-      "monthPct": -41.99,
+      "price": 18.31,
+      "changePct": -10.16,
+      "weekPct": -21.25,
+      "monthPct": -48.98,
       "marketState": "REGULAR",
       "currency": "USD",
       "spark": [
@@ -1279,37 +1289,41 @@
         },
         {
           "d": "2026-12-18",
-          "c": 20.82
+          "c": 18.31
         }
       ],
       "tech": {
-        "ma20": 23.09,
-        "ma50": 21.41,
-        "ma200": 18.85,
-        "vsMa20": -9.85,
-        "vsMa50": -2.76,
-        "vsMa200": 10.43,
-        "rsi": 46.95,
+        "ma20": 22.97,
+        "ma50": 21.36,
+        "ma200": 18.84,
+        "vsMa20": -20.28,
+        "vsMa50": -14.28,
+        "vsMa200": -2.82,
+        "rsi": 43.19,
         "macd": {
-          "line": 0.11,
-          "signal": 0.44,
-          "hist": -0.33
+          "line": -0.09,
+          "signal": 0.4,
+          "hist": -0.49
         },
         "high52": 35.89,
         "low52": 13.47,
-        "pos52": 33,
-        "offHigh": -41.99,
+        "pos52": 22,
+        "offHigh": -48.98,
         "volRatio": null,
-        "atr": 3.88,
-        "atrPct": 18.62,
-        "moveVsAtr": 0.12,
+        "atr": 4.03,
+        "atrPct": 21.98,
+        "moveVsAtr": 0.46,
         "upDownVol": null,
-        "score": 0,
-        "trend": "side",
+        "score": -2,
+        "trend": "down",
         "signals": [
           {
             "type": "pos",
             "text": "골든크로스 50·200일선 (18거래일 전)"
+          },
+          {
+            "type": "neg",
+            "text": "200일선 이탈 (오늘)"
           },
           {
             "type": "neg",
@@ -1325,10 +1339,10 @@
       "region": "cmd",
       "unit": "$",
       "name": "Crude Oil Jan 27",
-      "price": 80.38,
-      "changePct": -0.66,
-      "weekPct": 4.12,
-      "monthPct": -3.4,
+      "price": 81.13,
+      "changePct": 0.27,
+      "weekPct": 5.09,
+      "monthPct": -2.5,
       "marketState": "REGULAR",
       "currency": "USD",
       "spark": [
@@ -1450,31 +1464,31 @@
         },
         {
           "d": "2026-12-18",
-          "c": 80.38
+          "c": 81.13
         }
       ],
       "tech": {
-        "ma20": 81.75,
-        "ma50": 89.24,
+        "ma20": 81.79,
+        "ma50": 89.26,
         "ma200": 89.68,
-        "vsMa20": -1.68,
-        "vsMa50": -9.93,
-        "vsMa200": -10.37,
-        "rsi": 43.58,
+        "vsMa20": -0.81,
+        "vsMa50": -9.11,
+        "vsMa200": -9.54,
+        "rsi": 44.95,
         "macd": {
-          "line": -2.58,
-          "signal": -2.76,
-          "hist": 0.18
+          "line": -2.52,
+          "signal": -2.75,
+          "hist": 0.22
         },
         "high52": 112.95,
         "low52": 55.99,
-        "pos52": 43,
-        "offHigh": -28.84,
-        "volRatio": 0.21,
-        "atr": 3.24,
-        "atrPct": 4.04,
-        "moveVsAtr": 0.16,
-        "upDownVol": 0.87,
+        "pos52": 44,
+        "offHigh": -28.17,
+        "volRatio": 0.43,
+        "atr": 3.25,
+        "atrPct": 4,
+        "moveVsAtr": 0.07,
+        "upDownVol": 0.85,
         "score": -4,
         "trend": "strong-down",
         "signals": [
@@ -1496,10 +1510,10 @@
       "region": "cmd",
       "unit": "$",
       "name": "Gold Feb 27",
-      "price": 3672.7,
-      "changePct": -1.66,
-      "weekPct": -1.9,
-      "monthPct": -0.35,
+      "price": 3662.7,
+      "changePct": -1.93,
+      "weekPct": -2.16,
+      "monthPct": -0.62,
       "marketState": "REGULAR",
       "currency": "USD",
       "spark": [
@@ -1621,31 +1635,31 @@
         },
         {
           "d": "2026-12-18",
-          "c": 3672.7
+          "c": 3662.8
         }
       ],
       "tech": {
-        "ma20": 3688.92,
-        "ma50": 3893.41,
-        "ma200": 4311.51,
-        "vsMa20": -0.44,
-        "vsMa50": -5.67,
-        "vsMa200": -14.82,
-        "rsi": 43.12,
+        "ma20": 3688.42,
+        "ma50": 3893.21,
+        "ma200": 4311.46,
+        "vsMa20": -0.7,
+        "vsMa50": -5.92,
+        "vsMa200": -15.05,
+        "rsi": 42.57,
         "macd": {
-          "line": -48.9,
-          "signal": -59.29,
-          "hist": 10.39
+          "line": -49.7,
+          "signal": -59.45,
+          "hist": 9.75
         },
         "high52": 5318.4,
         "low52": 3515.4,
-        "pos52": 9,
-        "offHigh": -30.94,
-        "volRatio": 0.29,
-        "atr": 106.99,
-        "atrPct": 2.91,
-        "moveVsAtr": 0.57,
-        "upDownVol": 1.31,
+        "pos52": 8,
+        "offHigh": -31.13,
+        "volRatio": 0.47,
+        "atr": 108.19,
+        "atrPct": 2.95,
+        "moveVsAtr": 0.65,
+        "upDownVol": 1.28,
         "score": -4,
         "trend": "strong-down",
         "signals": [],
@@ -1658,17 +1672,13 @@
       "symbol": "XLK",
       "label": "기술",
       "name": "State Street Technology Select ",
-      "price": 165.48,
-      "changePct": 5.71,
-      "weekPct": 7.32,
-      "monthPct": 1.02,
-      "marketState": "PRE",
+      "price": 166.82,
+      "changePct": 0.81,
+      "weekPct": 6.89,
+      "monthPct": 3.81,
+      "marketState": "REGULAR",
       "currency": "USD",
       "spark": [
-        {
-          "d": "2026-11-05",
-          "c": 162.38
-        },
         {
           "d": "2026-11-06",
           "c": 164.74
@@ -1784,60 +1794,60 @@
         {
           "d": "2026-12-17",
           "c": 165.48
+        },
+        {
+          "d": "2026-12-18",
+          "c": 166.82
         }
       ],
       "tech": {
-        "ma20": 158.98,
-        "ma50": 171.94,
-        "ma200": 173,
-        "vsMa20": 4.09,
-        "vsMa50": -3.76,
-        "vsMa200": -4.35,
-        "rsi": 52.61,
+        "ma20": 159.29,
+        "ma50": 171.32,
+        "ma200": 173.14,
+        "vsMa20": 4.73,
+        "vsMa50": -2.63,
+        "vsMa200": -3.65,
+        "rsi": 53.8,
         "macd": {
-          "line": -3.68,
-          "signal": -4.59,
-          "hist": 0.91
+          "line": -2.77,
+          "signal": -4.23,
+          "hist": 1.46
         },
         "high52": 202,
         "low52": 127.5,
-        "pos52": 51,
-        "offHigh": -18.08,
-        "volRatio": 0.99,
-        "atr": 5.81,
-        "atrPct": 3.51,
-        "moveVsAtr": 1.63,
-        "upDownVol": 0.77,
+        "pos52": 53,
+        "offHigh": -17.42,
+        "volRatio": 0.3,
+        "atr": 5.59,
+        "atrPct": 3.35,
+        "moveVsAtr": 0.24,
+        "upDownVol": 0.9,
         "score": -2,
         "trend": "down",
         "signals": [
           {
             "type": "neg",
-            "text": "데드크로스 50·200일선 (1거래일 전)"
+            "text": "데드크로스 50·200일선 (2거래일 전)"
           },
           {
             "type": "pos",
-            "text": "MACD 시그널 상향 돌파 (1거래일 전)"
+            "text": "MACD 시그널 상향 돌파 (2거래일 전)"
           }
         ],
-        "freshCross": "down"
+        "freshCross": null
       }
     },
     {
       "symbol": "XLC",
       "label": "커뮤니케이션",
       "name": "State Street Communication Serv",
-      "price": 111.12,
-      "changePct": 2.13,
-      "weekPct": 1.45,
-      "monthPct": 5.25,
-      "marketState": "PRE",
+      "price": 113.85,
+      "changePct": 2.46,
+      "weekPct": 2.59,
+      "monthPct": 10.79,
+      "marketState": "REGULAR",
       "currency": "USD",
       "spark": [
-        {
-          "d": "2026-11-05",
-          "c": 104.34
-        },
         {
           "d": "2026-11-06",
           "c": 104.79
@@ -1953,36 +1963,44 @@
         {
           "d": "2026-12-17",
           "c": 111.12
+        },
+        {
+          "d": "2026-12-18",
+          "c": 113.85
         }
       ],
       "tech": {
-        "ma20": 108.07,
-        "ma50": 107.37,
-        "ma200": 111.34,
-        "vsMa20": 2.82,
-        "vsMa50": 3.49,
-        "vsMa200": -0.19,
-        "rsi": 57.15,
+        "ma20": 108.62,
+        "ma50": 107.4,
+        "ma200": 111.31,
+        "vsMa20": 4.81,
+        "vsMa50": 6,
+        "vsMa200": 2.28,
+        "rsi": 62.54,
         "macd": {
-          "line": 0.89,
-          "signal": 0.8,
-          "hist": 0.09
+          "line": 1.19,
+          "signal": 0.88,
+          "hist": 0.31
         },
         "high52": 120.08,
         "low52": 99.9,
-        "pos52": 56,
-        "offHigh": -7.46,
-        "volRatio": 1.14,
-        "atr": 2.41,
-        "atrPct": 2.17,
-        "moveVsAtr": 0.98,
-        "upDownVol": 1.35,
-        "score": 2,
-        "trend": "up",
+        "pos52": 69,
+        "offHigh": -5.19,
+        "volRatio": 0.23,
+        "atr": 2.44,
+        "atrPct": 2.14,
+        "moveVsAtr": 1.15,
+        "upDownVol": 1.66,
+        "score": 4,
+        "trend": "strong-up",
         "signals": [
           {
             "type": "pos",
-            "text": "20일선이 50일선 상향 돌파 (4거래일 전)"
+            "text": "20일선이 50일선 상향 돌파 (5거래일 전)"
+          },
+          {
+            "type": "pos",
+            "text": "200일선 회복 (오늘)"
           }
         ],
         "freshCross": null
@@ -1992,17 +2010,13 @@
       "symbol": "XLY",
       "label": "임의소비재",
       "name": "State Street Consumer Discretio",
-      "price": 115.36,
-      "changePct": 1.79,
-      "weekPct": 0.87,
-      "monthPct": -3.22,
-      "marketState": "PRE",
+      "price": 118.1,
+      "changePct": 2.38,
+      "weekPct": 2.46,
+      "monthPct": 1.92,
+      "marketState": "REGULAR",
       "currency": "USD",
       "spark": [
-        {
-          "d": "2026-11-05",
-          "c": 117.64
-        },
         {
           "d": "2026-11-06",
           "c": 117.58
@@ -2118,36 +2132,44 @@
         {
           "d": "2026-12-17",
           "c": 115.36
+        },
+        {
+          "d": "2026-12-18",
+          "c": 118.1
         }
       ],
       "tech": {
-        "ma20": 117.14,
-        "ma50": 116.61,
-        "ma200": 115.42,
-        "vsMa20": -1.52,
-        "vsMa50": -1.07,
-        "vsMa200": -0.05,
-        "rsi": 45.81,
+        "ma20": 117.25,
+        "ma50": 116.74,
+        "ma200": 115.43,
+        "vsMa20": 0.72,
+        "vsMa50": 1.16,
+        "vsMa200": 2.32,
+        "rsi": 53.5,
         "macd": {
-          "line": -0.75,
-          "signal": -0.15,
-          "hist": -0.6
+          "line": -0.53,
+          "signal": -0.23,
+          "hist": -0.3
         },
         "high52": 124.52,
         "low52": 105.66,
-        "pos52": 51,
-        "offHigh": -7.36,
-        "volRatio": 0.89,
-        "atr": 2.32,
-        "atrPct": 2.01,
-        "moveVsAtr": 0.89,
-        "upDownVol": 0.68,
-        "score": -2,
-        "trend": "down",
+        "pos52": 66,
+        "offHigh": -5.16,
+        "volRatio": 0.27,
+        "atr": 2.35,
+        "atrPct": 1.99,
+        "moveVsAtr": 1.2,
+        "upDownVol": 0.8,
+        "score": 4,
+        "trend": "strong-up",
         "signals": [
           {
             "type": "pos",
-            "text": "골든크로스 50·200일선 (10거래일 전)"
+            "text": "골든크로스 50·200일선 (11거래일 전)"
+          },
+          {
+            "type": "pos",
+            "text": "200일선 회복 (오늘)"
           }
         ],
         "freshCross": null
@@ -2157,17 +2179,13 @@
       "symbol": "XLP",
       "label": "필수소비재",
       "name": "State Street Consumer Staples S",
-      "price": 88.02,
-      "changePct": 0.34,
-      "weekPct": -2.1,
-      "monthPct": -3.47,
-      "marketState": "PRE",
+      "price": 89.665,
+      "changePct": 1.87,
+      "weekPct": 0.43,
+      "monthPct": -0.22,
+      "marketState": "REGULAR",
       "currency": "USD",
       "spark": [
-        {
-          "d": "2026-11-05",
-          "c": 91.25
-        },
         {
           "d": "2026-11-06",
           "c": 90.08
@@ -2283,32 +2301,36 @@
         {
           "d": "2026-12-17",
           "c": 88.02
+        },
+        {
+          "d": "2026-12-18",
+          "c": 89.665
         }
       ],
       "tech": {
-        "ma20": 90.65,
-        "ma50": 89.47,
-        "ma200": 85.23,
-        "vsMa20": -2.9,
-        "vsMa50": -1.63,
-        "vsMa200": 3.27,
-        "rsi": 39.1,
+        "ma20": 90.64,
+        "ma50": 89.6,
+        "ma200": 85.25,
+        "vsMa20": -1.07,
+        "vsMa50": 0.07,
+        "vsMa200": 5.18,
+        "rsi": 48.48,
         "macd": {
-          "line": -0.38,
-          "signal": 0.23,
-          "hist": -0.61
+          "line": -0.35,
+          "signal": 0.11,
+          "hist": -0.46
         },
         "high52": 92.68,
         "low52": 76.62,
-        "pos52": 71,
-        "offHigh": -5.03,
-        "volRatio": 0.7,
-        "atr": 1.4,
-        "atrPct": 1.6,
-        "moveVsAtr": 0.21,
-        "upDownVol": 0.71,
-        "score": 0,
-        "trend": "side",
+        "pos52": 81,
+        "offHigh": -3.25,
+        "volRatio": 0.29,
+        "atr": 1.42,
+        "atrPct": 1.59,
+        "moveVsAtr": 1.18,
+        "upDownVol": 0.83,
+        "score": 2,
+        "trend": "up",
         "signals": [],
         "freshCross": null
       }
@@ -2317,17 +2339,13 @@
       "symbol": "XLE",
       "label": "에너지",
       "name": "State Street Energy Select Sect",
-      "price": 58.69,
-      "changePct": 2.62,
-      "weekPct": -5.02,
-      "monthPct": -4.24,
-      "marketState": "PRE",
+      "price": 59.99,
+      "changePct": 2.22,
+      "weekPct": 1.99,
+      "monthPct": -1.48,
+      "marketState": "REGULAR",
       "currency": "USD",
       "spark": [
-        {
-          "d": "2026-11-05",
-          "c": 61.63
-        },
         {
           "d": "2026-11-06",
           "c": 61.62
@@ -2443,38 +2461,37 @@
         {
           "d": "2026-12-17",
           "c": 58.69
+        },
+        {
+          "d": "2026-12-18",
+          "c": 59.99
         }
       ],
       "tech": {
-        "ma20": 60.93,
-        "ma50": 63.93,
-        "ma200": 60.28,
-        "vsMa20": -3.68,
-        "vsMa50": -8.19,
-        "vsMa200": -2.64,
-        "rsi": 37.73,
+        "ma20": 60.89,
+        "ma50": 63.82,
+        "ma200": 60.3,
+        "vsMa20": -1.48,
+        "vsMa50": -6,
+        "vsMa200": -0.51,
+        "rsi": 44.26,
         "macd": {
-          "line": -1.44,
-          "signal": -1.04,
-          "hist": -0.39
+          "line": -1.32,
+          "signal": -1.1,
+          "hist": -0.22
         },
         "high52": 70.02,
         "low52": 44.13,
-        "pos52": 56,
-        "offHigh": -16.18,
-        "volRatio": 0.93,
+        "pos52": 61,
+        "offHigh": -14.32,
+        "volRatio": 0.5,
         "atr": 1.36,
-        "atrPct": 2.31,
-        "moveVsAtr": 1.13,
-        "upDownVol": 0.82,
+        "atrPct": 2.26,
+        "moveVsAtr": 0.98,
+        "upDownVol": 0.95,
         "score": -4,
         "trend": "strong-down",
-        "signals": [
-          {
-            "type": "neg",
-            "text": "200일선 이탈 (4거래일 전)"
-          }
-        ],
+        "signals": [],
         "freshCross": null
       }
     },
@@ -2482,17 +2499,13 @@
       "symbol": "XLF",
       "label": "금융",
       "name": "State Street Financial Select S",
-      "price": 54.25,
-      "changePct": 2.03,
-      "weekPct": -0.77,
-      "monthPct": -3.85,
-      "marketState": "PRE",
+      "price": 55.1889,
+      "changePct": 1.73,
+      "weekPct": 1.62,
+      "monthPct": -0.7,
+      "marketState": "REGULAR",
       "currency": "USD",
       "spark": [
-        {
-          "d": "2026-11-05",
-          "c": 57.5
-        },
         {
           "d": "2026-11-06",
           "c": 57.16
@@ -2608,40 +2621,44 @@
         {
           "d": "2026-12-17",
           "c": 54.25
+        },
+        {
+          "d": "2026-12-18",
+          "c": 55.1889
         }
       ],
       "tech": {
-        "ma20": 55.56,
-        "ma50": 56.17,
-        "ma200": 54.33,
-        "vsMa20": -2.36,
-        "vsMa50": -3.41,
-        "vsMa200": -0.14,
-        "rsi": 41.17,
+        "ma20": 55.54,
+        "ma50": 56.19,
+        "ma200": 54.35,
+        "vsMa20": -0.64,
+        "vsMa50": -1.77,
+        "vsMa200": 1.55,
+        "rsi": 47.66,
         "macd": {
-          "line": -0.79,
-          "signal": -0.47,
-          "hist": -0.32
+          "line": -0.7,
+          "signal": -0.51,
+          "hist": -0.19
         },
         "high52": 59.2,
         "low52": 47.81,
-        "pos52": 57,
-        "offHigh": -8.36,
-        "volRatio": 1.02,
+        "pos52": 65,
+        "offHigh": -6.78,
+        "volRatio": 0.33,
         "atr": 0.95,
-        "atrPct": 1.74,
-        "moveVsAtr": 1.17,
-        "upDownVol": 0.56,
-        "score": -4,
-        "trend": "strong-down",
+        "atrPct": 1.71,
+        "moveVsAtr": 1.01,
+        "upDownVol": 0.65,
+        "score": -2,
+        "trend": "down",
         "signals": [
           {
             "type": "neg",
-            "text": "20일선이 50일선 하향 이탈 (3거래일 전)"
+            "text": "20일선이 50일선 하향 이탈 (4거래일 전)"
           },
           {
-            "type": "neg",
-            "text": "200일선 이탈 (3거래일 전)"
+            "type": "pos",
+            "text": "200일선 회복 (오늘)"
           }
         ],
         "freshCross": null
@@ -2651,17 +2668,13 @@
       "symbol": "XLV",
       "label": "헬스케어",
       "name": "State Street Health Care Select",
-      "price": 177.8,
-      "changePct": 0.83,
-      "weekPct": -1.02,
-      "monthPct": -1.86,
-      "marketState": "PRE",
+      "price": 178.77,
+      "changePct": 0.55,
+      "weekPct": -0.38,
+      "monthPct": 0.74,
+      "marketState": "REGULAR",
       "currency": "USD",
       "spark": [
-        {
-          "d": "2026-11-05",
-          "c": 184.91
-        },
         {
           "d": "2026-11-06",
           "c": 184.8
@@ -2777,33 +2790,42 @@
         {
           "d": "2026-12-17",
           "c": 177.8
+        },
+        {
+          "d": "2026-12-18",
+          "c": 178.77
         }
       ],
       "tech": {
-        "ma20": 181.22,
-        "ma50": 181.2,
-        "ma200": 163.06,
-        "vsMa20": -1.89,
-        "vsMa50": -1.88,
-        "vsMa200": 9.04,
-        "rsi": 42.45,
+        "ma20": 181.28,
+        "ma50": 181.41,
+        "ma200": 163.18,
+        "vsMa20": -1.39,
+        "vsMa50": -1.46,
+        "vsMa200": 9.55,
+        "rsi": 44.93,
         "macd": {
-          "line": -1.13,
-          "signal": -0.2,
-          "hist": -0.94
+          "line": -1.14,
+          "signal": -0.39,
+          "hist": -0.76
         },
         "high52": 189.66,
         "low52": 142.84,
-        "pos52": 75,
-        "offHigh": -6.25,
-        "volRatio": 0.89,
-        "atr": 3.14,
-        "atrPct": 1.76,
-        "moveVsAtr": 0.47,
-        "upDownVol": 0.48,
-        "score": 0,
-        "trend": "side",
-        "signals": [],
+        "pos52": 77,
+        "offHigh": -5.74,
+        "volRatio": 0.28,
+        "atr": 3.11,
+        "atrPct": 1.74,
+        "moveVsAtr": 0.32,
+        "upDownVol": 0.57,
+        "score": -2,
+        "trend": "down",
+        "signals": [
+          {
+            "type": "neg",
+            "text": "20일선이 50일선 하향 이탈 (오늘)"
+          }
+        ],
         "freshCross": null
       }
     },
@@ -2811,17 +2833,13 @@
       "symbol": "XLI",
       "label": "산업재",
       "name": "State Street Industrial Select ",
-      "price": 163.64,
-      "changePct": 2.2,
-      "weekPct": 0.73,
-      "monthPct": -0.62,
-      "marketState": "PRE",
+      "price": 166.31,
+      "changePct": 1.63,
+      "weekPct": 1.7,
+      "monthPct": 3.07,
+      "marketState": "REGULAR",
       "currency": "USD",
       "spark": [
-        {
-          "d": "2026-11-05",
-          "c": 162.47
-        },
         {
           "d": "2026-11-06",
           "c": 162.67
@@ -2937,31 +2955,35 @@
         {
           "d": "2026-12-17",
           "c": 163.64
+        },
+        {
+          "d": "2026-12-18",
+          "c": 166.33
         }
       ],
       "tech": {
-        "ma20": 164.72,
-        "ma50": 166.48,
-        "ma200": 172.42,
-        "vsMa20": -0.66,
-        "vsMa50": -1.71,
-        "vsMa200": -5.09,
-        "rsi": 47.17,
+        "ma20": 164.97,
+        "ma50": 166.44,
+        "ma200": 172.39,
+        "vsMa20": 0.81,
+        "vsMa50": -0.08,
+        "vsMa200": -3.53,
+        "rsi": 51.65,
         "macd": {
-          "line": -1.28,
-          "signal": -0.72,
-          "hist": -0.57
+          "line": -1,
+          "signal": -0.77,
+          "hist": -0.22
         },
         "high52": 186.51,
-        "low52": 153.53,
-        "pos52": 31,
-        "offHigh": -12.26,
-        "volRatio": 0.96,
-        "atr": 3.32,
-        "atrPct": 2.03,
-        "moveVsAtr": 1.08,
-        "upDownVol": 1.11,
-        "score": -6,
+        "low52": 154.53,
+        "pos52": 37,
+        "offHigh": -10.83,
+        "volRatio": 0.36,
+        "atr": 3.28,
+        "atrPct": 1.97,
+        "moveVsAtr": 0.83,
+        "upDownVol": 1.32,
+        "score": -4,
         "trend": "strong-down",
         "signals": [],
         "freshCross": null
@@ -2971,17 +2993,13 @@
       "symbol": "XLB",
       "label": "소재",
       "name": "State Street Materials Select S",
-      "price": 48.47,
-      "changePct": 1.11,
-      "weekPct": -2.57,
-      "monthPct": -3.94,
-      "marketState": "PRE",
+      "price": 49.19,
+      "changePct": 1.49,
+      "weekPct": -1.34,
+      "monthPct": -0.47,
+      "marketState": "REGULAR",
       "currency": "USD",
       "spark": [
-        {
-          "d": "2026-11-05",
-          "c": 52.33
-        },
         {
           "d": "2026-11-06",
           "c": 51.95
@@ -3097,40 +3115,44 @@
         {
           "d": "2026-12-17",
           "c": 48.47
+        },
+        {
+          "d": "2026-12-18",
+          "c": 49.19
         }
       ],
       "tech": {
-        "ma20": 50.44,
+        "ma20": 50.43,
         "ma50": 51.1,
-        "ma200": 51.04,
-        "vsMa20": -3.91,
-        "vsMa50": -5.15,
-        "vsMa200": -5.03,
-        "rsi": 37.81,
+        "ma200": 51.03,
+        "vsMa20": -2.46,
+        "vsMa50": -3.74,
+        "vsMa200": -3.6,
+        "rsi": 42.75,
         "macd": {
-          "line": -0.74,
-          "signal": -0.36,
-          "hist": -0.38
+          "line": -0.72,
+          "signal": -0.43,
+          "hist": -0.29
         },
         "high52": 53.9,
         "low52": 45.17,
-        "pos52": 38,
-        "offHigh": -10.07,
-        "volRatio": 0.87,
-        "atr": 1.02,
-        "atrPct": 2.11,
-        "moveVsAtr": 0.53,
-        "upDownVol": 0.72,
+        "pos52": 46,
+        "offHigh": -8.74,
+        "volRatio": 0.29,
+        "atr": 1.01,
+        "atrPct": 2.06,
+        "moveVsAtr": 0.72,
+        "upDownVol": 0.83,
         "score": -4,
         "trend": "strong-down",
         "signals": [
           {
             "type": "pos",
-            "text": "골든크로스 50·200일선 (5거래일 전)"
+            "text": "골든크로스 50·200일선 (6거래일 전)"
           },
           {
             "type": "neg",
-            "text": "20일선이 50일선 하향 이탈 (5거래일 전)"
+            "text": "20일선이 50일선 하향 이탈 (6거래일 전)"
           }
         ],
         "freshCross": null
@@ -3140,17 +3162,13 @@
       "symbol": "XLRE",
       "label": "부동산",
       "name": "State Street Real Estate Select",
-      "price": 44.21,
-      "changePct": 1.03,
-      "weekPct": 1.94,
-      "monthPct": 1.35,
-      "marketState": "PRE",
+      "price": 44.73,
+      "changePct": 1.18,
+      "weekPct": 2.66,
+      "monthPct": 4.31,
+      "marketState": "REGULAR",
       "currency": "USD",
       "spark": [
-        {
-          "d": "2026-11-05",
-          "c": 44.3
-        },
         {
           "d": "2026-11-06",
           "c": 44
@@ -3266,36 +3284,44 @@
         {
           "d": "2026-12-17",
           "c": 44.21
+        },
+        {
+          "d": "2026-12-18",
+          "c": 44.73
         }
       ],
       "tech": {
-        "ma20": 43.67,
-        "ma50": 43.3,
-        "ma200": 43.58,
-        "vsMa20": 1.24,
-        "vsMa50": 2.11,
-        "vsMa200": 1.44,
-        "rsi": 56.72,
+        "ma20": 43.76,
+        "ma50": 43.37,
+        "ma200": 43.59,
+        "vsMa20": 2.21,
+        "vsMa50": 3.13,
+        "vsMa200": 2.62,
+        "rsi": 61.81,
         "macd": {
-          "line": 0.11,
-          "signal": 0.13,
-          "hist": -0.03
+          "line": 0.17,
+          "signal": 0.14,
+          "hist": 0.03
         },
         "high52": 46.01,
         "low52": 40.01,
-        "pos52": 70,
-        "offHigh": -3.91,
-        "volRatio": 0.94,
+        "pos52": 79,
+        "offHigh": -2.78,
+        "volRatio": 0.38,
         "atr": 0.64,
-        "atrPct": 1.45,
-        "moveVsAtr": 0.71,
-        "upDownVol": 1.07,
-        "score": 2,
-        "trend": "up",
+        "atrPct": 1.42,
+        "moveVsAtr": 0.83,
+        "upDownVol": 1.24,
+        "score": 4,
+        "trend": "strong-up",
         "signals": [
           {
             "type": "pos",
-            "text": "200일선 회복 (1거래일 전)"
+            "text": "200일선 회복 (2거래일 전)"
+          },
+          {
+            "type": "pos",
+            "text": "MACD 시그널 상향 돌파 (오늘)"
           }
         ],
         "freshCross": null
@@ -3305,17 +3331,13 @@
       "symbol": "XLU",
       "label": "유틸리티",
       "name": "State Street Utilities Select S",
-      "price": 42.72,
-      "changePct": 1.81,
-      "weekPct": -0.37,
-      "monthPct": -1.91,
-      "marketState": "PRE",
+      "price": 43.0601,
+      "changePct": 0.8,
+      "weekPct": 2.99,
+      "monthPct": 0.12,
+      "marketState": "REGULAR",
       "currency": "USD",
       "spark": [
-        {
-          "d": "2026-11-05",
-          "c": 43.3
-        },
         {
           "d": "2026-11-06",
           "c": 43.13
@@ -3431,32 +3453,36 @@
         {
           "d": "2026-12-17",
           "c": 42.72
+        },
+        {
+          "d": "2026-12-18",
+          "c": 43.0601
         }
       ],
       "tech": {
         "ma20": 43.29,
-        "ma50": 43,
-        "ma200": 44.09,
-        "vsMa20": -1.31,
-        "vsMa50": -0.65,
-        "vsMa200": -3.11,
-        "rsi": 46.26,
+        "ma50": 43.04,
+        "ma200": 44.07,
+        "vsMa20": -0.53,
+        "vsMa50": 0.05,
+        "vsMa200": -2.29,
+        "rsi": 49.79,
         "macd": {
-          "line": -0.24,
-          "signal": -0.01,
-          "hist": -0.23
+          "line": -0.2,
+          "signal": -0.05,
+          "hist": -0.16
         },
         "high52": 47.73,
         "low52": 39.25,
-        "pos52": 41,
-        "offHigh": -10.5,
-        "volRatio": 1.05,
-        "atr": 0.66,
-        "atrPct": 1.55,
-        "moveVsAtr": 1.17,
-        "upDownVol": 1.15,
-        "score": -4,
-        "trend": "strong-down",
+        "pos52": 45,
+        "offHigh": -9.78,
+        "volRatio": 0.27,
+        "atr": 0.65,
+        "atrPct": 1.5,
+        "moveVsAtr": 0.53,
+        "upDownVol": 1.39,
+        "score": -2,
+        "trend": "down",
         "signals": [],
         "freshCross": null
       }
@@ -3471,7 +3497,7 @@
       "changePct": -1.08,
       "weekPct": 7.57,
       "monthPct": 8.51,
-      "marketState": "POSTPOST",
+      "marketState": "CLOSED",
       "currency": "KRW",
       "spark": [
         {
@@ -3631,7 +3657,7 @@
       "changePct": -0.49,
       "weekPct": 2.48,
       "monthPct": 13.99,
-      "marketState": "POSTPOST",
+      "marketState": "CLOSED",
       "currency": "KRW",
       "spark": [
         {
@@ -3791,7 +3817,7 @@
       "changePct": 0.31,
       "weekPct": -2.38,
       "monthPct": 12.2,
-      "marketState": "POSTPOST",
+      "marketState": "CLOSED",
       "currency": "KRW",
       "spark": [
         {
@@ -3951,7 +3977,7 @@
       "changePct": 0.82,
       "weekPct": 5.4,
       "monthPct": 24.59,
-      "marketState": "POSTPOST",
+      "marketState": "CLOSED",
       "currency": "KRW",
       "spark": [
         {
@@ -4111,7 +4137,7 @@
       "changePct": 1.84,
       "weekPct": 3.23,
       "monthPct": 14.48,
-      "marketState": "POSTPOST",
+      "marketState": "CLOSED",
       "currency": "KRW",
       "spark": [
         {
@@ -4271,7 +4297,7 @@
       "changePct": 0.83,
       "weekPct": -4.37,
       "monthPct": -7.84,
-      "marketState": "POSTPOST",
+      "marketState": "CLOSED",
       "currency": "KRW",
       "spark": [
         {
@@ -4431,7 +4457,7 @@
       "changePct": 1.35,
       "weekPct": 2.88,
       "monthPct": 7.41,
-      "marketState": "POSTPOST",
+      "marketState": "CLOSED",
       "currency": "KRW",
       "spark": [
         {
@@ -4600,7 +4626,7 @@
       "changePct": 2.72,
       "weekPct": 4.5,
       "monthPct": 13.44,
-      "marketState": "POSTPOST",
+      "marketState": "CLOSED",
       "currency": "KRW",
       "spark": [
         {
@@ -4759,17 +4785,13 @@
       "label": "AI (미국 ETF)",
       "industry": "ai",
       "name": "Global X Artificial Intelligenc",
-      "price": 58.15,
-      "changePct": 4.3,
-      "weekPct": 6.29,
-      "monthPct": 4.16,
-      "marketState": "PRE",
+      "price": 58.84,
+      "changePct": 1.19,
+      "weekPct": 6.15,
+      "monthPct": 8.12,
+      "marketState": "REGULAR",
       "currency": "USD",
       "spark": [
-        {
-          "d": "2026-11-05",
-          "c": 56.15
-        },
         {
           "d": "2026-11-06",
           "c": 56.89
@@ -4885,36 +4907,40 @@
         {
           "d": "2026-12-17",
           "c": 58.15
+        },
+        {
+          "d": "2026-12-18",
+          "c": 58.85
         }
       ],
       "tech": {
-        "ma20": 55.48,
-        "ma50": 58.95,
-        "ma200": 59.54,
-        "vsMa20": 4.8,
-        "vsMa50": -1.36,
-        "vsMa200": -2.34,
-        "rsi": 54.78,
+        "ma20": 55.71,
+        "ma50": 58.82,
+        "ma200": 59.59,
+        "vsMa20": 5.63,
+        "vsMa50": 0.04,
+        "vsMa200": -1.26,
+        "rsi": 56.8,
         "macd": {
-          "line": -0.66,
-          "signal": -1.02,
-          "hist": 0.36
+          "line": -0.38,
+          "signal": -0.89,
+          "hist": 0.51
         },
         "high52": 70.14,
         "low52": 44.78,
-        "pos52": 53,
-        "offHigh": -17.09,
-        "volRatio": 1.05,
-        "atr": 1.7,
-        "atrPct": 2.92,
-        "moveVsAtr": 1.47,
-        "upDownVol": 0.76,
-        "score": -2,
-        "trend": "down",
+        "pos52": 55,
+        "offHigh": -16.11,
+        "volRatio": 0.39,
+        "atr": 1.65,
+        "atrPct": 2.81,
+        "moveVsAtr": 0.42,
+        "upDownVol": 0.95,
+        "score": 0,
+        "trend": "side",
         "signals": [
           {
             "type": "neg",
-            "text": "데드크로스 50·200일선 (2거래일 전)"
+            "text": "데드크로스 50·200일선 (3거래일 전)"
           }
         ],
         "freshCross": null
@@ -4929,7 +4955,7 @@
       "changePct": -1.08,
       "weekPct": 7.57,
       "monthPct": 8.51,
-      "marketState": "POSTPOST",
+      "marketState": "CLOSED",
       "currency": "KRW",
       "spark": [
         {
@@ -5086,17 +5112,13 @@
       "label": "희토류 (미국 ETF)",
       "industry": "rareearth",
       "name": "VanEck Rare Earth and Strategic",
-      "price": 46.46,
-      "changePct": 3.71,
-      "weekPct": 4.71,
-      "monthPct": 2.58,
-      "marketState": "PRE",
+      "price": 45.805,
+      "changePct": -1.41,
+      "weekPct": 3.35,
+      "monthPct": 3.35,
+      "marketState": "REGULAR",
       "currency": "USD",
       "spark": [
-        {
-          "d": "2026-11-05",
-          "c": 50.53
-        },
         {
           "d": "2026-11-06",
           "c": 51.4
@@ -5212,30 +5234,34 @@
         {
           "d": "2026-12-17",
           "c": 46.46
+        },
+        {
+          "d": "2026-12-18",
+          "c": 45.805
         }
       ],
       "tech": {
-        "ma20": 45.36,
-        "ma50": 49.77,
-        "ma200": 76.22,
-        "vsMa20": 2.42,
-        "vsMa50": -6.65,
-        "vsMa200": -39.04,
-        "rsi": 47.84,
+        "ma20": 45.44,
+        "ma50": 49.47,
+        "ma200": 75.98,
+        "vsMa20": 0.81,
+        "vsMa50": -7.42,
+        "vsMa200": -39.71,
+        "rsi": 45.72,
         "macd": {
-          "line": -1.48,
-          "signal": -1.83,
-          "hist": 0.35
+          "line": -1.34,
+          "signal": -1.73,
+          "hist": 0.39
         },
         "high52": 109.53,
         "low52": 42.06,
-        "pos52": 7,
-        "offHigh": -57.58,
-        "volRatio": 1.29,
-        "atr": 1.63,
-        "atrPct": 3.52,
-        "moveVsAtr": 1.05,
-        "upDownVol": 1.1,
+        "pos52": 6,
+        "offHigh": -58.18,
+        "volRatio": 0.3,
+        "atr": 1.6,
+        "atrPct": 3.49,
+        "moveVsAtr": 0.4,
+        "upDownVol": 1.21,
         "score": -2,
         "trend": "down",
         "signals": [],
@@ -5247,17 +5273,13 @@
       "label": "원전 (미국 ETF)",
       "industry": "nuclear",
       "name": "Global X Uranium ETF",
-      "price": 30.09,
-      "changePct": 5.03,
-      "weekPct": 5.69,
-      "monthPct": 2.28,
-      "marketState": "PRE",
+      "price": 30,
+      "changePct": -0.3,
+      "weekPct": 4.64,
+      "monthPct": 4.64,
+      "marketState": "REGULAR",
       "currency": "USD",
       "spark": [
-        {
-          "d": "2026-11-05",
-          "c": 30.98
-        },
         {
           "d": "2026-11-06",
           "c": 32.34
@@ -5373,30 +5395,34 @@
         {
           "d": "2026-12-17",
           "c": 30.09
+        },
+        {
+          "d": "2026-12-18",
+          "c": 30
         }
       ],
       "tech": {
-        "ma20": 29.16,
-        "ma50": 32.21,
-        "ma200": 43.13,
-        "vsMa20": 3.17,
-        "vsMa50": -6.59,
-        "vsMa200": -30.24,
-        "rsi": 48.74,
+        "ma20": 29.23,
+        "ma50": 32.04,
+        "ma200": 43.03,
+        "vsMa20": 2.63,
+        "vsMa50": -6.37,
+        "vsMa200": -30.28,
+        "rsi": 48.26,
         "macd": {
-          "line": -0.88,
-          "signal": -1.11,
-          "hist": 0.23
+          "line": -0.76,
+          "signal": -1.04,
+          "hist": 0.28
         },
         "high52": 61.81,
         "low52": 26.79,
         "pos52": 9,
-        "offHigh": -51.32,
-        "volRatio": 0.85,
-        "atr": 1.16,
-        "atrPct": 3.87,
-        "moveVsAtr": 1.3,
-        "upDownVol": 1.72,
+        "offHigh": -51.46,
+        "volRatio": 0.27,
+        "atr": 1.12,
+        "atrPct": 3.75,
+        "moveVsAtr": 0.08,
+        "upDownVol": 1.99,
         "score": -2,
         "trend": "down",
         "signals": [],
@@ -5412,7 +5438,7 @@
       "changePct": 0.82,
       "weekPct": 5.4,
       "monthPct": 24.59,
-      "marketState": "POSTPOST",
+      "marketState": "CLOSED",
       "currency": "KRW",
       "spark": [
         {
@@ -5569,17 +5595,13 @@
       "label": "방산·국방테크 (미국 ETF)",
       "industry": "defense",
       "name": "iShares U.S. Aerospace & Defens",
-      "price": 71.5,
-      "changePct": 1.97,
-      "weekPct": -1.27,
-      "monthPct": 3.04,
-      "marketState": "PRE",
+      "price": 72.68,
+      "changePct": 1.65,
+      "weekPct": -0.9,
+      "monthPct": 6.57,
+      "marketState": "REGULAR",
       "currency": "USD",
       "spark": [
-        {
-          "d": "2026-11-05",
-          "c": 68.11
-        },
         {
           "d": "2026-11-06",
           "c": 68.98
@@ -5695,36 +5717,40 @@
         {
           "d": "2026-12-17",
           "c": 71.5
+        },
+        {
+          "d": "2026-12-18",
+          "c": 72.68
         }
       ],
       "tech": {
-        "ma20": 71.14,
-        "ma50": 70.3,
-        "ma200": 74.96,
-        "vsMa20": 0.5,
-        "vsMa50": 1.71,
-        "vsMa200": -4.61,
-        "rsi": 50.59,
+        "ma20": 71.36,
+        "ma50": 70.38,
+        "ma200": 74.92,
+        "vsMa20": 1.84,
+        "vsMa50": 3.26,
+        "vsMa200": -2.99,
+        "rsi": 54.44,
         "macd": {
-          "line": 0.41,
-          "signal": 0.56,
-          "hist": -0.15
+          "line": 0.45,
+          "signal": 0.54,
+          "hist": -0.08
         },
         "high52": 84.41,
         "low52": 66.17,
-        "pos52": 29,
-        "offHigh": -15.29,
-        "volRatio": 0.95,
-        "atr": 1.62,
-        "atrPct": 2.26,
-        "moveVsAtr": 0.87,
-        "upDownVol": 0.93,
+        "pos52": 36,
+        "offHigh": -13.89,
+        "volRatio": 0.19,
+        "atr": 1.59,
+        "atrPct": 2.19,
+        "moveVsAtr": 0.75,
+        "upDownVol": 1.09,
         "score": 0,
         "trend": "side",
         "signals": [
           {
             "type": "neg",
-            "text": "MACD 시그널 하향 돌파 (1거래일 전)"
+            "text": "MACD 시그널 하향 돌파 (2거래일 전)"
           }
         ],
         "freshCross": null
@@ -5739,7 +5765,7 @@
       "changePct": 0.31,
       "weekPct": -2.38,
       "monthPct": 12.2,
-      "marketState": "POSTPOST",
+      "marketState": "CLOSED",
       "currency": "KRW",
       "spark": [
         {
@@ -5896,17 +5922,13 @@
       "label": "차세대 배터리·드론 (미국 ETF)",
       "industry": "battery",
       "name": "Global X Lithium & Battery Tech",
-      "price": 55.97,
-      "changePct": 2.1,
-      "weekPct": 3.69,
-      "monthPct": 0.72,
-      "marketState": "PRE",
+      "price": 55.47,
+      "changePct": -0.89,
+      "weekPct": 2.08,
+      "monthPct": 2.1,
+      "marketState": "REGULAR",
       "currency": "USD",
       "spark": [
-        {
-          "d": "2026-11-05",
-          "c": 60.18
-        },
         {
           "d": "2026-11-06",
           "c": 60.91
@@ -6022,30 +6044,34 @@
         {
           "d": "2026-12-17",
           "c": 55.97
+        },
+        {
+          "d": "2026-12-18",
+          "c": 55.47
         }
       ],
       "tech": {
-        "ma20": 54.85,
-        "ma50": 59.22,
-        "ma200": 72.02,
-        "vsMa20": 2.04,
-        "vsMa50": -5.49,
-        "vsMa200": -22.29,
-        "rsi": 48.29,
+        "ma20": 54.91,
+        "ma50": 58.95,
+        "ma200": 71.95,
+        "vsMa20": 1.02,
+        "vsMa50": -5.91,
+        "vsMa200": -22.91,
+        "rsi": 46.37,
         "macd": {
-          "line": -1.23,
-          "signal": -1.57,
-          "hist": 0.34
+          "line": -1.11,
+          "signal": -1.48,
+          "hist": 0.37
         },
         "high52": 91.62,
         "low52": 51.98,
-        "pos52": 10,
-        "offHigh": -38.91,
-        "volRatio": 0.77,
-        "atr": 1.33,
-        "atrPct": 2.38,
-        "moveVsAtr": 0.88,
-        "upDownVol": 0.82,
+        "pos52": 9,
+        "offHigh": -39.46,
+        "volRatio": 0.25,
+        "atr": 1.3,
+        "atrPct": 2.34,
+        "moveVsAtr": 0.38,
+        "upDownVol": 0.91,
         "score": -2,
         "trend": "down",
         "signals": [],
@@ -6061,7 +6087,7 @@
       "changePct": -0.49,
       "weekPct": 2.48,
       "monthPct": 13.99,
-      "marketState": "POSTPOST",
+      "marketState": "CLOSED",
       "currency": "KRW",
       "spark": [
         {
@@ -6218,17 +6244,13 @@
       "label": "전력 인프라 (미국 ETF)",
       "industry": "power",
       "name": "First Trust NASDAQ Clean Edge S",
-      "price": 157.92,
-      "changePct": 3.58,
-      "weekPct": 3.73,
-      "monthPct": 1.77,
-      "marketState": "PRE",
+      "price": 158.92,
+      "changePct": 0.63,
+      "weekPct": 4.35,
+      "monthPct": 4.26,
+      "marketState": "REGULAR",
       "currency": "USD",
       "spark": [
-        {
-          "d": "2026-11-05",
-          "c": 152.01
-        },
         {
           "d": "2026-11-06",
           "c": 154.21
@@ -6344,40 +6366,44 @@
         {
           "d": "2026-12-17",
           "c": 157.92
+        },
+        {
+          "d": "2026-12-18",
+          "c": 158.92
         }
       ],
       "tech": {
-        "ma20": 154.96,
-        "ma50": 161.42,
-        "ma200": 176.63,
-        "vsMa20": 1.91,
-        "vsMa50": -2.17,
-        "vsMa200": -10.59,
-        "rsi": 51.21,
+        "ma20": 155.28,
+        "ma50": 161.04,
+        "ma200": 176.59,
+        "vsMa20": 2.34,
+        "vsMa50": -1.31,
+        "vsMa200": -10.01,
+        "rsi": 52.48,
         "macd": {
-          "line": -2,
-          "signal": -2.21,
-          "hist": 0.21
+          "line": -1.53,
+          "signal": -2.07,
+          "hist": 0.55
         },
         "high52": 199.8,
         "low52": 145.44,
-        "pos52": 23,
-        "offHigh": -20.96,
-        "volRatio": 2.86,
-        "atr": 4.06,
-        "atrPct": 2.57,
-        "moveVsAtr": 1.39,
-        "upDownVol": 1.54,
+        "pos52": 25,
+        "offHigh": -20.46,
+        "volRatio": 2.09,
+        "atr": 3.89,
+        "atrPct": 2.45,
+        "moveVsAtr": 0.26,
+        "upDownVol": 1.98,
         "score": -2,
         "trend": "down",
         "signals": [
           {
             "type": "pos",
-            "text": "MACD 시그널 상향 돌파 (오늘)"
+            "text": "MACD 시그널 상향 돌파 (1거래일 전)"
           },
           {
             "type": "neu",
-            "text": "거래량 평소의 2.9배"
+            "text": "거래량 평소의 2.1배"
           }
         ],
         "freshCross": null
@@ -6388,17 +6414,13 @@
       "label": "미국 소비·리테일 (미국 ETF)",
       "industry": "consumer",
       "name": "State Street SPDR S&P Retail ET",
-      "price": 84.84,
-      "changePct": 1.29,
-      "weekPct": -0.34,
-      "monthPct": -6.05,
-      "marketState": "PRE",
+      "price": 86.61,
+      "changePct": 2.09,
+      "weekPct": 0.53,
+      "monthPct": -1.29,
+      "marketState": "REGULAR",
       "currency": "USD",
       "spark": [
-        {
-          "d": "2026-11-05",
-          "c": 91.07
-        },
         {
           "d": "2026-11-06",
           "c": 89.5
@@ -6514,40 +6536,44 @@
         {
           "d": "2026-12-17",
           "c": 84.84
+        },
+        {
+          "d": "2026-12-18",
+          "c": 86.605
         }
       ],
       "tech": {
-        "ma20": 87.03,
-        "ma50": 87.9,
-        "ma200": 85.68,
-        "vsMa20": -2.52,
-        "vsMa50": -3.48,
-        "vsMa200": -0.98,
-        "rsi": 42.86,
+        "ma20": 86.98,
+        "ma50": 87.95,
+        "ma200": 85.69,
+        "vsMa20": -0.42,
+        "vsMa50": -1.53,
+        "vsMa200": 1.07,
+        "rsi": 48.93,
         "macd": {
-          "line": -1.14,
-          "signal": -0.72,
-          "hist": -0.42
+          "line": -0.99,
+          "signal": -0.77,
+          "hist": -0.22
         },
         "high52": 93.72,
         "low52": 78.37,
-        "pos52": 42,
-        "offHigh": -9.48,
-        "volRatio": 0.63,
+        "pos52": 54,
+        "offHigh": -7.59,
+        "volRatio": 0.28,
         "atr": 1.86,
-        "atrPct": 2.2,
-        "moveVsAtr": 0.59,
-        "upDownVol": 0.6,
-        "score": -4,
-        "trend": "strong-down",
+        "atrPct": 2.15,
+        "moveVsAtr": 0.97,
+        "upDownVol": 0.7,
+        "score": -2,
+        "trend": "down",
         "signals": [
           {
             "type": "neg",
-            "text": "20일선이 50일선 하향 이탈 (2거래일 전)"
+            "text": "20일선이 50일선 하향 이탈 (3거래일 전)"
           },
           {
-            "type": "neg",
-            "text": "200일선 이탈 (3거래일 전)"
+            "type": "pos",
+            "text": "200일선 회복 (오늘)"
           }
         ],
         "freshCross": null
@@ -6559,17 +6585,13 @@
       "symbol": "PLTR",
       "label": "팔란티어",
       "name": "Palantir Technologies Inc.",
-      "price": 194.8,
-      "changePct": 6.47,
-      "weekPct": 7.7,
-      "monthPct": 24.34,
-      "marketState": "PRE",
+      "price": 204.23,
+      "changePct": 4.84,
+      "weekPct": 13.57,
+      "monthPct": 32.89,
+      "marketState": "REGULAR",
       "currency": "USD",
       "spark": [
-        {
-          "d": "2026-11-05",
-          "c": 154.99
-        },
         {
           "d": "2026-11-06",
           "c": 160.38
@@ -6685,66 +6707,61 @@
         {
           "d": "2026-12-17",
           "c": 194.8
+        },
+        {
+          "d": "2026-12-18",
+          "c": 204.19
         }
       ],
       "tech": {
-        "ma20": 174.43,
-        "ma50": 180.45,
-        "ma200": 157.6,
-        "vsMa20": 11.68,
-        "vsMa50": 7.95,
-        "vsMa200": 23.61,
-        "rsi": 62.96,
+        "ma20": 176.96,
+        "ma50": 180.56,
+        "ma200": 157.86,
+        "vsMa20": 15.41,
+        "vsMa50": 13.11,
+        "vsMa200": 29.38,
+        "rsi": 67.59,
         "macd": {
-          "line": 3.22,
-          "signal": 1.37,
-          "hist": 1.85
+          "line": 4.83,
+          "signal": 2.06,
+          "hist": 2.77
         },
         "high52": 209.05,
         "low52": 107.27,
-        "pos52": 86,
-        "offHigh": -6.82,
-        "volRatio": 1.01,
-        "atr": 8.79,
-        "atrPct": 4.51,
-        "moveVsAtr": 1.43,
-        "upDownVol": 1.18,
+        "pos52": 95,
+        "offHigh": -2.31,
+        "volRatio": 0.72,
+        "atr": 9.03,
+        "atrPct": 4.42,
+        "moveVsAtr": 1.1,
+        "upDownVol": 1.42,
         "rs": {
           "symbol": "QQQ",
           "name": "나스닥100",
-          "rs1m": 22.48,
-          "rs3m": 18.54,
-          "rs6m": 68.27,
-          "self3m": 9.66,
-          "bench3m": -7.49
+          "rs1m": 27.62,
+          "rs3m": 22.78,
+          "rs6m": 87.22,
+          "self3m": 11.55,
+          "bench3m": -9.15
         },
         "rsSpx": {
-          "rs1m": 26.91,
-          "rs3m": 16.58
+          "rs1m": 30.92,
+          "rs3m": 18.77
         },
         "score": 4,
         "trend": "strong-up",
         "signals": [
           {
             "type": "pos",
-            "text": "나스닥100 대비 3개월 18.5%p 강세"
+            "text": "52주 신고가 부근"
+          },
+          {
+            "type": "pos",
+            "text": "나스닥100 대비 3개월 22.8%p 강세"
           }
         ],
         "freshCross": null,
         "chart": [
-          {
-            "d": "2026-06-15",
-            "o": 130.02,
-            "h": 134.98,
-            "l": 129.7,
-            "c": 134.71,
-            "a20": 138.78,
-            "a50": 139.36,
-            "a200": null,
-            "v": 41748200,
-            "va": 38856715,
-            "rs": 0.181062
-          },
           {
             "d": "2026-06-16",
             "o": 134.59,
@@ -8421,10 +8438,22 @@
             "v": 20264500,
             "va": 20266640,
             "rs": 0.291883
+          },
+          {
+            "d": "2026-12-18",
+            "o": 195.775,
+            "h": 206.32,
+            "l": 194.15,
+            "c": 204.23,
+            "a20": 176.96,
+            "a50": 180.56,
+            "a200": 157.86,
+            "v": 14501054,
+            "va": 19922563,
+            "rs": 0.303169
           }
         ],
         "histSeries": [
-          1.04,
           1.02,
           0.77,
           0.49,
@@ -8483,10 +8512,10 @@
           1.56,
           1.16,
           1.16,
-          1.85
+          1.85,
+          2.77
         ],
         "rsiSeries": [
-          67.37,
           63.7,
           61.01,
           60.37,
@@ -8545,7 +8574,8 @@
           50.15,
           51.78,
           55.56,
-          62.96
+          62.96,
+          67.59
         ]
       }
     },
@@ -8553,17 +8583,13 @@
       "symbol": "MP",
       "label": "MP머티리얼즈",
       "name": "MP Materials Corp.",
-      "price": 33.2,
-      "changePct": 2.09,
-      "weekPct": -8.51,
-      "monthPct": -7.65,
-      "marketState": "PRE",
+      "price": 33.93,
+      "changePct": 2.2,
+      "weekPct": -3.69,
+      "monthPct": -7.45,
+      "marketState": "REGULAR",
       "currency": "USD",
       "spark": [
-        {
-          "d": "2026-11-05",
-          "c": 33.74
-        },
         {
           "d": "2026-11-06",
           "c": 35.41
@@ -8679,42 +8705,46 @@
         {
           "d": "2026-12-17",
           "c": 33.2
+        },
+        {
+          "d": "2026-12-18",
+          "c": 33.93
         }
       ],
       "tech": {
-        "ma20": 36.44,
-        "ma50": 37.98,
-        "ma200": 51.05,
-        "vsMa20": -8.9,
-        "vsMa50": -12.58,
-        "vsMa200": -34.97,
-        "rsi": 39.87,
+        "ma20": 36.31,
+        "ma50": 37.73,
+        "ma200": 50.93,
+        "vsMa20": -6.54,
+        "vsMa50": -10.08,
+        "vsMa200": -33.38,
+        "rsi": 42.32,
         "macd": {
-          "line": -1.28,
-          "signal": -0.84,
-          "hist": -0.44
+          "line": -1.3,
+          "signal": -0.93,
+          "hist": -0.36
         },
         "high52": 72.65,
         "low52": 32.52,
-        "pos52": 2,
-        "offHigh": -54.3,
-        "volRatio": 1.2,
-        "atr": 2.54,
-        "atrPct": 7.66,
-        "moveVsAtr": 0.27,
-        "upDownVol": 0.98,
+        "pos52": 4,
+        "offHigh": -53.3,
+        "volRatio": 0.31,
+        "atr": 2.49,
+        "atrPct": 7.35,
+        "moveVsAtr": 0.3,
+        "upDownVol": 0.93,
         "rs": {
           "symbol": "REMX",
           "name": "희토류 ETF",
-          "rs1m": -5.81,
-          "rs3m": 4.42,
-          "rs6m": 12.15,
-          "self3m": -29.75,
-          "bench3m": -32.73
+          "rs1m": -6.68,
+          "rs3m": 4.1,
+          "rs6m": 19.53,
+          "self3m": -32.14,
+          "bench3m": -34.82
         },
         "rsSpx": {
-          "rs1m": -2.86,
-          "rs3m": -25.32
+          "rs1m": -5.21,
+          "rs3m": -27.74
         },
         "score": -6,
         "trend": "strong-down",
@@ -8726,19 +8756,6 @@
         ],
         "freshCross": null,
         "chart": [
-          {
-            "d": "2026-06-15",
-            "o": 60.06,
-            "h": 60.91,
-            "l": 58.21,
-            "c": 58.26,
-            "a20": 61.55,
-            "a50": 62,
-            "a200": null,
-            "v": 4803100,
-            "va": 6553245,
-            "rs": 0.6013
-          },
           {
             "d": "2026-06-16",
             "o": 57.53,
@@ -10415,10 +10432,22 @@
             "v": 8215200,
             "va": 6860045,
             "rs": 0.714593
+          },
+          {
+            "d": "2026-12-18",
+            "o": 32.57,
+            "h": 34.4,
+            "l": 32.5501,
+            "c": 33.93,
+            "a20": 36.31,
+            "a50": 37.73,
+            "a200": 50.93,
+            "v": 2140921,
+            "va": 6685986,
+            "rs": 0.740749
           }
         ],
         "histSeries": [
-          -0.41,
           -0.36,
           -0.45,
           -0.54,
@@ -10477,10 +10506,10 @@
           -0.16,
           -0.32,
           -0.44,
-          -0.44
+          -0.44,
+          -0.36
         ],
         "rsiSeries": [
-          43.41,
           42.32,
           37.23,
           35.28,
@@ -10539,7 +10568,8 @@
           40.58,
           38.91,
           37.57,
-          39.87
+          39.87,
+          42.32
         ]
       }
     },
@@ -10547,17 +10577,13 @@
       "symbol": "DLTR",
       "label": "달러트리",
       "name": "Dollar Tree, Inc.",
-      "price": 147.5,
-      "changePct": 0.54,
-      "weekPct": 2.01,
-      "monthPct": 3.55,
-      "marketState": "PRE",
+      "price": 151.25,
+      "changePct": 2.54,
+      "weekPct": 2.28,
+      "monthPct": 7.85,
+      "marketState": "REGULAR",
       "currency": "USD",
       "spark": [
-        {
-          "d": "2026-11-05",
-          "c": 137.94
-        },
         {
           "d": "2026-11-06",
           "c": 131.14
@@ -10673,66 +10699,61 @@
         {
           "d": "2026-12-17",
           "c": 147.5
+        },
+        {
+          "d": "2026-12-18",
+          "c": 151.25
         }
       ],
       "tech": {
-        "ma20": 146.62,
-        "ma50": 137.11,
-        "ma200": 119.62,
-        "vsMa20": 0.6,
-        "vsMa50": 7.58,
-        "vsMa200": 23.31,
-        "rsi": 54.71,
+        "ma20": 147.17,
+        "ma50": 137.76,
+        "ma200": 119.8,
+        "vsMa20": 2.77,
+        "vsMa50": 9.79,
+        "vsMa200": 26.26,
+        "rsi": 58.6,
         "macd": {
-          "line": 2.43,
-          "signal": 3.34,
-          "hist": -0.92
+          "line": 2.63,
+          "signal": 3.2,
+          "hist": -0.57
         },
         "high52": 154.65,
         "low52": 86.8,
-        "pos52": 89,
-        "offHigh": -4.62,
-        "volRatio": 0.73,
-        "atr": 5.6,
-        "atrPct": 3.8,
-        "moveVsAtr": 0.14,
-        "upDownVol": 0.87,
+        "pos52": 95,
+        "offHigh": -2.2,
+        "volRatio": 0.22,
+        "atr": 5.47,
+        "atrPct": 3.62,
+        "moveVsAtr": 0.7,
+        "upDownVol": 0.95,
         "rs": {
           "symbol": "XRT",
           "name": "리테일 ETF",
-          "rs1m": 9.87,
-          "rs3m": 27.38,
-          "rs6m": 34.52,
-          "self3m": 31.74,
-          "bench3m": 3.43
+          "rs1m": 10.71,
+          "rs3m": 28.35,
+          "rs6m": 31.07,
+          "self3m": 34.65,
+          "bench3m": 4.91
         },
         "rsSpx": {
-          "rs1m": 7.69,
-          "rs3m": 40.05
+          "rs1m": 6.64,
+          "rs3m": 43.37
         },
         "score": 4,
         "trend": "strong-up",
         "signals": [
           {
             "type": "pos",
-            "text": "리테일 ETF 대비 3개월 27.4%p 강세"
+            "text": "52주 신고가 부근"
+          },
+          {
+            "type": "pos",
+            "text": "리테일 ETF 대비 3개월 28.4%p 강세"
           }
         ],
         "freshCross": null,
         "chart": [
-          {
-            "d": "2026-06-15",
-            "o": 115.37,
-            "h": 117.41,
-            "l": 111.97,
-            "c": 112.88,
-            "a20": 105.41,
-            "a50": 101.34,
-            "a200": null,
-            "v": 2188700,
-            "va": 3974155,
-            "rs": 1.29094
-          },
           {
             "d": "2026-06-16",
             "o": 114.32,
@@ -12409,10 +12430,22 @@
             "v": 1878900,
             "va": 2540935,
             "rs": 1.73857
+          },
+          {
+            "d": "2026-12-18",
+            "o": 149.66,
+            "h": 151.25,
+            "l": 148.015,
+            "c": 151.25,
+            "a20": 147.17,
+            "a50": 137.76,
+            "a200": 119.8,
+            "v": 558162,
+            "va": 2480943,
+            "rs": 1.74633
           }
         ],
         "histSeries": [
-          -0.75,
           -0.49,
           -0.15,
           -0.07,
@@ -12471,10 +12504,10 @@
           -0.89,
           -1.18,
           -1.06,
-          -0.92
+          -0.92,
+          -0.57
         ],
         "rsiSeries": [
-          37.12,
           38.43,
           42.79,
           38.67,
@@ -12533,7 +12566,8 @@
           53.28,
           49.01,
           53.86,
-          54.71
+          54.71,
+          58.6
         ]
       }
     },
@@ -12541,17 +12575,13 @@
       "symbol": "AMPX",
       "label": "앰프리어스",
       "name": "Amprius Technologies, Inc.",
-      "price": 7.65,
-      "changePct": 4.79,
-      "weekPct": 2.27,
-      "monthPct": 13.67,
-      "marketState": "PRE",
+      "price": 8.1603,
+      "changePct": 6.67,
+      "weekPct": 12.25,
+      "monthPct": 27.5,
+      "marketState": "REGULAR",
       "currency": "USD",
       "spark": [
-        {
-          "d": "2026-11-05",
-          "c": 7.52
-        },
         {
           "d": "2026-11-06",
           "c": 8.72
@@ -12667,61 +12697,52 @@
         {
           "d": "2026-12-17",
           "c": 7.65
+        },
+        {
+          "d": "2026-12-18",
+          "c": 8.1603
         }
       ],
       "tech": {
-        "ma20": 6.9,
-        "ma50": 7.76,
-        "ma200": 12.75,
-        "vsMa20": 10.93,
-        "vsMa50": -1.43,
-        "vsMa200": -40,
-        "rsi": 53.17,
+        "ma20": 6.98,
+        "ma50": 7.74,
+        "ma200": 12.72,
+        "vsMa20": 16.83,
+        "vsMa50": 5.48,
+        "vsMa200": -35.83,
+        "rsi": 57.72,
         "macd": {
-          "line": -0.11,
-          "signal": -0.23,
-          "hist": 0.11
+          "line": -0.03,
+          "signal": -0.19,
+          "hist": 0.16
         },
         "high52": 22.91,
         "low52": 5.69,
-        "pos52": 11,
-        "offHigh": -66.61,
-        "volRatio": 1.09,
-        "atr": 0.6,
-        "atrPct": 7.9,
-        "moveVsAtr": 0.61,
-        "upDownVol": 0.92,
+        "pos52": 14,
+        "offHigh": -64.38,
+        "volRatio": 0.51,
+        "atr": 0.62,
+        "atrPct": 7.59,
+        "moveVsAtr": 0.88,
+        "upDownVol": 1.07,
         "rs": {
           "symbol": "LIT",
           "name": "배터리 ETF",
-          "rs1m": 13.91,
-          "rs3m": 1.43,
-          "rs6m": -30.56,
-          "self3m": -19.47,
-          "bench3m": -20.61
+          "rs1m": 21.47,
+          "rs3m": 8.43,
+          "rs6m": -22.38,
+          "self3m": -15.09,
+          "bench3m": -21.69
         },
         "rsSpx": {
-          "rs1m": 15.26,
-          "rs3m": -14.39
+          "rs1m": 21.78,
+          "rs3m": -9.58
         },
-        "score": -2,
-        "trend": "down",
+        "score": 0,
+        "trend": "side",
         "signals": [],
         "freshCross": null,
         "chart": [
-          {
-            "d": "2026-06-15",
-            "o": 16.87,
-            "h": 17.26,
-            "l": 16.58,
-            "c": 16.82,
-            "a20": 18.27,
-            "a50": 18.75,
-            "a200": null,
-            "v": 5026400,
-            "va": 8909070,
-            "rs": 0.200048
-          },
           {
             "d": "2026-06-16",
             "o": 16.7,
@@ -14398,10 +14419,22 @@
             "v": 5809100,
             "va": 5297065,
             "rs": 0.13668
+          },
+          {
+            "d": "2026-12-18",
+            "o": 7.51,
+            "h": 8.33,
+            "l": 7.51,
+            "c": 8.1603,
+            "a20": 6.98,
+            "a50": 7.74,
+            "a200": 12.72,
+            "v": 2675483,
+            "va": 5181169,
+            "rs": 0.147112
           }
         ],
         "histSeries": [
-          0.09,
           0.09,
           0.08,
           0.07,
@@ -14460,10 +14493,10 @@
           0.11,
           0.08,
           0.09,
-          0.11
+          0.11,
+          0.16
         ],
         "rsiSeries": [
-          46.24,
           47.13,
           45.11,
           44.15,
@@ -14522,7 +14555,8 @@
           45.88,
           45.7,
           49.73,
-          53.17
+          53.17,
+          57.72
         ]
       }
     },
@@ -14530,17 +14564,13 @@
       "symbol": "NVDA",
       "label": "NVIDIA",
       "name": "NVIDIA Corporation",
-      "price": 137.77,
-      "changePct": 11.75,
-      "weekPct": 9.72,
-      "monthPct": -8.74,
-      "marketState": "PRE",
+      "price": 137.31,
+      "changePct": -0.33,
+      "weekPct": 7.67,
+      "monthPct": -5.94,
+      "marketState": "REGULAR",
       "currency": "USD",
       "spark": [
-        {
-          "d": "2026-11-05",
-          "c": 181.6
-        },
         {
           "d": "2026-11-06",
           "c": 186.64
@@ -14656,74 +14686,65 @@
         {
           "d": "2026-12-17",
           "c": 137.77
+        },
+        {
+          "d": "2026-12-18",
+          "c": 137.3572
         }
       ],
       "tech": {
-        "ma20": 139.63,
-        "ma50": 175.92,
-        "ma200": 199.14,
-        "vsMa20": -1.33,
-        "vsMa50": -21.69,
-        "vsMa200": -30.82,
-        "rsi": 43.84,
+        "ma20": 139.2,
+        "ma50": 174.06,
+        "ma200": 198.91,
+        "vsMa20": -1.35,
+        "vsMa50": -21.11,
+        "vsMa200": -30.97,
+        "rsi": 43.6,
         "macd": {
-          "line": -13.73,
-          "signal": -14.83,
-          "hist": 1.1
+          "line": -12.39,
+          "signal": -14.35,
+          "hist": 1.95
         },
         "high52": 239.24,
         "low52": 119.22,
         "pos52": 15,
-        "offHigh": -42.41,
-        "volRatio": 1.18,
-        "atr": 9.63,
-        "atrPct": 6.99,
-        "moveVsAtr": 1.68,
-        "upDownVol": 0.7,
+        "offHigh": -42.61,
+        "volRatio": 0.36,
+        "atr": 9.18,
+        "atrPct": 6.68,
+        "moveVsAtr": 0.05,
+        "upDownVol": 0.74,
         "rs": {
           "symbol": "XLK",
           "name": "기술 섹터",
-          "rs1m": -12.57,
-          "rs3m": -28.98,
-          "rs6m": -24.35,
-          "self3m": -38.02,
-          "bench3m": -12.72
+          "rs1m": -10.68,
+          "rs3m": -29.47,
+          "rs6m": -24.2,
+          "self3m": -39.61,
+          "bench3m": -14.39
         },
         "rsSpx": {
-          "rs1m": -9.61,
-          "rs3m": -34.11
+          "rs1m": -8.65,
+          "rs3m": -35.7
         },
         "score": -4,
         "trend": "strong-down",
         "signals": [
           {
             "type": "neg",
-            "text": "데드크로스 50·200일선 (14거래일 전)"
+            "text": "데드크로스 50·200일선 (15거래일 전)"
           },
           {
             "type": "pos",
-            "text": "MACD 시그널 상향 돌파 (오늘)"
+            "text": "MACD 시그널 상향 돌파 (1거래일 전)"
           },
           {
             "type": "neg",
-            "text": "기술 섹터 대비 3개월 29.0%p 약세"
+            "text": "기술 섹터 대비 3개월 29.5%p 약세"
           }
         ],
         "freshCross": null,
         "chart": [
-          {
-            "d": "2026-06-15",
-            "o": 208.92,
-            "h": 212.71,
-            "l": 208.34,
-            "c": 212.45,
-            "a20": 213.98,
-            "a50": 207.61,
-            "a200": null,
-            "v": 149936700,
-            "va": 174488025,
-            "rs": 1.10772
-          },
           {
             "d": "2026-06-16",
             "o": 211.18,
@@ -16400,10 +16421,22 @@
             "v": 386340900,
             "va": 330346745,
             "rs": 0.832548
+          },
+          {
+            "d": "2026-12-18",
+            "o": 137.65,
+            "h": 137.93,
+            "l": 134.57,
+            "c": 137.31,
+            "a20": 139.2,
+            "a50": 174.06,
+            "a200": 198.91,
+            "v": 120537807,
+            "va": 320226630,
+            "rs": 0.823103
           }
         ],
         "histSeries": [
-          0.41,
           0.37,
           0.54,
           0.5,
@@ -16462,10 +16495,10 @@
           -0.35,
           -0.5,
           -0.17,
-          1.1
+          1.1,
+          1.95
         ],
         "rsiSeries": [
-          54.72,
           55.17,
           58.65,
           56.59,
@@ -16524,7 +16557,8 @@
           31.08,
           29.42,
           32.98,
-          43.84
+          43.84,
+          43.6
         ]
       }
     },
@@ -16534,11 +16568,15 @@
       "name": "SK hynix",
       "price": 1225000,
       "changePct": 0.08,
-      "weekPct": 5.15,
-      "monthPct": 10.06,
-      "marketState": "POSTPOST",
+      "weekPct": -3.39,
+      "monthPct": 3.55,
+      "marketState": "CLOSED",
       "currency": "KRW",
       "spark": [
+        {
+          "d": "2026-11-06",
+          "c": 1132000
+        },
         {
           "d": "2026-11-09",
           "c": 1136000
@@ -16654,52 +16692,61 @@
         {
           "d": "2026-12-17",
           "c": 1224000
-        },
-        {
-          "d": "2026-12-18",
-          "c": 1225000
         }
       ],
       "tech": {
-        "ma20": 1197550,
-        "ma50": 1254160,
-        "ma200": 1558570,
-        "vsMa20": 2.29,
-        "vsMa50": -2.33,
-        "vsMa200": -21.4,
+        "ma20": 1192000,
+        "ma50": 1263300,
+        "ma200": 1557945,
+        "vsMa20": 2.77,
+        "vsMa50": -3.03,
+        "vsMa200": -21.37,
         "rsi": 49.8,
         "macd": {
-          "line": -15858.25,
-          "signal": -22504.24,
-          "hist": 6645.99
+          "line": -18647.89,
+          "signal": -24149.79,
+          "hist": 5501.9
         },
         "high52": 2919000,
         "low52": 530000,
         "pos52": 29,
         "offHigh": -58.03,
-        "volRatio": 1.24,
-        "atr": 89422.94,
-        "atrPct": 7.3,
+        "volRatio": 0.67,
+        "atr": 90686.25,
+        "atrPct": 7.4,
         "moveVsAtr": 0.01,
-        "upDownVol": 1.97,
+        "upDownVol": 1.58,
         "rs": {
           "symbol": "^KS11",
           "name": "코스피",
-          "rs1m": 3.3,
-          "rs3m": -9.16,
-          "rs6m": -16.37,
-          "self3m": -30.36,
-          "bench3m": -23.33
+          "rs1m": 5.35,
+          "rs3m": -6.73,
+          "rs6m": -12.87,
+          "self3m": -27.51,
+          "bench3m": -22.28
         },
         "rsSpx": {
-          "rs1m": 8.97,
-          "rs3m": -23.6
+          "rs1m": 13.8,
+          "rs3m": -23.57
         },
         "score": -2,
         "trend": "down",
         "signals": [],
         "freshCross": null,
         "chart": [
+          {
+            "d": "2026-06-11",
+            "o": 1975000,
+            "h": 2163000,
+            "l": 1960000,
+            "c": 2101000,
+            "a20": 2062950,
+            "a50": 1545960,
+            "a200": null,
+            "v": 6625775,
+            "va": 5647415,
+            "rs": 270.61
+          },
           {
             "d": "2026-06-12",
             "o": 2281000,
@@ -17475,7 +17522,7 @@
             "c": 1783000,
             "a20": 1629800,
             "a50": 1820620,
-            "a200": 1312225,
+            "a200": null,
             "v": 3480094,
             "va": 3796594,
             "rs": 254.882
@@ -18369,45 +18416,33 @@
             "o": 1240000,
             "h": 1244000,
             "l": 1208000,
-            "c": 1224000,
-            "a20": 1191950,
-            "a50": 1263280,
-            "a200": 1557940,
+            "c": 1225000,
+            "a20": 1192000,
+            "a50": 1263300,
+            "a200": 1557945,
             "v": 2481166,
             "va": 3672953,
-            "rs": 237.501
-          },
-          {
-            "d": "2026-12-18",
-            "o": 1229000,
-            "h": 1267000,
-            "l": 1194000,
-            "c": 1225000,
-            "a20": 1197550,
-            "a50": 1254160,
-            "a200": 1558570,
-            "v": 4560606,
-            "va": 3735441,
             "rs": 237.842
           }
         ],
         "histSeries": [
-          16023.52,
+          16861.33,
+          16023.51,
           15907.98,
-          8812.11,
+          8812.1,
           3500.39,
           470.87,
           1965.14,
           3084.95,
-          -945.81,
+          -945.82,
           -6842.69,
           -13073.94,
-          -21328.12,
-          -35857.25,
+          -21328.13,
+          -35857.26,
           -44669.19,
           -57821.71,
           -62216.01,
-          -61067.74,
+          -61067.75,
           -60131.77,
           -51263.65,
           -46833.97,
@@ -18450,10 +18485,10 @@
           10480.23,
           5397.33,
           3509.4,
-          5438.08,
-          6645.99
+          5501.9
         ],
         "rsiSeries": [
+          58.01,
           56,
           57.26,
           50.63,
@@ -18512,7 +18547,6 @@
           46.71,
           44.47,
           46.09,
-          49.72,
           49.8
         ]
       }
@@ -18521,17 +18555,13 @@
       "symbol": "TSLA",
       "label": "테슬라",
       "name": "Tesla, Inc.",
-      "price": 376.03,
-      "changePct": 3.43,
-      "weekPct": 8.09,
-      "monthPct": -2,
-      "marketState": "PRE",
+      "price": 390.7758,
+      "changePct": 3.92,
+      "weekPct": 11.92,
+      "monthPct": 4.37,
+      "marketState": "REGULAR",
       "currency": "USD",
       "spark": [
-        {
-          "d": "2026-11-05",
-          "c": 343.69
-        },
         {
           "d": "2026-11-06",
           "c": 358.22
@@ -18647,70 +18677,65 @@
         {
           "d": "2026-12-17",
           "c": 376.03
+        },
+        {
+          "d": "2026-12-18",
+          "c": 390.835
         }
       ],
       "tech": {
-        "ma20": 380.8,
-        "ma50": 381.24,
-        "ma200": 379.13,
-        "vsMa20": -1.25,
-        "vsMa50": -1.37,
-        "vsMa200": -0.82,
-        "rsi": 49.41,
+        "ma20": 381.61,
+        "ma50": 381.56,
+        "ma200": 379.06,
+        "vsMa20": 2.4,
+        "vsMa50": 2.42,
+        "vsMa200": 3.09,
+        "rsi": 54.54,
         "macd": {
-          "line": -5.67,
-          "signal": -3.17,
-          "hist": -2.5
+          "line": -3.73,
+          "signal": -3.28,
+          "hist": -0.45
         },
         "high52": 488.73,
         "low52": 298.32,
-        "pos52": 41,
-        "offHigh": -23.06,
-        "volRatio": 0.74,
-        "atr": 18.42,
-        "atrPct": 4.9,
-        "moveVsAtr": 0.7,
-        "upDownVol": 0.89,
+        "pos52": 49,
+        "offHigh": -20.04,
+        "volRatio": 0.57,
+        "atr": 18.4,
+        "atrPct": 4.71,
+        "moveVsAtr": 0.83,
+        "upDownVol": 1.01,
         "rs": {
           "symbol": "XLY",
           "name": "임의소비재 섹터",
-          "rs1m": 0.42,
-          "rs3m": -0.65,
-          "rs6m": -4.64,
-          "self3m": 3.23,
-          "bench3m": 3.9
+          "rs1m": 2.79,
+          "rs3m": -1.05,
+          "rs6m": -6.11,
+          "self3m": 4.12,
+          "bench3m": 5.23
         },
         "rsSpx": {
-          "rs1m": 0.91,
-          "rs3m": 9.74
+          "rs1m": 2.28,
+          "rs3m": 10.87
         },
-        "score": -4,
-        "trend": "strong-down",
+        "score": 4,
+        "trend": "strong-up",
         "signals": [
           {
             "type": "pos",
-            "text": "골든크로스 50·200일선 (10거래일 전)"
+            "text": "골든크로스 50·200일선 (11거래일 전)"
           },
           {
-            "type": "neg",
-            "text": "20일선이 50일선 하향 이탈 (1거래일 전)"
+            "type": "pos",
+            "text": "20일선이 50일선 상향 돌파 (오늘)"
+          },
+          {
+            "type": "pos",
+            "text": "200일선 회복 (오늘)"
           }
         ],
         "freshCross": null,
         "chart": [
-          {
-            "d": "2026-06-15",
-            "o": 412.37,
-            "h": 416,
-            "l": 407.1,
-            "c": 411.15,
-            "a20": 415.19,
-            "a50": 399.31,
-            "a200": null,
-            "v": 45620500,
-            "va": 47057015,
-            "rs": 3.46757
-          },
           {
             "d": "2026-06-16",
             "o": 404.11,
@@ -20387,10 +20412,22 @@
             "v": 26533700,
             "va": 36062045,
             "rs": 3.25962
+          },
+          {
+            "d": "2026-12-18",
+            "o": 375.465,
+            "h": 392.71,
+            "l": 374.591,
+            "c": 390.7758,
+            "a20": 381.61,
+            "a50": 381.56,
+            "a200": 379.06,
+            "v": 20380691,
+            "va": 35754435,
+            "rs": 3.30886
           }
         ],
         "histSeries": [
-          1.63,
           1.08,
           -0.31,
           -1.5,
@@ -20449,10 +20486,10 @@
           -5.87,
           -4.79,
           -4.01,
-          -2.5
+          -2.5,
+          -0.45
         ],
         "rsiSeries": [
-          59.14,
           55.31,
           47.06,
           44.8,
@@ -20511,7 +20548,8 @@
           43.97,
           45.36,
           44.5,
-          49.41
+          49.41,
+          54.54
         ]
       }
     },
@@ -20519,17 +20557,13 @@
       "symbol": "INTC",
       "label": "인텔",
       "name": "Intel Corporation",
-      "price": 58.59,
-      "changePct": 9.21,
-      "weekPct": 9.97,
-      "monthPct": 7.17,
-      "marketState": "PRE",
+      "price": 57.29,
+      "changePct": -2.22,
+      "weekPct": 4.83,
+      "monthPct": 2.82,
+      "marketState": "REGULAR",
       "currency": "USD",
       "spark": [
-        {
-          "d": "2026-11-05",
-          "c": 52.25
-        },
         {
           "d": "2026-11-06",
           "c": 56.28
@@ -20645,70 +20679,61 @@
         {
           "d": "2026-12-17",
           "c": 58.59
+        },
+        {
+          "d": "2026-12-18",
+          "c": 57.3
         }
       ],
       "tech": {
-        "ma20": 56.45,
-        "ma50": 69.37,
-        "ma200": 88.51,
-        "vsMa20": 3.79,
-        "vsMa50": -15.54,
-        "vsMa200": -33.8,
-        "rsi": 48.39,
+        "ma20": 56.53,
+        "ma50": 68.37,
+        "ma200": 88.56,
+        "vsMa20": 1.34,
+        "vsMa50": -16.21,
+        "vsMa200": -35.31,
+        "rsi": 46.78,
         "macd": {
-          "line": -3.74,
-          "signal": -4.66,
-          "hist": 0.92
+          "line": -3.33,
+          "signal": -4.39,
+          "hist": 1.06
         },
         "high52": 140.94,
-        "low52": 36.05,
-        "pos52": 21,
-        "offHigh": -58.43,
-        "volRatio": 1.1,
-        "atr": 4.18,
-        "atrPct": 7.14,
-        "moveVsAtr": 1.29,
-        "upDownVol": 1,
+        "low52": 36.16,
+        "pos52": 20,
+        "offHigh": -59.35,
+        "volRatio": 0.37,
+        "atr": 4.08,
+        "atrPct": 7.13,
+        "moveVsAtr": 0.31,
+        "upDownVol": 0.84,
         "rs": {
           "symbol": "XLK",
           "name": "기술 섹터",
-          "rs1m": 4.77,
-          "rs3m": -38.19,
-          "rs6m": -49.41,
-          "self3m": -46.05,
-          "bench3m": -12.72
+          "rs1m": 2.9,
+          "rs3m": -45.05,
+          "rs6m": -53.18,
+          "self3m": -52.96,
+          "bench3m": -14.39
         },
         "rsSpx": {
-          "rs1m": 8.32,
-          "rs3m": -42.65
+          "rs1m": 5.24,
+          "rs3m": -49.91
         },
         "score": -2,
         "trend": "down",
         "signals": [
           {
             "type": "neg",
-            "text": "데드크로스 50·200일선 (14거래일 전)"
+            "text": "데드크로스 50·200일선 (15거래일 전)"
           },
           {
             "type": "neg",
-            "text": "기술 섹터 대비 3개월 38.2%p 약세"
+            "text": "기술 섹터 대비 3개월 45.0%p 약세"
           }
         ],
         "freshCross": null,
         "chart": [
-          {
-            "d": "2026-06-15",
-            "o": 129.49,
-            "h": 132.61,
-            "l": 126.66,
-            "c": 127.86,
-            "a20": 114.63,
-            "a50": 97.24,
-            "a200": null,
-            "v": 134507500,
-            "va": 130137365,
-            "rs": 0.666667
-          },
           {
             "d": "2026-06-16",
             "o": 125.11,
@@ -22385,10 +22410,22 @@
             "v": 118349000,
             "va": 109638195,
             "rs": 0.354061
+          },
+          {
+            "d": "2026-12-18",
+            "o": 57.12,
+            "h": 57.695,
+            "l": 55.8,
+            "c": 57.29,
+            "a20": 56.53,
+            "a50": 68.37,
+            "a200": 88.56,
+            "v": 40987660,
+            "va": 104990123,
+            "rs": 0.343424
           }
         ],
         "histSeries": [
-          3.31,
           2.92,
           2.05,
           1.34,
@@ -22447,10 +22484,10 @@
           0.69,
           0.5,
           0.56,
-          0.92
+          0.92,
+          1.06
         ],
         "rsiSeries": [
-          73.01,
           66.9,
           58.52,
           58.41,
@@ -22509,7 +22546,8 @@
           37.95,
           37.42,
           41.23,
-          48.39
+          48.39,
+          46.78
         ]
       }
     },
@@ -22517,17 +22555,13 @@
       "symbol": "FSLR",
       "label": "First Solar",
       "name": "First Solar, Inc.",
-      "price": 148.21,
-      "changePct": 5.46,
-      "weekPct": 5.31,
-      "monthPct": -1.83,
-      "marketState": "PRE",
+      "price": 148.86,
+      "changePct": 0.44,
+      "weekPct": 2.97,
+      "monthPct": -2.03,
+      "marketState": "REGULAR",
       "currency": "USD",
       "spark": [
-        {
-          "d": "2026-11-05",
-          "c": 195.76
-        },
         {
           "d": "2026-11-06",
           "c": 201.14
@@ -22643,66 +22677,57 @@
         {
           "d": "2026-12-17",
           "c": 148.21
+        },
+        {
+          "d": "2026-12-18",
+          "c": 148.86
         }
       ],
       "tech": {
-        "ma20": 146.71,
-        "ma50": 164.87,
-        "ma200": 204.48,
-        "vsMa20": 1.02,
-        "vsMa50": -10.11,
-        "vsMa200": -27.52,
-        "rsi": 45.61,
+        "ma20": 146.55,
+        "ma50": 164.27,
+        "ma200": 204.27,
+        "vsMa20": 1.57,
+        "vsMa50": -9.38,
+        "vsMa200": -27.12,
+        "rsi": 46.27,
         "macd": {
-          "line": -6.61,
-          "signal": -7.35,
-          "hist": 0.74
+          "line": -5.88,
+          "signal": -7.06,
+          "hist": 1.18
         },
         "high52": 318.25,
         "low52": 137.59,
         "pos52": 6,
-        "offHigh": -53.43,
-        "volRatio": 0.97,
-        "atr": 7.81,
-        "atrPct": 5.27,
-        "moveVsAtr": 1.04,
-        "upDownVol": 0.98,
+        "offHigh": -53.23,
+        "volRatio": 0.16,
+        "atr": 7.57,
+        "atrPct": 5.09,
+        "moveVsAtr": 0.09,
+        "upDownVol": 0.87,
         "rs": {
           "symbol": "XLK",
           "name": "기술 섹터",
-          "rs1m": -4.41,
-          "rs3m": -13.34,
-          "rs6m": -33.46,
-          "self3m": -24.37,
-          "bench3m": -12.72
+          "rs1m": -3.18,
+          "rs3m": -12.99,
+          "rs6m": -34.83,
+          "self3m": -25.51,
+          "bench3m": -14.39
         },
         "rsSpx": {
-          "rs1m": -1.17,
-          "rs3m": -19.6
+          "rs1m": -0.98,
+          "rs3m": -20.68
         },
         "score": -2,
         "trend": "down",
         "signals": [
           {
             "type": "neg",
-            "text": "기술 섹터 대비 3개월 13.3%p 약세"
+            "text": "기술 섹터 대비 3개월 13.0%p 약세"
           }
         ],
         "freshCross": null,
         "chart": [
-          {
-            "d": "2026-06-15",
-            "o": 272.67,
-            "h": 275.94,
-            "l": 264.04,
-            "c": 273.51,
-            "a20": 273.94,
-            "a50": 232.92,
-            "a200": null,
-            "v": 2060500,
-            "va": 3014460,
-            "rs": 1.42609
-          },
           {
             "d": "2026-06-16",
             "o": 270.46,
@@ -24379,10 +24404,22 @@
             "v": 2495600,
             "va": 2567000,
             "rs": 0.895637
+          },
+          {
+            "d": "2026-12-18",
+            "o": 146,
+            "h": 150.291,
+            "l": 145.77,
+            "c": 148.86,
+            "a20": 146.55,
+            "a50": 164.27,
+            "a200": 204.27,
+            "v": 422655,
+            "va": 2425798,
+            "rs": 0.892339
           }
         ],
         "histSeries": [
-          -1.73,
           -2.14,
           -2.52,
           -2.32,
@@ -24441,10 +24478,10 @@
           0.29,
           0.07,
           0.14,
-          0.74
+          0.74,
+          1.18
         ],
         "rsiSeries": [
-          30.72,
           35.11,
           33.18,
           36.32,
@@ -24503,7 +24540,8 @@
           37.75,
           34.15,
           37.09,
-          45.61
+          45.61,
+          46.27
         ]
       }
     },
@@ -24513,11 +24551,15 @@
       "name": "SamsungElec",
       "price": 178100,
       "changePct": -0.5,
-      "weekPct": 1.25,
-      "monthPct": -2.73,
-      "marketState": "POSTPOST",
+      "weekPct": -4.71,
+      "monthPct": -9.55,
+      "marketState": "CLOSED",
       "currency": "KRW",
       "spark": [
+        {
+          "d": "2026-11-06",
+          "c": 188700
+        },
         {
           "d": "2026-11-09",
           "c": 189900
@@ -24633,57 +24675,66 @@
         {
           "d": "2026-12-17",
           "c": 179000
-        },
-        {
-          "d": "2026-12-18",
-          "c": 178100
         }
       ],
       "tech": {
-        "ma20": 182710,
-        "ma50": 200770,
-        "ma200": 242382.25,
-        "vsMa20": -2.52,
-        "vsMa50": -11.29,
-        "vsMa200": -26.52,
-        "rsi": 42.68,
+        "ma20": 182915,
+        "ma50": 202430,
+        "ma200": 242577.25,
+        "vsMa20": -2.63,
+        "vsMa50": -12.02,
+        "vsMa200": -26.58,
+        "rsi": 42.56,
         "macd": {
-          "line": -7343.45,
-          "signal": -7829.23,
-          "hist": 485.78
+          "line": -7755.17,
+          "signal": -7965.03,
+          "hist": 209.86
         },
         "high52": 362500,
         "low52": 102800,
         "pos52": 29,
         "offHigh": -50.87,
-        "volRatio": 1.42,
-        "atr": 9904.8,
-        "atrPct": 5.56,
+        "volRatio": 1,
+        "atr": 10282.1,
+        "atrPct": 5.77,
         "moveVsAtr": 0.09,
-        "upDownVol": 1.1,
+        "upDownVol": 1.15,
         "rs": {
           "symbol": "^KS11",
           "name": "코스피",
-          "rs1m": -9.77,
-          "rs3m": -8.36,
-          "rs6m": -11.54,
-          "self3m": -29.74,
-          "bench3m": -23.33
+          "rs1m": -10,
+          "rs3m": -7.78,
+          "rs6m": -12.02,
+          "self3m": -28.33,
+          "bench3m": -22.28
         },
         "rsSpx": {
-          "rs1m": -6.91,
-          "rs3m": -24.45
+          "rs1m": -4.54,
+          "rs3m": -24.27
         },
         "score": -4,
         "trend": "strong-down",
         "signals": [
           {
             "type": "pos",
-            "text": "MACD 시그널 상향 돌파 (1거래일 전)"
+            "text": "MACD 시그널 상향 돌파 (오늘)"
           }
         ],
         "freshCross": null,
         "chart": [
+          {
+            "d": "2026-06-11",
+            "o": 290500,
+            "h": 306500,
+            "l": 287500,
+            "c": 299000,
+            "a20": 305325,
+            "a50": 253147,
+            "a200": null,
+            "v": 31420307,
+            "va": 32550919,
+            "rs": 38.5113
+          },
           {
             "d": "2026-06-12",
             "o": 326000,
@@ -25459,7 +25510,7 @@
             "c": 270000,
             "a20": 259075,
             "a50": 264330,
-            "a200": 212587.25,
+            "a200": null,
             "v": 18314016,
             "va": 21272225,
             "rs": 38.5968
@@ -26353,29 +26404,17 @@
             "o": 180700,
             "h": 181000,
             "l": 176200,
-            "c": 179000,
-            "a20": 182960,
-            "a50": 202448,
-            "a200": 242581.75,
+            "c": 178100,
+            "a20": 182915,
+            "a50": 202430,
+            "a200": 242577.25,
             "v": 17556721,
             "va": 17784774,
-            "rs": 34.7326
-          },
-          {
-            "d": "2026-12-18",
-            "o": 179000,
-            "h": 180900,
-            "l": 175900,
-            "c": 178100,
-            "a20": 182710,
-            "a50": 200770,
-            "a200": 242382.25,
-            "v": 25283905,
-            "va": 18163277,
             "rs": 34.5793
           }
         ],
         "histSeries": [
+          718.66,
           1599.54,
           2641.85,
           2161.14,
@@ -26434,10 +26473,10 @@
           475.63,
           -0.77,
           -79.63,
-          267.3,
-          485.78
+          209.86
         ],
         "rsiSeries": [
+          57.21,
           58.27,
           61.93,
           53.26,
@@ -26496,8 +26535,7 @@
           39.47,
           37.72,
           39.47,
-          43.19,
-          42.68
+          42.56
         ]
       }
     },
@@ -26507,11 +26545,15 @@
       "name": "SAMSUNG SDI CO.,LTD.",
       "price": 470000,
       "changePct": -0.95,
-      "weekPct": 3.64,
-      "monthPct": 16.77,
-      "marketState": "POSTPOST",
+      "weekPct": -0.63,
+      "monthPct": 9.68,
+      "marketState": "CLOSED",
       "currency": "KRW",
       "spark": [
+        {
+          "d": "2026-11-06",
+          "c": 468000
+        },
         {
           "d": "2026-11-09",
           "c": 415000
@@ -26627,61 +26669,70 @@
         {
           "d": "2026-12-17",
           "c": 474500
-        },
-        {
-          "d": "2026-12-18",
-          "c": 470000
         }
       ],
       "tech": {
-        "ma20": 458525,
-        "ma50": 485710,
-        "ma200": 502260,
-        "vsMa20": 2.5,
-        "vsMa50": -3.23,
-        "vsMa200": -6.42,
-        "rsi": 50.23,
+        "ma20": 454925,
+        "ma50": 487600,
+        "ma200": 502132.5,
+        "vsMa20": 3.31,
+        "vsMa50": -3.61,
+        "vsMa200": -6.4,
+        "rsi": 50.3,
         "macd": {
-          "line": 622.45,
-          "signal": -3523.69,
-          "hist": 4146.13
+          "line": 237.69,
+          "signal": -4632.01,
+          "hist": 4869.7
         },
         "high52": 712000,
         "low52": 262500,
         "pos52": 46,
         "offHigh": -33.99,
-        "volRatio": 0.88,
-        "atr": 30099.55,
-        "atrPct": 6.4,
-        "moveVsAtr": 0.15,
+        "volRatio": 0.68,
+        "atr": 31376.44,
+        "atrPct": 6.68,
+        "moveVsAtr": 0.14,
         "upDownVol": 1.31,
         "rs": {
           "symbol": "^KS11",
           "name": "코스피",
-          "rs1m": 9.42,
-          "rs3m": 12.69,
-          "rs6m": 47.07,
-          "self3m": -13.6,
-          "bench3m": -23.33
+          "rs1m": 6.43,
+          "rs3m": 10.56,
+          "rs6m": 45.05,
+          "self3m": -14.08,
+          "bench3m": -22.28
         },
         "rsSpx": {
-          "rs1m": 10.08,
-          "rs3m": -9.43
+          "rs1m": 7.73,
+          "rs3m": -6.46
         },
         "score": -2,
         "trend": "down",
         "signals": [
           {
             "type": "neg",
-            "text": "데드크로스 50·200일선 (9거래일 전)"
+            "text": "데드크로스 50·200일선 (8거래일 전)"
           },
           {
             "type": "pos",
-            "text": "코스피 대비 3개월 12.7%p 강세"
+            "text": "코스피 대비 3개월 10.6%p 강세"
           }
         ],
         "freshCross": null,
         "chart": [
+          {
+            "d": "2026-06-11",
+            "o": 476500,
+            "h": 498500,
+            "l": 466500,
+            "c": 498500,
+            "a20": 599750,
+            "a50": 576100,
+            "a200": null,
+            "v": 498703,
+            "va": 751731,
+            "rs": 64.207
+          },
           {
             "d": "2026-06-12",
             "o": 531000,
@@ -27457,7 +27508,7 @@
             "c": 541000,
             "a20": 519200,
             "a50": 467100,
-            "a200": 440965,
+            "a200": null,
             "v": 362006,
             "va": 458913,
             "rs": 77.3366
@@ -28351,30 +28402,18 @@
             "o": 487000,
             "h": 490000,
             "l": 471000,
-            "c": 474500,
-            "a20": 455150,
-            "a50": 487690,
-            "a200": 502155,
+            "c": 470000,
+            "a20": 454925,
+            "a50": 487600,
+            "a200": 502132.5,
             "v": 366338,
             "va": 524413,
-            "rs": 92.0705
-          },
-          {
-            "d": "2026-12-18",
-            "o": 478500,
-            "h": 479500,
-            "l": 466000,
-            "c": 470000,
-            "a20": 458525,
-            "a50": 485710,
-            "a200": 502260,
-            "v": 461900,
-            "va": 524529,
             "rs": 91.2536
           }
         ],
         "histSeries": [
-          -5587.41,
+          -5086.9,
+          -5587.42,
           -6269.61,
           -5739.26,
           -6633.45,
@@ -28383,7 +28422,7 @@
           -5118.49,
           -1206.62,
           414.71,
-          1790.79,
+          1790.78,
           1979.66,
           1856.73,
           3582.74,
@@ -28432,10 +28471,10 @@
           5736.17,
           5673.62,
           5946.34,
-          5156.88,
-          4146.13
+          4869.7
         ],
         "rsiSeries": [
+          51.68,
           50.55,
           48.27,
           51.78,
@@ -28494,14 +28533,4009 @@
           53.47,
           51.98,
           53.56,
-          51.21,
-          50.23
+          50.3
+        ]
+      }
+    },
+    {
+      "symbol": "207940.KS",
+      "label": "삼바",
+      "name": "SAMSUNG BIOLOGICS",
+      "price": 1377000,
+      "changePct": -1.99,
+      "weekPct": -5.68,
+      "monthPct": 0.15,
+      "marketState": "CLOSED",
+      "currency": "KRW",
+      "spark": [
+        {
+          "d": "2026-11-06",
+          "c": 1516000
+        },
+        {
+          "d": "2026-11-09",
+          "c": 1510000
+        },
+        {
+          "d": "2026-11-10",
+          "c": 1468000
+        },
+        {
+          "d": "2026-11-11",
+          "c": 1430000
+        },
+        {
+          "d": "2026-11-12",
+          "c": 1449000
+        },
+        {
+          "d": "2026-11-13",
+          "c": 1411000
+        },
+        {
+          "d": "2026-11-16",
+          "c": 1423000
+        },
+        {
+          "d": "2026-11-17",
+          "c": 1414000
+        },
+        {
+          "d": "2026-11-18",
+          "c": 1366000
+        },
+        {
+          "d": "2026-11-19",
+          "c": 1375000
+        },
+        {
+          "d": "2026-11-20",
+          "c": 1355000
+        },
+        {
+          "d": "2026-11-23",
+          "c": 1288000
+        },
+        {
+          "d": "2026-11-24",
+          "c": 1290000
+        },
+        {
+          "d": "2026-11-25",
+          "c": 1363000
+        },
+        {
+          "d": "2026-11-26",
+          "c": 1337000
+        },
+        {
+          "d": "2026-11-27",
+          "c": 1351000
+        },
+        {
+          "d": "2026-11-30",
+          "c": 1340000
+        },
+        {
+          "d": "2026-12-01",
+          "c": 1300000
+        },
+        {
+          "d": "2026-12-02",
+          "c": 1305000
+        },
+        {
+          "d": "2026-12-03",
+          "c": 1308000
+        },
+        {
+          "d": "2026-12-04",
+          "c": 1314000
+        },
+        {
+          "d": "2026-12-07",
+          "c": 1338000
+        },
+        {
+          "d": "2026-12-08",
+          "c": 1364000
+        },
+        {
+          "d": "2026-12-09",
+          "c": 1430000
+        },
+        {
+          "d": "2026-12-10",
+          "c": 1460000
+        },
+        {
+          "d": "2026-12-11",
+          "c": 1447000
+        },
+        {
+          "d": "2026-12-14",
+          "c": 1520000
+        },
+        {
+          "d": "2026-12-15",
+          "c": 1425000
+        },
+        {
+          "d": "2026-12-16",
+          "c": 1400000
+        },
+        {
+          "d": "2026-12-17",
+          "c": 1405000
+        }
+      ],
+      "tech": {
+        "ma20": 1365600,
+        "ma50": 1380580,
+        "ma200": 1449418.06,
+        "vsMa20": 0.83,
+        "vsMa50": -0.26,
+        "vsMa200": -5,
+        "rsi": 48.45,
+        "macd": {
+          "line": 10259.89,
+          "signal": 2793.61,
+          "hist": 7466.29
+        },
+        "high52": 1965000,
+        "low52": 1182000,
+        "pos52": 25,
+        "offHigh": -29.92,
+        "volRatio": 0.61,
+        "atr": 61838.11,
+        "atrPct": 4.49,
+        "moveVsAtr": 0.44,
+        "upDownVol": 1.24,
+        "rs": {
+          "symbol": "^KS11",
+          "name": "코스피",
+          "rs1m": -0.82,
+          "rs3m": 25.48,
+          "rs6m": 75.03,
+          "self3m": -2.48,
+          "bench3m": -22.28
+        },
+        "rsSpx": {
+          "rs1m": -0.67,
+          "rs3m": 2.68
+        },
+        "score": -2,
+        "trend": "down",
+        "signals": [
+          {
+            "type": "neg",
+            "text": "20일선이 50일선 하향 이탈 (9거래일 전)"
+          },
+          {
+            "type": "neg",
+            "text": "200일선 이탈 (2거래일 전)"
+          },
+          {
+            "type": "pos",
+            "text": "코스피 대비 3개월 25.5%p 강세"
+          }
+        ],
+        "freshCross": null,
+        "chart": [
+          {
+            "d": "2026-06-11",
+            "o": 1270000,
+            "h": 1310000,
+            "l": 1244000,
+            "c": 1286000,
+            "a20": 1362950,
+            "a50": 1467140,
+            "a200": null,
+            "v": 66303,
+            "va": 66051,
+            "rs": 165.637
+          },
+          {
+            "d": "2026-06-12",
+            "o": 1320000,
+            "h": 1326000,
+            "l": 1282000,
+            "c": 1295000,
+            "a20": 1357200,
+            "a50": 1462440,
+            "a200": null,
+            "v": 54753,
+            "va": 64947,
+            "rs": 159.412
+          },
+          {
+            "d": "2026-06-15",
+            "o": 1324000,
+            "h": 1359000,
+            "l": 1320000,
+            "c": 1332000,
+            "a20": 1351350,
+            "a50": 1459000,
+            "a200": null,
+            "v": 43859,
+            "va": 63351,
+            "rs": 155.863
+          },
+          {
+            "d": "2026-06-16",
+            "o": 1349000,
+            "h": 1357000,
+            "l": 1321000,
+            "c": 1333000,
+            "a20": 1347050,
+            "a50": 1454220,
+            "a200": null,
+            "v": 40379,
+            "va": 61259,
+            "rs": 152.751
+          },
+          {
+            "d": "2026-06-17",
+            "o": 1340000,
+            "h": 1380500,
+            "l": 1315000,
+            "c": 1370000,
+            "a20": 1346250,
+            "a50": 1449920,
+            "a200": null,
+            "v": 60218,
+            "va": 61558,
+            "rs": 154.554
+          },
+          {
+            "d": "2026-06-18",
+            "o": 1376000,
+            "h": 1456000,
+            "l": 1362000,
+            "c": 1430000,
+            "a20": 1350450,
+            "a50": 1447440,
+            "a200": null,
+            "v": 113690,
+            "va": 63804,
+            "rs": 157.77
+          },
+          {
+            "d": "2026-06-19",
+            "o": 1442000,
+            "h": 1443000,
+            "l": 1346000,
+            "c": 1374000,
+            "a20": 1352300,
+            "a50": 1443820,
+            "a200": null,
+            "v": 99207,
+            "va": 64659,
+            "rs": 151.783
+          },
+          {
+            "d": "2026-06-22",
+            "o": 1374000,
+            "h": 1374000,
+            "l": 1290000,
+            "c": 1295000,
+            "a20": 1347300,
+            "a50": 1438000,
+            "a200": null,
+            "v": 51541,
+            "va": 64713,
+            "rs": 142.081
+          },
+          {
+            "d": "2026-06-23",
+            "o": 1300000,
+            "h": 1344000,
+            "l": 1270000,
+            "c": 1273000,
+            "a20": 1340200,
+            "a50": 1431500,
+            "a200": null,
+            "v": 61840,
+            "va": 64540,
+            "rs": 155.171
+          },
+          {
+            "d": "2026-06-24",
+            "o": 1290000,
+            "h": 1396000,
+            "l": 1258000,
+            "c": 1385000,
+            "a20": 1338200,
+            "a50": 1427600,
+            "a200": null,
+            "v": 95518,
+            "va": 67084,
+            "rs": 163.499
+          },
+          {
+            "d": "2026-06-25",
+            "o": 1383000,
+            "h": 1428000,
+            "l": 1361000,
+            "c": 1386000,
+            "a20": 1338300,
+            "a50": 1423900,
+            "a200": null,
+            "v": 76241,
+            "va": 68612,
+            "rs": 155.202
+          },
+          {
+            "d": "2026-06-26",
+            "o": 1401000,
+            "h": 1402000,
+            "l": 1309000,
+            "c": 1343000,
+            "a20": 1336800,
+            "a50": 1419760,
+            "a200": null,
+            "v": 53490,
+            "va": 68362,
+            "rs": 159.668
+          },
+          {
+            "d": "2026-06-29",
+            "o": 1358000,
+            "h": 1456000,
+            "l": 1347000,
+            "c": 1448000,
+            "a20": 1341050,
+            "a50": 1418000,
+            "a200": null,
+            "v": 85788,
+            "va": 66237,
+            "rs": 172.491
+          },
+          {
+            "d": "2026-06-30",
+            "o": 1449000,
+            "h": 1459000,
+            "l": 1380000,
+            "c": 1391000,
+            "a20": 1341750,
+            "a50": 1413780,
+            "a200": null,
+            "v": 74245,
+            "va": 66577,
+            "rs": 164.101
+          },
+          {
+            "d": "2026-07-01",
+            "o": 1419000,
+            "h": 1419000,
+            "l": 1352000,
+            "c": 1396000,
+            "a20": 1343200,
+            "a50": 1409380,
+            "a200": null,
+            "v": 39712,
+            "va": 65820,
+            "rs": 168.124
+          },
+          {
+            "d": "2026-07-02",
+            "o": 1397000,
+            "h": 1450000,
+            "l": 1353000,
+            "c": 1406000,
+            "a20": 1346000,
+            "a50": 1405480,
+            "a200": null,
+            "v": 65143,
+            "va": 65602,
+            "rs": 183.837
+          },
+          {
+            "d": "2026-07-03",
+            "o": 1438000,
+            "h": 1460000,
+            "l": 1401000,
+            "c": 1421000,
+            "a20": 1350050,
+            "a50": 1401800,
+            "a200": null,
+            "v": 54162,
+            "va": 65925,
+            "rs": 175.685
+          },
+          {
+            "d": "2026-07-06",
+            "o": 1421000,
+            "h": 1422000,
+            "l": 1373000,
+            "c": 1405000,
+            "a20": 1358150,
+            "a50": 1398140,
+            "a200": null,
+            "v": 35577,
+            "va": 63797,
+            "rs": 174.505
+          },
+          {
+            "d": "2026-07-07",
+            "o": 1391000,
+            "h": 1426000,
+            "l": 1376000,
+            "c": 1422000,
+            "a20": 1364450,
+            "a50": 1395360,
+            "a200": null,
+            "v": 51193,
+            "va": 63371,
+            "rs": 185.729
+          },
+          {
+            "d": "2026-07-08",
+            "o": 1420000,
+            "h": 1432000,
+            "l": 1350000,
+            "c": 1363000,
+            "a20": 1367700,
+            "a50": 1392340,
+            "a200": null,
+            "v": 48968,
+            "va": 63591,
+            "rs": 188.083
+          },
+          {
+            "d": "2026-07-09",
+            "o": 1378000,
+            "h": 1379000,
+            "l": 1304000,
+            "c": 1325000,
+            "a20": 1369650,
+            "a50": 1388280,
+            "a200": null,
+            "v": 51344,
+            "va": 62843,
+            "rs": 181.708
+          },
+          {
+            "d": "2026-07-10",
+            "o": 1350000,
+            "h": 1415000,
+            "l": 1333000,
+            "c": 1395000,
+            "a20": 1374650,
+            "a50": 1386000,
+            "a200": null,
+            "v": 43685,
+            "va": 62290,
+            "rs": 186.599
+          },
+          {
+            "d": "2026-07-13",
+            "o": 1400000,
+            "h": 1445000,
+            "l": 1383000,
+            "c": 1400000,
+            "a20": 1378050,
+            "a50": 1383920,
+            "a200": null,
+            "v": 45614,
+            "va": 62378,
+            "rs": 205.673
+          },
+          {
+            "d": "2026-07-14",
+            "o": 1387000,
+            "h": 1400000,
+            "l": 1339000,
+            "c": 1368000,
+            "a20": 1379800,
+            "a50": 1381820,
+            "a200": null,
+            "v": 65068,
+            "va": 63612,
+            "rs": 199.509
+          },
+          {
+            "d": "2026-07-15",
+            "o": 1384000,
+            "h": 1418000,
+            "l": 1376000,
+            "c": 1383000,
+            "a20": 1380450,
+            "a50": 1380080,
+            "a200": null,
+            "v": 40849,
+            "va": 62644,
+            "rs": 189.858
+          },
+          {
+            "d": "2026-07-16",
+            "o": 1389000,
+            "h": 1408000,
+            "l": 1355000,
+            "c": 1396000,
+            "a20": 1378750,
+            "a50": 1378300,
+            "a200": null,
+            "v": 29974,
+            "va": 58458,
+            "rs": 204.674
+          },
+          {
+            "d": "2026-07-20",
+            "o": 1428000,
+            "h": 1428000,
+            "l": 1341000,
+            "c": 1345000,
+            "a20": 1377300,
+            "a50": 1375600,
+            "a200": null,
+            "v": 40527,
+            "va": 55524,
+            "rs": 206.406
+          },
+          {
+            "d": "2026-07-21",
+            "o": 1367000,
+            "h": 1415000,
+            "l": 1346000,
+            "c": 1395000,
+            "a20": 1382300,
+            "a50": 1374140,
+            "a200": null,
+            "v": 51667,
+            "va": 55530,
+            "rs": 206.729
+          },
+          {
+            "d": "2026-07-22",
+            "o": 1415000,
+            "h": 1437000,
+            "l": 1372000,
+            "c": 1372000,
+            "a20": 1387250,
+            "a50": 1372140,
+            "a200": null,
+            "v": 37607,
+            "va": 54319,
+            "rs": 201.833
+          },
+          {
+            "d": "2026-07-23",
+            "o": 1399000,
+            "h": 1414000,
+            "l": 1360000,
+            "c": 1379000,
+            "a20": 1386950,
+            "a50": 1370560,
+            "a200": null,
+            "v": 42385,
+            "va": 51662,
+            "rs": 194.31
+          },
+          {
+            "d": "2026-07-24",
+            "o": 1380000,
+            "h": 1537000,
+            "l": 1380000,
+            "c": 1518000,
+            "a20": 1393550,
+            "a50": 1372060,
+            "a200": null,
+            "v": 198056,
+            "va": 57753,
+            "rs": 226.885
+          },
+          {
+            "d": "2026-07-27",
+            "o": 1499000,
+            "h": 1575000,
+            "l": 1486000,
+            "c": 1545000,
+            "a20": 1403650,
+            "a50": 1374760,
+            "a200": null,
+            "v": 99652,
+            "va": 60061,
+            "rs": 228.694
+          },
+          {
+            "d": "2026-07-28",
+            "o": 1533000,
+            "h": 1575000,
+            "l": 1512000,
+            "c": 1549000,
+            "a20": 1408700,
+            "a50": 1376760,
+            "a200": null,
+            "v": 155654,
+            "va": 63554,
+            "rs": 257.153
+          },
+          {
+            "d": "2026-07-29",
+            "o": 1544000,
+            "h": 1561000,
+            "l": 1435000,
+            "c": 1479000,
+            "a20": 1413100,
+            "a50": 1377960,
+            "a200": null,
+            "v": 91074,
+            "va": 64396,
+            "rs": 261.158
+          },
+          {
+            "d": "2026-07-30",
+            "o": 1473000,
+            "h": 1541000,
+            "l": 1442000,
+            "c": 1527000,
+            "a20": 1419650,
+            "a50": 1380780,
+            "a200": null,
+            "v": 83710,
+            "va": 66595,
+            "rs": 272.993
+          },
+          {
+            "d": "2026-07-31",
+            "o": 1526000,
+            "h": 1537000,
+            "l": 1455000,
+            "c": 1485000,
+            "a20": 1423600,
+            "a50": 1383560,
+            "a200": null,
+            "v": 90690,
+            "va": 67873,
+            "rs": 225.155
+          },
+          {
+            "d": "2026-08-03",
+            "o": 1473000,
+            "h": 1473000,
+            "l": 1411000,
+            "c": 1423000,
+            "a20": 1423700,
+            "a50": 1385280,
+            "a200": null,
+            "v": 47113,
+            "va": 67520,
+            "rs": 227.409
+          },
+          {
+            "d": "2026-08-04",
+            "o": 1424000,
+            "h": 1476000,
+            "l": 1406000,
+            "c": 1476000,
+            "a20": 1427250,
+            "a50": 1386900,
+            "a200": null,
+            "v": 51711,
+            "va": 68327,
+            "rs": 232.114
+          },
+          {
+            "d": "2026-08-05",
+            "o": 1473000,
+            "h": 1519000,
+            "l": 1473000,
+            "c": 1491000,
+            "a20": 1430700,
+            "a50": 1388420,
+            "a200": null,
+            "v": 52180,
+            "va": 68376,
+            "rs": 225.969
+          },
+          {
+            "d": "2026-08-06",
+            "o": 1505000,
+            "h": 1514000,
+            "l": 1477000,
+            "c": 1514000,
+            "a20": 1438250,
+            "a50": 1390200,
+            "a200": null,
+            "v": 48730,
+            "va": 68365,
+            "rs": 240.456
+          },
+          {
+            "d": "2026-08-07",
+            "o": 1503000,
+            "h": 1556000,
+            "l": 1490000,
+            "c": 1556000,
+            "a20": 1449800,
+            "a50": 1393640,
+            "a200": null,
+            "v": 51786,
+            "va": 68387,
+            "rs": 248.611
+          },
+          {
+            "d": "2026-08-10",
+            "o": 1556000,
+            "h": 1572000,
+            "l": 1532000,
+            "c": 1569000,
+            "a20": 1458500,
+            "a50": 1397560,
+            "a200": null,
+            "v": 42211,
+            "va": 68313,
+            "rs": 249.061
+          },
+          {
+            "d": "2026-08-11",
+            "o": 1571000,
+            "h": 1623000,
+            "l": 1567000,
+            "c": 1609000,
+            "a20": 1468950,
+            "a50": 1402480,
+            "a200": null,
+            "v": 69856,
+            "va": 69525,
+            "rs": 253.564
+          },
+          {
+            "d": "2026-08-12",
+            "o": 1609000,
+            "h": 1628000,
+            "l": 1545000,
+            "c": 1549000,
+            "a20": 1478000,
+            "a50": 1405920,
+            "a200": null,
+            "v": 69313,
+            "va": 69737,
+            "rs": 235.445
+          },
+          {
+            "d": "2026-08-13",
+            "o": 1556000,
+            "h": 1571000,
+            "l": 1531000,
+            "c": 1564000,
+            "a20": 1487050,
+            "a50": 1409860,
+            "a200": null,
+            "v": 55792,
+            "va": 70484,
+            "rs": 229.55
+          },
+          {
+            "d": "2026-08-14",
+            "o": 1557000,
+            "h": 1574000,
+            "l": 1546000,
+            "c": 1548000,
+            "a20": 1494650,
+            "a50": 1413820,
+            "a200": null,
+            "v": 29916,
+            "va": 70482,
+            "rs": 221.842
+          },
+          {
+            "d": "2026-08-18",
+            "o": 1533000,
+            "h": 1542000,
+            "l": 1515000,
+            "c": 1531000,
+            "a20": 1503950,
+            "a50": 1417640,
+            "a200": null,
+            "v": 37718,
+            "va": 70341,
+            "rs": 222.858
+          },
+          {
+            "d": "2026-08-19",
+            "o": 1507000,
+            "h": 1544000,
+            "l": 1486000,
+            "c": 1544000,
+            "a20": 1511400,
+            "a50": 1423660,
+            "a200": null,
+            "v": 28670,
+            "va": 69191,
+            "rs": 238.597
+          },
+          {
+            "d": "2026-08-20",
+            "o": 1622000,
+            "h": 1645000,
+            "l": 1546000,
+            "c": 1574000,
+            "a20": 1521500,
+            "a50": 1429220,
+            "a200": null,
+            "v": 62565,
+            "va": 70439,
+            "rs": 229.695
+          },
+          {
+            "d": "2026-08-21",
+            "o": 1539000,
+            "h": 1564000,
+            "l": 1530000,
+            "c": 1551000,
+            "a20": 1530100,
+            "a50": 1434280,
+            "a200": null,
+            "v": 44704,
+            "va": 70555,
+            "rs": 224.362
+          },
+          {
+            "d": "2026-08-24",
+            "o": 1559000,
+            "h": 1575000,
+            "l": 1543000,
+            "c": 1573000,
+            "a20": 1532850,
+            "a50": 1440020,
+            "a200": null,
+            "v": 32870,
+            "va": 62296,
+            "rs": 234.883
+          },
+          {
+            "d": "2026-08-25",
+            "o": 1551000,
+            "h": 1596000,
+            "l": 1537000,
+            "c": 1585000,
+            "a20": 1534850,
+            "a50": 1445820,
+            "a200": null,
+            "v": 42479,
+            "va": 59437,
+            "rs": 235.068
+          },
+          {
+            "d": "2026-08-26",
+            "o": 1599000,
+            "h": 1611000,
+            "l": 1577000,
+            "c": 1599000,
+            "a20": 1537350,
+            "a50": 1451160,
+            "a200": null,
+            "v": 40816,
+            "va": 53695,
+            "rs": 234.863
+          },
+          {
+            "d": "2026-08-27",
+            "o": 1602000,
+            "h": 1611000,
+            "l": 1584000,
+            "c": 1594000,
+            "a20": 1543100,
+            "a50": 1456380,
+            "a200": null,
+            "v": 29767,
+            "va": 50630,
+            "rs": 230.601
+          },
+          {
+            "d": "2026-08-28",
+            "o": 1507000,
+            "h": 1540000,
+            "l": 1480000,
+            "c": 1486000,
+            "a20": 1541050,
+            "a50": 1458700,
+            "a200": null,
+            "v": 111160,
+            "va": 52002,
+            "rs": 218.887
+          },
+          {
+            "d": "2026-08-31",
+            "o": 1481000,
+            "h": 1518000,
+            "l": 1448000,
+            "c": 1518000,
+            "a20": 1542700,
+            "a50": 1460460,
+            "a200": null,
+            "v": 86767,
+            "va": 51806,
+            "rs": 222.58
+          },
+          {
+            "d": "2026-09-01",
+            "o": 1500000,
+            "h": 1520000,
+            "l": 1497000,
+            "c": 1520000,
+            "a20": 1547550,
+            "a50": 1463380,
+            "a200": null,
+            "v": 29197,
+            "va": 50910,
+            "rs": 222.359
+          },
+          {
+            "d": "2026-09-02",
+            "o": 1493000,
+            "h": 1519000,
+            "l": 1490000,
+            "c": 1501000,
+            "a20": 1548800,
+            "a50": 1467500,
+            "a200": null,
+            "v": 36243,
+            "va": 50137,
+            "rs": 228.716
+          },
+          {
+            "d": "2026-09-03",
+            "o": 1501000,
+            "h": 1505000,
+            "l": 1451000,
+            "c": 1477000,
+            "a20": 1548100,
+            "a50": 1471580,
+            "a200": null,
+            "v": 34227,
+            "va": 49239,
+            "rs": 224.486
+          },
+          {
+            "d": "2026-09-04",
+            "o": 1484000,
+            "h": 1487000,
+            "l": 1433000,
+            "c": 1447000,
+            "a20": 1544750,
+            "a50": 1472820,
+            "a200": null,
+            "v": 45399,
+            "va": 49073,
+            "rs": 216.383
+          },
+          {
+            "d": "2026-09-07",
+            "o": 1455000,
+            "h": 1466000,
+            "l": 1446000,
+            "c": 1466000,
+            "a20": 1540250,
+            "a50": 1474420,
+            "a200": null,
+            "v": 32116,
+            "va": 48089,
+            "rs": 209.567
+          },
+          {
+            "d": "2026-09-08",
+            "o": 1475000,
+            "h": 1479000,
+            "l": 1439000,
+            "c": 1440000,
+            "a20": 1533800,
+            "a50": 1476360,
+            "a200": 1576404.94,
+            "v": 30465,
+            "va": 47502,
+            "rs": 207.06
+          },
+          {
+            "d": "2026-09-09",
+            "o": 1441000,
+            "h": 1454000,
+            "l": 1436000,
+            "c": 1452000,
+            "a20": 1525950,
+            "a50": 1476440,
+            "a200": 1574278.28,
+            "v": 25981,
+            "va": 45308,
+            "rs": 205.91
+          },
+          {
+            "d": "2026-09-10",
+            "o": 1437000,
+            "h": 1444000,
+            "l": 1414000,
+            "c": 1423000,
+            "a20": 1519650,
+            "a50": 1477080,
+            "a200": 1572006.63,
+            "v": 60397,
+            "va": 44862,
+            "rs": 202.305
+          },
+          {
+            "d": "2026-09-11",
+            "o": 1406000,
+            "h": 1423000,
+            "l": 1396000,
+            "c": 1415000,
+            "a20": 1512200,
+            "a50": 1477460,
+            "a200": 1569694.97,
+            "v": 26885,
+            "va": 43417,
+            "rs": 204.778
+          },
+          {
+            "d": "2026-09-14",
+            "o": 1400000,
+            "h": 1438000,
+            "l": 1381000,
+            "c": 1420000,
+            "a20": 1505800,
+            "a50": 1477740,
+            "a200": 1567408.31,
+            "v": 32516,
+            "va": 43547,
+            "rs": 212.436
+          },
+          {
+            "d": "2026-09-15",
+            "o": 1406000,
+            "h": 1428000,
+            "l": 1403000,
+            "c": 1412000,
+            "a20": 1499850,
+            "a50": 1477560,
+            "a200": 1565081.66,
+            "v": 25131,
+            "va": 42918,
+            "rs": 213.059
+          },
+          {
+            "d": "2026-09-16",
+            "o": 1415000,
+            "h": 1415000,
+            "l": 1394000,
+            "c": 1409000,
+            "a20": 1493100,
+            "a50": 1477640,
+            "a200": 1562740,
+            "v": 33593,
+            "va": 43164,
+            "rs": 209.736
+          },
+          {
+            "d": "2026-09-17",
+            "o": 1415000,
+            "h": 1422000,
+            "l": 1392000,
+            "c": 1396000,
+            "a20": 1484200,
+            "a50": 1477120,
+            "a200": 1560775,
+            "v": 30353,
+            "va": 41553,
+            "rs": 207.88
+          },
+          {
+            "d": "2026-09-18",
+            "o": 1407000,
+            "h": 1414000,
+            "l": 1386000,
+            "c": 1398000,
+            "a20": 1476550,
+            "a50": 1477820,
+            "a200": 1559630,
+            "v": 34673,
+            "va": 41052,
+            "rs": 202.778
+          },
+          {
+            "d": "2026-09-21",
+            "o": 1398000,
+            "h": 1410000,
+            "l": 1389000,
+            "c": 1402000,
+            "a20": 1468000,
+            "a50": 1479360,
+            "a200": 1558385,
+            "v": 30180,
+            "va": 40917,
+            "rs": 200.065
+          },
+          {
+            "d": "2026-09-22",
+            "o": 1397510,
+            "h": 1398510,
+            "l": 1379630,
+            "c": 1381619.875,
+            "a20": 1457830.99,
+            "a50": 1479092.4,
+            "a200": 1557063.1,
+            "v": 30320,
+            "va": 40309,
+            "rs": 196.871
+          },
+          {
+            "d": "2026-09-23",
+            "o": 1380630,
+            "h": 1384600,
+            "l": 1350830,
+            "c": 1356788.5,
+            "a20": 1445720.42,
+            "a50": 1478228.17,
+            "a200": 1555812.04,
+            "v": 39211,
+            "va": 40229,
+            "rs": 191.612
+          },
+          {
+            "d": "2026-09-28",
+            "o": 1357780,
+            "h": 1396520,
+            "l": 1356790,
+            "c": 1390559.25,
+            "a20": 1435548.38,
+            "a50": 1478679.35,
+            "a200": 1554519.84,
+            "v": 49187,
+            "va": 41200,
+            "rs": 201.83
+          },
+          {
+            "d": "2026-09-29",
+            "o": 1376650,
+            "h": 1380630,
+            "l": 1352820,
+            "c": 1375660.375,
+            "a20": 1430031.4,
+            "a50": 1478532.56,
+            "a200": 1553128.14,
+            "v": 31079,
+            "va": 37196,
+            "rs": 200.218
+          },
+          {
+            "d": "2026-09-30",
+            "o": 1379630,
+            "h": 1395530,
+            "l": 1356790,
+            "c": 1381619.875,
+            "a20": 1423212.39,
+            "a50": 1478244.96,
+            "a200": 1551766.24,
+            "v": 49297,
+            "va": 35323,
+            "rs": 202.049
+          },
+          {
+            "d": "2026-10-01",
+            "o": 1380630,
+            "h": 1431280,
+            "l": 1379630,
+            "c": 1419363.625,
+            "a20": 1418180.57,
+            "a50": 1479732.23,
+            "a200": 1550463.06,
+            "v": 56055,
+            "va": 36665,
+            "rs": 203.6
+          },
+          {
+            "d": "2026-10-02",
+            "o": 1428000,
+            "h": 1429000,
+            "l": 1350000,
+            "c": 1354000,
+            "a20": 1410830.57,
+            "a50": 1478912.23,
+            "a200": 1549028.06,
+            "v": 51556,
+            "va": 37431,
+            "rs": 193.325
+          },
+          {
+            "d": "2026-10-06",
+            "o": 1355000,
+            "h": 1363000,
+            "l": 1300000,
+            "c": 1310000,
+            "a20": 1402480.57,
+            "a50": 1477672.23,
+            "a200": 1547433.06,
+            "v": 84657,
+            "va": 39953,
+            "rs": 188.723
+          },
+          {
+            "d": "2026-10-07",
+            "o": 1303000,
+            "h": 1313000,
+            "l": 1272000,
+            "c": 1277000,
+            "a20": 1393980.57,
+            "a50": 1475632.23,
+            "a200": 1545518.06,
+            "v": 62482,
+            "va": 40807,
+            "rs": 187.686
+          },
+          {
+            "d": "2026-10-08",
+            "o": 1273000,
+            "h": 1274000,
+            "l": 1218000,
+            "c": 1219000,
+            "a20": 1381630.57,
+            "a50": 1469652.23,
+            "a200": 1543288.06,
+            "v": 81929,
+            "va": 43297,
+            "rs": 183.974
+          },
+          {
+            "d": "2026-10-12",
+            "o": 1216000,
+            "h": 1217000,
+            "l": 1179000,
+            "c": 1201000,
+            "a20": 1369680.57,
+            "a50": 1462772.23,
+            "a200": 1540948.06,
+            "v": 60946,
+            "va": 44821,
+            "rs": 188.119
+          },
+          {
+            "d": "2026-10-13",
+            "o": 1196000,
+            "h": 1207000,
+            "l": 1165000,
+            "c": 1206000,
+            "a20": 1357380.57,
+            "a50": 1455912.23,
+            "a200": 1538518.06,
+            "v": 62502,
+            "va": 46647,
+            "rs": 199.823
+          },
+          {
+            "d": "2026-10-14",
+            "o": 1198000,
+            "h": 1200000,
+            "l": 1165000,
+            "c": 1182000,
+            "a20": 1345330.57,
+            "a50": 1449972.23,
+            "a200": 1535568.06,
+            "v": 54896,
+            "va": 46372,
+            "rs": 196.711
+          },
+          {
+            "d": "2026-10-15",
+            "o": 1165000,
+            "h": 1250000,
+            "l": 1150000,
+            "c": 1247000,
+            "a20": 1336930.57,
+            "a50": 1444372.23,
+            "a200": 1532853.06,
+            "v": 139442,
+            "va": 52000,
+            "rs": 224.514
+          },
+          {
+            "d": "2026-10-16",
+            "o": 1241000,
+            "h": 1337000,
+            "l": 1216000,
+            "c": 1298000,
+            "a20": 1330830.57,
+            "a50": 1440632.23,
+            "a200": 1530593.06,
+            "v": 165872,
+            "va": 58668,
+            "rs": 229.003
+          },
+          {
+            "d": "2026-10-19",
+            "o": 1290000,
+            "h": 1432000,
+            "l": 1269000,
+            "c": 1427000,
+            "a20": 1331580.57,
+            "a50": 1440712.23,
+            "a200": 1529038.06,
+            "v": 151200,
+            "va": 64972,
+            "rs": 247.399
+          },
+          {
+            "d": "2026-10-20",
+            "o": 1420000,
+            "h": 1440000,
+            "l": 1370000,
+            "c": 1391000,
+            "a20": 1330680.57,
+            "a50": 1439012.23,
+            "a200": 1527328.06,
+            "v": 92961,
+            "va": 67940,
+            "rs": 250.507
+          },
+          {
+            "d": "2026-10-21",
+            "o": 1405000,
+            "h": 1449000,
+            "l": 1384000,
+            "c": 1417000,
+            "a20": 1331730.57,
+            "a50": 1437532.23,
+            "a200": 1525793.06,
+            "v": 116940,
+            "va": 72269,
+            "rs": 247.051
+          },
+          {
+            "d": "2026-10-22",
+            "o": 1397000,
+            "h": 1417000,
+            "l": 1355000,
+            "c": 1361000,
+            "a20": 1329880.57,
+            "a50": 1434472.23,
+            "a200": 1523998.06,
+            "v": 75632,
+            "va": 74317,
+            "rs": 245.944
+          },
+          {
+            "d": "2026-10-23",
+            "o": 1385000,
+            "h": 1475000,
+            "l": 1371000,
+            "c": 1466000,
+            "a20": 1333080.57,
+            "a50": 1432672.23,
+            "a200": 1522873.06,
+            "v": 115666,
+            "va": 78592,
+            "rs": 264.13
+          },
+          {
+            "d": "2026-10-26",
+            "o": 1446000,
+            "h": 1489000,
+            "l": 1441000,
+            "c": 1452000,
+            "a20": 1336599.58,
+            "a50": 1430332.23,
+            "a200": 1521673.06,
+            "v": 33925,
+            "va": 78772,
+            "rs": 265.474
+          },
+          {
+            "d": "2026-10-27",
+            "o": 1437000,
+            "h": 1438000,
+            "l": 1353000,
+            "c": 1374000,
+            "a20": 1337460.16,
+            "a50": 1425632.23,
+            "a200": 1520013.06,
+            "v": 90466,
+            "va": 81335,
+            "rs": 243.689
+          },
+          {
+            "d": "2026-10-28",
+            "o": 1370000,
+            "h": 1399000,
+            "l": 1360000,
+            "c": 1372000,
+            "a20": 1336532.19,
+            "a50": 1422092.23,
+            "a200": 1518398.06,
+            "v": 50178,
+            "va": 81384,
+            "rs": 228.194
+          },
+          {
+            "d": "2026-10-29",
+            "o": 1381000,
+            "h": 1391000,
+            "l": 1350000,
+            "c": 1366000,
+            "a20": 1336049.18,
+            "a50": 1418132.23,
+            "a200": 1516813.06,
+            "v": 42227,
+            "va": 81941,
+            "rs": 230.057
+          },
+          {
+            "d": "2026-10-30",
+            "o": 1380000,
+            "h": 1487000,
+            "l": 1350000,
+            "c": 1487000,
+            "a20": 1341318.18,
+            "a50": 1416912.23,
+            "a200": 1515683.06,
+            "v": 100349,
+            "va": 84494,
+            "rs": 259.478
+          },
+          {
+            "d": "2026-11-02",
+            "o": 1446000,
+            "h": 1473000,
+            "l": 1420000,
+            "c": 1422000,
+            "a20": 1341450,
+            "a50": 1414732.23,
+            "a200": 1514188.06,
+            "v": 41504,
+            "va": 83767,
+            "rs": 242.7
+          },
+          {
+            "d": "2026-11-03",
+            "o": 1453000,
+            "h": 1494000,
+            "l": 1433000,
+            "c": 1452000,
+            "a20": 1346350,
+            "a50": 1412892.23,
+            "a200": 1512613.06,
+            "v": 51571,
+            "va": 83767,
+            "rs": 257.046
+          },
+          {
+            "d": "2026-11-04",
+            "o": 1432000,
+            "h": 1500000,
+            "l": 1401000,
+            "c": 1495000,
+            "a20": 1355600,
+            "a50": 1411312.23,
+            "a200": 1510663.06,
+            "v": 73415,
+            "va": 83205,
+            "rs": 263.028
+          },
+          {
+            "d": "2026-11-05",
+            "o": 1539000,
+            "h": 1575000,
+            "l": 1512000,
+            "c": 1520000,
+            "a20": 1367750,
+            "a50": 1410692.23,
+            "a200": 1508873.06,
+            "v": 88033,
+            "va": 84483,
+            "rs": 282.328
+          },
+          {
+            "d": "2026-11-06",
+            "o": 1505000,
+            "h": 1578000,
+            "l": 1480000,
+            "c": 1516000,
+            "a20": 1382600,
+            "a50": 1409552.23,
+            "a200": 1507158.06,
+            "v": 103318,
+            "va": 85552,
+            "rs": 299.623
+          },
+          {
+            "d": "2026-11-09",
+            "o": 1542000,
+            "h": 1560000,
+            "l": 1496000,
+            "c": 1510000,
+            "a20": 1398050,
+            "a50": 1408052.23,
+            "a200": 1505168.06,
+            "v": 67904,
+            "va": 85900,
+            "rs": 300.866
+          },
+          {
+            "d": "2026-11-10",
+            "o": 1537000,
+            "h": 1537000,
+            "l": 1462000,
+            "c": 1468000,
+            "a20": 1411150,
+            "a50": 1405432.23,
+            "a200": 1502873.06,
+            "v": 68654,
+            "va": 86208,
+            "rs": 280.199
+          },
+          {
+            "d": "2026-11-11",
+            "o": 1473000,
+            "h": 1484000,
+            "l": 1420000,
+            "c": 1430000,
+            "a20": 1423550,
+            "a50": 1402152.23,
+            "a200": 1500198.06,
+            "v": 80880,
+            "va": 87507,
+            "rs": 266.029
+          },
+          {
+            "d": "2026-11-12",
+            "o": 1440000,
+            "h": 1449000,
+            "l": 1390000,
+            "c": 1449000,
+            "a20": 1433650,
+            "a50": 1401412.23,
+            "a200": 1497708.06,
+            "v": 102622,
+            "va": 85666,
+            "rs": 271.21
+          },
+          {
+            "d": "2026-11-13",
+            "o": 1437000,
+            "h": 1456000,
+            "l": 1406000,
+            "c": 1411000,
+            "a20": 1439300,
+            "a50": 1399272.23,
+            "a200": 1495158.06,
+            "v": 49107,
+            "va": 79828,
+            "rs": 266.703
+          },
+          {
+            "d": "2026-11-16",
+            "o": 1412000,
+            "h": 1428000,
+            "l": 1401000,
+            "c": 1423000,
+            "a20": 1439100,
+            "a50": 1397332.23,
+            "a200": 1492673.06,
+            "v": 35426,
+            "va": 74039,
+            "rs": 278.992
+          },
+          {
+            "d": "2026-11-17",
+            "o": 1423000,
+            "h": 1445000,
+            "l": 1403000,
+            "c": 1414000,
+            "a20": 1440250,
+            "a50": 1395592.23,
+            "a200": 1490378.06,
+            "v": 56485,
+            "va": 72215,
+            "rs": 284.594
+          },
+          {
+            "d": "2026-11-18",
+            "o": 1396000,
+            "h": 1403000,
+            "l": 1363000,
+            "c": 1366000,
+            "a20": 1437700,
+            "a50": 1393372.23,
+            "a200": 1488318.06,
+            "v": 35630,
+            "va": 68150,
+            "rs": 269.564
+          },
+          {
+            "d": "2026-11-19",
+            "o": 1375000,
+            "h": 1380000,
+            "l": 1338000,
+            "c": 1375000,
+            "a20": 1438400,
+            "a50": 1391932.23,
+            "a200": 1486183.06,
+            "v": 39709,
+            "va": 66353,
+            "rs": 267.62
+          },
+          {
+            "d": "2026-11-20",
+            "o": 1352000,
+            "h": 1382000,
+            "l": 1321000,
+            "c": 1355000,
+            "a20": 1432850,
+            "a50": 1389712.23,
+            "a200": 1483923.06,
+            "v": 40044,
+            "va": 62572,
+            "rs": 278.236
+          },
+          {
+            "d": "2026-11-23",
+            "o": 1328000,
+            "h": 1329000,
+            "l": 1268000,
+            "c": 1288000,
+            "a20": 1424650,
+            "a50": 1386672.23,
+            "a200": 1481413.06,
+            "v": 48515,
+            "va": 63302,
+            "rs": 273.546
+          },
+          {
+            "d": "2026-11-24",
+            "o": 1263000,
+            "h": 1307000,
+            "l": 1260000,
+            "c": 1290000,
+            "a20": 1420450,
+            "a50": 1383432.23,
+            "a200": 1478908.06,
+            "v": 65063,
+            "va": 62032,
+            "rs": 257.689
+          },
+          {
+            "d": "2026-11-25",
+            "o": 1293000,
+            "h": 1364000,
+            "l": 1268000,
+            "c": 1363000,
+            "a20": 1420000,
+            "a50": 1382232.23,
+            "a200": 1476843.06,
+            "v": 68171,
+            "va": 62931,
+            "rs": 290.154
+          },
+          {
+            "d": "2026-11-26",
+            "o": 1310000,
+            "h": 1357000,
+            "l": 1297000,
+            "c": 1337000,
+            "a20": 1418550,
+            "a50": 1380672.23,
+            "a200": 1474803.06,
+            "v": 46873,
+            "va": 63164,
+            "rs": 283.791
+          },
+          {
+            "d": "2026-11-27",
+            "o": 1357000,
+            "h": 1368000,
+            "l": 1330000,
+            "c": 1351000,
+            "a20": 1411750,
+            "a50": 1379292.23,
+            "a200": 1473003.06,
+            "v": 33686,
+            "va": 59831,
+            "rs": 274.835
+          },
+          {
+            "d": "2026-11-30",
+            "o": 1347000,
+            "h": 1363000,
+            "l": 1327000,
+            "c": 1340000,
+            "a20": 1407650,
+            "a50": 1377852.23,
+            "a200": 1470958.06,
+            "v": 102323,
+            "va": 62871,
+            "rs": 256.647
+          },
+          {
+            "d": "2026-12-01",
+            "o": 1333000,
+            "h": 1348000,
+            "l": 1296000,
+            "c": 1300000,
+            "a20": 1400050,
+            "a50": 1375672.23,
+            "a200": 1468663.06,
+            "v": 94697,
+            "va": 65028,
+            "rs": 245.999
+          },
+          {
+            "d": "2026-12-02",
+            "o": 1304000,
+            "h": 1312000,
+            "l": 1281000,
+            "c": 1305000,
+            "a20": 1390550,
+            "a50": 1373852.23,
+            "a200": 1466688.06,
+            "v": 59324,
+            "va": 64323,
+            "rs": 243.977
+          },
+          {
+            "d": "2026-12-03",
+            "o": 1320000,
+            "h": 1325000,
+            "l": 1291000,
+            "c": 1308000,
+            "a20": 1379950,
+            "a50": 1372052.23,
+            "a200": 1464888.06,
+            "v": 53476,
+            "va": 62595,
+            "rs": 237.031
+          },
+          {
+            "d": "2026-12-04",
+            "o": 1304000,
+            "h": 1327000,
+            "l": 1293000,
+            "c": 1314000,
+            "a20": 1369850,
+            "a50": 1370292.23,
+            "a200": 1462988.06,
+            "v": 65697,
+            "va": 60714,
+            "rs": 250.689
+          },
+          {
+            "d": "2026-12-07",
+            "o": 1319000,
+            "h": 1339000,
+            "l": 1311000,
+            "c": 1338000,
+            "a20": 1361250,
+            "a50": 1369419.83,
+            "a200": 1461128.06,
+            "v": 47089,
+            "va": 59674,
+            "rs": 256.129
+          },
+          {
+            "d": "2026-12-08",
+            "o": 1333000,
+            "h": 1366500,
+            "l": 1317000,
+            "c": 1364000,
+            "a20": 1356050,
+            "a50": 1369564.06,
+            "a200": 1459388.06,
+            "v": 62364,
+            "va": 59359,
+            "rs": 255.986
+          },
+          {
+            "d": "2026-12-09",
+            "o": 1354000,
+            "h": 1442000,
+            "l": 1340000,
+            "c": 1430000,
+            "a20": 1356050,
+            "a50": 1370352.88,
+            "a200": 1457943.06,
+            "v": 69554,
+            "va": 58793,
+            "rs": 271.818
+          },
+          {
+            "d": "2026-12-10",
+            "o": 1425000,
+            "h": 1478000,
+            "l": 1391000,
+            "c": 1460000,
+            "a20": 1356600,
+            "a50": 1372039.67,
+            "a200": 1456693.06,
+            "v": 95045,
+            "va": 58414,
+            "rs": 272.842
+          },
+          {
+            "d": "2026-12-11",
+            "o": 1461000,
+            "h": 1478000,
+            "l": 1445000,
+            "c": 1447000,
+            "a20": 1358400,
+            "a50": 1373347.27,
+            "a200": 1455328.06,
+            "v": 51630,
+            "va": 58540,
+            "rs": 285.724
+          },
+          {
+            "d": "2026-12-14",
+            "o": 1446000,
+            "h": 1520000,
+            "l": 1431000,
+            "c": 1520000,
+            "a20": 1363250,
+            "a50": 1375360,
+            "a200": 1454248.06,
+            "v": 59239,
+            "va": 59731,
+            "rs": 296.225
+          },
+          {
+            "d": "2026-12-15",
+            "o": 1514000,
+            "h": 1515000,
+            "l": 1390000,
+            "c": 1425000,
+            "a20": 1363800,
+            "a50": 1376780,
+            "a200": 1452788.06,
+            "v": 78978,
+            "va": 60855,
+            "rs": 284.429
+          },
+          {
+            "d": "2026-12-16",
+            "o": 1411000,
+            "h": 1420000,
+            "l": 1366000,
+            "c": 1400000,
+            "a20": 1365500,
+            "a50": 1378580,
+            "a200": 1451173.06,
+            "v": 48199,
+            "va": 61484,
+            "rs": 277.795
+          },
+          {
+            "d": "2026-12-17",
+            "o": 1401000,
+            "h": 1420000,
+            "l": 1384000,
+            "c": 1377000,
+            "a20": 1365600,
+            "a50": 1380580,
+            "a200": 1449418.06,
+            "v": 37444,
+            "va": 61371,
+            "rs": 267.354
+          }
+        ],
+        "histSeries": [
+          -8835.58,
+          -8300.95,
+          -8907.78,
+          -6438.1,
+          -5260.88,
+          -3612.35,
+          281.81,
+          -1201.38,
+          -4611.11,
+          -8337.11,
+          -13642.46,
+          -17075.81,
+          -17649.11,
+          -18210.22,
+          -13013,
+          -5342.8,
+          8465.28,
+          14847.41,
+          20163.4,
+          19253.47,
+          24719.72,
+          26245.24,
+          21076.67,
+          16785.43,
+          12975.49,
+          17742.23,
+          15724.26,
+          15586.38,
+          17428.25,
+          19225.99,
+          19007.29,
+          17365.24,
+          12580.13,
+          6302.44,
+          3041.57,
+          -1802.02,
+          -4188.73,
+          -6241.02,
+          -10450.79,
+          -12130.7,
+          -13959.96,
+          -18754.54,
+          -20710.23,
+          -16205.77,
+          -14169.37,
+          -11201.64,
+          -9375.66,
+          -10190.37,
+          -9722.49,
+          -8580.7,
+          -6865.37,
+          -3716.1,
+          302.94,
+          7208.47,
+          13247.33,
+          15652.07,
+          21105.58,
+          17414.66,
+          12613.21,
+          7466.29
+        ],
+        "rsiSeries": [
+          38.33,
+          35.37,
+          32.12,
+          40.18,
+          38.03,
+          39.43,
+          47.48,
+          38.05,
+          33.26,
+          30.19,
+          25.7,
+          24.48,
+          25.53,
+          23.81,
+          36.32,
+          44.08,
+          58.01,
+          53.97,
+          56.34,
+          50.34,
+          59.13,
+          57.66,
+          50.2,
+          50.02,
+          49.45,
+          59.47,
+          53.35,
+          55.62,
+          58.72,
+          60.45,
+          60.01,
+          59.33,
+          54.62,
+          50.69,
+          52.53,
+          48.63,
+          49.89,
+          48.92,
+          43.99,
+          45.11,
+          43.06,
+          36.98,
+          37.27,
+          46.72,
+          44.17,
+          45.88,
+          44.72,
+          40.68,
+          41.4,
+          41.85,
+          42.8,
+          46.55,
+          50.35,
+          58.43,
+          61.5,
+          59.45,
+          66.25,
+          53.65,
+          50.9,
+          48.45
+        ]
+      }
+    },
+    {
+      "symbol": "CBRS",
+      "label": "Cerebras Systems",
+      "name": "Cerebras Systems Inc.",
+      "price": 142.0901,
+      "changePct": 0.42,
+      "weekPct": 34.93,
+      "monthPct": 63.4,
+      "marketState": "REGULAR",
+      "currency": "USD",
+      "spark": [
+        {
+          "d": "2026-11-06",
+          "c": 89.68
+        },
+        {
+          "d": "2026-11-09",
+          "c": 96.7
+        },
+        {
+          "d": "2026-11-10",
+          "c": 93.66
+        },
+        {
+          "d": "2026-11-11",
+          "c": 101.08
+        },
+        {
+          "d": "2026-11-12",
+          "c": 97.75
+        },
+        {
+          "d": "2026-11-13",
+          "c": 108.72
+        },
+        {
+          "d": "2026-11-16",
+          "c": 100.99
+        },
+        {
+          "d": "2026-11-17",
+          "c": 104.18
+        },
+        {
+          "d": "2026-11-18",
+          "c": 94.15
+        },
+        {
+          "d": "2026-11-19",
+          "c": 86.96
+        },
+        {
+          "d": "2026-11-20",
+          "c": 82.67
+        },
+        {
+          "d": "2026-11-23",
+          "c": 98.51
+        },
+        {
+          "d": "2026-11-24",
+          "c": 88.78
+        },
+        {
+          "d": "2026-11-25",
+          "c": 89.68
+        },
+        {
+          "d": "2026-11-27",
+          "c": 94.24
+        },
+        {
+          "d": "2026-11-30",
+          "c": 99.56
+        },
+        {
+          "d": "2026-12-01",
+          "c": 116.77
+        },
+        {
+          "d": "2026-12-02",
+          "c": 122.29
+        },
+        {
+          "d": "2026-12-03",
+          "c": 128.03
+        },
+        {
+          "d": "2026-12-04",
+          "c": 105.36
+        },
+        {
+          "d": "2026-12-07",
+          "c": 98.28
+        },
+        {
+          "d": "2026-12-08",
+          "c": 96.19
+        },
+        {
+          "d": "2026-12-09",
+          "c": 106.02
+        },
+        {
+          "d": "2026-12-10",
+          "c": 100.69
+        },
+        {
+          "d": "2026-12-11",
+          "c": 105.31
+        },
+        {
+          "d": "2026-12-14",
+          "c": 102.03
+        },
+        {
+          "d": "2026-12-15",
+          "c": 108.97
+        },
+        {
+          "d": "2026-12-16",
+          "c": 127.61
+        },
+        {
+          "d": "2026-12-17",
+          "c": 141.5
+        },
+        {
+          "d": "2026-12-18",
+          "c": 142.035
+        }
+      ],
+      "tech": {
+        "ma20": 107.73,
+        "ma50": 110.16,
+        "ma200": null,
+        "vsMa20": 31.9,
+        "vsMa50": 28.98,
+        "vsMa200": null,
+        "rsi": 64.49,
+        "macd": {
+          "line": 5.12,
+          "signal": -0.07,
+          "hist": 5.19
+        },
+        "high52": 311.07,
+        "low52": 81.71,
+        "pos52": 26,
+        "offHigh": -54.32,
+        "volRatio": 0.24,
+        "atr": 11.78,
+        "atrPct": 8.29,
+        "moveVsAtr": 0.05,
+        "upDownVol": 2.16,
+        "rs": {
+          "symbol": "XLK",
+          "name": "기술 섹터",
+          "rs1m": 48.2,
+          "rs3m": -20.4,
+          "rs6m": -27.08,
+          "self3m": -31.85,
+          "bench3m": -14.39
+        },
+        "rsSpx": {
+          "rs1m": 51.57,
+          "rs3m": -27.43
+        },
+        "score": 3,
+        "trend": "up",
+        "signals": [
+          {
+            "type": "neg",
+            "text": "기술 섹터 대비 3개월 20.4%p 약세"
+          }
+        ],
+        "freshCross": null,
+        "chart": [
+          {
+            "d": "2026-06-16",
+            "o": 218.5,
+            "h": 218.5,
+            "l": 202.28,
+            "c": 212.25,
+            "a20": 238.76,
+            "a50": null,
+            "a200": null,
+            "v": 5006500,
+            "va": 6354275,
+            "rs": 1.13844
+          },
+          {
+            "d": "2026-06-17",
+            "o": 213.93,
+            "h": 230.99,
+            "l": 209.84,
+            "c": 213.67,
+            "a20": 234.26,
+            "a50": null,
+            "a200": null,
+            "v": 4927800,
+            "va": 6081690,
+            "rs": 1.15
+          },
+          {
+            "d": "2026-06-18",
+            "o": 220,
+            "h": 245.24,
+            "l": 215.2,
+            "c": 234.71,
+            "a20": 231.46,
+            "a50": null,
+            "a200": null,
+            "v": 7196600,
+            "va": 5798935,
+            "rs": 1.22602
+          },
+          {
+            "d": "2026-06-22",
+            "o": 237.83,
+            "h": 241.68,
+            "l": 224,
+            "c": 224.43,
+            "a20": 228.59,
+            "a50": null,
+            "a200": null,
+            "v": 4738700,
+            "va": 5763465,
+            "rs": 1.16799
+          },
+          {
+            "d": "2026-06-23",
+            "o": 213.75,
+            "h": 237,
+            "l": 210,
+            "c": 226.72,
+            "a20": 227.08,
+            "a50": null,
+            "a200": null,
+            "v": 8337400,
+            "va": 5591145,
+            "rs": 1.2309
+          },
+          {
+            "d": "2026-06-24",
+            "o": 208,
+            "h": 209.99,
+            "l": 181.56,
+            "c": 182.26,
+            "a20": 224.11,
+            "a50": null,
+            "a200": null,
+            "v": 21373800,
+            "va": 6250820,
+            "rs": 0.995684
+          },
+          {
+            "d": "2026-06-25",
+            "o": 189.51,
+            "h": 189.91,
+            "l": 161.26,
+            "c": 168.52,
+            "a20": 219.19,
+            "a50": null,
+            "a200": null,
+            "v": 18393400,
+            "va": 6844340,
+            "rs": 0.913041
+          },
+          {
+            "d": "2026-06-26",
+            "o": 162.66,
+            "h": 184.03,
+            "l": 160.81,
+            "c": 181.59,
+            "a20": 216.14,
+            "a50": null,
+            "a200": null,
+            "v": 10659000,
+            "va": 7092675,
+            "rs": 1.00265
+          },
+          {
+            "d": "2026-06-29",
+            "o": 184,
+            "h": 220.57,
+            "l": 182.1,
+            "c": 216.16,
+            "a20": 215.1,
+            "a50": null,
+            "a200": null,
+            "v": 13285400,
+            "va": 7539825,
+            "rs": 1.16585
+          },
+          {
+            "d": "2026-06-30",
+            "o": 204.52,
+            "h": 221.83,
+            "l": 201.67,
+            "c": 221,
+            "a20": 215.49,
+            "a50": null,
+            "a200": null,
+            "v": 8539000,
+            "va": 7675590,
+            "rs": 1.15998
+          },
+          {
+            "d": "2026-07-01",
+            "o": 215.48,
+            "h": 228.3,
+            "l": 211.25,
+            "c": 221.27,
+            "a20": 214.72,
+            "a50": null,
+            "a200": null,
+            "v": 8657100,
+            "va": 7846615,
+            "rs": 1.19206
+          },
+          {
+            "d": "2026-07-02",
+            "o": 220,
+            "h": 223.63,
+            "l": 203.55,
+            "c": 204.86,
+            "a20": 214.22,
+            "a50": null,
+            "a200": null,
+            "v": 6233900,
+            "va": 7966925,
+            "rs": 1.13439
+          },
+          {
+            "d": "2026-07-06",
+            "o": 205.35,
+            "h": 206.29,
+            "l": 191.05,
+            "c": 192.01,
+            "a20": 213.05,
+            "a50": null,
+            "a200": null,
+            "v": 4946000,
+            "va": 8007365,
+            "rs": 1.04598
+          },
+          {
+            "d": "2026-07-07",
+            "o": 185,
+            "h": 185,
+            "l": 173.36,
+            "c": 176.61,
+            "a20": 211.83,
+            "a50": null,
+            "a200": null,
+            "v": 4827200,
+            "va": 8029055,
+            "rs": 0.985657
+          },
+          {
+            "d": "2026-07-08",
+            "o": 176,
+            "h": 188.55,
+            "l": 174.41,
+            "c": 181.72,
+            "a20": 209.03,
+            "a50": null,
+            "a200": null,
+            "v": 3367200,
+            "va": 7762850,
+            "rs": 1.00176
+          },
+          {
+            "d": "2026-07-09",
+            "o": 188.91,
+            "h": 204.62,
+            "l": 186.28,
+            "c": 198.53,
+            "a20": 207.61,
+            "a50": null,
+            "a200": null,
+            "v": 4895300,
+            "va": 7722245,
+            "rs": 1.07111
+          },
+          {
+            "d": "2026-07-10",
+            "o": 194.2,
+            "h": 216.46,
+            "l": 191.22,
+            "c": 215.08,
+            "a20": 206.5,
+            "a50": null,
+            "a200": null,
+            "v": 5289100,
+            "va": 7718025,
+            "rs": 1.15771
+          },
+          {
+            "d": "2026-07-13",
+            "o": 207.2,
+            "h": 213.87,
+            "l": 203.12,
+            "c": 204.62,
+            "a20": 205.4,
+            "a50": null,
+            "a200": null,
+            "v": 3500300,
+            "va": 7697615,
+            "rs": 1.12875
+          },
+          {
+            "d": "2026-07-14",
+            "o": 206,
+            "h": 208.44,
+            "l": 187.15,
+            "c": 203.81,
+            "a20": 204.89,
+            "a50": null,
+            "a200": null,
+            "v": 4744600,
+            "va": 7698990,
+            "rs": 1.10996
+          },
+          {
+            "d": "2026-07-15",
+            "o": 204.9,
+            "h": 205.11,
+            "l": 182.5,
+            "c": 184.01,
+            "a20": 203.19,
+            "a50": null,
+            "a200": null,
+            "v": 4605000,
+            "va": 7676165,
+            "rs": 1.01338
+          },
+          {
+            "d": "2026-07-16",
+            "o": 178.51,
+            "h": 186.4,
+            "l": 174.76,
+            "c": 180.46,
+            "a20": 201.6,
+            "a50": null,
+            "a200": null,
+            "v": 3771100,
+            "va": 7614395,
+            "rs": 1.01656
+          },
+          {
+            "d": "2026-07-17",
+            "o": 172.68,
+            "h": 176.47,
+            "l": 162.35,
+            "c": 172.86,
+            "a20": 199.56,
+            "a50": null,
+            "a200": null,
+            "v": 5278300,
+            "va": 7631920,
+            "rs": 0.984452
+          },
+          {
+            "d": "2026-07-20",
+            "o": 176.61,
+            "h": 181.94,
+            "l": 164.72,
+            "c": 176.88,
+            "a20": 196.67,
+            "a50": null,
+            "a200": null,
+            "v": 4262900,
+            "va": 7485235,
+            "rs": 1.00666
+          },
+          {
+            "d": "2026-07-21",
+            "o": 180.79,
+            "h": 210.64,
+            "l": 179.57,
+            "c": 208.57,
+            "a20": 195.88,
+            "a50": null,
+            "a200": null,
+            "v": 6244200,
+            "va": 7560510,
+            "rs": 1.15372
+          },
+          {
+            "d": "2026-07-22",
+            "o": 204.51,
+            "h": 244,
+            "l": 203.2,
+            "c": 209.8,
+            "a20": 195.03,
+            "a50": null,
+            "a200": null,
+            "v": 10774700,
+            "va": 7682375,
+            "rs": 1.16381
+          },
+          {
+            "d": "2026-07-23",
+            "o": 205.53,
+            "h": 236.38,
+            "l": 201.37,
+            "c": 220,
+            "a20": 196.92,
+            "a50": null,
+            "a200": null,
+            "v": 8227200,
+            "va": 7025045,
+            "rs": 1.23284
+          },
+          {
+            "d": "2026-07-24",
+            "o": 213.22,
+            "h": 214.98,
+            "l": 192.86,
+            "c": 199.12,
+            "a20": 198.45,
+            "a50": null,
+            "a200": null,
+            "v": 5949700,
+            "va": 6402860,
+            "rs": 1.13214
+          },
+          {
+            "d": "2026-07-27",
+            "o": 202.56,
+            "h": 202.71,
+            "l": 181.75,
+            "c": 188.61,
+            "a20": 198.8,
+            "a50": 221.41,
+            "a200": null,
+            "v": 5268600,
+            "va": 6133340,
+            "rs": 1.0821
+          },
+          {
+            "d": "2026-07-28",
+            "o": 180.47,
+            "h": 193.24,
+            "l": 173.7,
+            "c": 192.72,
+            "a20": 197.63,
+            "a50": 219.04,
+            "a200": null,
+            "v": 4756200,
+            "va": 5706880,
+            "rs": 1.12642
+          },
+          {
+            "d": "2026-07-29",
+            "o": 190.5,
+            "h": 190.57,
+            "l": 168.71,
+            "c": 169.39,
+            "a20": 195.05,
+            "a50": 216.84,
+            "a200": null,
+            "v": 6436900,
+            "va": 5601775,
+            "rs": 1.01693
+          },
+          {
+            "d": "2026-07-30",
+            "o": 178.97,
+            "h": 204.87,
+            "l": 175.58,
+            "c": 203.07,
+            "a20": 194.14,
+            "a50": 214.96,
+            "a200": null,
+            "v": 6702900,
+            "va": 5504065,
+            "rs": 1.15558
+          },
+          {
+            "d": "2026-07-31",
+            "o": 208.07,
+            "h": 214.5,
+            "l": 195.55,
+            "c": 198.71,
+            "a20": 193.83,
+            "a50": 212.87,
+            "a200": null,
+            "v": 3787400,
+            "va": 5381740,
+            "rs": 1.13322
+          },
+          {
+            "d": "2026-08-03",
+            "o": 190.49,
+            "h": 222.5,
+            "l": 184.85,
+            "c": 219.97,
+            "a20": 195.23,
+            "a50": 211.45,
+            "a200": null,
+            "v": 4894800,
+            "va": 5379180,
+            "rs": 1.23551
+          },
+          {
+            "d": "2026-08-04",
+            "o": 221.19,
+            "h": 230.99,
+            "l": 214.05,
+            "c": 227.15,
+            "a20": 197.75,
+            "a50": 210.36,
+            "a200": null,
+            "v": 5315900,
+            "va": 5403615,
+            "rs": 1.21536
+          },
+          {
+            "d": "2026-08-05",
+            "o": 219.18,
+            "h": 227,
+            "l": 212.59,
+            "c": 214.3,
+            "a20": 199.38,
+            "a50": 209.51,
+            "a200": null,
+            "v": 3650800,
+            "va": 5417795,
+            "rs": 1.15271
+          },
+          {
+            "d": "2026-08-06",
+            "o": 206.51,
+            "h": 219.5,
+            "l": 205,
+            "c": 211.3,
+            "a20": 200.02,
+            "a50": 208.9,
+            "a200": null,
+            "v": 2956200,
+            "va": 5320840,
+            "rs": 1.14013
+          },
+          {
+            "d": "2026-08-07",
+            "o": 217.72,
+            "h": 228.99,
+            "l": 204.11,
+            "c": 226.73,
+            "a20": 200.6,
+            "a50": 208.1,
+            "a200": null,
+            "v": 4156800,
+            "va": 5264225,
+            "rs": 1.2062
+          },
+          {
+            "d": "2026-08-10",
+            "o": 227.55,
+            "h": 234.25,
+            "l": 224.1,
+            "c": 230.01,
+            "a20": 201.87,
+            "a50": 207.84,
+            "a200": null,
+            "v": 3691000,
+            "va": 5273760,
+            "rs": 1.23449
+          },
+          {
+            "d": "2026-08-11",
+            "o": 231.29,
+            "h": 236.75,
+            "l": 220.5,
+            "c": 234.76,
+            "a20": 203.42,
+            "a50": 207.8,
+            "a200": null,
+            "v": 3203200,
+            "va": 5196690,
+            "rs": 1.26154
+          },
+          {
+            "d": "2026-08-12",
+            "o": 248.82,
+            "h": 265.63,
+            "l": 240.88,
+            "c": 262.06,
+            "a20": 207.32,
+            "a50": 208.77,
+            "a200": null,
+            "v": 11303300,
+            "va": 5531605,
+            "rs": 1.38759
+          },
+          {
+            "d": "2026-08-13",
+            "o": 220,
+            "h": 239.99,
+            "l": 219.1,
+            "c": 231.01,
+            "a20": 209.85,
+            "a50": 208.66,
+            "a200": null,
+            "v": 16564800,
+            "va": 6171290,
+            "rs": 1.21093
+          },
+          {
+            "d": "2026-08-14",
+            "o": 225,
+            "h": 229,
+            "l": 215.77,
+            "c": 218.98,
+            "a20": 212.16,
+            "a50": 208.75,
+            "a200": null,
+            "v": 14649800,
+            "va": 6639865,
+            "rs": 1.15247
+          },
+          {
+            "d": "2026-08-17",
+            "o": 224,
+            "h": 261.08,
+            "l": 223.44,
+            "c": 251.98,
+            "a20": 215.91,
+            "a50": 209.48,
+            "a200": null,
+            "v": 14897400,
+            "va": 7171590,
+            "rs": 1.32398
+          },
+          {
+            "d": "2026-08-18",
+            "o": 239.65,
+            "h": 241.71,
+            "l": 214.51,
+            "c": 220.01,
+            "a20": 216.48,
+            "a50": 209.86,
+            "a200": null,
+            "v": 13420000,
+            "va": 7530380,
+            "rs": 1.18527
+          },
+          {
+            "d": "2026-08-19",
+            "o": 217.68,
+            "h": 217.99,
+            "l": 201,
+            "c": 215.69,
+            "a20": 216.78,
+            "a50": 209.41,
+            "a200": null,
+            "v": 11022600,
+            "va": 7542775,
+            "rs": 1.17453
+          },
+          {
+            "d": "2026-08-20",
+            "o": 212.95,
+            "h": 213.8,
+            "l": 202.88,
+            "c": 209.85,
+            "a20": 216.27,
+            "a50": 209.07,
+            "a200": null,
+            "v": 6698600,
+            "va": 7466345,
+            "rs": 1.1461
+          },
+          {
+            "d": "2026-08-21",
+            "o": 209.68,
+            "h": 210.21,
+            "l": 195.66,
+            "c": 196.13,
+            "a20": 216.12,
+            "a50": 208.25,
+            "a200": null,
+            "v": 7780800,
+            "va": 7557900,
+            "rs": 1.06994
+          },
+          {
+            "d": "2026-08-24",
+            "o": 190.46,
+            "h": 192.5,
+            "l": 184.14,
+            "c": 185.43,
+            "a20": 215.96,
+            "a50": 207.43,
+            "a200": null,
+            "v": 5749300,
+            "va": 7581935,
+            "rs": 1.02988
+          },
+          {
+            "d": "2026-08-25",
+            "o": 187.96,
+            "h": 190.5,
+            "l": 180.39,
+            "c": 183.92,
+            "a20": 215.52,
+            "a50": 206.83,
+            "a200": null,
+            "v": 7056100,
+            "va": 7696930,
+            "rs": 1.012
+          },
+          {
+            "d": "2026-08-26",
+            "o": 180.1,
+            "h": 184.21,
+            "l": 177.07,
+            "c": 182.15,
+            "a20": 216.16,
+            "a50": 206.11,
+            "a200": null,
+            "v": 6697500,
+            "va": 7709960,
+            "rs": 0.996226
+          },
+          {
+            "d": "2026-08-27",
+            "o": 187.25,
+            "h": 187.66,
+            "l": 180.01,
+            "c": 186.67,
+            "a20": 215.34,
+            "a50": 205.6,
+            "a200": null,
+            "v": 6074000,
+            "va": 7678515,
+            "rs": 0.989714
+          },
+          {
+            "d": "2026-08-28",
+            "o": 183.83,
+            "h": 183.97,
+            "l": 176.89,
+            "c": 179.08,
+            "a20": 214.36,
+            "a50": 204.91,
+            "a200": null,
+            "v": 5366200,
+            "va": 7757455,
+            "rs": 0.964403
+          },
+          {
+            "d": "2026-08-31",
+            "o": 177.73,
+            "h": 184.99,
+            "l": 176.2,
+            "c": 184.24,
+            "a20": 212.57,
+            "a50": 203.9,
+            "a200": null,
+            "v": 4608400,
+            "va": 7743135,
+            "rs": 0.987882
+          },
+          {
+            "d": "2026-09-01",
+            "o": 179.45,
+            "h": 182.33,
+            "l": 171.54,
+            "c": 172.62,
+            "a20": 209.85,
+            "a50": 202.86,
+            "a200": null,
+            "v": 6457800,
+            "va": 7800230,
+            "rs": 0.939991
+          },
+          {
+            "d": "2026-09-02",
+            "o": 170,
+            "h": 185.5,
+            "l": 168.7,
+            "c": 184.52,
+            "a20": 208.36,
+            "a50": 202.02,
+            "a200": null,
+            "v": 6991700,
+            "va": 7967275,
+            "rs": 1.00501
+          },
+          {
+            "d": "2026-09-03",
+            "o": 181.44,
+            "h": 191.06,
+            "l": 181.01,
+            "c": 190.44,
+            "a20": 207.31,
+            "a50": 202.18,
+            "a200": null,
+            "v": 4959400,
+            "va": 8067435,
+            "rs": 1.02404
+          },
+          {
+            "d": "2026-09-04",
+            "o": 190.99,
+            "h": 216.9,
+            "l": 190.45,
+            "c": 210.05,
+            "a20": 206.48,
+            "a50": 203.01,
+            "a200": null,
+            "v": 13761600,
+            "va": 8547675,
+            "rs": 1.12158
+          },
+          {
+            "d": "2026-09-08",
+            "o": 217.11,
+            "h": 222.5,
+            "l": 199.61,
+            "c": 199.77,
+            "a20": 204.97,
+            "a50": 203.37,
+            "a200": null,
+            "v": 7994400,
+            "va": 8762845,
+            "rs": 1.06334
+          },
+          {
+            "d": "2026-09-09",
+            "o": 196.41,
+            "h": 204.5,
+            "l": 194.56,
+            "c": 196.2,
+            "a20": 203.04,
+            "a50": 202.97,
+            "a200": null,
+            "v": 4271500,
+            "va": 8816260,
+            "rs": 1.04434
+          },
+          {
+            "d": "2026-09-10",
+            "o": 190.93,
+            "h": 195.07,
+            "l": 189.11,
+            "c": 191.34,
+            "a20": 199.5,
+            "a50": 202.38,
+            "a200": null,
+            "v": 3404300,
+            "va": 8421310,
+            "rs": 1.03304
+          },
+          {
+            "d": "2026-09-11",
+            "o": 192.4,
+            "h": 196.71,
+            "l": 189.73,
+            "c": 191.93,
+            "a20": 197.55,
+            "a50": 201.79,
+            "a200": null,
+            "v": 3409800,
+            "va": 7763560,
+            "rs": 1.0227
+          },
+          {
+            "d": "2026-09-14",
+            "o": 179.86,
+            "h": 185.2,
+            "l": 177.53,
+            "c": 181.21,
+            "a20": 195.66,
+            "a50": 201.32,
+            "a200": null,
+            "v": 5221800,
+            "va": 7292160,
+            "rs": 0.983341
+          },
+          {
+            "d": "2026-09-15",
+            "o": 181.71,
+            "h": 188.28,
+            "l": 180.22,
+            "c": 184.03,
+            "a20": 192.26,
+            "a50": 201.16,
+            "a200": null,
+            "v": 3563100,
+            "va": 6725445,
+            "rs": 1.00158
+          },
+          {
+            "d": "2026-09-16",
+            "o": 185,
+            "h": 191.5,
+            "l": 181.88,
+            "c": 190.47,
+            "a20": 190.79,
+            "a50": 201.44,
+            "a200": null,
+            "v": 5042800,
+            "va": 6306585,
+            "rs": 1.03556
+          },
+          {
+            "d": "2026-09-17",
+            "o": 194.72,
+            "h": 198.8,
+            "l": 191.2,
+            "c": 194.14,
+            "a20": 189.71,
+            "a50": 201.69,
+            "a200": null,
+            "v": 5312600,
+            "va": 6021085,
+            "rs": 1.03233
+          },
+          {
+            "d": "2026-09-18",
+            "o": 197.36,
+            "h": 203.15,
+            "l": 196.61,
+            "c": 198.37,
+            "a20": 189.14,
+            "a50": 201.68,
+            "a200": null,
+            "v": 10804200,
+            "va": 6226365,
+            "rs": 1.04626
+          },
+          {
+            "d": "2026-09-21",
+            "o": 200,
+            "h": 211.75,
+            "l": 199.85,
+            "c": 208.49,
+            "a20": 189.75,
+            "a50": 201.55,
+            "a200": null,
+            "v": 6890200,
+            "va": 6181835,
+            "rs": 1.07
+          },
+          {
+            "d": "2026-09-22",
+            "o": 203.61,
+            "h": 213.21,
+            "l": 201.06,
+            "c": 212.41,
+            "a20": 191.1,
+            "a50": 201.71,
+            "a200": null,
+            "v": 6073400,
+            "va": 6198040,
+            "rs": 1.08223
+          },
+          {
+            "d": "2026-09-23",
+            "o": 212.45,
+            "h": 213,
+            "l": 203,
+            "c": 205.24,
+            "a20": 192.17,
+            "a50": 201.74,
+            "a200": null,
+            "v": 3837200,
+            "va": 6037095,
+            "rs": 1.05068
+          },
+          {
+            "d": "2026-09-24",
+            "o": 197.52,
+            "h": 208.65,
+            "l": 197.04,
+            "c": 206.41,
+            "a20": 193.38,
+            "a50": 202.18,
+            "a200": null,
+            "v": 3178900,
+            "va": 5861165,
+            "rs": 1.06009
+          },
+          {
+            "d": "2026-09-25",
+            "o": 211.81,
+            "h": 213,
+            "l": 203.61,
+            "c": 206.75,
+            "a20": 194.39,
+            "a50": 202.71,
+            "a200": null,
+            "v": 5639500,
+            "va": 5839440,
+            "rs": 1.0534
+          },
+          {
+            "d": "2026-09-28",
+            "o": 204.5,
+            "h": 205.21,
+            "l": 193.61,
+            "c": 196.74,
+            "a20": 195.27,
+            "a50": 203.19,
+            "a200": null,
+            "v": 5210500,
+            "va": 5831655,
+            "rs": 1.01136
+          },
+          {
+            "d": "2026-09-29",
+            "o": 200.85,
+            "h": 214,
+            "l": 194.21,
+            "c": 194.95,
+            "a20": 195.8,
+            "a50": 203.55,
+            "a200": null,
+            "v": 9465400,
+            "va": 6074505,
+            "rs": 1.00231
+          },
+          {
+            "d": "2026-09-30",
+            "o": 183.69,
+            "h": 185.35,
+            "l": 177.61,
+            "c": 177.65,
+            "a20": 196.06,
+            "a50": 202.93,
+            "a200": null,
+            "v": 13896800,
+            "va": 6446455,
+            "rs": 0.907535
+          },
+          {
+            "d": "2026-10-01",
+            "o": 181.93,
+            "h": 184.67,
+            "l": 168.4,
+            "c": 169.52,
+            "a20": 195.31,
+            "a50": 202.13,
+            "a200": null,
+            "v": 12203300,
+            "va": 6707035,
+            "rs": 0.856984
+          },
+          {
+            "d": "2026-10-02",
+            "o": 172.39,
+            "h": 175.13,
+            "l": 165.22,
+            "c": 166.43,
+            "a20": 194.11,
+            "a50": 201.05,
+            "a200": null,
+            "v": 12525800,
+            "va": 7085355,
+            "rs": 0.832941
+          },
+          {
+            "d": "2026-10-05",
+            "o": 175.03,
+            "h": 185.29,
+            "l": 174.5,
+            "c": 181.55,
+            "a20": 192.68,
+            "a50": 200.7,
+            "a200": null,
+            "v": 15493300,
+            "va": 7171940,
+            "rs": 0.903548
+          },
+          {
+            "d": "2026-10-06",
+            "o": 178.73,
+            "h": 184.66,
+            "l": 175.17,
+            "c": 177.1,
+            "a20": 191.55,
+            "a50": 200.47,
+            "a200": null,
+            "v": 9434000,
+            "va": 7243920,
+            "rs": 0.876733
+          },
+          {
+            "d": "2026-10-07",
+            "o": 172.95,
+            "h": 175.68,
+            "l": 171,
+            "c": 175.05,
+            "a20": 190.49,
+            "a50": 200.12,
+            "a200": null,
+            "v": 5368200,
+            "va": 7298755,
+            "rs": 0.869209
+          },
+          {
+            "d": "2026-10-08",
+            "o": 171.8,
+            "h": 172.7,
+            "l": 161.51,
+            "c": 167.92,
+            "a20": 189.32,
+            "a50": 200.09,
+            "a200": null,
+            "v": 10169700,
+            "va": 7637025,
+            "rs": 0.849024
+          },
+          {
+            "d": "2026-10-09",
+            "o": 169.99,
+            "h": 170.11,
+            "l": 162.48,
+            "c": 164.17,
+            "a20": 187.93,
+            "a50": 199.31,
+            "a200": null,
+            "v": 7058700,
+            "va": 7819470,
+            "rs": 0.825888
+          },
+          {
+            "d": "2026-10-12",
+            "o": 160.88,
+            "h": 161.2,
+            "l": 145.75,
+            "c": 146.62,
+            "a20": 186.2,
+            "a50": 198.27,
+            "a200": null,
+            "v": 18136800,
+            "va": 8465220,
+            "rs": 0.74669
+          },
+          {
+            "d": "2026-10-13",
+            "o": 143.2,
+            "h": 150,
+            "l": 142.07,
+            "c": 149.09,
+            "a20": 184.45,
+            "a50": 196.85,
+            "a200": null,
+            "v": 8131900,
+            "va": 8693660,
+            "rs": 0.759578
+          },
+          {
+            "d": "2026-10-14",
+            "o": 143.71,
+            "h": 148.26,
+            "l": 139.91,
+            "c": 141.48,
+            "a20": 182,
+            "a50": 195.14,
+            "a200": null,
+            "v": 11828700,
+            "va": 9032955,
+            "rs": 0.74295
+          },
+          {
+            "d": "2026-10-15",
+            "o": 137.11,
+            "h": 142.44,
+            "l": 133.88,
+            "c": 142.17,
+            "a20": 179.41,
+            "a50": 193.7,
+            "a200": null,
+            "v": 8980800,
+            "va": 9216365,
+            "rs": 0.751467
+          },
+          {
+            "d": "2026-10-16",
+            "o": 137.66,
+            "h": 137.88,
+            "l": 126.05,
+            "c": 127.21,
+            "a20": 175.85,
+            "a50": 192.01,
+            "a200": null,
+            "v": 11823600,
+            "va": 9267335,
+            "rs": 0.693356
+          },
+          {
+            "d": "2026-10-19",
+            "o": 130.03,
+            "h": 130.86,
+            "l": 120.12,
+            "c": 120.66,
+            "a20": 171.46,
+            "a50": 189.89,
+            "a200": null,
+            "v": 11658300,
+            "va": 9505740,
+            "rs": 0.648849
+          },
+          {
+            "d": "2026-10-20",
+            "o": 118.2,
+            "h": 126.1,
+            "l": 116.22,
+            "c": 118.24,
+            "a20": 166.75,
+            "a50": 187.66,
+            "a200": null,
+            "v": 10078200,
+            "va": 9705980,
+            "rs": 0.637619
+          },
+          {
+            "d": "2026-10-21",
+            "o": 120.05,
+            "h": 121.56,
+            "l": 115.13,
+            "c": 117.98,
+            "a20": 162.38,
+            "a50": 185.32,
+            "a200": null,
+            "v": 7739700,
+            "va": 9901105,
+            "rs": 0.625756
+          },
+          {
+            "d": "2026-10-22",
+            "o": 113.96,
+            "h": 114.19,
+            "l": 107.9,
+            "c": 108.94,
+            "a20": 157.51,
+            "a50": 182.26,
+            "a200": null,
+            "v": 11147500,
+            "va": 10299535,
+            "rs": 0.597455
+          },
+          {
+            "d": "2026-10-23",
+            "o": 109.33,
+            "h": 114.65,
+            "l": 106.13,
+            "c": 110.82,
+            "a20": 152.71,
+            "a50": 179.86,
+            "a200": null,
+            "v": 7620700,
+            "va": 10398595,
+            "rs": 0.604814
+          },
+          {
+            "d": "2026-10-26",
+            "o": 110.4,
+            "h": 111.33,
+            "l": 106.27,
+            "c": 108.37,
+            "a20": 148.3,
+            "a50": 177.64,
+            "a200": null,
+            "v": 7925400,
+            "va": 10534340,
+            "rs": 0.581634
+          },
+          {
+            "d": "2026-10-27",
+            "o": 109.54,
+            "h": 120.5,
+            "l": 108.88,
+            "c": 119.31,
+            "a20": 144.51,
+            "a50": 174.99,
+            "a200": null,
+            "v": 14366800,
+            "va": 10779410,
+            "rs": 0.629637
+          },
+          {
+            "d": "2026-10-28",
+            "o": 119.34,
+            "h": 120.6,
+            "l": 105.36,
+            "c": 112.56,
+            "a20": 141.26,
+            "a50": 172.84,
+            "a200": null,
+            "v": 18971300,
+            "va": 11033135,
+            "rs": 0.589319
+          },
+          {
+            "d": "2026-10-29",
+            "o": 110.69,
+            "h": 119.87,
+            "l": 110.69,
+            "c": 115.16,
+            "a20": 138.54,
+            "a50": 170.83,
+            "a200": null,
+            "v": 10310900,
+            "va": 10938515,
+            "rs": 0.610152
+          },
+          {
+            "d": "2026-10-30",
+            "o": 107.5,
+            "h": 109.3,
+            "l": 104.18,
+            "c": 109.18,
+            "a20": 135.68,
+            "a50": 168.82,
+            "a200": null,
+            "v": 9203200,
+            "va": 10772385,
+            "rs": 0.608211
+          },
+          {
+            "d": "2026-11-02",
+            "o": 106.81,
+            "h": 106.81,
+            "l": 95.03,
+            "c": 96.36,
+            "a20": 131.42,
+            "a50": 166.82,
+            "a200": null,
+            "v": 13282700,
+            "va": 10661855,
+            "rs": 0.553094
+          },
+          {
+            "d": "2026-11-03",
+            "o": 97.62,
+            "h": 102.27,
+            "l": 96.8,
+            "c": 97.82,
+            "a20": 127.46,
+            "a50": 165.07,
+            "a200": null,
+            "v": 9495400,
+            "va": 10664925,
+            "rs": 0.55419
+          },
+          {
+            "d": "2026-11-04",
+            "o": 94.51,
+            "h": 99.19,
+            "l": 90.28,
+            "c": 91.85,
+            "a20": 123.3,
+            "a50": 163.23,
+            "a200": null,
+            "v": 10482800,
+            "va": 10920655,
+            "rs": 0.520397
+          },
+          {
+            "d": "2026-11-05",
+            "o": 88.01,
+            "h": 89.49,
+            "l": 77.84,
+            "c": 81.71,
+            "a20": 118.99,
+            "a50": 161.22,
+            "a200": null,
+            "v": 16422800,
+            "va": 11233310,
+            "rs": 0.503202
+          },
+          {
+            "d": "2026-11-06",
+            "o": 85.3,
+            "h": 90.29,
+            "l": 83.5,
+            "c": 89.68,
+            "a20": 115.26,
+            "a50": 159.28,
+            "a200": null,
+            "v": 9967000,
+            "va": 11378725,
+            "rs": 0.544373
+          },
+          {
+            "d": "2026-11-09",
+            "o": 89.38,
+            "h": 97.46,
+            "l": 87.16,
+            "c": 96.7,
+            "a20": 112.76,
+            "a50": 157.63,
+            "a200": null,
+            "v": 8574000,
+            "va": 10900585,
+            "rs": 0.565894
+          },
+          {
+            "d": "2026-11-10",
+            "o": 93.01,
+            "h": 99.82,
+            "l": 90.72,
+            "c": 93.66,
+            "a20": 109.99,
+            "a50": 155.82,
+            "a200": null,
+            "v": 8258000,
+            "va": 10906890,
+            "rs": 0.554496
+          },
+          {
+            "d": "2026-11-11",
+            "o": 98.05,
+            "h": 103.23,
+            "l": 95.79,
+            "c": 101.08,
+            "a20": 107.97,
+            "a50": 154.39,
+            "a200": null,
+            "v": 9412500,
+            "va": 10786080,
+            "rs": 0.57972
+          },
+          {
+            "d": "2026-11-12",
+            "o": 96.7,
+            "h": 104.05,
+            "l": 93.87,
+            "c": 97.75,
+            "a20": 105.75,
+            "a50": 152.65,
+            "a200": null,
+            "v": 17524500,
+            "va": 11213265,
+            "rs": 0.562525
+          },
+          {
+            "d": "2026-11-13",
+            "o": 108.7,
+            "h": 120.44,
+            "l": 101.18,
+            "c": 108.72,
+            "a20": 104.83,
+            "a50": 151.02,
+            "a200": null,
+            "v": 36873100,
+            "va": 12465740,
+            "rs": 0.638478
+          },
+          {
+            "d": "2026-11-16",
+            "o": 102.55,
+            "h": 103.69,
+            "l": 97.8,
+            "c": 100.99,
+            "a20": 103.84,
+            "a50": 148.84,
+            "a200": null,
+            "v": 14478700,
+            "va": 12606760,
+            "rs": 0.612952
+          },
+          {
+            "d": "2026-11-17",
+            "o": 102.26,
+            "h": 106.77,
+            "l": 99.5,
+            "c": 104.18,
+            "a20": 103.14,
+            "a50": 146.93,
+            "a200": null,
+            "v": 11737300,
+            "va": 12689715,
+            "rs": 0.638123
+          },
+          {
+            "d": "2026-11-18",
+            "o": 105.22,
+            "h": 105.67,
+            "l": 93.23,
+            "c": 94.15,
+            "a20": 101.95,
+            "a50": 144.89,
+            "a200": null,
+            "v": 12908900,
+            "va": 12948175,
+            "rs": 0.574751
+          },
+          {
+            "d": "2026-11-19",
+            "o": 95.12,
+            "h": 99.28,
+            "l": 86.28,
+            "c": 86.96,
+            "a20": 100.85,
+            "a50": 142.8,
+            "a200": null,
+            "v": 11856300,
+            "va": 12983615,
+            "rs": 0.541166
+          },
+          {
+            "d": "2026-11-20",
+            "o": 84.47,
+            "h": 93.11,
+            "l": 82.28,
+            "c": 82.67,
+            "a20": 99.44,
+            "a50": 140.61,
+            "a200": null,
+            "v": 22613800,
+            "va": 13733270,
+            "rs": 0.554795
+          },
+          {
+            "d": "2026-11-23",
+            "o": 95.24,
+            "h": 100.59,
+            "l": 92.68,
+            "c": 98.51,
+            "a20": 98.95,
+            "a50": 138.96,
+            "a200": null,
+            "v": 15160100,
+            "va": 14095005,
+            "rs": 0.606663
+          },
+          {
+            "d": "2026-11-24",
+            "o": 95.66,
+            "h": 96.78,
+            "l": 86,
+            "c": 88.78,
+            "a20": 97.42,
+            "a50": 137.05,
+            "a200": null,
+            "v": 10194400,
+            "va": 13886385,
+            "rs": 0.565154
+          },
+          {
+            "d": "2026-11-25",
+            "o": 83.9,
+            "h": 90.31,
+            "l": 80.86,
+            "c": 89.68,
+            "a20": 96.28,
+            "a50": 135.04,
+            "a200": null,
+            "v": 9253300,
+            "va": 13400485,
+            "rs": 0.575647
+          },
+          {
+            "d": "2026-11-27",
+            "o": 94.68,
+            "h": 95.6,
+            "l": 88.35,
+            "c": 94.24,
+            "a20": 95.23,
+            "a50": 133.04,
+            "a200": null,
+            "v": 5107400,
+            "va": 13140310,
+            "rs": 0.588448
+          },
+          {
+            "d": "2026-11-30",
+            "o": 95.5,
+            "h": 100.94,
+            "l": 94.69,
+            "c": 99.56,
+            "a20": 94.75,
+            "a50": 131.06,
+            "a200": null,
+            "v": 10719300,
+            "va": 13216115,
+            "rs": 0.615137
+          },
+          {
+            "d": "2026-12-01",
+            "o": 115.49,
+            "h": 128.17,
+            "l": 112.21,
+            "c": 116.77,
+            "a20": 95.77,
+            "a50": 129.23,
+            "a200": null,
+            "v": 34283000,
+            "va": 14266130,
+            "rs": 0.705388
+          },
+          {
+            "d": "2026-12-02",
+            "o": 113.84,
+            "h": 125.28,
+            "l": 113.23,
+            "c": 122.29,
+            "a20": 97,
+            "a50": 127.43,
+            "a200": null,
+            "v": 12916100,
+            "va": 14437165,
+            "rs": 0.745353
+          },
+          {
+            "d": "2026-12-03",
+            "o": 122.07,
+            "h": 131.3,
+            "l": 120.55,
+            "c": 128.03,
+            "a20": 98.81,
+            "a50": 125.88,
+            "a200": null,
+            "v": 9222700,
+            "va": 14374160,
+            "rs": 0.766234
+          },
+          {
+            "d": "2026-12-04",
+            "o": 116.35,
+            "h": 117.98,
+            "l": 105,
+            "c": 105.36,
+            "a20": 99.99,
+            "a50": 123.86,
+            "a200": null,
+            "v": 14819100,
+            "va": 14293975,
+            "rs": 0.655183
+          },
+          {
+            "d": "2026-12-07",
+            "o": 101.35,
+            "h": 101.53,
+            "l": 94.1,
+            "c": 98.28,
+            "a20": 100.42,
+            "a50": 121.69,
+            "a200": null,
+            "v": 8438700,
+            "va": 14217560,
+            "rs": 0.625072
+          },
+          {
+            "d": "2026-12-08",
+            "o": 98.19,
+            "h": 99.73,
+            "l": 95.91,
+            "c": 96.19,
+            "a20": 100.39,
+            "a50": 119.68,
+            "a200": null,
+            "v": 4749700,
+            "va": 14026345,
+            "rs": 0.602883
+          },
+          {
+            "d": "2026-12-09",
+            "o": 95.44,
+            "h": 106.04,
+            "l": 95.12,
+            "c": 106.02,
+            "a20": 101.01,
+            "a50": 117.9,
+            "a200": null,
+            "v": 8720000,
+            "va": 14049445,
+            "rs": 0.659041
+          },
+          {
+            "d": "2026-12-10",
+            "o": 103.85,
+            "h": 109.05,
+            "l": 100.38,
+            "c": 100.69,
+            "a20": 100.99,
+            "a50": 116.36,
+            "a200": null,
+            "v": 6128000,
+            "va": 13885220,
+            "rs": 0.652983
+          },
+          {
+            "d": "2026-12-11",
+            "o": 101.9,
+            "h": 107.43,
+            "l": 99.54,
+            "c": 105.31,
+            "a20": 101.37,
+            "a50": 115.08,
+            "a200": null,
+            "v": 6157800,
+            "va": 13316885,
+            "rs": 0.674761
+          },
+          {
+            "d": "2026-12-14",
+            "o": 103.54,
+            "h": 108.32,
+            "l": 101.64,
+            "c": 102.03,
+            "a20": 101.03,
+            "a50": 113.79,
+            "a200": null,
+            "v": 5300300,
+            "va": 11738245,
+            "rs": 0.666036
+          },
+          {
+            "d": "2026-12-15",
+            "o": 103.85,
+            "h": 113.56,
+            "l": 103.85,
+            "c": 108.97,
+            "a20": 101.43,
+            "a50": 112.34,
+            "a200": null,
+            "v": 10000500,
+            "va": 11514335,
+            "rs": 0.716908
+          },
+          {
+            "d": "2026-12-16",
+            "o": 118.29,
+            "h": 129,
+            "l": 117.92,
+            "c": 127.61,
+            "a20": 102.61,
+            "a50": 111.35,
+            "a200": null,
+            "v": 16411300,
+            "va": 11748035,
+            "rs": 0.815191
+          },
+          {
+            "d": "2026-12-17",
+            "o": 128.8,
+            "h": 142.09,
+            "l": 127.08,
+            "c": 141.5,
+            "a20": 104.97,
+            "a50": 110.68,
+            "a200": null,
+            "v": 15388800,
+            "va": 11872030,
+            "rs": 0.855088
+          },
+          {
+            "d": "2026-12-18",
+            "o": 137.47,
+            "h": 144.49,
+            "l": 136.7,
+            "c": 142.0901,
+            "a20": 107.73,
+            "a50": 110.16,
+            "a200": null,
+            "v": 2824712,
+            "va": 11420451,
+            "rs": 0.851757
+          }
+        ],
+        "histSeries": [
+          2.66,
+          1.79,
+          1.05,
+          -0.57,
+          -2.07,
+          -3.08,
+          -2.57,
+          -2.37,
+          -2.22,
+          -2.43,
+          -2.63,
+          -3.69,
+          -3.94,
+          -4.32,
+          -4.21,
+          -4.79,
+          -5.22,
+          -5.26,
+          -4.91,
+          -4.88,
+          -4.34,
+          -3.78,
+          -2.37,
+          -1.63,
+          -0.74,
+          -0.36,
+          -0.75,
+          -0.68,
+          -0.81,
+          -1.32,
+          -0.88,
+          0.07,
+          0.66,
+          1.64,
+          2.14,
+          3.21,
+          3.38,
+          3.67,
+          3.17,
+          2.38,
+          1.62,
+          2.2,
+          1.95,
+          1.88,
+          2.14,
+          2.65,
+          4.03,
+          5.14,
+          6.02,
+          4.88,
+          3.52,
+          2.41,
+          2.26,
+          1.75,
+          1.67,
+          1.36,
+          1.57,
+          2.84,
+          4.4,
+          5.19
+        ],
+        "rsiSeries": [
+          53.6,
+          48.39,
+          47.5,
+          39.89,
+          36.89,
+          35.79,
+          44.51,
+          42.67,
+          41.82,
+          38.9,
+          37.41,
+          31.39,
+          33.03,
+          30.61,
+          31.1,
+          26.68,
+          25,
+          24.39,
+          24.32,
+          22,
+          23.63,
+          22.96,
+          32.25,
+          29.86,
+          31.95,
+          29.75,
+          25.67,
+          26.9,
+          25.07,
+          22.3,
+          28.95,
+          34.28,
+          33.12,
+          38.58,
+          37.11,
+          44.57,
+          40.89,
+          42.99,
+          38.38,
+          35.45,
+          33.8,
+          44.18,
+          40.02,
+          40.58,
+          43.44,
+          46.67,
+          55.51,
+          57.92,
+          60.33,
+          48.52,
+          45.53,
+          44.65,
+          49.57,
+          47.12,
+          49.45,
+          47.84,
+          51.44,
+          59.53,
+          64.3,
+          64.49
         ]
       }
     }
   ],
   "marketState": {
-    "us": "PRE",
-    "kr": "POSTPOST"
+    "us": "REGULAR",
+    "kr": "CLOSED"
   }
 }

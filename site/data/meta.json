@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T13:31:42.874Z",
+  "updatedAt": "2026-12-18T16:29:08.183Z",
   "holdings": [
     {
       "ticker": "PLTR",
@@ -66,6 +66,18 @@
       "name": "삼성SDI",
       "benchmark": "^KS11",
       "benchmarkName": "코스피"
+    },
+    {
+      "ticker": "207940.KS",
+      "name": "삼바",
+      "benchmark": "^KS11",
+      "benchmarkName": "코스피"
+    },
+    {
+      "ticker": "CBRS",
+      "name": "Cerebras Systems",
+      "benchmark": "XLK",
+      "benchmarkName": "기술 섹터"
     }
   ],
   "members": [
@@ -116,7 +128,7 @@
       "stocks": [
         {
           "ticker": "000660.KS",
-          "owned": false
+          "owned": true
         },
         {
           "ticker": "FSLR",
@@ -129,6 +141,14 @@
         {
           "ticker": "006400.KS",
           "owned": true
+        },
+        {
+          "ticker": "207940.KS",
+          "owned": false
+        },
+        {
+          "ticker": "CBRS",
+          "owned": false
         }
       ]
     },
@@ -231,10 +251,10 @@
   "model": "분류 haiku-5-5 · 산업요약 haiku-5-5 · 브리핑 opus-5-5",
   "usage": {
     "2026-12": {
-      "calls": 84,
-      "inputTokens": 662092,
-      "outputTokens": 506779,
-      "usd": 2.4044
+      "calls": 86,
+      "inputTokens": 676943,
+      "outputTokens": 519246,
+      "usd": 2.4121
     }
   }
 }

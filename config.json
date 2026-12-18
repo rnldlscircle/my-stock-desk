@@ -36,7 +36,9 @@
     { "ticker": "INTC", "name": "인텔", "benchmark": "XLK", "benchmarkName": "기술 섹터", "queryEn": "\"Intel\" stock", "queryKo": "인텔" },
     { "ticker": "FSLR", "name": "First Solar", "benchmark": "XLK", "benchmarkName": "기술 섹터", "queryEn": "\"First Solar\" stock", "queryKo": "First Solar" },
     { "ticker": "005930.KS", "name": "삼전", "benchmark": "^KS11", "benchmarkName": "코스피", "queryEn": "\"SamsungElec\"", "queryKo": "삼전" },
-    { "ticker": "006400.KS", "name": "삼성SDI", "benchmark": "^KS11", "benchmarkName": "코스피", "queryEn": "\"SAMSUNG SDI CO.,LTD.\"", "queryKo": "삼성SDI" }
+    { "ticker": "006400.KS", "name": "삼성SDI", "benchmark": "^KS11", "benchmarkName": "코스피", "queryEn": "\"SAMSUNG SDI CO.,LTD.\"", "queryKo": "삼성SDI" },
+    { "ticker": "207940.KS", "name": "삼바", "benchmark": "^KS11", "benchmarkName": "코스피", "queryEn": "\"SAMSUNG BIOLOGICS\"", "queryKo": "삼바" },
+    { "ticker": "CBRS", "name": "Cerebras Systems", "benchmark": "XLK", "benchmarkName": "기술 섹터", "queryEn": "\"Cerebras Systems\" stock", "queryKo": "Cerebras Systems" }
   ],
   "form": {
     "url": "https://docs.google.com/forms/d/e/1FAIpQLSc7R-jpKwgFee-zZ1Z6DBgsXFzyh55eLp8TOak9z15TnMbbnA/viewform",
@@ -77,10 +79,12 @@
     {
       "name": "윤혜주",
       "stocks": [
-        { "ticker": "000660.KS", "owned": false },
+        { "ticker": "000660.KS", "owned": true },
         { "ticker": "FSLR", "owned": true },
         { "ticker": "005930.KS", "owned": false },
-        { "ticker": "006400.KS", "owned": true }
+        { "ticker": "006400.KS", "owned": true },
+        { "ticker": "207940.KS", "owned": false },
+        { "ticker": "CBRS", "owned": false }
       ]
     },
     {
