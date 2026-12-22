@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-22T02:59:36.648Z",
+  "updatedAt": "2026-12-22T07:54:21.335Z",
   "holdings": {
     "PLTR": {
       "counts24h": {
         "positive": 9,
-        "negative": 6,
-        "neutral": 9
+        "negative": 5,
+        "neutral": 8
       },
       "items": [
         {
@@ -990,7 +990,7 @@
     },
     "AMPX": {
       "counts24h": {
-        "positive": 2,
+        "positive": 1,
         "negative": 1,
         "neutral": 0
       },
@@ -1101,18 +1101,6 @@
           "impact": "low",
           "category": "제품·기술",
           "summary": "앰프리어스 10MWh 배터리 파일럿 라인 확장 가동",
-          "related": 0
-        },
-        {
-          "title": "Amprius Technologies director buys $373,995 in stock",
-          "source": "Investing.com",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNb1FtS3BObUtVNWtJbUM5alp1ektsX1Brb2NwN1FQZGpsYUpmT3NtT0YzZ2E0UklOZmhMWTNnTzM0R0xhckVTRXFHUmpUTkV0cUFubUF3d0ZBVklDOXBUNDJfYmhJOE5OdkNxMFplaTZ5NmdvMDc0SjlWbnJkeXhDd0gxa29HVGhXek9aN0NTVVJEY005VDF4dndVbFMwRmc0RE5FN0tLeThlY2ltYU04bjJiOWZVUQ?oc=5",
-          "publishedAt": "2026-12-12T06:21:45.000Z",
-          "lang": "en",
-          "sentiment": "positive",
-          "impact": "medium",
-          "category": "경영·지배구조",
-          "summary": "앰프리어스 이사, 약 37만달러 자사주 매수",
           "related": 0
         }
       ]
@@ -1608,9 +1596,9 @@
     },
     "000660.KS": {
       "counts24h": {
-        "positive": 9,
-        "negative": 9,
-        "neutral": 10
+        "positive": 4,
+        "negative": 5,
+        "neutral": 4
       },
       "items": [
         {
@@ -2098,8 +2086,8 @@
     "TSLA": {
       "counts24h": {
         "positive": 8,
-        "negative": 6,
-        "neutral": 13
+        "negative": 4,
+        "neutral": 8
       },
       "items": [
         {
@@ -2586,9 +2574,9 @@
     },
     "INTC": {
       "counts24h": {
-        "positive": 4,
+        "positive": 3,
         "negative": 4,
-        "neutral": 6
+        "neutral": 5
       },
       "items": [
         {
@@ -3077,7 +3065,7 @@
       "counts24h": {
         "positive": 1,
         "negative": 0,
-        "neutral": 1
+        "neutral": 0
       },
       "items": [
         {
@@ -3288,9 +3276,9 @@
     },
     "005930.KS": {
       "counts24h": {
-        "positive": 1,
-        "negative": 1,
-        "neutral": 1
+        "positive": 0,
+        "negative": 0,
+        "neutral": 0
       },
       "items": [
         {
@@ -3777,9 +3765,9 @@
     },
     "006400.KS": {
       "counts24h": {
-        "positive": 2,
-        "negative": 1,
-        "neutral": 1
+        "positive": 1,
+        "negative": 0,
+        "neutral": 0
       },
       "items": [
         {
@@ -4266,7 +4254,7 @@
     },
     "207940.KS": {
       "counts24h": {
-        "positive": 1,
+        "positive": 0,
         "negative": 0,
         "neutral": 0
       },
@@ -4526,121 +4514,135 @@
   "industries": {
     "ai": [
       {
-        "title": "US markets today: Why did Anthropic stock plunge 4% while Nvidia, Broadcom and other AI stocks rallied? Explained",
-        "source": "Livemint",
-        "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNRkV6ZWhjejBGREk4MDM1SFlhM0YwWWVEVUFJUUtnUnZxZEJtRXNHdWhxT0I1TTVuMmlRU3hSdHhTR1NRWVNLMFA5ZFlybnpHc1F3WkVMTThzSG5vM2hSWm4tWVNNUGd0cEMzRld2aFF1UnE2Y1AzQ0c4QXMxUDdaMmItTERmclp5ZHRIQjR5LXg4S3hwNllBZTlfZGM1Tndmb3RZMUY3VldiXzJLUjFuSXgyVFJ4V01yVlcycGlxbDd2dW9RcGdCdHRXTjFwRFREOTlJV2JHTHl3MWNORXhxYlJJTTZRUFpzVzRGZ0ljR0NTdGxOMmI2a0lRY1FKaHJlRzFKMlBMYS1lSjjSAZACQVVfeXFMTnUyN3hzLTVNMkZxYjVDMTNmV1pmZDRlNnlJSnE1eENTdkN3UUw2V2hHTWNhOXQ5Z3FDeWs4MlBteEQxZUNJc2tXaEREaWI1N1lsb283RG1ELWowNXNkSlJjRi1RTGJPc3hJdHRLMG1GcnYtLUtVcmV6bUlWcmRUSXhibnN6Z0RNVEs4NjlSLUc1bWJ0UjJaR2ttbkN2c19xN1lsNk9jNDBXYTJxQ0d4VFVfMUZHa1VmNlJhZW1NUUJobkhDZlVfVGg1NGtUMUxlYk9UOEtlb2xWbVJ1Z01lS0tURGRuMzZRVHRWX3ZJbk9fSmRRYm14SENydk9JVGY0bmc4YmcySXBlbXhCN3p5bTI?oc=5",
-        "publishedAt": "2026-12-22T02:44:37.000Z",
-        "lang": "en"
-      },
-      {
-        "title": "[오전시황] 반도체 투심 악화에 출렁이는 코스피...전날보다 1.7% 빠졌다",
-        "source": "한국경제",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5RbnlSX1dENU8xdDNOMEVTZnZEb05YMEl0N2xVT2hOcHpPN01hSm83d1owcmpPb09wVExZNU1EUm5HTm8zSzJSd2FrNnYzRnA2VkVzSVdZOFZYQQ?oc=5",
-        "publishedAt": "2026-12-22T02:43:49.000Z",
+        "title": "주식: 반도체주 약세에도 S&P 500 상승세 지속 - 도이체방크",
+        "source": "www.tmgm.com",
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZG0zR1FJaTFuUGY1Ui1FSE9GdGhQZ1NZTU5qeENfcl9yUFhicFI5V0xqbjh5MDN6Wk9IZVhQRS1OakxRSkwwYWhPclMtajI2dlZQZHFaMGo2NW1JbHFYZmJlZmNFX2VlSnBZX0ZKdFhtRFV4VndFcURlSHkzMThIUTh5dmh0OVF3bVBQOHNhRjg1ZUJfRVFXRWtjajE4UE1QcU1jellWY09HXzJnamROeWx3Y2QyanFyNEl4VUF3ZTJtbUVtd2ZuakQwUQ?oc=5",
+        "publishedAt": "2026-12-22T07:48:17.000Z",
         "lang": "ko"
       },
       {
-        "title": "[2027 경제정책] '3대 메가프로젝트' 시동…용인 팹 가동·로봇 1.5만대 보급",
+        "title": "[ETF 시황] 반도체株 하락에 인버스 ETF 10%대↑…방산도 '강세'",
         "source": "뉴스핌",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Lb0pCNzRFdnhWMXNOVzJQUVN6RWdSYVZtRThvazNKbnhHRVQ2RDBUMll5cEFseGZpNGZYQ1hWTzllaG1wNlZnX2JHVkdueHpqcEMwR0xBUVlWZjdm?oc=5",
-        "publishedAt": "2026-12-22T01:29:00.000Z",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBrcEh3RmpIODQwQVNOZ3RFdE5YZ1g4QUo5R180cnJrcC12NFNEZVQ4bmlsZXpnQjdGcWd2MDNaMWFBMFFxRHU0WFBlbDVYNm5NZnV3TDQtb3ZPLV9O?oc=5",
+        "publishedAt": "2026-12-22T07:13:00.000Z",
         "lang": "ko"
       },
       {
-        "title": "The Biggest Risk to Nvidia Stock in 2027 Isn't AI Demand. It's Jensen Huang.",
-        "source": "Nasdaq",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPd2k2d2M1YnM2bVdOSk5XaW1KS1pESHZLb2hSNlVOWm45cWhpOWM0d1NnYlNoWTlObU90SVFjclR6SkdFWUZqbGt6aUlkVGZCaFltZFV4Q3dJX3M5c2FUOEhQY1BXM0hmcTd5eG5fNHlaNXVCaXhMczhubFFMNXN0ajhTekdrS1A5U2x0UUFOelRPUkFiRGs2Z3Jn?oc=5",
-        "publishedAt": "2026-12-22T00:50:00.000Z",
-        "lang": "en"
-      },
-      {
-        "title": "KB Asset Management Launches RISE Korea AI Data Center TOP10 ETF",
-        "source": "머니투데이",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE95UHlrQ3BZNUl3WHhubHhyTW1DQnljMUJZS0hNRnhZdFZMQWZCTkdHMXRURE5IdkZWek5Vbm4tYVBweUpRNUhZRG0yVnZBWUR6RjIxS014enRTanRfVmE1Q25DMUxnWFVqbEFIUA?oc=5",
-        "publishedAt": "2026-12-22T00:28:40.000Z",
-        "lang": "en"
-      },
-      {
-        "title": "2026년 12월 22일 미국 AI 관련주, 비스트라 아마존 20년 원전 계약에 6.46% 상승",
-        "source": "AI 매터스",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1EQUNVbk5fX2ZnM1ZvUTJyZGpabWxYNXFyUUJVRmR1dk5HdGM3bC00Wk8yaXZwUW5vRWZUUVRReXpRMkJFdks4RGpNQ0laNXB3SHZLQQ?oc=5",
-        "publishedAt": "2026-12-22T00:24:32.000Z",
-        "lang": "ko"
-      },
-      {
-        "title": "반도체 수출 393억달러 '역대 최대'…같은 날 美하원은 수출통제법 331대 0 가결",
-        "source": "ISSUE ON (이슈온)",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE94ckZacFZUTXVlWUdlY3N6bXlOQ1l0ZFo4M29PTE5tcmxKLUdLZGF2WE5hTmJvcXUweWpQYmkxdW9sU05YYTZnbjJGSEdOYmFrajJ1VWhhZm54aTJ3UnpMd1JoWU9hZ2RPRTQ0?oc=5",
-        "publishedAt": "2026-12-22T00:10:46.000Z",
-        "lang": "ko"
-      },
-      {
-        "title": "삼성전자, 반도체 협력사 164곳에 '영화 선물'…가족까지 6만명",
+        "title": "[마감시황] 코스피, 美 반도체 수출 규제 여파에 2.21%↓…5200선 하회",
         "source": "뉴스핌",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9pc1pHb2ExcV9lX0YyQm13VnE3Y3hoV3plb1FGUU5QWGpDQU0tWFo4bnc0S1dTVTBsa0VKcXpOa1ZoQi1nYnlIcl9zM0dVSndFVGlfZ1IzUUViakYz?oc=5",
-        "publishedAt": "2026-12-22T00:05:00.000Z",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBNSmtjY3h4bFNNcDZRdlNRWFYtY3FDWUM1dVBXOWJSemxyQTA2eFVhVGVPaG1JZXpXRk9Xd292Y25OU2FTbEtKWmFKZkVON21fNmNweXZPYXUwTlRU?oc=5",
+        "publishedAt": "2026-12-22T06:56:00.000Z",
         "lang": "ko"
+      },
+      {
+        "title": "Intel eyes a major breakthrough in China's AI chip market as Nvidia stumbles",
+        "source": "investingLive",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcGVyczFpczU0bWxmNElKUm1nRkRRdzZES3BKR200a1o3X1locWRCQ3FfU0cweUplZU4xd21WQ0Uxb0EwSkVzTWRJWEdFeE5YQzJiVW9NelRkRmhoMk55eEg3UW8zVENrRl9zUTdub2pBWWFRMUs2LW1lN2JpaVVSdWoxSldaWHVQNzlfSnBDTFBoQm8xVHhoMWFpZE03ZEcwZThnZ0dOWnNpTWpf?oc=5",
+        "publishedAt": "2026-12-22T06:49:06.000Z",
+        "lang": "en"
+      },
+      {
+        "title": "[도쿄증시-마감] 美 반도체 수출규제 여파에 혼조…닛케이 61,000선은 사수",
+        "source": "KB Think",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1DQXZidW1OS3FiVUl4djFrU01TNGEwd3JpY09OX1JzYXVoak5YZ2hid2NTRjBnUFJ6b2hXYUlSWTVBc1NQVmZjUmdIQ0txYnVoRUt4RFljTUE3ZnAyaktKV2ZDbHNBdk5aSzU3VXhucVlqUQ?oc=5",
+        "publishedAt": "2026-12-22T06:38:45.000Z",
+        "lang": "ko"
+      },
+      {
+        "title": "삼성전자 하반기 성과급 희비...반도체 100%·모바일 25% 확정",
+        "source": "뉴스핌",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE94Sl95UHRCNUM1dE5kZHlIR3Z3MFRDVHpXazVDR1VuQTMwNmZlSTNFcUlrTjVpUm9mZENQR3BtNTZYX29Fd1p3c0thb0s0ZC14QW00YlhIZlZYMVJ2?oc=5",
+        "publishedAt": "2026-12-22T06:23:00.000Z",
+        "lang": "ko"
+      },
+      {
+        "title": "[2027 미장 대전] ② 엔비디아vs브로드컴, GPU 독주에 균열 내는 ASIC",
+        "source": "오피니언뉴스",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAxOXMwWDF5Zm5oc3M1US1sbTlvT3hSVUthaG9DMEhRMkdZd1JmQTI4OFlDRXNfbFdPaDYyUlhmX2xKWTFETG9nSE13OUVKZnFKa2xOSmQ1LXM5VHBUaWZ5QXJSc05sT1Nxc2kwU2llYzhMUQ?oc=5",
+        "publishedAt": "2026-12-22T06:18:56.000Z",
+        "lang": "ko"
+      },
+      {
+        "title": "S&P 500 Stock in Focus: Nvidia (NASDAQ:NVDA) Highlights How artificial-intelligence adoption Frames Its Story",
+        "source": "Kalkine Media",
+        "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPbUFLQVJQT2UzZHFXZFhLOEFLdTU0bmFlRzk2MFJ6RUFoY2hZWklkU0tXdkUzeHNGcEd3UE11T0lEWkFaZm52bDZmUkVVTFpfWjhNOGk0X1ZEbGE4RC1QYXdBNXRnNDhLSmN0OG1uMWFnWlIxSTMwaEFMbEN5RzlSdVNFQkJ0QnFVOElGWVVuVXNXUjNFdG9LTllrNjUxbVNjdndiNFJrRmtHRkxOSk1aV1VUMjBTU0tmYjdGbG9xenRDLUxQVVNQd2Z2TmJMMHBheFZfVDFlanFBSk9SNUFjMGZscDRUMk00enJVTnlWeUpndUNiS0E?oc=5",
+        "publishedAt": "2026-12-22T06:07:00.000Z",
+        "lang": "en"
       }
     ],
     "rareearth": [
+      {
+        "title": "China’s gallium exports to US resume after three years, rare-earth magnet shipments rise 20% in Nov, data shows",
+        "source": "Global Times",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5sdXE1TmJ3SkNudUk0alJXUy1EOEZOVEpEcmJjSUZpbjUtTjdkNmppMTBXaXdVRnZPWWs2LUt4MmRVTXdYM1poZWU5TFh5anJpSFFYemI5TERSc2lnMDJTdGlR?oc=5",
+        "publishedAt": "2026-12-22T06:59:00.000Z",
+        "lang": "en"
+      },
+      {
+        "title": "중국 대미 희토류 자석 수출, 약 2년 만에 최대치 기록｜Global Money Club",
+        "source": "중앙일보",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB3TE8yc3U3amViUGNZcDF3QVBHSWh3VlNRblhxTDMwRFgwRkw3RTBFY1lPdTRrc0tZN00xbElzVVFPNTJuWE1USXF4Z0R3V0JEMGRXeV81UzdMclk?oc=5",
+        "publishedAt": "2026-12-22T05:56:32.000Z",
+        "lang": "ko"
+      },
+      {
+        "title": "수은, LS전선 영구자석 생산 구축에 1500억 지원...공급망기금 승인 10조 돌파",
+        "source": "파이낸셜뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LM3NYR2FubVlsd0w0SXQtei1iWFlkamh1SklQalA5amlzRVpwNC1GWm0xdkp1by1VX200MEFyRGhHaV9CT3NqbGl4VWg5Vi1qbEZPdmJ2TmhTZw?oc=5",
+        "publishedAt": "2026-12-22T05:47:59.000Z",
+        "lang": "ko"
+      },
+      {
+        "title": "UCLA Rare Earth Recovery From Wastewater Explained",
+        "source": "Rare Earth Exchanges",
+        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBFRThHQk8yLUp4MExfTlFhSmFTbEFGQ0JrLWNyLUVGVzRxbE1CRG03VGZUTlR2eE5JZXVHa2hsdFFoRkV1TFpuMGRwSGhtMjNBYl9aZlJXX3lremNpYWlXcWl6ZVpMd1psWXVfWE9iY0ptYXpLU1dWamZvRTg?oc=5",
+        "publishedAt": "2026-12-22T05:23:10.000Z",
+        "lang": "en"
+      },
+      {
+        "title": "[정책금융] 무보, 카타르에 30억달러 금융지원…신보 200억원 협약보증·수은 희토류 생산설비 1500억원 지원",
+        "source": "웹이코노미",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5YeDFldWFROW5IdTBxVDNpUWRvWEdkVXB4c2oyMU9hekRGNVpCbVVRUlh0cWdHdnBMTkk4MTIwVmk0dUFBb2pGMTVnS28yaENQcF9UUkNnV3AwYlFNOTAyZWFqbnNkVFJ4aDBsNXBxT2cwdw?oc=5",
+        "publishedAt": "2026-12-22T05:21:03.000Z",
+        "lang": "ko"
+      },
+      {
+        "title": "Why India Still Depends on Imports for Rare-Earth Magnets",
+        "source": "Industry Odisha",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNU284bVAzMlpqR2VocDktbGJrWDh2a3hxYXBab0kyRnZQU2NkdThiYWdaTHdlelpPeWVsbjN0M19yQ19xcTNuZnJKcms5QXVJNGszVkYxaFVBcnV4N3dWRkk4R2E5ZHl3czd0VjJsandKOVlnWjMzT25aNkV1cS1oWHdleEdZeFl5b2NjYWYtSEhrMlk1VVdlVkdR?oc=5",
+        "publishedAt": "2026-12-22T04:18:36.000Z",
+        "lang": "en"
+      },
+      {
+        "title": "Rare earth permanent magnet concept opens higher, Innuovo hits limit up [SMM Flash]",
+        "source": "Shanghai Metals Market",
+        "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNdFMwdmFlTnBfSURNVTQ0RkVCVmdUalFpdGpQX2xsdEhLak5qb180U2RoTG9uU2p2RzRMcFNSRURpQWR3UnBiVWZxYmk2VFZIMFJLZGJGeV9zQ0tkM25vWjhvamFoRXZzTkpFazhrSU96dk1UWDdpNE5NSVhzWFgzZVJoSFVZaHB5R2x2LVM3V1BnV0Q4Mm9yUTdjNXpjc3NqdnNHRnA0TmczLVJSRFZSMGI3NW5tQjE5VUV4eGkzN1JtcWl0MkQ4bDNhMzBqQTIwV2JLU1YyY09XM21kWERZM3c2ZnBhZFNFb1JJ?oc=5",
+        "publishedAt": "2026-12-22T02:53:00.000Z",
+        "lang": "en"
+      },
       {
         "title": "中, 대일 희토류 영구자석 수출 34.5% 급감…韓은 수입 2위",
         "source": "뉴시스",
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YbDBGR1NVTWpoTWxId1l1NExITnA0VWx4cTJoTFRjWGJ6TlFCTUZfYXR4Q1NZaTc0UDlSdnM1RGJaU09wdVZDQ3JuRXJTQVJHbXA3N0JrbEd2cUNVanJVNtIBeEFVX3lxTE9zMU9MOTQ4M0VyYVFnNm9kanlPeUNnT3BndVVZaTdMM1puOU9JSk5SeTV5QmNCY0UwWm1JbFZhUkt4bHRMWGlFc1g5WVNqMzJvR1FxcEJBaGhoU3FfVmhydktSc1lPSkdtSXFPSEt3WVhtbWZReTE0Yw?oc=5",
         "publishedAt": "2026-12-22T02:27:20.000Z",
         "lang": "ko"
-      },
-      {
-        "title": "3 Rare Earth Stocks Investors May Be Watching After The India US Energy Deal",
-        "source": "Simply Wall St",
-        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZ3pFVmVobU9TYUMwbGl0Y003WXBwd0M3M0JYSXI0YVZYRl9SMDNkQnJmRy15YWUyb0gyRTRsOThnVExfOGZzdTltLVNLZW9IYUZ0LVFPWXlwVlRvY1RiLXNhSE1RaEVQd2dzcVNjNjYzRjA5Z3dsNjVDOEdZOFp5eW5EYVRCeFY4UlB0aHp5RjVPUjl6OWR5YzhhM1pfMWNQNWdfLWRYQWMtcXFUZDYtUTduNXAxdldKT21Ha2xRdUlMeGNYSExV0gHMAUFVX3lxTFAzcVRMSHlNcU9pY19mS2Zuc3NCdzJoc3Z5a3dzUkVILUkteVF3ZGNhbHFSR3c0eHY2YjBrS3pOdnozSjVyeHVEc3FBZHBxVmRsUjYzY1o2bkxIckpQZmlXTDBmVEZJanhPd1piMnJ5ZThVc0NOUDVCbmN5a3ZPeF9Qc1pibnJZb1ZMVkNWcWVjUmtlQ0Zndmk0N1B2NXJuY041U0R4elUwTEp5TjlJb3NGc3RXcWk0Q29Pc2k0RlZLeC14R0FpTEdPQkN2WA?oc=5",
-        "publishedAt": "2026-12-22T02:11:38.000Z",
-        "lang": "en"
-      },
-      {
-        "title": "中 11월 '희토류 자석' 대미 수출 20% 증가…日수출은 35% 급감",
-        "source": "뉴스1",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE00S3JUU1JBZ09ieVNhRWdiWk9nUkNYWlhkSnp4VTVNQXRJZkFvWHB0Rk45ZlVuR1JZQl9QT3NYTWp1NHFHWWV3VUVKNFl1aHhrNU41V0lvX21DZjlwRHc?oc=5",
-        "publishedAt": "2026-12-22T02:04:52.000Z",
-        "lang": "ko"
-      },
-      {
-        "title": "한국수출입은행, LS전선에 1,500억원 지원…희토류 공급망 자립 기반 강화",
-        "source": "Korea IT Times",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9OTmtJZWpDR2ZCNnNyaWw2YkxoT3BEYnZvRm9kVk96WXdMY0tfQXhwSlIxS1c4MXRPMnVVRUthdW9JU0hiRTBPWmM3YnpyR2tRSmF1VWpKYTB6eGxkY3pnbVppamIzaWRJa3YzSzZvaFc?oc=5",
-        "publishedAt": "2026-12-22T01:57:39.000Z",
-        "lang": "ko"
-      },
-      {
-        "title": "[뉴스워커_한국수출입은행] 중국 의존도 높은 희토류 부품 국산화…LS전선에 1500억원 지원",
-        "source": "뉴스워커",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFByQ3lJQV9MTDZCYTJUQmo3Z0xFclozWjEwOWtaekFCN1RPQ2VUQllPV1ExQUFfT2JHaUx0RjlrbHRPRll1M2dqVDVkSDA0ZWRNM3pWZkJqaVEwbHVmUGxzSnhSWVRlaWxaWlR4UzFpb03SAXRBVV95cUxORTZhWjJXV3ZqSEdPQmlXTWVNY0c1NENUU042OVRtMDNEN0E0MXVxZGtvOVY2RFhNR2M3YXZMR1I5X2o5bGRnUWQ5NnFiZmtNc1I1Tm1jTjd4Sk9oS3RjT2Zld1Voc3d2V1ZPZm9DajhjRDZQSw?oc=5",
-        "publishedAt": "2026-12-22T01:36:42.000Z",
-        "lang": "ko"
-      },
-      {
-        "title": "특징주, 티플랙스-희토류 테마 상승세에 6.4% ↑",
-        "source": "매일경제",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAwUEZCc0VFLXBXdmpGZmNOQmpiU29tT3VkeWhRR3U4RDZsaFEtZVNNU2hSX1BEMFdpZDlNdF80VXZjZmU1RkdzSTNFVUltUDZqdHc?oc=5",
-        "publishedAt": "2026-12-22T01:33:26.000Z",
-        "lang": "ko"
-      },
-      {
-        "title": "특징주, 노바텍-희토류 테마 상승세에 5.79% ↑",
-        "source": "매일경제 마켓",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9HMG1tWXJHMVFhZEcydVFmOTZyclhheWVJZTU1dzA5MWpvdWZtUFZrM0xyVFRCVVNKaEUzdUVRbzRWS240Y2ZUdjF3UUlBLTNkT3c?oc=5",
-        "publishedAt": "2026-12-22T01:33:08.000Z",
-        "lang": "ko"
-      },
-      {
-        "title": "India's rare-earth magnet race hits red tape, funding snags",
-        "source": "Livemint",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVTJocEk4Z3FUclhRWks2RVA4YWpHcDF2NzVBODBmeXdtQ19ndjc1N0hrOUYwN2hhaXJITXVjRThaRlB4cEIwQ3hucjJKVmduQzR3Z2hqZ253V2hxS0lET3J2ajBYSEx3SGM0eDhaMDNQYW5ySTVKbjlfYzVORzFJUWNoNVVxZ01MQ0xWeGo2OGh6MGpSYllJNmZFNXZtb3RsdlJiLWo3Q0VIYUZUTldvSC1OOFROZ9IBuwFBVV95cUxON2JxQmlTTEhpbmRYREhtOG45elBMT0tGbU13RTZWWnNEX3VjclJNbmhmRlBoLW5tZEVybndVQkhTUnJoWkZyelRQaElWYmxHbkJXTk14ZFJXNGJ4R3VyRWszN3MySEhzOWNQQmhsTU96Z2h0d0R6eG1Hcmt1YWdmcl9tUF9KZ1gtLUFaOWt2MjJXLV83VVU2d3BiemRNOVJ3RlRVeXRlZXdLQ0hzYXVrTEM1bFFpQm5IcGxN?oc=5",
-        "publishedAt": "2026-12-22T00:10:43.000Z",
-        "lang": "en"
       }
     ],
     "nuclear": [
+      {
+        "title": "이지스, AI 데이터센터 최적 부지 찾는 'AIDC PRISM' 출시…SMR까지 확대",
+        "source": "팍스경제TV",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1xUS0zMTRtYUgxSjZJemN6RjFNRzhKcEtSYnZHSS1BWkF4UDZFUkR6eG1Dc3BJa0RBYWlhQ2dPaTNwZy1UdnRhYkttTzFWdjhKMEJyUndiMW9TWTJVbmZQMUdWUlVzYVh2?oc=5",
+        "publishedAt": "2026-12-22T06:18:57.000Z",
+        "lang": "ko"
+      },
+      {
+        "title": "[2027 경방] 24개 기업 220조 녹색투자 지원…SMR·핵융합도 키운다",
+        "source": "데일리안",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPclN2U0tNbzR3ekktOTRyYXNTQmxKZGlzN0gtbE52NzZWWjhib01iMFhnRmMxLXV0U3QwbDVNNUJQUUg2cUljaHJNcXh4bGUxOFlzekhjOVRZczJkVGFPSWMzVGZZUmxISzVkcFhneFZKM0pnUV9Vc3NKYzgwSFhQWG10ZnQ5T1RVak5UTXhKbEUxVHFyUUw0R2NNNVo5UW5mcS1BTDVXWDFXMkV1eGpycF9kRnd0Z1U?oc=5",
+        "publishedAt": "2026-12-22T05:43:00.000Z",
+        "lang": "ko"
+      },
       {
         "title": "Amazon Bets on Nuclear Power: Which Nuclear Stocks Are Poised to Benefit From Rising AI Power Demand",
         "source": "TradingKey",
@@ -4682,81 +4684,102 @@
         "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE15TzI4THB5MUNMa1BmME1qZERxYWxZXy10QkpsVlg2Y3llT3RieVhlczVKNWZ2YkFjVkxkdGQzVVFXbkZfVk50cVE4RWY3OGF5bDEyUGdvS2l6ZG1tcnNOekhfUndGY244Y1E?oc=5",
         "publishedAt": "2026-12-22T01:28:43.000Z",
         "lang": "ko"
-      },
-      {
-        "title": "Oklo Stock Is Trending Today: What's Going On?",
-        "source": "Benzinga",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPU0hhVDhMTzMzNzJpejk0UWFkbDNpeWNYNUdfWi1RZEl4bUlCdjhudTFRM3VKdzBQTGczb2FMMnhOZHFyekM3Y05ZVFlvcHBDUnJMaHlJazFVWkREdzlZUW9ZS0ZERFN5a0FPWXFwWlM5SXZvSE9heGJZMDJ1aHhDNDRWOThJTWdJWEVwUjlMT1NMdWNpekxLZ200a05NeWhnTG5QOWVKRQ?oc=5",
-        "publishedAt": "2026-12-21T15:00:52.000Z",
-        "lang": "en"
-      },
-      {
-        "title": "Oklo Is Up 8% Today, Extending a Rebound Sparked by Its Lightbridge Fuel Deal, but Still Down 67% This Year. What Will It Take to Get OKLO Stock Back to $30?",
-        "source": "24/7 Wall St.",
-        "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQZzhDdndVMVhmVE5VbmJlYU1yY21qcUxpWnBpYnh1RGp4RDEtZFhFczJzZUlJc3V1QkcwVDZBV2g2Qjk5RDZ1RnlzODgxRk1fTWptWm9fZWsyT1VhTU9pVHA4NmNTV1NQUW5VUndZMWVVd0NRaXVXaDVpVWtyZ3NGclVZa1VVSzRkWUdSR0pGcjdXLTVCRGhiZ0hNUlYxS0c0Y1JBWE5lcGlPUW1GMmx6Skw0M1R0dTRzMnRxcjZQd25HYWVLcFk2cXB3bkY2SGpoWTFJbmxsbDQwdkRzeHA1RmpkYnAxakhSSWd5bTdrQnpGc3NfRG0wY29vSi05T2MtWS1ZQVdObDZhRjFSaUJKbzY0QXJ3NFMzRmo0TFVsMA?oc=5",
-        "publishedAt": "2026-12-21T14:51:00.000Z",
-        "lang": "en"
       }
     ],
     "defense": [
       {
-        "title": "General Motors (NASDAQ: GM) Defense Unit Wins Tomahawk Supply Role On The Strength Of Its 22-Day Missile Parts Record",
-        "source": "Foreign Policy Journal",
-        "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQX0ZxaV93UkxnbmdINTFJRHczZGhpMURUYkoyOWRQdlpEZE5qOU5qaGs5WWJXaF9fS05HVGFtUUZCbFJYcFlpZU1PcmRSeDlGYkxXajRGQWR4c3NRSFZkRW1IRDRad05TUFJSNGRiY1JZNE52NUtkelN4NE5td1JFd2F5RTZsSFJjYVRVUUx1WFVnY3hRNXRaS2REN0xZTWFKMFFRbEVaamN4VjRaMklVOUJmVXRyUm1mV1hXczlaMjg4eUFKZlpDQkNDX3plcnZKbUlYWkZOUHRDM1pKX1ZZZWZSMzBrMk9DWjV4ekZzYU5tc2lCS0E?oc=5",
-        "publishedAt": "2026-12-22T02:55:00.000Z",
-        "lang": "en"
-      },
-      {
-        "title": "K조선, 잠수함만 최대 14척…20조 함정 수주전 나선다",
-        "source": "OBC 뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE54ZFlzYVZYaE1QWDZVRGpsSVN6cjBhenZFb0REQS0wQ3FsNnNZdno5Y1FsQkVJbl9aMTVfMTRGMjY5MWRhMlMtcDlqV2dBOGxVMDhOa0UwS19lSklPYTlfZW9rcW92VWtkTWc?oc=5",
-        "publishedAt": "2026-12-22T01:55:46.000Z",
+        "title": "[르포]첫 국산 전투함 만들던 조선소, 50년 만에 글로벌 해양방산 기지로",
+        "source": "이데일리",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSlY5QnlGd2hLU3ZsMjZmSmVkWTNYQVZKdkQyQmpqYnpEU0FIcm1jeTBVeVNxVWV3RUo3QjRyNC1uUHhGTFNJNE9JaElEMFJSNExqd3BVZzlzQjJKRkhMV0RJd3o3YnE1U1luRndQaThFQWtiS2hodmwwYUFZRGZvZw?oc=5",
+        "publishedAt": "2026-12-22T07:34:42.000Z",
         "lang": "ko"
       },
       {
-        "title": "국산 전투함 50년 신화… HD현대중공업, 美 마스가 주춧돌로 세계 해양방산 정조준",
-        "source": "아시아투데이",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9CQ2VHVThQMXVLek9aX3lzZk1BaHpLUllVdndQbEt4SmdZY05GZ0tkR281dVJLYXFrb3BobExwX1ZOU0g0MlRSaENiSndpWkEtdTVBekZ0NFhnSl8xRHNYX2ZqZlRURzZJQ0ZwNzJR?oc=5",
-        "publishedAt": "2026-12-22T01:47:03.000Z",
+        "title": "현대로템, 시총 100대 종목 중 주가 하락률 1위…이용배 사장 청사진 '흔들'",
+        "source": "1코노미뉴스",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9FcVBvcHNQX1QySU8wby0zUXRJUU5BZ2lzNXZmUUVBWEZWTXVuVFppdGxGazhCTGF4MkdaRE56OEVZcW53cGZ4SmV3eEU3OERPLUllQ2dtdk10MTI2Uk1SMDd6ZjFEdDlrRElkZXNfWTM?oc=5",
+        "publishedAt": "2026-12-22T07:28:39.000Z",
         "lang": "ko"
       },
       {
-        "title": "무보, 카타르에 4조원 금융지원…한국 기업 수주 선점 나선다",
+        "title": "[ETF 시황] 반도체株 하락에 인버스 ETF 10%대↑…방산도 '강세'",
         "source": "뉴스핌",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9aTjlfaVpKNXBRZ2dPaDhDalFoYVRYTWRGQlNvZ3JRNDRRQnZ4bnJmbFBQc1FaQmN6QXVvRzJDUjh1WUszMG1qNkw3cS0xQk5DUFNETmdZVVh3VUpn?oc=5",
-        "publishedAt": "2026-12-22T01:31:00.000Z",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBrcEh3RmpIODQwQVNOZ3RFdE5YZ1g4QUo5R180cnJrcC12NFNEZVQ4bmlsZXpnQjdGcWd2MDNaMWFBMFFxRHU0WFBlbDVYNm5NZnV3TDQtb3ZPLV9O?oc=5",
+        "publishedAt": "2026-12-22T07:13:00.000Z",
         "lang": "ko"
       },
       {
-        "title": "[2027 경방] 해외수주 3조원 펀드 조성…방산·원전·AI 초대형 프로젝트 지원 확대",
-        "source": "데일리안",
-        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOTVZhRUJ0d3Z3aXZCS1hwSVg4cUhWbkdJWF9zeEktQ1ljMEhjVmprMzZSQkdjT2FrTDZXVkpFa0RHc3ZqNGlnVmROZ2haS2FMZUU3ZUJfdVQza0JsNXNvLXo5ZTE2aXZ3TFRIdEl5ZFZhUE1kX3Z1ZzJuYk10RjdpRUVfd0ZibkNJWVFpbzFEc1NVM1doZWNjd25tR05YdWNhZUhUUTR4cjN5ZUw4QXVXdElocWF4bThnWGp4c3AzcWJWNTIxTlJ6LXYxRzdmNE8zaS1ZX2tXQ1J4c1hERE96TjFB?oc=5",
-        "publishedAt": "2026-12-22T01:29:00.000Z",
+        "title": "KF-21 양산 궤도 오른 KAI, 현금흐름 개선 ‘눈에 띄네’…경쟁사와 대조",
+        "source": "ESG경제",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE50R2txakRtUnh2MDFOUktIUGpsZ1kybkZKeGo0MTJta1NJSUdubGYyTXRmd1oxTENYTkxTQnN0ZFBJQ3RneUEtTTdZX2psal9WXzZBdHNONFFxS0hXWXp3WWEtdTJLOTlyb2pTSA?oc=5",
+        "publishedAt": "2026-12-22T07:07:10.000Z",
         "lang": "ko"
       },
       {
-        "title": "실탄 계약 지연 우려 속 옥석 가리기...LIG디펜스앤에어로스페이스 향방은?",
-        "source": "핀포인트뉴스",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1TNlcwYTlLMXpGUm5hNnJrMTQwVnRlQVpYSklUa2FleV9zUEUtazNUWEc4aXpTT3VlZzZ0djc1TEwwcGpYWHhWN1NFNnFMTWpjbEs2RDdhU29hdy1fWW5FNzJYS0Q1R2hCZnNVR2tPRjJVN1nSAXdBVV95cUxPcVNXYmY5SHdSUDU1X1NrNjRyMXBFdkEzTk9VRWhxU1dDRThpTS1aQzNSS21PbDF5VVRSZkxLcUplLXJST2c0RmZoYUFSdUZqWV9nZTg5dm93a3JKcVpqMi1SbE4zWldDaEktOXFYVUVxM3ROUTNUUQ?oc=5",
-        "publishedAt": "2026-12-22T00:59:21.000Z",
+        "title": "K방산주 이틀 연속 강세… \"내년 빅4 수주 150% 증가\"",
+        "source": "한국경제",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBKTGNtRzBqbHRYNzh6N1A3XzZRVXVKY1N1TEZTZ2J0ZG5IRk5Dd0wyMFNLTjA3TFJMN2FUaTZ4OE5ldU12NWNldWFOT0gtYWd2dGRxUTg3MVlpUQ?oc=5",
+        "publishedAt": "2026-12-22T07:02:15.000Z",
         "lang": "ko"
       },
       {
-        "title": "The Pentagon's Ban on Chinese Rare-Earth Magnets Starts Jan. 1. Here's the Stock With the Most to Gain -- and It's Down About 80%.",
-        "source": "Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNlNHV29LN0dTaGVzY0Z3SHhoeVgwc0p2dHdQcWJsRU84RVdwRHVJazN5RmY1VUduNS1SaVBwVmV4aThmTk9WbzVIMm9TRFh1NGZIQWVSUFRvdDhRLW5EX3dvdjlOdG5vQ2ZkVjVyV1c4blYxa3ZLVzZzU3EtcWl6SHJBdkxMYVRGSUk2OGlBaXFDQVlGQlY0cUpoZGxnZw?oc=5",
-        "publishedAt": "2026-12-21T22:50:02.000Z",
+        "title": "HD현대重, 이지스함 조기인도…해양방산 경쟁력 어필",
+        "source": "파이낸셜뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9XVUpURC1uNk9HN2hQTW1vT0ZFVUVRQjRQOFNfVnBhcXg1RC1HVWdMMWlveVdMdEM0YTN6RDFBUDJNVnZvQzhXUlpUa0xFbUd4cy1IeG5SZWRFUQ?oc=5",
+        "publishedAt": "2026-12-22T06:51:32.000Z",
+        "lang": "ko"
+      },
+      {
+        "title": "RTX’s Raytheon secures ~$711.8M in combined U.S. Navy and Egypt FMS missile system contracts",
+        "source": "Seeking Alpha",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPV2FJV0o1UmM4elA4UHBpX1FfWjN2YXgyT1BiR2F2ZHh6aDZpdm1TQXB3dzR3clVCWFZNLU9FMFlFSFBldmE1NFV1TG42ejlvYzh3S1BXY2FmNkVxcGFSYnE5aTJyS19vUXFCSVBjWWNRUkpGNGZlZnFIeDRGdlJDbHBDelA3ZWducExMRlJGUXFHOHRyS0JwMDZ1c2dLQUQ3eE1Wa1ByckN3SnRMUklsN0xRS2RXcE5BU3NIWkxwbjNpUQ?oc=5",
+        "publishedAt": "2026-12-22T06:45:20.000Z",
         "lang": "en"
       },
       {
-        "title": "GM Rallies On Nasdaq-100 Inclusion For Best Day Since January As ANT Stock Slides",
-        "source": "TradingView",
-        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPcTVpNTlHNGJPVzZwS18xTlJkbGpyTnNfOGQxdVRXZ3Y5TDcwTHNFWGFRTUM2YUItcUkzMXZkYnh3Vms3LUZqZVItRDlMUDg3WENDaVY5N2NfU3daczN2NEo4LUtYeW1QZnhWS3ZrRVVoV0RJbndWMkZkcGo2ODJmSTg4TDRvVWhUemJjNE9Mak82RW1CdnhqeGh3dHZONkVOV1VXWmx0dGcwaUowZE4xOWwxelRQM0t5QmNzMHVWMmZpcTJuUHRxYnhJeHRjY1NJWmZuUnRFemNaZw?oc=5",
-        "publishedAt": "2026-12-21T22:22:42.000Z",
-        "lang": "en"
+        "title": "12/22(화), 장마감 브리핑",
+        "source": "네이버 프리미엄콘텐츠",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE96aXNEVVBpamh0anZ3UEJHOUZMbDdpUlN5VVhDTWRoNlUwVmxabmh0ODA3U3hhTDdQRTd1blBDOGxVaDY1X3V4UURmYzgyX3JwcGJzbmV1clp5aXlCNHd4Nk5lWGxPWk56bGozejFvaWVFSUQtall3Q3BZSnlDQQ?oc=5",
+        "publishedAt": "2026-12-22T06:40:00.000Z",
+        "lang": "ko"
       }
     ],
     "battery": [
+      {
+        "title": "가천대 윤문수 교수 연구팀, 폐배터리 업사이클링 기술로 국가연구개발 우수성과 100선 선정",
+        "source": "한국대학신문",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4wRHNWcHZsTWs3RWZwa0pZLTRuVGR0QkxkQTJxOTRZYWd5SENMbi1PMEZFQmMtZFlITDlMbmZQYmpVdmE5dDNXeFNQSm9oVGtENkhMVkd6cUdtYnlTd1NtSXlTdThRQQ?oc=5",
+        "publishedAt": "2026-12-22T06:57:48.000Z",
+        "lang": "ko"
+      },
+      {
+        "title": "AmpliSi Leads £1.5 Million UK Project To Develop Advanced Silicon Battery Anodes",
+        "source": "BW Auto World",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUmtfSXlmVEJIMWZMWEU3Zk5LZEJzbE45WGpybWpEV2pMM2pJLWhUbkJ1bVhOem1Oc1puR3phUHhNWTdrbE1LRGRPXzVlTE1IeWJRZFdGTVpDOWgxLVhzbUFHTUVzX21NYjFFSVh0YnFDN1dnR2dEdEYyMlVWM0NmRXhNN01uVmR5NzFQalRheHUwLXcxaUFkVXZjeXR5Mk9rcTNSN2FFcmV1YkJpcWtrU2RfOER2UXZXc3c?oc=5",
+        "publishedAt": "2026-12-22T06:34:42.000Z",
+        "lang": "en"
+      },
+      {
+        "title": "삼성SDI 주가 6% 급락…헝가리 공장 사용승인 절차 정지·공매도 잔고 반등",
+        "source": "톱스타뉴스",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1WZ1QyNGxfUkxjTHpRRDU3VU80Z3BSSnFYc3FpN29fU1RRdlpRbkliaUszRTY1MTdoa25SQS05dHNtLV9RRlNSelZPMGV4bmNLb2ZBM3R2ekNpMmN5NmlYLWFFMVdNcTdxejBGOHhPeVVUdw?oc=5",
+        "publishedAt": "2026-12-22T06:17:58.000Z",
+        "lang": "ko"
+      },
+      {
+        "title": "[2027 경방] 전기차 보조금 4000억 더…수소환원제철 지원 두 배",
+        "source": "데일리안",
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNT2kzUkp3M210WHZUSHhkUUphNmxqYTY3OC03VUhISTNPRlp1UWVBWS00X2xBTW1mZnhydlNLTHBCRTRoeXF0dGtJVGJHdnF0aFhpbWJmQU8ySzdqXy1DZ3g1cXV2YUdlUW5GX1J4N1FJTnBIblY2cHlYT0xaWWdQZ0VTM2c1VHlpV21sMF82SEgxdURIT1U3SVhtZFVXUnNmWHdmbDdKVHFhdmRxSDMzNGo5UmlvR0F4ZlVPWWx4ci0wa2Jhd0Q5QV9JU3hKUQ?oc=5",
+        "publishedAt": "2026-12-22T05:35:00.000Z",
+        "lang": "ko"
+      },
+      {
+        "title": "Bayer, SAP and HPQ Silicon: DAX Heavyweights at a Turning Point and a Bold Battery Bet with an Interesting Chart Setup!",
+        "source": "Stockhouse",
+        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPLUJNelJlSE5vLU81b3YyTHRqSWpTRkV1MzRpLXlQb01QS055b196ZzRfRGxDQWNaNHdyTGlfVzVMYlUtOG84a1A1dEJsZXpfbjlWRG9rN0R6VmxDdXl6YS1BaXoyNVlOTFNmQmczSW9USUQ3VUV4Z0pJMUdpQkk4UXlnSGFTR0JoZEN3ejNpeC11eXdQT0duemlXTV9tWl8xZDRJenh4NDlGdEVRQk9ZYjVVb3FqR1ZmTXhIY2dmU2NRd0Z6V1NZYUZvc0I?oc=5",
+        "publishedAt": "2026-12-22T04:54:11.000Z",
+        "lang": "en"
+      },
       {
         "title": "차·배터리 핵심소재 '첨단 섬유' 10년 로드맵…47개 기술 육성",
         "source": "뉴스1",
@@ -4777,102 +4800,102 @@
         "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9tYUpDOGJqc0g1VHJYTENOXzUxcDBYRDh5dGJSLWR5WlhVbHQ4VkxRRjdod2FqakdMNDJ1akxaMThVZlVGYVZFRjZ2Yw?oc=5",
         "publishedAt": "2026-12-22T01:20:55.000Z",
         "lang": "ko"
-      },
-      {
-        "title": "Talga (ASX:TLG): ASX Listed Battery Materials Group Widens Its European Anode Reach",
-        "source": "Kalkine Media",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNY0Y3UzFyaUhqRVR5eWdxR1o2SXB1bXJrM01nTDlheG53MTVlV0Rncnp0QWFTWm5lNjFoZ2tqUXZkU25uYnV3UWlWZy0xNGI5M1czUmdGZTlZWEpUUGpDVHVDRk9RSFBOMzRxZVRVeVppUGtwVmM4WTBwUGE2VjVsVzBsaDE3d2xnbzBUa3BRNHR2cEI5MWJBaFRQdXZLNW4xazhtelY4WWxnbzF2RjR0UjhiUkpFRmFlZlFyNkR3?oc=5",
-        "publishedAt": "2026-12-22T00:58:00.000Z",
-        "lang": "en"
-      },
-      {
-        "title": "유진투자증권·서울IR, 비상장기업 투자설명회 정례화…매월 유망기업 발굴",
-        "source": "전자신문",
-        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9GMm9FZEdod0pEcUkwWWc5elg1UUU5UHFVbjhWMzM1VWRKeFBJaUVfOXNvdGIxN1NmcXNYMzRZd1Y5ZkdXdVdzOWVub240QQ?oc=5",
-        "publishedAt": "2026-12-22T00:47:44.000Z",
-        "lang": "ko"
-      },
-      {
-        "title": "전기차 넘어 ESS까지…현대글로비스 배터리 물류 영토 확장",
-        "source": "핀포인트뉴스",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1UVzc0WGxXVk8zdTBQRFVRWE9oX3FvWEl0M0dUSGRwd1IxOUFVWG9vTlhmLVk2TWtnX3JtUjhYVjktdkhqajlHRk9uVjJ6cmUyQzNfenRHUHJLUHdRV0V3N1pZcDM0WnpQRHJyckpyVmdoSW_SAXdBVV95cUxNc1d0NDlpUHZEdFZxcTN1SHYtTk9NZWM1QTlxZWNBWkwxd0drY0Q2TzdQT2dsYzBUWWZmNDhhTHFsZVMtdm1iRWY2UkxuQ1dLc1dzZnZ6UjRlWi01bWdEdDlJTFVrcTFqcGdaQVRNc0tpT2pDeW1aSQ?oc=5",
-        "publishedAt": "2026-12-22T00:35:56.000Z",
-        "lang": "ko"
-      },
-      {
-        "title": "[서치 e종목] 액스비스, 각형 배터리·반도체·로봇 장비로 내년에 성장 본격화할까",
-        "source": "데일리인베스트",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9vZjBMNnNYN1IweklrbTdENXoteFRsZk5FdDJudXdLVGI3dHE4YlQ2UmROYzd2MW5mNmFIVHByZ003bTMyN1IxVHpvMEE0d3ZTZU1BWWxwRERZNDdnbVYtRlptZWtTX2l4OVFJeNIBb0FVX3lxTE5EcEstZnNJWVhJZTQ2UzlLZk1GSnBHYmNxbGZrZm1iSV9nN284VXlZZWdsWVBPck5PUG1IelAtUUFxWm9sTF9DcXRUa0VhMndOTndiZEdZZE85OGJJZDdEM0pNQ2NYTWRVVEJzMEdLYw?oc=5",
-        "publishedAt": "2026-12-21T23:20:00.000Z",
-        "lang": "ko"
-      },
-      {
-        "title": "SK온, 현대글로비스와 북미 ESS·전기차 배터리 물류 협력",
-        "source": "파이낸스스코프",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE51TDgzdHNxV1VLc2s1RlRPWTh6ejlJOXhueHZObXU1cGJNWV9QZHcwb3VDYmM0Um53RlliUHgySmU5UEZjMmZkLWJiSU1sMHIyVV9tVnRVN0Y3cEx1X3JzUWdFdDUyd2hPX3c?oc=5",
-        "publishedAt": "2026-12-21T23:17:00.000Z",
-        "lang": "ko"
       }
     ],
     "power": [
       {
-        "title": "PJM warns of blackout risk as data center demand strains US grid",
-        "source": "Chosunbiz",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSDRDZkR0MG16SThfOHpMM09QbkFnYmV0UzdzR3MyYVJSaFp2YkNta0steUVVdlZyT2k3cGxvalNFcmFjUTQzaWlvU0NldklNb05FMXUtSEg1c3pDZ25NTXlMZFpxNHB1Qzg3WjRPSWdsZUI1V1lFa3c5NGVaR19xbVhSYTRrY2NK0gGcAUFVX3lxTE9HSkJvVHBxdnZRaVYyTjNnVm1NdFNtb2llRDZrd1dwbHI0U2ZPNHJ4RDVTNW9DNVFrNlN4cldweVh3S3VVVmlPWjFOWUtQQUFvY3dvOFdfYndnZ1NoU3ZZT3ZaWEJwRERDNFpUVFBNQW1KSUFjbE95RDUwX0tYdmJ3V3ZxcHdxSzVJSnR3TDVSRVlpeHlFQWhnOG5WLQ?oc=5",
-        "publishedAt": "2026-12-22T01:24:00.000Z",
-        "lang": "en"
-      },
-      {
-        "title": "EDPR eyes new lease of life for Texas wind farms as data centre plan advances",
-        "source": "Recharge News",
-        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZWtaby1GU21SMXQ4c3pJdWhIS0Vvai1lQXh6U3k0d1lNRE1vU0M0aERvZjlXMkJyZGlvZ1Ixei1iZWs2d0ZHQ1dEeFdza05aV1ZOY3paVldMRzIzZVo4bGQ1N2liYkNvcFMzVmdjdkVDdXIwMGNuZDM1TUl4ZnZqUzJDX2Y2V1c2RlA3MG01d2dhOHNMcmVfZGR4WFQxWGc2dkNkbHBTNHpMSE5laHJxNFY5Tzl3cWVMNUZYZFpIbFdORTdVVnpPUDEyTQ?oc=5",
-        "publishedAt": "2026-12-22T01:21:01.000Z",
-        "lang": "en"
-      },
-      {
-        "title": "데이터센터 철회 작년의 2배, 전력망 한계 드러나",
-        "source": "kmjournal",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1oeFZ1NkVzMmdUWVFORmFwN0tuTE1GMWkwUm42Vkcxd2Y0NDlIYVpyUFdlSHEyU2VoUXhEempWQmthVDE2UDhfbFZ4Q2xYWHc4UWVrZURqRU52anh5VmV0aHp0Mk5pWTFLR1Aw?oc=5",
-        "publishedAt": "2026-12-22T00:57:24.000Z",
+        "title": "HD현대일렉트릭 | 초고압 변압기 추가 증설, 2030년까지 성장동력 확보",
+        "source": "네이버 프리미엄콘텐츠",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMF8xTmZVTnpMcXhUU2RzQk5WbllMVlQxamlCc2V1WjVZTFhOdTR0WVg4WW1wUll6LXBNYzVBeXVBWFo2RGNLdlhmLTJNVnBnczJGanpPOHBXTVUybXhXOVJqTldLVVVhT1QwaTdPX3FqNWlSTTZrRVhmNXpKOTVkQkFsM2RMRy11?oc=5",
+        "publishedAt": "2026-12-22T07:04:00.000Z",
         "lang": "ko"
       },
       {
-        "title": "Floating data center will operate off Norway to show how offshore wind could power AI",
-        "source": "Manila Bulletin",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSVd3eEVsOWdSOXJjQVI2MVVtSHVEOTlDOUNBRzBYblBLcVktNGk3S3dyR2Q3NVR4YVlZMlNpdEdjNDlTWkNkN2dkZkdxSjJGM3hiUVoySGNUMXk0Yi1oaWVZVG9yU1pNSkZ2bnFBMk5nSnNEQ2pZTUJCSjN4cUpJMm1lUDBhVzljaFlJT1VMaHJXaHYwVnpwSGpKaWFTMzgzazFvOHFveW5Cb1c5bmE1YkN1YzU?oc=5",
-        "publishedAt": "2026-12-22T00:18:22.000Z",
+        "title": "PJM Warns of 6,500-Megawatt Power Gap as AI Demand Grows",
+        "source": "www.tokenpost.com",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5lWEZfcGZOMlNkMTluT291WXBTeHgwNTRETDBpR1JYUnpCSXFnUjRaQ3lxUDh2WUlKdU12c3pEeUFPTHV4VDVNVnY1OFlGUTBEVW05NjdnWkRPQVU?oc=5",
+        "publishedAt": "2026-12-22T06:41:25.000Z",
         "lang": "en"
       },
       {
-        "title": "Ireland’s data centre bosses want to team up with renewable groups to create ‘energy parks’",
-        "source": "The Journal",
-        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1NcnI4eGd2YURmQnRvWTJ0RU5mTUUtY0lEUjd1QjV3U3BpbXZQdVVid1h1RXpDTkVxbzBFSnd6NFpkd0VwME4yMUhERlE5TjBWYVFZRVZxaGUta3F5bDRkSFNKYjNhQ1JVQl96UXFTR0QyNmN6Wkdv?oc=5",
-        "publishedAt": "2026-12-22T00:06:00.000Z",
+        "title": "AI Data Centers Devour Power: Largest US Grid Operator PJM Warns of 6,500-Megawatt Shortfall That Could Trigger Rolling Blackouts Next Summer",
+        "source": "BigGo Finance",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5wRnhpMmEtY2lmNkV6NUxHYWZmMXg0NGFKeFJWUXJHT0ZBdTNMMTFQcHFCdmlBejF2bHBZRWxlc2swX3ZQdVI4bWNZSTVBZGc1ME4tTW1Rc0pGMV9HMnhhWHlLNHhTQnVOY21Kb2R4UFZYQ1lQdmc?oc=5",
+        "publishedAt": "2026-12-22T06:25:00.000Z",
         "lang": "en"
       },
       {
-        "title": "특수변압기 산일전기, 매출 6000억 돌파 초읽기",
-        "source": "디일렉",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0yOWJyUDgwZDFzdG81akN1TXpFcmxIbE1QeUdRTjYyLWh0N0pET1hDRjQ1ampkZTdIN3IyVUNibFIzd1RRWFJuOVJ6RExBQl9pa2NUc2xoLXZIeV92bXNrVkVJUzl5dw?oc=5",
-        "publishedAt": "2026-12-21T22:57:30.000Z",
+        "title": "K-전력기기 이번엔 '내수 특수'…한전, 5년 뒤 쓸 변압기까지 발주",
+        "source": "뉴스1",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAwZTNmbUJ4QnZ3REo4VnVQZVBiQVNVd2QtbjNOY1dpS1k4MFhNUkREb2Vuamt4Ty1Ha0RVZ0hCVnpzZnhRbVZ5SzN6VUxWTEUtMnlFWVRsU2lTc3NqaDgtODFZZF8?oc=5",
+        "publishedAt": "2026-12-22T06:14:51.000Z",
         "lang": "ko"
       },
       {
-        "title": "Houston considers new regulations for data centers, including noise and water protections",
-        "source": "KHOU",
-        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPX2ZxaVB3cENQT0lFMkhzd2tVcGJ1aUNza1U0ZnNOOV9lQVZPV3dhNjRGRlJEcDNHVjBuMXd4R256aVJkWk9OTTYwcUk2Y3dSVEJ1emhwRVVyZnFyYmVWSzIwNzlXZXhYR2VERFdwSk9keGlHWm9kNkdfdnpOTTY2MzE1N09jRjIwTHE2MjdxV1pmZGJxX2dValNBWEVyb0xvVEdEUnYtY0JjeElFQ0tMeW5jM3Y5SGplX2hPNmh3elVHRzBhQlhJSw?oc=5",
-        "publishedAt": "2026-12-21T22:36:40.000Z",
+        "title": "영업익 3조 앞둔 전력기기 빅3…시선은 ‘실행력’으로",
+        "source": "파이낸셜투데이",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zVFc0REZLMVJBQzlCWnlzOV93VUFZLWQ5cWp2bG80RHhhanN5UUNsUEhfd0kzUkkyczZobWFDVTlxU1p1N21RNl9aZDIwbVhUeTZQMjhGYkV3YW9LQmp2RUpoVkZXY0dxd2fSAW5BVV95cUxNRFd5UldMOUNHc2xfTmxPTlpfbVhxcWFXb05haGszME9kYXhTQUJUcU03WXpBQTgtYUhfNHlSR1dFb1FhNGt1X3VUR255RHhlVEo5V29uQU5SZlc4b0xhTUJPVllQRTlzTWx3a19HZw?oc=5",
+        "publishedAt": "2026-12-22T05:42:24.000Z",
+        "lang": "ko"
+      },
+      {
+        "title": "India's data-centre power demand tests green grid",
+        "source": "Urban Acres",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBKUkszcW9GOXRobTg1R0pGRkxpZEhoV0NnT1owSEhxX0hiX05Dams0cWNaUWJWaDJ1azRQcjRMT2JjUXpQU1E3RVJ4cW5rbmJEbUpYRWxNYVFjNV9zSW1hUWRXN09iM3pON0dzSXhSeUhSY256OThIQTRB?oc=5",
+        "publishedAt": "2026-12-22T04:10:31.000Z",
         "lang": "en"
       },
       {
-        "title": "OpenAI reports 27% drop in electricity use per AI query, 49% fall in data centre water consumption",
-        "source": "ET EnergyWorld",
-        "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQZ0N0UUJVek80LVdqaDBRSTN1bTk1eEdaQkdOcWlHbzdOZWtDZlNwVkg2aXA5MDJTdUh2bG10SVdGR2t6ZUVyZllJNmdHWWg0R1VVY1RRZjJpWTNzRGhvYkpfUDU3Yml1NmVxX0owUXRhTjFUcWVFQXpqNVdOM3V6X2ZkYzlqMlA3bFB4Nk9mejFVaUk4ZVRoZGtLZEpxQ3J2dDdtQUpBVXZxM0NWUlc1NkpCU2xNUExqanpVUXNLelVuenNOd1F4eGJuazBzdmtpcVJNa0FuZlR2V0NETGwxZTYxQ2p4a2stS21mckxsS19IZ9IB9wFBVV95cUxORG8yZUVsZ1Z6WFNtRTVIQ0VQX3hHV0xyTEhyUVJUdGt3MDA3cXliclRHTWI2bTV5VE9IS1JDNkM0VkNnN2JKdzhjdmNzekNPZEhkVEVrWF9aOXJDVWs0VW9xMExVbkFhVUxPamVRU2tWNU1zTTNVZFk5a3A3Z19tb1pQVk5LRlVfVERXMlZMRDZlRUdDaGozRjRCaUlYUTBlLTQycGJqSFFkSFYxamV6aG1JSThlbkVwaEF6RFpvVVRzcXBWTVNpc2c3bVhFSGpLZDl3aXpvMmdSNWxvUWx6eWdkdkJEdi1IdUN4V1RYMWR5X2VnbFhR?oc=5",
-        "publishedAt": "2026-12-21T22:22:00.000Z",
+        "title": "Data centre policies create financial stress for power discoms, report says",
+        "source": "ET Datacenters",
+        "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNNWwyZWxIZEVCbHh5ak1fenVCSjkwUXBvd2JYNzY5U1E0cWhiNzhDOFpualpVS1NMWjVCaThlaTU3bkEwdThjWFJtOUgwUVJwZjFxY1h0OVlPaks3THllT2tXc3F4SVpqZ3dubnRGZm5fcVp1dkJuNlJpS2stMnhqQmJ1NEx3NWJadEM4ZDNPQV9QOVlrRTl2SnlRX2ZraDBRcjhpRV85MzZMOVpzd04wVURXaW9mRGQ0VHY4UkEzQW53LWtreEk2dlN4QWtnY3hXRXBnOWxqUVlYeUZGd2RhZ3Njd0VtZzFRLW1BdlBoeVdLZGJiWFNOLTVZYnpLZ19idkNqUDRLTThvOTU2UGpFeF8wZTdUOEpyODg2bVotQVhFLWlNaDJmUNIB8gFBVV95cUxQQkpnUWdFMnpzVXVlczRMSTcxSnlUYWI2Nl94dmNSVUpFZjd4cURDelNCaG5CWWd6VjBTRnN4UGNMRVBLWlhSNURwYzFyZEJtd2NDOU4wbXh3aktLeGVpejdhN2tzWDg2V2dsNDJvRUczR2M3ay0tN3laLWpTTU5zdENjcTJQalRxdlVEX3dnODVTQ3JiYzA1RnBrVXlMQWdmRUJSR1h1dVRnMmNyZEpTQUtKblZlNVcxcTBmRTBrQTFpUXlZdWhza0o1cmdCTHlPUXdWUkZXdlhWX3Y1NXc3OEE2LW01ZTlFV1Jja3gxWFFZUQ?oc=5",
+        "publishedAt": "2026-12-22T03:16:19.000Z",
+        "lang": "en"
+      },
+      {
+        "title": "A workshop on AI, Data Center, and Energy will take place tomorrow in Hanoi.",
+        "source": "Vietnam.vn",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNR3RMUWhGOGRDUkJ3UC1fbV9iNTFnUjd4dXNEVF96aVNjSFZUc2hIV1Y1WjFabHFiTmJtcURJekVoQjQ2VUpybUM4RlFHcVhCamhWUXdMN2RkYkVBVWlNTmZOU1ZxZWpZWWFGdktaN0N3NThkT1RBaDA4NURZT2JkWEwxTk1mTHRyektNaFpja3lKRE1vSTh4eU9n?oc=5",
+        "publishedAt": "2026-12-22T03:11:58.000Z",
         "lang": "en"
       }
     ],
     "consumer": [
+      {
+        "title": "Pound to Dollar Forecast: GBP/USD Slips as UK Consumer Spending Weakens",
+        "source": "CurrencyNews.co.uk",
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaVhTOTMxeUhuLUF3bjh3QkFhZjJuelhhYXNOc3dQdEh1SnRSRVNaNWprV1BXZldraXNhSHRRSmJHYkRFVWpkREk0ajJ2TFl5ak5aUUo4blVKbGt0UElBaW90ZUJqWkN0S2pTVy1LeE53Zm0wa1hkZm9aVDRjbF9KR1lMcjY5UUt3WEZkZE9FT0FCZ25kRFY1bm9GVVBidC1helpYY0ZoX2lZQXpVYm1XS2FtWEpTSU10NHRxYmV6VEhKdGZXT1p5N2Jn?oc=5",
+        "publishedAt": "2026-12-22T07:15:03.000Z",
+        "lang": "en"
+      },
+      {
+        "title": "Daily Synopsis: December 21, 2026",
+        "source": "Retail Insider",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZEVub01rOFJYdl8yeEJOYm1TRExGVFpuSU5veGZWYlh4eXFkWjJPTzVlRUNxbGFKb2RRWjBabllCNFppeFJLd040cGY3Wmh5NFpwTUxfOG80VkcyaWM1UllSamVFU0I0cEFXNUdNSzloV3pvN2JwUU5SSWl3WEt5WmFMb3o?oc=5",
+        "publishedAt": "2026-12-22T04:49:16.000Z",
+        "lang": "en"
+      },
+      {
+        "title": "[작품속 경제리뷰] 영화 34번가의 기적, 메이시스 퍼레이드 역사",
+        "source": "파이낸셜리뷰",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE01Tlc0aEpNclpETnVRTU1COUhPdlFzMXlUcjVUNV9ZSzg1VmIwMkZyXzBMNElCcFdFZXNKQ0UxeXdQazlzTW16R2JSdUZNLTctcUJGTWdqN1dXcVZneTdaMlV6VmlYUUxGVGJUdVRQSUlfN0k2?oc=5",
+        "publishedAt": "2026-12-22T04:24:15.000Z",
+        "lang": "ko"
+      },
+      {
+        "title": "KB국민카드, 마카오정부관광청과 여행 혜택 담은 '럭키 마카오' 공개",
+        "source": "싱글리스트",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE03S002SWNBY2h0QVdwZno0Z0VFZ0laUmR5dmcyYkRPM1l0MjRHWUJsYVBzZFNyTm1nQjEyYnVKZ3NHeUJxUURaREhlMEZRSzBGRnRhVjBwcHJuWW1TcXh1VGttOUVwUQ?oc=5",
+        "publishedAt": "2026-12-22T03:34:09.000Z",
+        "lang": "ko"
+      },
+      {
+        "title": "What Could Drive The Consumer Sector In 2027?",
+        "source": "BusinessToday Malaysia",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPM1hFeGprWjBLLTJ4WXdKN0Z1NW1qdUIzaTFmenRFczg5ZXRjeFlLMXI4RThuTURXMmNoM2ZhMDVDSDJMWmV0RlV2akVaV2ZTR3RacGhORnAzMGl0TVJxb3dPamJoUXdfallEZDdyWDFITkZSdnM5S21NS3JEczNMNDRMT3dWMzBSaUZpYUVYam02em8?oc=5",
+        "publishedAt": "2026-12-22T02:57:34.000Z",
+        "lang": "en"
+      },
       {
         "title": "롯데웰푸드, 미국 아마존서 K-스낵 경쟁력 확인…판매 7주 만에 베스트셀러 진입",
         "source": "Korea IT Times",
@@ -4892,41 +4915,6 @@
         "source": "DredgeWire",
         "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbG9Ra1NEcHBHU0pJZmg3X0JlM1NJbEVhei1WZV9lZ1oxSjA3eXg4czlJTWRENll4VEhBNlBZY1hfTklxdENneGRLR1BwbG5XVlBteThyQjNXUExiRWdjejlCV2NKb1VDanMyOEFjYnNrTURZcmJQUkhGN0JraW1oMmw5aFdWay1nZ1A5ZDVKSTlWYUxvLWlLbFJTbFRCd2hPM2c?oc=5",
         "publishedAt": "2026-12-21T23:59:39.000Z",
-        "lang": "en"
-      },
-      {
-        "title": "Keeping the holiday magic alive…and affordable",
-        "source": "The Pointer",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbFhpVUczRUJkeWc4cW00S05kMmNwRWVtS1J6WlJLT2Q0MW1TaTFvc1FJang2ZlJxV0xvZ2hrRGEtV1NIZllreXkyNWRZR2JLX3RLWUV1ck15RUMxVHptVzRwZXdhWmhXY0Q3TVFJUDF1d3BVbTlIaGoxWDhiX1QxNXNBM1lwZVJqbmtvX1Jlck5JUQ?oc=5",
-        "publishedAt": "2026-12-21T22:24:25.000Z",
-        "lang": "en"
-      },
-      {
-        "title": "머스크·스페이스X, 美 아동 '트럼프 계좌' 920만개에 2주씩 기부",
-        "source": "싱글리스트",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1DcS1rRFZGNk8yZWlzb181WFdtR1JwMzFjdlRRVHBaY0phZ2ZPVTNiV2xDM2tJandXdTdjY3dXNjhjRklGYy1zMUgwMVBGbm03SGtTYWg1VDlnN3JiSm1KNWxZTVJqUQ?oc=5",
-        "publishedAt": "2026-12-21T22:17:05.000Z",
-        "lang": "ko"
-      },
-      {
-        "title": "트럼프, 수입 무연탄에 100% 관세…한국은 15% 상한 유지",
-        "source": "싱글리스트",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9PQ2xJMjZuNXhVQlVUWjhybVQyanAtM1lSWVVwbzZjNlI4dmpETklQZFNoeDVmQy10QW1LUGJEbWJjVTVTeURpUnUyLUtKRGs2OVQzTl9NSFk5ME50MGs4RnRkcHVCQQ?oc=5",
-        "publishedAt": "2026-12-21T22:05:17.000Z",
-        "lang": "ko"
-      },
-      {
-        "title": "Sony to receive $500 million in tariff refunds but judge says it won’t have to give any to customers",
-        "source": "Fortune",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX3JfVURLMHNHNTVjTHdRT0dFd0lCdWtlcU9pa2d2T3N0d1VPMjJiZGVlanlqdTdVWHZmb0NSSUZnMzZhNUhzbG1xNEtvT2gtQzB6NDJ6TVlrWU9hU1UwZGJQb2ZUWlhZR1VObUZJMThLbVp1T1FlSHllVDdmNTVuNTBpUzBuTThRQXNYNmQxV284Sm91RlZ6UE9jbGp2aVZDN2RhQkNCeEI?oc=5",
-        "publishedAt": "2026-12-21T21:01:00.000Z",
-        "lang": "en"
-      },
-      {
-        "title": "Page 2",
-        "source": "Retail Insider",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE43MmMtVnAxSlhfYkxDeGw0WTE5S1N4bjRtdUV1WkY5WGkzNjI3QmljcGdqMWN1aTNpR1VaWGFPOFNPVmZqYUFQUWxINU5STlF0QmVBZw?oc=5",
-        "publishedAt": "2026-12-21T20:48:25.000Z",
         "lang": "en"
       }
     ]
