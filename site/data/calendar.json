@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T07:54:21.699Z",
+  "updatedAt": "2026-12-22T14:44:21.961Z",
   "events": [
     {
       "id": "2024-08-07-INTC-dividend-43",
@@ -725,7 +725,7 @@
       "source": "Yahoo"
     },
     {
-      "id": "2026-12-10-m-macro-77",
+      "id": "2026-12-10-m-macro-78",
       "typeName": "매크로",
       "date": "2026-12-10",
       "time": "04:00",
@@ -805,6 +805,18 @@
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ESDQ2RjJiVHJBZUJfLUI3UWNWOGpTNGplT0k3Wk1ZbjlHQXN1a25ucWsxWUEtMmY0aDBlZDdRWmlaRnJYeGNSeVRMUXNVQ1BRNjNBdmZZSQ?oc=5",
       "source": "뉴스 추출",
       "addedAt": "2026-12-09T07:20:04.000Z"
+    },
+    {
+      "id": "2027-01-12-INTC-other-77",
+      "typeName": "기타",
+      "date": "2027-01-12",
+      "ticker": "INTC",
+      "type": "other",
+      "title": "인텔 인텔 집단소송 신청 마감",
+      "detail": "기사: Intel Investors Face a 12 January Class Action Deadline",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBzMkJxTHF5U3kzTjU0dS10WlB6QUVRbmZwZ0NEc3dKOVc5eGZva0Y0akVmT3diSmk3OFFuWER1WjRTYmhkeDBfMDhwRlQzM1V4b2xfZ1FrQlN5a1dqemstZ3kyMzcwa01veXJENFFuZk1JX1RFZzBJM3ZqeVc?oc=5",
+      "source": "뉴스 추출",
+      "addedAt": "2026-12-22T14:44:21.960Z"
     },
     {
       "id": "2027-01-20-207940.KS-earnings-62",
