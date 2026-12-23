@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T14:33:36.287Z",
+  "updatedAt": "2026-12-23T17:32:04.336Z",
   "events": [
     {
       "id": "2024-08-07-INTC-dividend-43",
@@ -725,7 +725,7 @@
       "source": "Yahoo"
     },
     {
-      "id": "2026-12-10-m-macro-78",
+      "id": "2026-12-10-m-macro-79",
       "typeName": "매크로",
       "date": "2026-12-10",
       "time": "04:00",
@@ -793,6 +793,18 @@
       "title": "NVIDIA 배당 지급일",
       "detail": "",
       "source": "Yahoo"
+    },
+    {
+      "id": "2026-12-30-TSLA-event-78",
+      "typeName": "기업 행사",
+      "date": "2026-12-30",
+      "ticker": "TSLA",
+      "type": "event",
+      "title": "테슬라 사이버캡 첫 고객 인도 예정",
+      "detail": "기사: Tesla’s First Cybercab Customer Expects Delivery Wednesday: ‘Santa’s Coming Down the Chimney Early’",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYld2TjRxTURCeHAwa2RZVFZEUVlZWjhJS2k4X25UTVViLUhPS2hDT1duWkR4ckxfMU85VEFNTWVNV0c0SHI2dHg4alVNX1pDQ04wZXRlUFpVTmZZbElvLV9jZzNPUlpja0d2ZzZpdXNUaVR1eFlTb1FBRUNBYUhhVnFFOGVPai1jcEh1cUVleHk?oc=5",
+      "source": "뉴스 추출",
+      "addedAt": "2026-12-23T17:32:04.335Z"
     },
     {
       "id": "2027-01-06-000660.KS-event-72",
