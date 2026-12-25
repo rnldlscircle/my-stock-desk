@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T17:26:12.538Z",
+  "updatedAt": "2026-12-25T02:03:39.284Z",
   "events": [
     {
       "id": "2024-08-07-INTC-dividend-43",
@@ -725,7 +725,7 @@
       "source": "Yahoo"
     },
     {
-      "id": "2026-12-10-m-macro-79",
+      "id": "2026-12-10-m-macro-80",
       "typeName": "매크로",
       "date": "2026-12-10",
       "time": "04:00",
@@ -829,6 +829,18 @@
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBzMkJxTHF5U3kzTjU0dS10WlB6QUVRbmZwZ0NEc3dKOVc5eGZva0Y0akVmT3diSmk3OFFuWER1WjRTYmhkeDBfMDhwRlQzM1V4b2xfZ1FrQlN5a1dqemstZ3kyMzcwa01veXJENFFuZk1JX1RFZzBJM3ZqeVc?oc=5",
       "source": "뉴스 추출",
       "addedAt": "2026-12-22T14:44:21.960Z"
+    },
+    {
+      "id": "2027-01-15-INTC-other-79",
+      "typeName": "기타",
+      "date": "2027-01-15",
+      "ticker": "INTC",
+      "type": "other",
+      "title": "인텔 인텔 맥 ChatGPT 지원 종료",
+      "detail": "기사: Intel Macs About to Lose ChatGPT Support; Intel Stock (NASDAQ:INTC) Slips",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQU3R2czN1LXhGM0ZKTXJ6RnZLeDRuX0E1NmZXNW16d1kyTzdaX0hoZFJpY1Q3bnhxNTByOVpBMF9aSmhveXpWUVJsS3BGbzdUMUsxU3JlVTBlQzJTUGN0NU9OOTJWWHV3dGFLQXEzSktlOW1jSjVWWEVmT19lRnhlOUVTOGd6V0U0bS1ONXlHMTNhRUQ0N3E0UWhyNXM2ejY0?oc=5",
+      "source": "뉴스 추출",
+      "addedAt": "2026-12-25T02:03:39.282Z"
     },
     {
       "id": "2027-01-20-207940.KS-earnings-62",

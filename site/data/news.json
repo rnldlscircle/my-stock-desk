@@ -1,13 +1,85 @@
 {
-  "updatedAt": "2026-12-24T17:26:11.854Z",
+  "updatedAt": "2026-12-25T02:03:38.997Z",
   "holdings": {
     "PLTR": {
       "counts24h": {
-        "positive": 6,
-        "negative": 3,
+        "positive": 7,
+        "negative": 4,
         "neutral": 6
       },
       "items": [
+        {
+          "title": "US rights group urges probe into Palantir over co-founder’s Islamophobic remarks",
+          "source": "Anadolu Ajansı",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVDdwdVh4T3puTHlJTEVJeDRfSUI0cm1NblJUOEFISlZUWVpjNFloRVB0RnVRcVlURHd5X1hBdDd6Y0IwLU40a1FuSzIyZl83RFM2VEI3bXVvRVQwdHJ4SEprTFAyM1ZDUldxXzFQUmZsa2RRdl9EU0Z3UHBTYkRSaE9wUlVweWotSll2eFpLTENNRTN2WUt3ZkZhZGtTYmpuNHhGd1ljWVBiVlJvTTVib3VYWU9ZdERlSzhOU05Raw?oc=5",
+          "publishedAt": "2026-12-25T00:35:10.000Z",
+          "lang": "en",
+          "sentiment": "negative",
+          "impact": "medium",
+          "category": "업황·거시",
+          "summary": "팔란티어 공동창업자 이슬람 혐오 발언으로 조사 요구, 평판 리스크",
+          "related": 1
+        },
+        {
+          "title": "Palantir's Poland Deal and JPMorgan Send PLTR Stock Near Records, Despite Michael Burry's Short",
+          "source": "FXLeaders",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQ3lJSS14cFd4dmp2eUwyVWc0V3hqekwwQk0yQUo1dmg0R0RkVXJ3ZnkzMnFQN0cxbXhrclI3eDhoVElhTFg5S3BpUEtES2M0dHVZcXF1TGU5SmtmN0tTNlI4VThvQmJOLVV3czlqSGFRcUJxVTlGT0RIakNiZTZ0ZVNCR0lHVXd4eEluZTc0TTRyVFA4a0RxUEltLU42R180UTBka282SE1UZ1lOS21vTDZPMUFjV3M1Sm5sdU9wYW0xVi1nR1BYMlVqQllKZFk?oc=5",
+          "publishedAt": "2026-12-25T00:20:32.000Z",
+          "lang": "en",
+          "sentiment": "positive",
+          "impact": "medium",
+          "category": "수주·계약",
+          "summary": "팔란티어 폴란드 계약과 JP모건 관심으로 주가 최고가 근접",
+          "related": 0
+        },
+        {
+          "title": "Palantir (NASDAQ:PLTR) Chart Knocks on a Record Ceiling While Momentum Signals Run Hot",
+          "source": "Kalkine Media",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQLTdmYVpOYmJlWG5VaTNabDY4M2VUOWkyY09xQTM0TjRCTXF0b0xxX2lNMG0xc29CVmRFblpRS2NzYXNiaTllZ3B5Nk5nTkFsbThZT2pTZVNLN2h5VEZiWG9HNDJ2Z3M4alpabWQ1WF9PNUVnYlJuNFhlOFhGOWVRUHdLRU9GWEJubXNRSDU0ZndSVGltNzFUQ2tmNmw3UmZLZVVDOE0yNU9yejlxVEZwMkhzNUszLThYdU95WlAtVVVIeVhKemFrbE1LbzlSekJ3OHlN?oc=5",
+          "publishedAt": "2026-12-24T22:00:00.000Z",
+          "lang": "en",
+          "sentiment": "neutral",
+          "impact": "low",
+          "category": "주가·수급",
+          "summary": "팔란티어 차트 사상 최고가 저항 근접, 모멘텀 과열 신호",
+          "related": 0
+        },
+        {
+          "title": "Palantir’s revenue growth accelerated, and Druc...",
+          "source": "Pluang",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUzlwSkpTNk82NHVNQjh2SDA3TTk2TmJPQ2lvNC05RWhhUHJMZlYzVXF1VU1lRDdJa2pxU2ktbG5hdThoNmduaEg4aUFlbUU0c1FLeWFJNmYzdVdyZkVYZllmbWNtb3VyNTNjSWE4S3NfVjBDVTZQRG9HTmRtaGhPb3VYcFpNUWhBZUlkU0RIazdpLWJfQThEMzFQZw?oc=5",
+          "publishedAt": "2026-12-24T18:14:25.000Z",
+          "lang": "en",
+          "sentiment": "positive",
+          "impact": "medium",
+          "category": "실적",
+          "summary": "팔란티어 매출 성장률 가속, 실적 모멘텀 강화",
+          "related": 0
+        },
+        {
+          "title": "Stanley Druckenmiller Dumped Palantir Stock Earlier in the Artificial Intelligence (AI) Revolution. Here's Why He Just Bought It Back.",
+          "source": "The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQenZyQnpDNUQ3Z01mOEZpV0JqSHREWXYzcEVZUllaaC1zYlhiTnoxX2lkelBZSlFmSjdQRUVHaGZjWTUzTlRBVVdJa0g4VUJnRHQxV1dZcDlPQXNfX3ItWmhPVlRraWdnWEd3Z0Q3TmxYLXF4UkxGcDVlYmphRnI2TVpDUnptSnRpbTJhZUlBRkRicEZSR1A5X1BmSkpVZUw5U1NTVXVBU2xoYXpzVk00QVQ4WWtHWDEtVWFMSWY0dEhvQUpWMTUwLURtWWhFQmhjdWtUR2FVZHJaLVNrTWpVRlJuX09vZFhIUkFpTHhQLWhwc1ZyS1VER0R0TnRJNGpEZWU4?oc=5",
+          "publishedAt": "2026-12-24T18:00:02.000Z",
+          "lang": "en",
+          "sentiment": "positive",
+          "impact": "medium",
+          "category": "주가·수급",
+          "summary": "드러켄밀러 팔란티어 재매수 소식, 투자 대가 관심 신호",
+          "related": 0
+        },
+        {
+          "title": "Michael Burry Shorts Palantir Stock Again, Calls Its $500 Billion Value 'Laughable'",
+          "source": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdEhzeXc1Y0NPM1JQendrLVhpeE9pNDVnNWJiSUM2dnl6N0N0UjhaaENiZVZxbUxtWVRBdDlGWldNQ29naE9wUUtnQjByOEh0YnJKdU1IcWEyQlAtR2FxOExJQ29naFR4dEFYQjdEUW1EN3NMaWFLX3NaUzRIU1dyV19oeFhERFM4WE14M05ydUl1V0dxZWlRQmd4WWNMSnd4VVhRX1ZpRkthS0xwMDNHZTliQm8wMWJwbnlKVDJXcEZMclpHY1AtQkRMSm5tamhJQjE4NktR?oc=5",
+          "publishedAt": "2026-12-24T17:28:24.000Z",
+          "lang": "en",
+          "sentiment": "negative",
+          "impact": "medium",
+          "category": "애널리스트",
+          "summary": "마이클 버리 팔란티어 공매도 재개, 5000억달러 가치 비판",
+          "related": 0
+        },
         {
           "title": "Palantir's $300 Million Poland Deal and JPMorgan Send PLTR Stock Near Records, Despite Michael Burry's Short",
           "source": "FXLeaders",
@@ -415,88 +487,40 @@
           "category": "애널리스트",
           "summary": "팔란티어 상업용 AI 성장이 강세론 근거를 강화",
           "related": 0
-        },
-        {
-          "title": "Inside NATO, Palantir Faces Rivals and Mistrust Over AI-Assisted Targeting",
-          "source": "Bloomberg.com",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZVh3d2xuQkFacFNPaDV3ZG1WVkNMR0RVZG12b1F6bE13NzlsRlctN3h0c1BGandEZ0pyR1JJT1JxQzhfYURIbUZGWlQzbWF5bVVVUU8yY2xJRFVEZkprR090VjRuLUE3Ylh5cndrSFAzczZaNGF4VUQxY1BGckdnR2pwYWNhT3pYZlZRbEVLYXkyS1I2c2JBcGdUNHZHazFUcEtkX0xaM21Yc1VuakpCaEVnT2o?oc=5",
-          "publishedAt": "2026-12-23T07:00:00.000Z",
-          "lang": "en",
-          "sentiment": "negative",
-          "impact": "medium",
-          "category": "규제·정책",
-          "summary": "나토 내 팔란티어 AI 표적 시스템 신뢰 문제와 경쟁 심화",
-          "related": 0
-        },
-        {
-          "title": "키움증권, 연금 투자에 ELS 첫 도입…인텔·팔란티어 담았다",
-          "source": "메트로신문",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE40QTZaUHR4NVJ3WHFIOTFKN1BnWjdTaG1UdGhRRHdJalB5WU9oVWRHOGE3OVgwUUxSTVMyOTBpOWgxNndLczZLUGphUFROQVd5VFgzX3VpZVVMVXpJVEd4bQ?oc=5",
-          "publishedAt": "2026-12-23T06:56:51.000Z",
-          "lang": "ko",
-          "sentiment": "neutral",
-          "impact": "low",
-          "category": "기타",
-          "summary": "키움증권 연금 ELS에 팔란티어 편입, 간접적 수급 소식",
-          "related": 1
-        },
-        {
-          "title": "Is Palantir Stock a Buy as It Nears a Record High?",
-          "source": "The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOXJpQUo3Z0xJSFg5MFY2d0pMZENLaE5Kd2RTbm0wRkRwa2FsS0c5aXJmaXN5ODZCYy1BWGZkWHl6SmxPOHVXTVQzZm5xLVpVWHJUa1VCZkw1czdCWHI4WWJFNld6a0c2azV5T3hReWJnNWlBZFdnZWZSYmttNE5GdnFqUWp2LXlhaWZkOEpOV2p0dVFRTGxN?oc=5",
-          "publishedAt": "2026-12-23T06:45:02.000Z",
-          "lang": "en",
-          "sentiment": "positive",
-          "impact": "low",
-          "category": "애널리스트",
-          "summary": "팔란티어 사상 최고가 근접, 매수 적정성 논의",
-          "related": 0
-        },
-        {
-          "title": "China leads US in advanced manufacturing, AI can narrow gap: Palantir co-founder",
-          "source": "Türkiye Today",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdlNHM1FVNER1b3N6UUlFYi1PQTZSdUk4d2dIeVNTWEhGdXMxRmV3ajlVem5RUzJESEo2VGpabEQ3dV9CSlN3c3l1NWpOSnlEQTBwblVJNDVzQTZQSHlka1E2WW45UlVkc2FNdjVHRDhmbkNQY1ZTU2ZjZ21ZMW81dE9tNUtYU3g5bFRzMXVWSEJlaTlzczkzSVhYaW9hRmUxVDdacVl2MWxFVWlKa2NxWllyb2dCWjQ1Q3REbFR1T0M4Zw?oc=5",
-          "publishedAt": "2026-12-23T03:06:00.000Z",
-          "lang": "en",
-          "sentiment": "neutral",
-          "impact": "low",
-          "category": "기타",
-          "summary": "팔란티어 공동창업자의 중국 제조업 경쟁 관련 발언",
-          "related": 0
-        },
-        {
-          "title": "Cathie Wood’s ARK adds Archer Aviation stock, trims Palantir",
-          "source": "Investing.com",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNU3gybVVlUldZT0dUWkY1NmM2MGtkQ1RoNW5qaHlpNHNhaWlGSFpXdWFRQU5pdDVtTnE2TExieDFCb0xDOWZaWHIwX25QQU9WUU40LWFBTFlJMVZFYUVkSnRCMzlRRnFWS1IyY0c0bVZ0ancxYmV3aDZmRk15Y3Awa1VHbzJQLXRrejI0SGg3OFRsbVFUQTY5SERaYXJNaF9tcV9HcXlHZmZPTFpGZzNHbGVVMDd5dw?oc=5",
-          "publishedAt": "2026-12-23T01:16:42.000Z",
-          "lang": "en",
-          "sentiment": "neutral",
-          "impact": "low",
-          "category": "애널리스트",
-          "summary": "ARK가 팔란티어 보유 비중을 줄이고 아처 항공을 편입해 자금 이동이 관찰됨",
-          "related": 1
-        },
-        {
-          "title": "“퇴직연금으로 연 13.1% 수익 도전”…키움증권, ELS 2종 출시",
-          "source": "디지털데일리",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8wNzU4TTdidUpWYnBBZnI3TEd3Zm56NVhLYmlQUzdmWGlBUGhoaGNORXRJSE1zMzd2VzMwcWlmbDcxRWdCVTAzSVIybllzV0F0aThUaVZvS3lON2Y3RFJSM2wxT3Y?oc=5",
-          "publishedAt": "2026-12-23T00:32:34.000Z",
-          "lang": "ko",
-          "sentiment": "neutral",
-          "impact": "low",
-          "category": "기타",
-          "summary": "키움증권의 팔란티어 연계 ELS 퇴직연금 상품 출시 소식으로 팔란티어 직접 영향은 미미",
-          "related": 1
         }
       ]
     },
     "MP": {
       "counts24h": {
-        "positive": 2,
+        "positive": 3,
         "negative": 6,
-        "neutral": 6
+        "neutral": 5
       },
       "items": [
+        {
+          "title": "MP Materials (MP) Up 3.7% and Still Undervalued",
+          "source": "GuruFocus",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQaklNNURNZ2ZTMGZya2dVZTVjOElIUU1IWERqLXFoU2pJUUlqT3pZLVpSTlU5bkhCSkpMUUF3VG96SDR6NkhkbXg5YVFiZWZydXVaT0RFWjlQLTZRR0lDbHA4cWIzbEFVYmwxRGhiUnlaVGxNMTl0WEJZY21KejljT3Rtemhsc0Z6blE?oc=5",
+          "publishedAt": "2026-12-24T22:32:21.000Z",
+          "lang": "en",
+          "sentiment": "positive",
+          "impact": "low",
+          "category": "애널리스트",
+          "summary": "MP머티리얼즈 3.7% 상승, 여전히 저평가 평가",
+          "related": 0
+        },
+        {
+          "title": "Rare-Earth Stocks Rebound on Trump’s Pledge to Sign Chip Export Bill",
+          "source": "Barron's",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUlFsbW9aTmttaUY4dTR4X0JHbFV3N24zSDlicUN5enNBMTNfdW5CYWRFOXV2UFZUd3hmWHRnSDVOZWM0MjZJYkR6R2FncGJiNDFSRWNOWWNVRzhyOGhGWFZsOG43Z2c3Q3RBM1BkdzFaR2ROcHVGSFhZTkllZUlDTjRoYlVXWWJpZ2c?oc=5",
+          "publishedAt": "2026-12-24T19:52:00.000Z",
+          "lang": "en",
+          "sentiment": "positive",
+          "impact": "low",
+          "category": "규제·정책",
+          "summary": "트럼프 칩 수출 법안 서명 약속에 희토류 종목 반등",
+          "related": 0
+        },
         {
           "title": "Rare Earth ETFs Likely to Remain Resilient Despite U.S. Chip Restrictions",
           "source": "The Globe and Mail",
@@ -952,37 +976,13 @@
           "category": "주가·수급",
           "summary": "MP머티리얼즈 40달러 저항선 돌파, 기술적 강세 신호",
           "related": 0
-        },
-        {
-          "title": "[특징주] 노바텍, 미국 희토류주 급등·국내 희귀금속 테마 강세에 12%대 상승",
-          "source": "와이드경제",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0xVlhBcmxiQU00dnNNWlU4Sk10cUdlV21YeTlUMDQ3cGZ0VFAtTDEwUTZrUEFoeGlxeVZDY3h3aHZfSERYR2gtaV9HbDh6eXdoS2tTb0VUdWprT2VtNU9aeDkxUEFfZThwMXlqYg?oc=5",
-          "publishedAt": "2026-12-23T04:52:47.000Z",
-          "lang": "ko",
-          "sentiment": "positive",
-          "impact": "low",
-          "category": "주가·수급",
-          "summary": "미국 희토류주 급등 영향으로 국내 희귀금속 테마 상승",
-          "related": 0
-        },
-        {
-          "title": "ASX rare earth stocks rally as US chip bill stokes China supply fears",
-          "source": "Mining News Net",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOd2hVdGFsU2VHVDZmVE9pcmNyZGdpQUkxVGhqWWh2eXljQUlzN21uZDBOTHR6YVBDWjhKdXM2aVU2NjJhR1BwMkZ4VURONnQ2ZWF1QWNURXZid05aRXdkRkZGOS11VURDeVFLb3Q3dGVzelh2d205MGstVE03Y2VoMVM5VlFraVhCY2xreEFDUENvMXlYVVh3Sl9VQW9lbG45dmNIMnlVV2hPeWhGUlo0eGFWakxERFJzZi1IOHR3?oc=5",
-          "publishedAt": "2026-12-23T02:42:08.000Z",
-          "lang": "en",
-          "sentiment": "neutral",
-          "impact": "low",
-          "category": "주가·수급",
-          "summary": "미국 반도체 법안 영향으로 호주 희토류주 강세",
-          "related": 0
         }
       ]
     },
     "DLTR": {
       "counts24h": {
-        "positive": 3,
-        "negative": 1,
+        "positive": 2,
+        "negative": 0,
         "neutral": 0
       },
       "items": [
@@ -1395,11 +1395,227 @@
     },
     "NVDA": {
       "counts24h": {
-        "positive": 22,
-        "negative": 19,
-        "neutral": 13
+        "positive": 25,
+        "negative": 22,
+        "neutral": 17
       },
       "items": [
+        {
+          "title": "엔비디아 올해 93조원 투자…내년에는 줄어드나",
+          "source": "연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE93emdjX21FOEtxOTFaejVwMjV6eGhJaGV3eWZrbWRGczRrbWJHbHRFZ2Qtb3lmVFBOS0NDaTVzYkZrVUZsNENDVnNQOEFENjBHVzFMZkppYWhuVlk?oc=5",
+          "publishedAt": "2026-12-25T01:55:13.000Z",
+          "lang": "ko",
+          "sentiment": "neutral",
+          "impact": "low",
+          "category": "실적",
+          "summary": "엔비디아 올해 투자 93조원 규모, 내년 축소 여부가 관심사",
+          "related": 0
+        },
+        {
+          "title": "엔비디아 고객사, 메타도 구글 칩 빌린다..TPU 375㎿ 5년 임차 추진",
+          "source": "데일리카",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1JOWVfNS1BNjZfZEwwRXZTajQtMFl6XzZyS29GNllsVFNYd2llTkxsVjREemRpVnZsRUdqRklrak85ZVRfajF2NzdXcW9TRmwtX1ZhUFJqOFEtVEVWLVFsaHZCdGFmU0hadDR4THA5cThQbHlGYlE?oc=5",
+          "publishedAt": "2026-12-25T01:35:50.000Z",
+          "lang": "ko",
+          "sentiment": "negative",
+          "impact": "medium",
+          "category": "수주·계약",
+          "summary": "메타가 구글 TPU를 임차 검토, 엔비디아 GPU 수요 일부 대체 우려",
+          "related": 0
+        },
+        {
+          "title": "SpaceX’s Moat Is “100x the Nvidia Moat,” per Sequoia’s Shaun Maguire. Yet SpaceX Reportedly Is Nvidia’s Biggest Buyer",
+          "source": "TIKR.com",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOclVQYTc3Q3lWbU1CVWVVWGgxLWk1UkdrYmJEd2lRQl9QVDRsaXpYZVZrM2NfYVl4YU4xYTMydkVXb01jeEluS0pEZmtBZk9RaG5qay01MU12MHN0cHFQMUtRVm80OHlVa3dCVDJ2YnhzeDFsTXN0dGZTM3kzYmp3V3lXYlFRbGJ1bjcyd29aUFRyUlZEZFQxbHJuZ1Q3UnlkSmN5REJPdWExY1NvNVVkS3o1c2dWX2NxdlhYcWpmeEliLUtYNXFaM1FyRTIyaktEVC1Fd2FR?oc=5",
+          "publishedAt": "2026-12-25T00:22:30.000Z",
+          "lang": "ko",
+          "sentiment": "neutral",
+          "impact": "low",
+          "category": "수주·계약",
+          "summary": "스페이스X가 엔비디아 최대 고객으로 알려져 수요 집중 주목",
+          "related": 0
+        },
+        {
+          "title": "Nvidia Can “Do 20 Bucks a Share in Earnings in 2028” Without China, per Brad Gerstner. Time to Buy?",
+          "source": "TIKR.com",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWUd4ZHlwVVhCRnBpTlBRWHFFR09RRkl0RXpjOWI1Q2puWnIyaUNOZXlfcEM4aEMwWEZNaVM4cm53aWZ5OFV0WW4xbXB5elZnVTF3c1l2RkFPR3FZbUF4cE9XYTZKQmlsdUdNY0dIc3E2b1ZGcklhcGNhUjgzZEExUkstWDRJVVNqa1hWcEhQNUZOTmFVNS00ZU9SMk54cmV6Y2treFZoaWVGNUg4eWVRd3hsUUNTbW9lTHlPTjJGVXc?oc=5",
+          "publishedAt": "2026-12-24T23:48:45.000Z",
+          "lang": "ko",
+          "sentiment": "positive",
+          "impact": "low",
+          "category": "애널리스트",
+          "summary": "중국 없이도 2028년 주당순이익 20달러 전망, 매수 의견 논의",
+          "related": 0
+        },
+        {
+          "title": "[美증시 특징주] 엔비디아, 최근 7거래일 19% 급등…추세상승 진입 기대감",
+          "source": "미디어펜",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9nSzdQZERXakQ2S3ZDVWlqQTd4R19LdVN5bXM3UkIyaXJzOVNxdHptRjEwSUcwTU5OWUZtVTRucXNLOWtWekJ4SG9JZW5ZWGNmVy1sUtIBWEFVX3lxTE5tYTBZdm5SYlJTZUlUUmN4SVd0Ymh6QTZFdWN4ZWNpSmdSYzRCYmtnYWRLYkNNRmpDN2Y3UENxWUp0T3VZTXJ0V2ZwbTZiZlVTMndTZlJUZmk?oc=5",
+          "publishedAt": "2026-12-24T22:31:11.000Z",
+          "lang": "ko",
+          "sentiment": "positive",
+          "impact": "low",
+          "category": "주가·수급",
+          "summary": "엔비디아 7거래일 19% 급등, 추세 상승 전환 기대",
+          "related": 0
+        },
+        {
+          "title": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree",
+          "source": "Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcVR4WFdQTFZfQ21OZkIxNWxINTE4X0xPN3B0YVRLTDlhRVFHWGNXU3h2djZiYmtDSVpWMUpkckZ5aDB6ODR6MVlERUo0M1p3RnRZa0dCSEJKb1V4VU9pSlFqSUpvQzBKSjhKYUZyZkxmWXkydmNoUW9kNEh0bWJYSkRKa053SmlqaWluT1VZVm5YVzZP?oc=5",
+          "publishedAt": "2026-12-24T22:24:47.000Z",
+          "lang": "en",
+          "sentiment": "positive",
+          "impact": "medium",
+          "category": "수주·계약",
+          "summary": "스페이스X 2500억달러 AI 칩 투자 계획 보도로 엔비디아 상승",
+          "related": 1
+        },
+        {
+          "title": "Forget Nvidia: Super Micro Has More Riding on SpaceX’s $250 Billion Chip Plan",
+          "source": "TIKR.com",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNElrb19wMUhIRHI3eDBlNjZLeUoxMlNkbjlWOXE4aVFjbmdCc2t6Z1dRdjE0cldOLW9KbFhLVnBqWVZVVkpoeDhfc1hxNzJ1NUhaSEVFd0wtZUExSE10d3MyemRZWDc0ZDI5ZE03MG01aGcwWHRWX2dFdE1RVUZYMXJuTVpTS3d2eUVGaUxyNHRUSHdDSnFSZ3RWOGMtMnZBR3NseVhn?oc=5",
+          "publishedAt": "2026-12-24T22:15:17.000Z",
+          "lang": "ko",
+          "sentiment": "neutral",
+          "impact": "low",
+          "category": "수주·계약",
+          "summary": "스페이스X 칩 계획의 수혜처로 슈퍼마이크로 부각, 엔비디아 상대 평가",
+          "related": 0
+        },
+        {
+          "title": "Nvidia Just Flagged a New Risk for the AI Boom. Here's Where I'd Invest Instead in 2027.",
+          "source": "The Motley Fool",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYVhXS0E1WXBYbldrQVIzZEhidUZfVHpHTFM5cEkzQVJhemhIU1I0M3Nia192SFh5cThjNGZ4ZFRPS3RrU3NqMmZOS0VwTF9Rb1VNVVBsOHVJZllZREY3SUw3VDlLMS1oVWdVN194elA3S3dmMUpDZGlnLWxuUEZCZkRKbDFEVjN6c0ZCel90Y3lIamJfZk1CNF9tcnJxU2h5UlZ0V2ZhY3BtenNXWkgw?oc=5",
+          "publishedAt": "2026-12-24T22:00:02.000Z",
+          "lang": "en",
+          "sentiment": "negative",
+          "impact": "low",
+          "category": "업황·거시",
+          "summary": "엔비디아가 AI 붐의 새 리스크를 경고, 투자처 대안 논의",
+          "related": 0
+        },
+        {
+          "title": "'33년 우군서 짐으로'…엔비디아칩 밀수출 통로된 슈퍼마이크로",
+          "source": "연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE02bTU1V2JFQ2E0b0RBdjI2TEdwZUtQNFhSbXRxTzVUc1kzR3l5OHJ0Tl9KSWJ2T0dUQ2U2eU5JYXRNVlNiUG5fVzdxNU5lSlZKNmN1RWw3SmRqbEVyLVdXZNIBYEFVX3lxTE02bTU1V2JFQ2E0b0RBdjI2TEdwZUtQNFhSbXRxTzVUc1kzR3l5OHJ0Tl9KSWJ2T0dUQ2U2eU5JYXRNVlNiUG5fVzdxNU5lSlZKNmN1RWw3SmRqbEVyLVdXZA?oc=5",
+          "publishedAt": "2026-12-24T21:24:54.000Z",
+          "lang": "ko",
+          "sentiment": "negative",
+          "impact": "high",
+          "category": "규제·정책",
+          "summary": "슈퍼마이크로 엔비디아 칩 밀수출 연루 의혹, 규제 리스크 확대",
+          "related": 0
+        },
+        {
+          "title": "엔비디아, 성탄절 앞두고 이틀 연속 상승…141.83달러 마감",
+          "source": "제민일보",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE81ODFUcjdsQU1FT0ZwZTh4eXByNDl6RVV3YVdwTlpuMFBNODBCWFR5ejVNRG4yNmhaekQyWXdsV0hMSlFJUERRaEU4bEo5bHhiWFBucW9vbGdFanJjUGFRdnRkUmZKOGc?oc=5",
+          "publishedAt": "2026-12-24T21:20:15.000Z",
+          "lang": "ko",
+          "sentiment": "positive",
+          "impact": "low",
+          "category": "주가·수급",
+          "summary": "엔비디아 이틀 연속 상승, 141.83달러 마감",
+          "related": 0
+        },
+        {
+          "title": "Not Nvidia. Not Broadcom. This Stock Gets Paid Either Way in the AI Chip War.",
+          "source": "Nasdaq",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWDNRZ0ZxaWFVWDJPR2k5SWFIQnk2QW9sWENIS0pYX1dqcTM0QkxnSkFDQ2JKUl9GY3JOMnhmUThOdm9oclA5TE5HanM0OWVOd0t1LTV4U29Zd3E2WDNGYzBJWC1pSDFoLVZTRjMxY0YzZG0yVkh0T0hMVllkZXc1UnByMDNodlgzbExObDl5aHRMclhXNFpjMTN3?oc=5",
+          "publishedAt": "2026-12-24T21:20:00.000Z",
+          "lang": "en",
+          "sentiment": "neutral",
+          "impact": "low",
+          "category": "업황·거시",
+          "summary": "AI 칩 경쟁에서 수혜를 보는 다른 종목 분석",
+          "related": 0
+        },
+        {
+          "title": "[AI 프리즘] 새 칩만큼 비싸다?… 엔비디아 수출 규제가 불러온 중고 GPU ‘무법지대’",
+          "source": "위키리크스한국",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBWSGt2TnZONlpRdkcxaVRIQWUyWElGeDR4YmFBOHJvaTh5ZGI1MzZBUG9yVGlPWV9PV3lWZnhNZGoyVHBCOWV2TFBHalFxX0dibDM4NFBlRlkwWWRZbFpWVWktVVUwSVp5Y1hTdk5MaEM?oc=5",
+          "publishedAt": "2026-12-24T21:02:50.000Z",
+          "lang": "ko",
+          "sentiment": "negative",
+          "impact": "medium",
+          "category": "규제·정책",
+          "summary": "엔비디아 수출 규제로 중고 GPU 시장 무법지대화, 신규 수요 영향 우려",
+          "related": 0
+        },
+        {
+          "title": "Nvidia Stock Forecast: What Happens if Nvidia Permanently Loses China?",
+          "source": "CryptoRank",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdktoYWtRQnFLQ0xqWF9CTGNIaTAxOF9iSU51UkNXakhwRUM1Z3pYanloSnhNS3c5MktLNGVvLVI0MFl5ZkIwOVZvNHNCUnBrV1h1dkxFeTVQWnhXaS1aTnRPWjF4QTFDZG1kc0FLdVBveFhUWXJBUC1qYWhiQzEzY1JnWndrb3lyWTZSVmZUOUVwV3ZiVlRjZ3hiR0xUSy0zMU0wanhWUi1hZw?oc=5",
+          "publishedAt": "2026-12-24T20:55:03.000Z",
+          "lang": "en",
+          "sentiment": "negative",
+          "impact": "medium",
+          "category": "규제·정책",
+          "summary": "엔비디아가 중국을 영구 상실할 경우 주가 전망 분석",
+          "related": 0
+        },
+        {
+          "title": "Nvidia Reportedly Gave SpaceX Bigger Rebates in Some Quarters Than All Other Customers Combined. So What’s Left for Nvidia’s Margins?",
+          "source": "TIKR.com",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNbTNzR292OW81OXEwbWpHODZ1VXVlZzVWV3I5NHR5RXI3c3A5bHBIdkJfWGZOT3hZS1FvcS1HQnU0Tlg2MXRlUVdxSDN1eG5iaTVTLV8wakRzLWw4LUxPbjg1SGlfamV0YUtrcVJIRWRnSndQY3JCeFBQeUpyQUhTTnZnSktFRkhFb2NaTTBrRHYydk9ySER6Z1N0YlRiYUNHZmIxX2gtT01ZbjNfcXNrTEZVZkh4cVNNTlVUWmF6YlBKR0lUb1FJUXZuLUluY0lzMFl4dGloelExb2kzUHg0bGRwOW5jUnkza0MyZjNYbw?oc=5",
+          "publishedAt": "2026-12-24T19:33:42.000Z",
+          "lang": "ko",
+          "sentiment": "negative",
+          "impact": "medium",
+          "category": "실적",
+          "summary": "엔비디아 일부 분기 스페이스X 리베이트 과다로 마진 압박 우려",
+          "related": 0
+        },
+        {
+          "title": "Tigress Cuts Nvidia Stock Target to $360, Still 152% Above the Price",
+          "source": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVXpKbVBvQkF3RHpGUFVGMmdnVmI2WTV5cnBJOTluTXVTN2N6V0xVM2cxZmlUa3Jlc1RPTkYxb2RTdWoxV1RyUG9CWDFGdXhXd0RxYzVJN3ZIWnVZbHBBcHc4al9KX1kwV2YyRW5Kd0taMFo1anVMbFhQbXo0VW1wMzB0Y3dyUlpnemtndzlDUXNuS2tuWGEwTmRVWVE2MWdUUG03MXpQSzNqOHBhUWUxdms2eVlPUWEzdHdteEpGSmctcEk?oc=5",
+          "publishedAt": "2026-12-24T19:18:20.000Z",
+          "lang": "en",
+          "sentiment": "neutral",
+          "impact": "medium",
+          "category": "애널리스트",
+          "summary": "타이그레스, 엔비디아 목표가 360달러로 하향, 여전히 상승 여력 큼",
+          "related": 0
+        },
+        {
+          "title": "새로운 AI 수요 소식에 따라 엔비디아(NVDA) 주가가 저평가되었을 수 있다",
+          "source": "Simply Wall St",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTTVKU3A2ZFB1c19rU3QzUEFEYWZLZExjelRhN3VjcGpxOC1Ka3VBZS1qbjJMSlBLaVpUN0Fxc20teEZKSUl6RDhsSE5OaEhXdklEZXQyci1iSmt6X0ZNWUMwQnBkT0tHa2lVSUt3MkNFemhwRnlxM2p4b2ZudE1yemwyQjJNX3k5T0ZDLXNyYkl4MWV40gGaAUFVX3lxTE5wVHJ5ZDhrMk9FN1pMUTJ5cHNhaklBWUlOMmZJb2IzS1l3by1QTHU3MmRyWUZBWUROWkRTbFhPTkQ0VUVJNTk5Y0doaG9NWW1xRnpsZjBXUGdpSHctZl9NanV3VjlKeFBJTkZrQnA2RjdkX0xmbXo3MmtCZVk2dEpWQnA4ZUxyN0ctYmM0NjVzTndsNEx2ZFNaMWc?oc=5",
+          "publishedAt": "2026-12-24T19:12:10.000Z",
+          "lang": "ko",
+          "sentiment": "positive",
+          "impact": "low",
+          "category": "애널리스트",
+          "summary": "새로운 AI 수요 소식으로 엔비디아 저평가 가능성 제기",
+          "related": 0
+        },
+        {
+          "title": "Nvidia May Have a Big Problem (And No It Has Nothing to Do With the Jensen Huang Scandal or Violating Export Controls)",
+          "source": "The Globe and Mail",
+          "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOSHpZQWE4V2hBVW5nTmRRekFXQko0WVpIemVrRTEtTkRHNm5xM0M3LWNhS21BclZvajEyMWdoTzA0TmpvVVhjQlRMRzN6WjZBODZ1QlJGZnlkSDZzdU9oR3gzeDZxR2RNS0VxYnZPWm03UnBNSUdtRjJKSGl2SUlYTnQtZGpkUVVjaE1QRWZGM3BoaGpleVV5bGU2WDZEM2VtbVBVajZsUlVLWDZWbmJXbXhYa0VUdV96YXRNZW5aenBwYzlYOV8xTlQ1TWU5cU5ZUzZlS2NJZTREVy1FZXVEdmRudXpaZ2dyTmktdVBZQ2RXWGVZV2hvb2JzYmFTb3IwLTR6OU51Vzd1ZnVUWlk1SS0zT0ZBNW5YLUVmR1ZWSkpLUmlGekVzOA?oc=5",
+          "publishedAt": "2026-12-24T18:20:24.000Z",
+          "lang": "en",
+          "sentiment": "negative",
+          "impact": "medium",
+          "category": "실적",
+          "summary": "엔비디아 실적 측면의 새 문제 제기, 구체적 리스크 논란",
+          "related": 0
+        },
+        {
+          "title": "Nvidia Stock Climbs as Chipmaker Scores Crucial Court Victory",
+          "source": "GuruFocus",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZkU2Zlc4TXFIRTkwNTM4dDBndkoyLTh1aVo5VUNxWW5xODV5eWpfNkJmVUo1YmZBQVo2eWFfajNfVEF3YmxBQ01Wc1lXRy1WM2lhbnNWbFp4aHI2Mm1CdTJfbVNwX2dsREx5M0N2Sks4UGpELWxIbE90cE5GX0xhcmVTZjNRRTVZZWZua3RoNTN1U0lyeVU1RGVUQlh5QnBYM1E?oc=5",
+          "publishedAt": "2026-12-24T18:15:21.000Z",
+          "lang": "en",
+          "sentiment": "positive",
+          "impact": "high",
+          "category": "규제·정책",
+          "summary": "엔비디아 법원 승소 소식에 주가 상승, 법적 리스크 완화",
+          "related": 0
+        },
         {
           "title": "Nvidia stock faces a new test beyond AI: Can Jensen Huang restore trust after his apology as S&P's downgra",
           "source": "The Economic Times",
@@ -1663,232 +1879,184 @@
           "category": "주가·수급",
           "summary": "엔비디아 1.2조달러 시총 급락, 2026년 변동성 큰 장세 요약",
           "related": 0
-        },
-        {
-          "title": "‘What can I say, I got had’: Jim Cramer admits he was duped by Jensen Huang, says the move now is to ‘get out of Nvidia’",
-          "source": "Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRWpJOVpiTy1jMUtLX192ek56WGlaMlE3bnk4SnF1YWlkYmFZRjhvT3gxZDhpbnl0TEp1Mks0Q0xIUEwzOGlQQWN0bjNsWThiNzNOLXRpSnZ1VVl0NWZfcERoRno2bklIbnQ1b293eDFQRVVlT1RsTHp0RXBDUlFYWGNfakw3YmFoMnZGSHRIRDhiYlFN?oc=5",
-          "publishedAt": "2026-12-24T13:00:00.000Z",
-          "lang": "en",
-          "sentiment": "negative",
-          "impact": "medium",
-          "category": "애널리스트",
-          "summary": "짐 크레이머가 엔비디아 매도 권고로 입장 번복, 투자심리 악화",
-          "related": 1
-        },
-        {
-          "title": "How Nvidia tumbled from its perch as the world’s most valuable company — in one chart",
-          "source": "MarketWatch",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbXZOM2tWTGNCQjE4NUtxQUNzd1dXSnhZTXI2RGRDVkNXUklwbTZQQ0tKUTFGUURtU1FISVltTW5ELWU1aGZYZ1lnUkhfZDNuM0VsbkNXY0RLOExEdWR6TmloRlJJbTJIcDVueE5SRkVTclBJMW9jN1NIVGpGajYxb2sxbDg5dmVFYVZPNV9CZ1YyTEdzME5IQ0VtelRzVG9PdG5NVXpadnp2ZDlpbmROLW1KcGlmU2JhYjRDWEE0YlY?oc=5",
-          "publishedAt": "2026-12-24T12:55:00.000Z",
-          "lang": "en",
-          "sentiment": "negative",
-          "impact": "low",
-          "category": "주가·수급",
-          "summary": "엔비디아가 세계 최대 시총 자리에서 밀려난 과정을 차트로 정리",
-          "related": 0
-        },
-        {
-          "title": "Here's the Price at Which Nvidia Stock Becomes a Screaming Buy for 2027",
-          "source": "Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUVgzTFhCVmc3dmxRVkhJT3ZmMFRRMThsRHBVTUhPT05ldlZFMjJaSm96YXM3SHlOZzk1NGdOdWZRb1dueEUtU0xiYlZmZnJ5QzJuSVpXLXh4WEdadC1qX0F2YjJVdnRqNUNZbXEwa3BhQU1KMlpoV3FEZHQtY1NGU3E3TlAxOWVQcVNXa3RjaGdpTXhQdlNyZGxYZ3NPZw?oc=5",
-          "publishedAt": "2026-12-24T12:20:02.000Z",
-          "lang": "en",
-          "sentiment": "neutral",
-          "impact": "low",
-          "category": "애널리스트",
-          "summary": "2027년 엔비디아 매수 적정 가격대를 제시한 밸류에이션 기사",
-          "related": 0
-        },
-        {
-          "title": "44% 추락한 엔비디아에 남은 비장의 카드…400조 자사주 매입 가능",
-          "source": "한국경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xMFpadnRhRnVxbGZVTzROaUtGWGJGVnA4aTVURHMtTkN3NnA0ZU9JZ0ZxNVVTWDZaQXMzODVjWUhWR3JPNWgyeGkxczBRMEQ2UWswc2dfRlpWUQ?oc=5",
-          "publishedAt": "2026-12-24T11:55:28.000Z",
-          "lang": "ko",
-          "sentiment": "positive",
-          "impact": "high",
-          "category": "주가·수급",
-          "summary": "44% 하락한 엔비디아가 400조원 규모 자사주 매입 여력으로 반등 기대",
-          "related": 0
-        },
-        {
-          "title": "What's Going On With NVIDIA Stock Thursday?",
-          "source": "Benzinga",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcVVSc3NlMElkUk5UbzhCZC01NlNaNU1xQnJieWFvQU54elp5TTJuQV9mdWpTaF9mWUZ4MERWeWR0V2hXY3JPRm8yOWRTWUJQakRkRFlsdW1EaVh2UXRaUW9udkJCbU1rNkYxM2M5T1lFQXJZelJCVmpyRkhfelg0Q3FBSG1GUmRNWDA3QWtMcnNxVm9yX2RndzVKM3hLSkJUNDBOdm00Yw?oc=5",
-          "publishedAt": "2026-12-24T11:54:16.000Z",
-          "lang": "en",
-          "sentiment": "neutral",
-          "impact": "low",
-          "category": "주가·수급",
-          "summary": "엔비디아 주가 움직임에 대한 시황 기사",
-          "related": 0
-        },
-        {
-          "title": "Good News For Nvidia Stock Investors",
-          "source": "TradingView",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUVNMdEFmQlZrcUFPbV96M2xvRG1wNFFZSUN3V0N1WVNTeUdrdzF2MEVwWUt6ZDhFaTdFdnBXS0dVeTFSRTB1NWgxY0ZzMHYzdkRzRjlYVmI3aGVwZV92RVZiY3d1dFdQQkVTT0szbG5QUXdsNXBqcWxqV1VuSkJIRURMelpnTmhMU0VNM09mLU9EV1djR1Rib0tsSlY?oc=5",
-          "publishedAt": "2026-12-24T11:39:56.000Z",
-          "lang": "en",
-          "sentiment": "positive",
-          "impact": "low",
-          "category": "주가·수급",
-          "summary": "엔비디아 투자자에게 긍정적인 소식을 다룬 시황 기사",
-          "related": 0
-        },
-        {
-          "title": "Trump Credits Commerce Secretary for the 'Lutnick Bounce' in Stocks - NVIDIA (NASDAQ:NVDA), State Street",
-          "source": "Benzinga",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNR0dtUTRRTi1EbjhxQTN1aVZ0UEN2VU1ROU4tbEpBUXUxMFdkSHd3RXVldEM5RkVhMGRsYkpzQ0ZBOF9KTk5oMzA0bklkQ0FGRTNuVDdsTFJUZFBab1VOZEFPT0tiMC1BSGh0VWFTQ2xHNkZvLUtlSlN3MVY1WXV3RkJaWkl5UDdZVThwVm52S1pfVG02aGlOQU5BTmY5a0pKUldSRFgwYWxfUHgtT05lNU9RZC1oVmFkY1BjNTZ1amhwZXNLUWpFQjZwY0FNWG1l?oc=5",
-          "publishedAt": "2026-12-24T11:34:06.000Z",
-          "lang": "en",
-          "sentiment": "neutral",
-          "impact": "low",
-          "category": "주가·수급",
-          "summary": "트럼프가 상무장관 덕에 주식 반등했다고 언급, 시황성 기사",
-          "related": 0
-        },
-        {
-          "title": "4 Reasons Why Nvidia’s Biggest Fan on Wall Street Cut His Stock Target",
-          "source": "Barron's",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5EdnBVVEs0bVZzODFfZm5MNy1wQldVTjJBVGtOR3Q4TnlldWdEUFNlZVJ2QVR1QkV3SklpWHNHNkg2cm0yYlVfNXVkelhqOGU3QU9aczBaUjBKbWgwQjhlTXgtTUcwS0o2empsWnJ0dzRVdEFMUzN0UzRVZw?oc=5",
-          "publishedAt": "2026-12-24T11:33:00.000Z",
-          "lang": "en",
-          "sentiment": "negative",
-          "impact": "medium",
-          "category": "애널리스트",
-          "summary": "엔비디아 최대 팬 애널리스트가 목표가 하향, 투자 심리 부담",
-          "related": 0
-        },
-        {
-          "title": "Nvidia CEO Jensen Huang Delivers Stunning ‘I Let You Down’ Apology to Employees. How to Play NVDA Stock Here.",
-          "source": "Barchart.com",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPdlgzN1VFYlUxU19PSVE5elVSTzZQNEJINXRJMWJreWxfZ3RraDdoQkRiSF9tdzBDRWExb3J5NXBrdUpoc3RWVURjMlpfVkpORGpJcHhFVEdPaHljVXVMUHk3aERsajVxNkpqQ1plLWM0eWhDeTdGVjEtZGNRZVFJNTZWMVB2UHVtZjNhSFRQV2hUTXBBeUxVcEh3SGtQeTkzR3ltZ1YxQXVabGpfdUljMUt6dDZUcWlCMlAxRnl6cG1WenJOR3NubUJIc0Ewdm9SQkFvTzRxeEdPVklkaV82M0cwTQ?oc=5",
-          "publishedAt": "2026-12-24T11:13:36.000Z",
-          "lang": "en",
-          "sentiment": "negative",
-          "impact": "medium",
-          "category": "경영·지배구조",
-          "summary": "젠슨 황 CEO의 직원 사과 발언, 경영 리스크 부각",
-          "related": 0
-        },
-        {
-          "title": "엔비디아의 또 다른 소프트웨어 프로그램이 SSD 수명을 단축시키는 것으로 의심되고 있습니다.",
-          "source": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRHNERUNuV3FvbFRjRW1fcGZyTnJMeHdiY09kdm85MWdKcDhOR2dtWHNrcW1UdTZTdnE0RGRBZmRETmU4a1czdVhFM2F1NmhFSEJBUlBmTlhUenRLRFd6dEVMZ1VzX2x3WFJuZE55dFFEcmpJQlBjbFBaYzA5eTJWdVlOSE9UX0hHLXlFS013?oc=5",
-          "publishedAt": "2026-12-24T10:44:29.000Z",
-          "lang": "ko",
-          "sentiment": "negative",
-          "impact": "medium",
-          "category": "규제·정책",
-          "summary": "엔비디아 소프트웨어가 SSD 수명을 단축한다는 의혹 제기",
-          "related": 0
-        },
-        {
-          "title": "엔비디아는 인공지능에 700억 달러를 투자하고 있지만, 2027년에는 더욱 신중한 자세를 취할 것이다.",
-          "source": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUE1OTzc1TVlnQVVHY3dMck96aXAyNUlZMFNIY2R5ejF3akx0NlZnZFVma0lLc01Ub2ZrYlZWaHpMZ2pibDNCOG9zRXBLRlZFRW1WbmVLR2tMWmF1XzZVVXBRT3dRMFZIVHNhZldrNUVIYm40N3pGcHE3Tmp2RmhpS01JZFMtZlFnVG9UUUs4NE9YQkgtWmZv?oc=5",
-          "publishedAt": "2026-12-24T10:23:55.000Z",
-          "lang": "ko",
-          "sentiment": "neutral",
-          "impact": "medium",
-          "category": "업황·거시",
-          "summary": "엔비디아가 AI에 700억달러 투자, 2027년 신중 기조 예상",
-          "related": 0
-        },
-        {
-          "title": "SpaceX Reportedly Plans to Buy $250 Billion of Nvidia Chips Next Year. So What’s the Catch for Nvidia?",
-          "source": "TIKR.com",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZzR4SnV1Q0ZHak8xVTZrN2FhNUhnSlRENmdMZGFFRDZka1RPNV9uaVRzU1V1WnNyazk1SjlLSUVLU0J1MTNVUTFFdmZzRE9vWnpFcHh4a2xfQXVVYkJTOUlJTzdybGstZDl4YXNnUmUyd2x5WWlTbHlhRVNiWHR3d3hWRWQxLU5LYUpua2tZbHVpUC1sd0xkN0xlVnFBU2dVTDNGTnhmSGNIaFJER3ZlYUNRUlNwRFFUSUZFY3k0RGFmclBLdUE?oc=5",
-          "publishedAt": "2026-12-24T09:46:09.000Z",
-          "lang": "ko",
-          "sentiment": "positive",
-          "impact": "high",
-          "category": "수주·계약",
-          "summary": "스페이스X가 내년 2500억달러 규모 엔비디아 칩 구매 계획 보도",
-          "related": 2
-        },
-        {
-          "title": "Nvidia’s Next Big Catalyst Has Arrived, Making the Stock a No-Brainer Buy Right Now",
-          "source": "Nasdaq",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNnNEM1RXVjdOWl9PRjA5N2dOWTdUZ0Y4QnhMQ3lEanI0S20wTm56d0VoQ1VEVEJhS0FrTkFsRUlTcVMwR1FQa0tEcEVMb0tSVmZ0Qzl3ejFadk1xb0lWWkdqV01nV3dOS2NhNEdubVoxdy1hMEhLTUlva0JfX0hrTE14ZTRfYUxZaW5fUnE1QmlDUE9wYXJvTFJDNUlxNWI5ZFdoUUl4RzNzM0E?oc=5",
-          "publishedAt": "2026-12-24T09:26:00.000Z",
-          "lang": "en",
-          "sentiment": "positive",
-          "impact": "medium",
-          "category": "주가·수급",
-          "summary": "엔비디아의 차세대 성장 촉매 도래, 매수 적기라는 분석",
-          "related": 0
-        },
-        {
-          "title": "엔비디아 4.36% 반등한 날, 미중 무역휴전 새 시한은 7월 10일 - MSG뉴스",
-          "source": "Howl.link",
-          "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE8xVGxSRjR6Y1pwWkk5cVN6SWtlNTdNWjB3c3FaQUFjS1JrTEthakJVS0FLZHZqVFhvNUhB?oc=5",
-          "publishedAt": "2026-12-24T09:09:13.000Z",
-          "lang": "ko",
-          "sentiment": "positive",
-          "impact": "medium",
-          "category": "주가·수급",
-          "summary": "엔비디아 4.36% 반등, 미중 무역휴전 새 시한 7월 10일로 연장",
-          "related": 0
-        },
-        {
-          "title": "엔비디아 법무 부사장 기본급 최대 9억원…엔지니어도 6억원 수준",
-          "source": "아주경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qdlRIc0Z3NzV4VGxBcGJYYS1NMDc5a09mdGpxUXVqSlc4VUI3d3oyVldvZUlDLXhKRVZFZ1RuckVZM3BDNWJOQURELU81M3RKdnFTenZDTFlwZw?oc=5",
-          "publishedAt": "2026-12-24T08:53:04.000Z",
-          "lang": "ko",
-          "sentiment": "negative",
-          "impact": "low",
-          "category": "경영·지배구조",
-          "summary": "엔비디아 법무 부사장의 고액 기본급이 보도되며 보수 논란 제기",
-          "related": 0
-        },
-        {
-          "title": "Could Nvidia Stock Really Fall to $62 a Share?",
-          "source": "The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcEFqQWp5QWs1RE01aXVIU1YyaXlWX2VmT1QtM21vdXctbHhkeFlWeHhyeDVJUEFRUDhjb0dzV3Z4MWhfVUtvNHJ2UGp0VUgzMjFuNVBIU1VBSXdBOC0zRmhQNHc1bVB3QmZrd0hqZlN5QU5ac3VGeEM3XzFHcHpFa3VEdmtZUEwzM0s1YzBEMFM?oc=5",
-          "publishedAt": "2026-12-24T07:17:01.000Z",
-          "lang": "en",
-          "sentiment": "negative",
-          "impact": "medium",
-          "category": "주가·수급",
-          "summary": "엔비디아 주가 62달러 하락 가능성을 다룬 약세 관점 분석",
-          "related": 0
-        },
-        {
-          "title": "Nvidia Became the AI Boom's Banker. That Role Looks Riskier Now",
-          "source": "Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOR2JVWTB6U0tNVjJBbVdHWDZ0RTJzdFVaVk8yaFZMSFR2X1B4QTJ0ZUw4ZTdUM29fWUlNam00NFJoZ1lxeEtYQ29SQjN5bjQ5S08yVHJEaTNhT0QyXzRSSzJsXzFhR1d2YWJmUWxEd1loZnN0a3lHZ29kWHJiMG44WUJZcnZKaVpTXzFhbDRkdmRmZnRFbzc1Qg?oc=5",
-          "publishedAt": "2026-12-24T06:42:00.000Z",
-          "lang": "en",
-          "sentiment": "negative",
-          "impact": "medium",
-          "category": "주가·수급",
-          "summary": "엔비디아가 AI붐의 은행가 역할을 하며 리스크가 커졌다는 분석",
-          "related": 0
-        },
-        {
-          "title": "Gene Munster Names Nvidia His Top Stock Pick For 2027, Sees Revenue Growth Above 75% While Admitting It I",
-          "source": "Benzinga",
-          "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQMzl5OVdvVWZGbUxOVjhJNk1TVlMtdkxvclhmMXZwYWRpMkh5WjFtUThWRnU3UUVPdXNGd0hTdWZUMGkyTURWOGhTMGdrVHNlSWlSUEFGWHhZaHlFemNuQ2JuZlRKV04wbjRIWTU2X1RwREtJWHVJWWxrZzdrNDRXRDBjY1JQWWI5bHJoTjhZcndVRXlVam5lMUFUQ1B1aEhkUFk5bG05NHNXNHlUY2xkeVFDOENtVjBkbVFzUXpDT1Itd3JpVnNtN25SblVFeTZpMDhPMU56ZHk1T3FDbHJfT1ZqbDJhU2ZzWnVxVklLOXFCNzZRTDNsUUpSUTJmYzkxYk9nTWtB?oc=5",
-          "publishedAt": "2026-12-24T06:30:19.000Z",
-          "lang": "en",
-          "sentiment": "positive",
-          "impact": "medium",
-          "category": "애널리스트",
-          "summary": "진 뮨스터, 엔비디아를 2027년 최선호주로 제시하고 매출 75% 성장 전망",
-          "related": 1
         }
       ]
     },
     "000660.KS": {
       "counts24h": {
-        "positive": 21,
-        "negative": 8,
-        "neutral": 19
+        "positive": 23,
+        "negative": 12,
+        "neutral": 20
       },
       "items": [
+        {
+          "title": "TrendForce flags growing China risks for Samsung, SK Hynix and Micron",
+          "source": "Crypto Briefing",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1mWm8yVHlXRWFRZXhiOE8weHhObm5JOEFkbEdfTDM2NmZya2pNSnpsWVFOUDAwaTBOc3c4ZUVzSTJFSHQ2YzJtN1JWeVZfTmxlUUV6akpLdWtna25xRUlwQjZxUXpsd040R2xtVVNFQVR1QkpINVlSQ0Q4dVNYdFU?oc=5",
+          "publishedAt": "2026-12-25T01:00:17.000Z",
+          "lang": "en",
+          "sentiment": "negative",
+          "impact": "medium",
+          "category": "규제·정책",
+          "summary": "중국 리스크 증가 지적, 삼성·SK하이닉스·마이크론 중국 사업 위험",
+          "related": 0
+        },
+        {
+          "title": "Key facts: SK hynix approves $10B fund; posts record Q3 revenue; completes buyback early",
+          "source": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTnFvajFSTEI4ZTNDbWtFT21WWUJWSi1Kd1Mya1pMa3N1ZGlCSGlQWS1rRmtORFlqd2tiU0FFQkowT05tN2FjUnlfR2lpbUVOUEtMNmlBbk1hZWtOTFdYRHFtT1U1Y2lrcmZtSWdtNlZWUHRVOUNpd3d5UjhJR0JWUzA5ODRzU1dsNktVQlFrU2FOYjVVbVlaX2xZUUpsb3VWY1UwLUJCWUFoZjRiWEpXUnBiTWZnZmFEcm5oWDRaWkVqODJsTUhHdFJVaEg3UTR3enM3bnRETl9UWjlvRl9v?oc=5",
+          "publishedAt": "2026-12-25T00:00:00.000Z",
+          "lang": "en",
+          "sentiment": "positive",
+          "impact": "high",
+          "category": "실적",
+          "summary": "SK하이닉스 3분기 매출 사상 최대, 100억달러 펀드 투자 및 자사주 조기 완료",
+          "related": 7
+        },
+        {
+          "title": "SK하이닉스 미국 ADR 124.43달러 마감…HBM 호황에도 나스닥서 2.40% 하락",
+          "source": "제민일보",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1OM2JReF9sMGk3cXY4WGJDOHRkMUF5bW82Tzk5N0pXM3pLb2tjcUtJQmdjUmF2VWY3MTZtYnhMRE8tMU5YYkRYdWhoUGhfeGl3SUpYZlJVbnBZbE5pcEdvVG1jak91dHc?oc=5",
+          "publishedAt": "2026-12-24T23:39:55.000Z",
+          "lang": "ko",
+          "sentiment": "neutral",
+          "impact": "low",
+          "category": "주가·수급",
+          "summary": "SK하이닉스 ADR 124.43달러 마감, 2.40% 하락",
+          "related": 0
+        },
+        {
+          "title": "US Export Bill Passes 331-0, Gives Samsung and SK Hynix Breathing Room Against Chinese Memory Rivals",
+          "source": "BigGo Finance",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9WZ2c2SkZsRU1Qald1Q0MtX1VJNmpqTFpfcmFiYmVUd1U0NXk2QjB4S2RPcTl4QVhKTEhSdncwWW1MZmFYWTBpRF9tWS1KWS1XMWJVMTFlanZFUU8yRkY4U1hidWJfUnRURWs4Vk5vdE5pRUtObFE?oc=5",
+          "publishedAt": "2026-12-24T23:25:00.000Z",
+          "lang": "en",
+          "sentiment": "positive",
+          "impact": "high",
+          "category": "규제·정책",
+          "summary": "미국 수출 법안 331대0 통과, 삼성·SK하이닉스 중국 경쟁 완화 효과",
+          "related": 0
+        },
+        {
+          "title": "SK hynix (SKHY): A Smart Investment or a Value Trap? An In-Depth Exploration",
+          "source": "GuruFocus",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSW0tN2tNUzA3M1R0cDFpZjlIdWFjcnNPeHRNZjlwYUFsaVVPZG5abHhiV1U0cHhCdmsxTlN6eko2YTFSWWxQc0xUY0lSd1QxREdIbUM5SV93NnA3OUlvei0yRnAtVkFsT21DTEZZYlNybHAyVWpMSnFOUlhaSUZTSWxCS3Y0M1ZCWS1GaGRyUVdkNHptNVpOdW1MWDJvZk9pLVF3RDhVOWFWX1pzV2RN?oc=5",
+          "publishedAt": "2026-12-24T23:10:49.000Z",
+          "lang": "en",
+          "sentiment": "neutral",
+          "impact": "low",
+          "category": "애널리스트",
+          "summary": "SK하이닉스 투자 매력도와 밸류 트랩 여부 분석",
+          "related": 0
+        },
+        {
+          "title": "SK하이닉스, 美웨스트라피엣 HBM 공장 대기질 허가 초안 공개",
+          "source": "더구루",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9YOHRHUk9uOEE2MXVoWG05QWRwSGNGTVNXREpCSUJqZVdtXzJDeUZpb1RjREVtQkRLRW8yaVdva1RGMjFrLXdBLXl4bExaMno4N2s2RDh1ckV5XzB1TUhyUXJlaw?oc=5",
+          "publishedAt": "2026-12-24T23:01:02.000Z",
+          "lang": "ko",
+          "sentiment": "neutral",
+          "impact": "low",
+          "category": "규제·정책",
+          "summary": "SK하이닉스 미국 웨스트라피엣 HBM 공장 대기질 허가 초안 공개",
+          "related": 0
+        },
+        {
+          "title": "미국증시 산타랠리 첫날 상승…트럼프 반도체 규제에 SK하이닉스 ADR·마이크론 하락",
+          "source": "톱스타뉴스",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8zSFczcmRXVVp4Uk1NNFdXQlA2RF9NSXU2M1BEbUcxdXdVQ3RKUjAxVmg2eUp0VjdkcUltekQwNGJoejVwT1ZydHVCbEEtek1UenV1RXN3RnljVV9uTlBxYTVGcm55WDhZQktwUmRPMVIzQQ?oc=5",
+          "publishedAt": "2026-12-24T22:42:02.000Z",
+          "lang": "ko",
+          "sentiment": "negative",
+          "impact": "low",
+          "category": "규제·정책",
+          "summary": "트럼프 반도체 규제 소식에 SK하이닉스 ADR 하락",
+          "related": 0
+        },
+        {
+          "title": "Samsung poised to reclaim HBM crown in 2027 after two years of soul-searching",
+          "source": "헤럴드경제",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBWc08tVHl1X2J2RU1hLXhYSXM1Nmp1aVk4QUoyMWJDREt5VHU1dTBqd2VUcF9oU1ZSZ3hFcEJwRzdYRDVuUG1ja05EZ2RZY19JdEFpMDVFWQ?oc=5",
+          "publishedAt": "2026-12-24T22:30:00.000Z",
+          "lang": "en",
+          "sentiment": "negative",
+          "impact": "medium",
+          "category": "업황·거시",
+          "summary": "삼성, 2027년 HBM 왕좌 탈환 전망으로 SK하이닉스 경쟁 위협",
+          "related": 0
+        },
+        {
+          "title": "뉴욕증시 일제히 상승.. AI주 혼란에 SK하이닉스 ADR도 흔들 > 뉴스",
+          "source": "지데일리",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA1ekNEUXlJWWVZSFNtMFpKNnloMmRVay1ZSktiYW1Db25lX1d1M0VjbXlPMDA5ZWZfTkdxdmNTdmlvczdPU0RDMU0xRTMxN21jREVRYzV4UUJyWHdaVWs1eGZEY0RLM25KbzM3RQ?oc=5",
+          "publishedAt": "2026-12-24T22:09:00.000Z",
+          "lang": "ko",
+          "sentiment": "neutral",
+          "impact": "low",
+          "category": "주가·수급",
+          "summary": "뉴욕증시 상승 속 AI주 혼란에 SK하이닉스 ADR 흔들",
+          "related": 0
+        },
+        {
+          "title": "D램 한계 넘는 두 길, 삼성 16단 적층·SK하이닉스 커패시터 없는 셀",
+          "source": "디지털포커스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBMN3FWS2tGeW02SjFJdG5HUmV2aUlFZ2k4VEd6SXlDN1BoRHVaeXpHNzdXQ2phbHgzaktRX0ZIcVZEemdXOFNva0k4VjF5REkzSk0zRTR4MTVoLXRtT2xVbkhUY0x5SzBEeDVxZkl0UGg?oc=5",
+          "publishedAt": "2026-12-24T22:05:32.000Z",
+          "lang": "ko",
+          "sentiment": "neutral",
+          "impact": "low",
+          "category": "제품·기술",
+          "summary": "D램 한계 극복 기술 경쟁, 삼성 16단 적층과 SK하이닉스 신기술 비교",
+          "related": 0
+        },
+        {
+          "title": "SK Hynix's $4B West Lafayette Plant Anchors Korean Firms' $10B Indiana Bet",
+          "source": "Hoodline",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRFRLam9DeVQweGlyc21uTzZIQ3JmcTg3OWtnd1dlZDd3UmZKcTU0SktxSE1jbXNZVFpMNmJ6R2pCME12ZnRWSHFwS2M1VS0zeFZWVnN5UUM3aERjTDRjaXpJUkNlRm9LZmdXWnFYTnp5clJiYkR3RUVyQS1WS0xHZUpTdkRPQ1BBWGg4UTVrcS1Da3ktVDNKZDhLQl85Q1NfRy04?oc=5",
+          "publishedAt": "2026-12-24T21:35:44.000Z",
+          "lang": "en",
+          "sentiment": "positive",
+          "impact": "medium",
+          "category": "수주·계약",
+          "summary": "SK하이닉스 40억달러 인디애나 공장 등 한국 기업 100억달러 투자 거점",
+          "related": 0
+        },
+        {
+          "title": "SK hynix to spend nearly W500b on materials from affiliates next year",
+          "source": "헤럴드경제",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5RdDl2NnVuT3o2dldsUklrczlmc3MwMU9fR1gtcTlzbVd1cFFoaVFuUlFTUXMtVktVQUJsSHVfM0tuNEFfUDY0Z2gxWF9xRE9mS0YzdGxOUQ?oc=5",
+          "publishedAt": "2026-12-24T21:30:00.000Z",
+          "lang": "en",
+          "sentiment": "positive",
+          "impact": "low",
+          "category": "실적",
+          "summary": "SK하이닉스 내년 계열사 소재 매입 약 5000억원 규모",
+          "related": 1
+        },
+        {
+          "title": "Seoul National University Plans 2028 Semiconductor Department With Samsung, SK hynix",
+          "source": "매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1aTkVHTEFSUlo3YmlaZU51SEtiQlJvVFgwX25nbjUtVThCNmljcmVvU1diUjAyeFRfdFVnZWpTVTdla09zMGNBbXNwNldxZWZOR0E?oc=5",
+          "publishedAt": "2026-12-24T21:12:47.000Z",
+          "lang": "en",
+          "sentiment": "positive",
+          "impact": "low",
+          "category": "기타",
+          "summary": "서울대 2028년 반도체 학과 신설, 삼성·SK하이닉스 인재 협력",
+          "related": 0
+        },
+        {
+          "title": "Record IPO Year: Anthropic and SpaceX Are Winning, Cerebras and SK Hynix Are Losing",
+          "source": "24/7 Wall St.",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZmw5QzVxZThTWVBpSkx2LUtEVkJzSmE0SnFtT204NDRYV2JVQkJCQTBzZkh0YzNOR21fdTBOSEloQXVMLW1tNEdDd1pZZTBPQ2V0VDdxNnVKdkdZMHVUQ3JnNXdYNmFvaDVGeWt3S2JFNXFiTjl5U2tOc0pZbEZiQ1NGOHhmV0lXT0RqYVZhZ2RySzlDdGppRGNOcVE2OENzb01YbU9iMXpIWjYwb3FHOVhtWUMzRFJKV0ZIR3FiaGpWZkk?oc=5",
+          "publishedAt": "2026-12-24T17:43:00.000Z",
+          "lang": "en",
+          "sentiment": "negative",
+          "impact": "low",
+          "category": "주가·수급",
+          "summary": "올해 IPO 성적에서 SK하이닉스 상대적 부진 지적",
+          "related": 0
+        },
         {
           "title": "하이닉스 “AI-반도체 펀드 100억달러 출자”… 분산투자 목적 펀드 조성 자금운용은 처음",
           "source": "동아일보",
@@ -2200,174 +2368,6 @@
           "category": "애널리스트",
           "summary": "마이크론·샌디스크·SK하이닉스 중 2027년 매수 추천 메모리주 비교",
           "related": 0
-        },
-        {
-          "title": "제이티, SK하이닉스에 47억 규모 Sorter 공급",
-          "source": "FA저널",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0tZE12MTEwTEV1S1g3akhCSW8xSkppUmxGRVhlQ3VXUG9lei11a0p3d2M3Yjcxdm1UVXFfSTdzVUpJd1ZGTUZDSXFOQUpsZVJLYTJLdEFVN0hQSjNYMk0yQmFydjE4OGpSMnVj?oc=5",
-          "publishedAt": "2026-12-24T12:25:48.000Z",
-          "lang": "ko",
-          "sentiment": "positive",
-          "impact": "low",
-          "category": "수주·계약",
-          "summary": "제이티가 SK하이닉스에 47억원 규모 Sorter 공급 계약",
-          "related": 0
-        },
-        {
-          "title": "Samsung is poised to reclaim the top spot in HBM revenue next year, while SK Hynix's market share may decline significantly.",
-          "source": "Moomoo",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcGJJbmp3TXY2eDhSZ1h3U2ZpVnp0V3JoRDlEby1oM2Fnc3RoNHN4cjJzMkJ2a19wbVRVYzFuUUJpY1o0dkZzYzd4TmdiRFNtU0FCWmxfSXFRYmNQa1N3V2FxQ3hLamRxNzlQLV83dWNnWndlclJDVUJLcFYycmRXWE5rdWl2MzNnWUlLeHVoSVdPa0dLOVpv?oc=5",
-          "publishedAt": "2026-12-24T11:37:00.000Z",
-          "lang": "en",
-          "sentiment": "negative",
-          "impact": "high",
-          "category": "업황·거시",
-          "summary": "내년 HBM 매출 1위를 삼성에 내줄 가능성, SK하이닉스 점유율 하락 전망",
-          "related": 0
-        },
-        {
-          "title": "SK하이닉스·삼성전자 또 3,000억 던진 외국인! 오늘의 양매수 TOP 10 종목 (12.24)",
-          "source": "네이버 프리미엄콘텐츠",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRmpFMWg5OFYzZVBqTzVXQkZTZ2FQbGZYS3R0cHVDSXc2cEZwSUZHUDFlS0JSdTkxcVpqTGlQTy1RV19wbkhCNDNzMXhnd0NpaDA3OEZSTlpsMW0xNUxaWXp1MEJYMjhHVVQ4anJzZlMtbjI1SXFqZVhvOEgxWjhLUjBxa0pwTmkyclE?oc=5",
-          "publishedAt": "2026-12-24T10:36:00.000Z",
-          "lang": "ko",
-          "sentiment": "neutral",
-          "impact": "low",
-          "category": "주가·수급",
-          "summary": "외국인이 SK하이닉스와 삼성전자를 3000억원 순매도한 수급 동향",
-          "related": 0
-        },
-        {
-          "title": "SK Hynix (NASDAQ:SKHY) Stands Out for High Growth and Improving Fundamentals",
-          "source": "ChartMill",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNN2E1UnZSLWF6blgtUmM2MFc3bEVIV1NHQkpqUmd0OGcyWnQ1WlNxeXcxNWpEYlpHLXc5R3VHcnkyZlFHRDVTcEpTY1EybE9nWVZ2R3QxZFdSQnlIbGhOeC1vazBTa1FPQ1ZlV0R6dTlZOWxfV1VjMmVfelA0UmdCcG9aWHV2XzVxNE5RNFRSU1ZreEctTV96N0VqYVhFQldZaWZpb0xlWVNNRE1XLXptcVhwVGlNd09sRGFtWmpqWVNKLUE?oc=5",
-          "publishedAt": "2026-12-24T09:21:01.000Z",
-          "lang": "en",
-          "sentiment": "positive",
-          "impact": "medium",
-          "category": "애널리스트",
-          "summary": "SK하이닉스 고성장과 펀더멘털 개선이 돋보인다는 분석",
-          "related": 0
-        },
-        {
-          "title": "SK Hynix reportedly pushes to qualify Korean probe card suppliers as HBM demand strains supply",
-          "source": "Crypto Briefing",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5xS0dia3ZRRWQ4OERVR05PbjdmR2Vud1NKLXA4d1ZKZGxycmxIekpqQnJpaS1NWUQzRVAtZVFkcjZmNVRwU0ZaT1J4MngtUWdqMHZlS2hoWk1LQTBET3VkeWZGZ2dHOEkzUWJ5VEllZTNwZUVEODBR?oc=5",
-          "publishedAt": "2026-12-24T09:06:06.000Z",
-          "lang": "en",
-          "sentiment": "neutral",
-          "impact": "medium",
-          "category": "수주·계약",
-          "summary": "SK하이닉스 HBM 수요 공급 차질 대응 위해 한국 프로브카드 공급사 인증 추진",
-          "related": 0
-        },
-        {
-          "title": "Samsung, SK Hynix strengthen chip tech alliances with Japanese partners Resonac, Namic",
-          "source": "KED Global",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5DOS10S1RZUkFVejM0Uk5fclkwRzZfcDZKZFFFTXZMUG1xWFF1RU9lR2NGZTZKVnVOWW5FUUtkV3JxTHhzdTR0SDZWMzZ4MTVSdGFKaUxUTmtySUpHS0pZQTgzcWs4Y0pmUlM4U0R5Y3FuTllXRXpv?oc=5",
-          "publishedAt": "2026-12-24T08:48:00.000Z",
-          "lang": "en",
-          "sentiment": "positive",
-          "impact": "low",
-          "category": "수주·계약",
-          "summary": "SK하이닉스와 삼성이 일본 Resonac, Namic과 칩 기술 제휴를 강화",
-          "related": 0
-        },
-        {
-          "title": "SK hynix to invest $10B in AI, semiconductor sectors in 2027",
-          "source": "Anadolu Ajansı",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSlhpMWpQc2JOVTJzY3pmbHRjUXRMQXZqYjlkNlo1TVpFNVNFdVlGNUluMks2MTk3WnNxMmpyYk5VZ3RfQWxpVFdBWWtpcUVfcVdiS29VdllxNjZJQ2lEdjdUdE50REdnX2ZsMUI2dzNHV2JMZ1l6d3hZeFRrXzV4bGtaZmpzZHBWWmEwVlJRMXJtUGVzeklhTGVCNjM5WE9B?oc=5",
-          "publishedAt": "2026-12-24T07:31:33.000Z",
-          "lang": "en",
-          "sentiment": "positive",
-          "impact": "high",
-          "category": "수주·계약",
-          "summary": "SK하이닉스, 2027년 AI·반도체 분야에 100억 달러 투자 계획 발표",
-          "related": 16
-        },
-        {
-          "title": "Samsung and SK Hynix Close Higher as Trump Puts Brakes on Semiconductor Export Controls",
-          "source": "news.sbs.co.kr",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBuMnEtZFh2eXd6VERIZHc3RUJVa2N6RlVLelNleWxxRHdVSnF5ZkIxVUZVbXBwZC0wcF9YbzNGR1dpV2ItdzRVNVUyM1BiVzdkVS1yVDAwbVNxUWdXRldHbHZKaGdjSkFTZnRxV0pB?oc=5",
-          "publishedAt": "2026-12-24T07:27:15.000Z",
-          "lang": "en",
-          "sentiment": "positive",
-          "impact": "medium",
-          "category": "규제·정책",
-          "summary": "트럼프 행정부의 반도체 수출통제 완화 소식에 삼성·SK하이닉스 상승 마감",
-          "related": 0
-        },
-        {
-          "title": "SK하이닉스, 강남에 핵심 거점 마련한다..3135평 신사옥 부지 확보",
-          "source": "한국정경신문",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9IaEhLYk45T0RpOENxcVFTUklqZDFycjhPY0hEdjR1ZmFoSmRTalJKZzJlNlFvN0hGZnFET2RkWkZYRUR3MjdwRXFNVzVXR0JSaVE?oc=5",
-          "publishedAt": "2026-12-24T07:21:47.000Z",
-          "lang": "ko",
-          "sentiment": "positive",
-          "impact": "low",
-          "category": "경영·지배구조",
-          "summary": "SK하이닉스, 강남 3135평 신사옥 부지 확보로 핵심 거점 마련",
-          "related": 0
-        },
-        {
-          "title": "[오늘 증시] 삼성전자 오르고 SK하이닉스는 상승폭 반납…코스피 5246선 마감",
-          "source": "데일리25",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBtSEE3VkpyQzNIVzJ3MTQzNEQ0Q255cmcxdGZlNzFaYzJsdkpIeVZQcmRMOHhMZzN6Y0V5MF8xdTdycUlMdDE4R3p2YVI0dk80Njg3SWZoU0JHVnpqeU52OGpsejRGbmpmV3JFNV9R?oc=5",
-          "publishedAt": "2026-12-24T07:19:36.000Z",
-          "lang": "ko",
-          "sentiment": "neutral",
-          "impact": "low",
-          "category": "업황·거시",
-          "summary": "코스피 5246선 마감, SK하이닉스 상승폭 반납한 일반 시황",
-          "related": 0
-        },
-        {
-          "title": "SK하이닉스, 순현금 99조원…AI 호황에 달라진 돈 쓰는 법",
-          "source": "스트레이트뉴스",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1PbE83UW5IdHZjX1EyVmdVTm94QnlIa2w5RHk5NHFsUExWNUVSaDRjOWNCV0NEZW9CVC12SWdfNkszVUZtS3NYUktsNTFnejZrV0NCVS01ekcwSHNJZmhRQjdza2xPS09ZeXBjVDQ1YWlLYnfSAXdBVV95cUxOR18zYXhYYnU2YXRGRzk5SjM4QmFxaXhuaFBRa3VNU2h0endzbjZqZEZ3S3JXbDM5bGtRdUVQLThjVFdYSUd1M2hZNTVaSUFiQVA5Q1FSa2lqa0ZHd3pJbDNwUWlzRkZ0UEdjTVEtMWVjYjlOekM0Zw?oc=5",
-          "publishedAt": "2026-12-24T07:06:27.000Z",
-          "lang": "ko",
-          "sentiment": "positive",
-          "impact": "medium",
-          "category": "실적",
-          "summary": "SK하이닉스 순현금 99조원으로 AI 호황에 따른 재무 여력 확대",
-          "related": 0
-        },
-        {
-          "title": "SK chief’s 9-year divorce battle ends with W944b payout",
-          "source": "The Korea Herald",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0zY19qdUhlVlZOTHEyYTFaUDJzRURMaDhqZThfbDJpd29WbzdvdU1zV3J2V3pQeUR0U0RYLXdrMXFycUZFZk9WaW9OYmlYLThlZWhQUmxtcw?oc=5",
-          "publishedAt": "2026-12-24T05:02:36.000Z",
-          "lang": "en",
-          "sentiment": "negative",
-          "impact": "medium",
-          "category": "경영·지배구조",
-          "summary": "SK 회장 이혼 소송 종결, 9440억원 지급으로 오너 리스크 일단락",
-          "related": 1
-        },
-        {
-          "title": "Why Micron, SanDisk, and SK hynix Stocks Are Trending Lower in Overnight Trading",
-          "source": "TipRanks",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOLV9hb2lvMmhnSkVrdFVwMHZNeUdvdFhVaGtSbXFSREJFWjNFempmNm9FVUxPRjZpY2Y2ckR3TzlFcnJDUFZJOXMwSEFpMC1aOUY0bFBwMldMLTluajJYX1BFeDdZOVBqUE9YdU9McGhmUGJHbEdVTzB3TzNqWTQ1eUpadTNrNld4TVZQNlVHLWVyVlltbDlocFhKbDhDc2kwN1NsbXotRU1zVzVX?oc=5",
-          "publishedAt": "2026-12-24T04:45:10.000Z",
-          "lang": "en",
-          "sentiment": "negative",
-          "impact": "low",
-          "category": "주가·수급",
-          "summary": "마이크론·샌디스크·SK하이닉스 시간외 거래에서 약세",
-          "related": 0
-        },
-        {
-          "title": "Samsung and SK Hynix Made 97% of Korea's Main-Market Value Gain This Year",
-          "source": "CTOL Digital Solutions",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdWE4ZkdWbVVldVFqLXVDazVrWE9IbHZhMU5ua3Jjak5HbklFQkRBak9lcUdOWEszNzdGVFd6cy1XY29MMWhnUzZEYUs3OGl5Y2lLNzNXanA1NVNQVE14U3JFQ1NFdkZOQ09UdmVaWW1CNXdzVTdnWUs4eDlMNTVqaTVfTWRnRTVIUFBKQWhsUE8zZw?oc=5",
-          "publishedAt": "2026-12-24T04:11:12.000Z",
-          "lang": "en",
-          "sentiment": "positive",
-          "impact": "medium",
-          "category": "업황·거시",
-          "summary": "삼성전자·SK하이닉스가 올해 국내 메인시장 시가총액 상승의 97% 차지",
-          "related": 0
         }
       ]
     },
@@ -2375,9 +2375,93 @@
       "counts24h": {
         "positive": 7,
         "negative": 2,
-        "neutral": 16
+        "neutral": 18
       },
       "items": [
+        {
+          "title": "[AI 라이프] 사이버캡 2만 9,990달러…구독 끊으면 ‘멈춘다’",
+          "source": "코인리더스",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9fc1JlSnViWFkyVU1NdnJqcTNieUJNU01FSGtxTzktRElSVGJRTUVqaFBsQkxTUEZ2VF9QMnhWdWpjeEE4dHlDbTRn?oc=5",
+          "publishedAt": "2026-12-25T00:31:17.000Z",
+          "lang": "ko",
+          "sentiment": "neutral",
+          "impact": "medium",
+          "category": "제품·기술",
+          "summary": "테슬라 사이버캡 2만 9,990달러 출시, 구독 기능 논란",
+          "related": 0
+        },
+        {
+          "title": "'배터리 건식 전극' 분쟁 끝낸 테슬라… K배터리 업체 수혜 기대감↑",
+          "source": "더퍼블릭",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBfTEZxQ0dRTC1qSTl3amhjTFB0bnVqOWhEWXZrbUJ0WXBWSndlMUpOSEEtRHlQWFp3eGN4dWw0ei1RVmxac2FuRDFMUTFqV0N1MG05ODFvRTVvUXhXWFlvWm13REp6U1hQbFhB0gFvQVVfeXFMTUtNR05Fcml2QWw5SHNoVzZxWWd2OTlUR3phYVpHX29HMmlRWHRfOEs4eW5zUkNSdy02LUhUUFBWeFpHekJTdXVnVklsVlF0NXduRDl0a1hCTmdHMTdhb0ZQMy1SeXA2VFhYTjdhTmhR?oc=5",
+          "publishedAt": "2026-12-25T00:18:59.000Z",
+          "lang": "ko",
+          "sentiment": "positive",
+          "impact": "medium",
+          "category": "제품·기술",
+          "summary": "테슬라 배터리 건식 전극 특허 분쟁 종료, 국내 배터리 업체 수혜 기대",
+          "related": 0
+        },
+        {
+          "title": "테슬라 로보택시 ‘부상자 0명’…웨이모 기준으론 왜 2건일까",
+          "source": "초이스스탁US",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE82Qk5pSVQ5a01wUzQyeVRnN3FfanBSQ1RxbTcxU1RRcldONC02X19PRGJWRmNOYVF6cV95Uk5MOHFFOWE4UjNweWJsN2VMbVNoX0oyQWNtbllpMjl0V3A3YzFHUnRqVGs?oc=5",
+          "publishedAt": "2026-12-24T23:41:01.000Z",
+          "lang": "ko",
+          "sentiment": "neutral",
+          "impact": "low",
+          "category": "제품·기술",
+          "summary": "테슬라 로보택시 부상자 집계 논란, 웨이모와 비교",
+          "related": 0
+        },
+        {
+          "title": "Musk Thinks Cybercab Could Hit “200 Miles per Gallon Equivalent.” That Widens Tesla’s Robotaxi Cost Edge",
+          "source": "TIKR.com",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNc0VlM1Z3NzBYRzI0SS1ubHdYRDQzb05mYVNxSFZmclVzSThhUks4eEpOVzVYdzFKVjF0LVY4aUE4MzhSdDRtdFFzeHdac0JLN1U5UFRBY2xpZ1VXeElNOWd4V0gxTy1DNHN4ZDJrZmwwb1g2MmFqZnNINGhOWWVlN1A4Y0MzRnQ0S2I5d2I1TlRnb1dhR0VLcjhNeVgya0F0QS03eU9CTXN1cy16dmN3dXhUTUtrRlZMMDk0Zm9QZEJ4cGVl?oc=5",
+          "publishedAt": "2026-12-24T22:51:30.000Z",
+          "lang": "en",
+          "sentiment": "positive",
+          "impact": "low",
+          "category": "애널리스트",
+          "summary": "머스크의 사이버캡 원가 주장, 테슬라 로보택시 비용 우위 부각",
+          "related": 0
+        },
+        {
+          "title": "Tesla Shares Close at $393.52 Above Three Daily Moving Averages",
+          "source": "TOKENPOST",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Mc1BoaXJLei1uU2NuZzBFTzJIOFQ5Ym1PaWNHdnd6N2tnMXlrSVFxRzFHVHl6NUp6MjlsNkpQc1B5SlhTRWJqX1V6WFlyTWVFSTFpYzNfbWFEZw?oc=5",
+          "publishedAt": "2026-12-24T19:37:07.000Z",
+          "lang": "en",
+          "sentiment": "neutral",
+          "impact": "low",
+          "category": "주가·수급",
+          "summary": "테슬라 393.52달러 마감, 주요 이동평균선 상회",
+          "related": 3
+        },
+        {
+          "title": "'We Could See Deal Talks Resume After the New Year,' Says The Future Fund's Gary Black of a SpaceX Merger. Tesla Is Up 9% in a Week",
+          "source": "24/7 Wall St.",
+          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNMHpweEhBMDRfQzlpeHVRSWdaczFWZzVNYTV4Zm91YUpmdTBvRXlhR0ozQXN1OThzM1R2bkx1VDY5Wng5M2d2eHV1Ry1aa2JuTVdWT0FqOGk3YnZ4R0VQbEt3S0RLd3cyMGs3cFNlVktwN1AyN0IxX2tETzN0YlZzdUtDOW9CaUxrcklqT2pKSUNYN2ZrVUpna2duVnFidHE0TG9CS0hlU3lqOTZPNHJHUXZfZTctWkhIdkFkUzF5OXc4SUEtMW9SWXY0TU9IajVDeF91MmI4S2dvelpacEtYQUU4azJIZEpyaV9pd3RzNzJEbENHMk9IeE1uVlo1UQ?oc=5",
+          "publishedAt": "2026-12-24T17:55:00.000Z",
+          "lang": "en",
+          "sentiment": "positive",
+          "impact": "medium",
+          "category": "수주·계약",
+          "summary": "스페이스X와 테슬라 합병 협상 재개 가능성, 주가 상승 요인",
+          "related": 0
+        },
+        {
+          "title": "Tesla Stock (NASDAQ:TSLA) Notches Up amid Sudden Used Cybertruck Price Surge",
+          "source": "TipRanks",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbTJaTlU1NFpTWkl6bGdaR193NDFvSThSbm4tbF81Y3dfMFZnVTNCR2RWOTEtcmx2U1BUTWxHc0t0VVNaRHRUYzZxaTlxRHl5Vk92MnRGOUJCT3JKeXFELXVOSTVsemQ0NG1lQXZ2ZUo5WWtiRFdEMzZQQUJWN19GbkJtRDNPNHhiN0dieklVZV9jUzJwcml3MXN2M3lJUnFFWlhHUC1B?oc=5",
+          "publishedAt": "2026-12-24T17:38:41.000Z",
+          "lang": "en",
+          "sentiment": "neutral",
+          "impact": "low",
+          "category": "주가·수급",
+          "summary": "중고 사이버트럭 가격 급등으로 테슬라 주가 소폭 상승",
+          "related": 0
+        },
         {
           "title": "Should You Pay $400 for a Share of Tesla Before 2027?",
           "source": "Yahoo Finance",
@@ -2773,100 +2857,64 @@
           "category": "실적",
           "summary": "테슬라 유럽 판매 140% 급증, 실적 회복 신호",
           "related": 0
-        },
-        {
-          "title": "Tesla stock weekly forecast: Consolidation expected within established trading range",
-          "source": "Traders Union",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZWhBVWhiQVJIWl9WczJmeU9CWlBxUVZ1RnBqX3JhV3VSYnVtajRqRU1nVmNXRUNqUnVJVGliR1ZwYjh6cHZERzFYemFSZl9xaWsxNFptWGZreWc4cGFJdlRqNy1tV0Rhbzl6ZDk3RkNlVmNKVFgzb1NKa0ZqU3BtcVBwWUR6eUgxYlFF?oc=5",
-          "publishedAt": "2026-12-23T14:38:36.000Z",
-          "lang": "en",
-          "sentiment": "neutral",
-          "impact": "low",
-          "category": "주가·수급",
-          "summary": "테슬라 주가 박스권 횡보 전망",
-          "related": 0
-        },
-        {
-          "title": "Elon Musk Says Tesla Went From Zero to 2 Million Cars a Year. But Is the Stock a Buy at 430 Times Earnings?",
-          "source": "The Motley Fool",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTWxlSkZDbkFiQzk1RVJObEtteGhZZVFBRERZeC1hVGlyMURUeVh3SEMwdm9GWWo0UE1HN1dQVkIwdjkyV3JRTktxY0QxR2pubGtKdTFyR3JoTTVJZU8wVmNmdU5LSGEzNHBQdXRnOHBhcUppelY1aFN4a3NJSXRwX0FKMHhsaGVHVUtEMS1UMERlWldCSlp6azJPQ1FaQVNISDZSOUpqNE1NN3F1eVNCUEhtVTY0TlUwcThmODd1ZU51MXh2Z29TUkdYTGhGMFU4NldVLVdaRmpXaE11?oc=5",
-          "publishedAt": "2026-12-23T14:27:20.000Z",
-          "lang": "en",
-          "sentiment": "neutral",
-          "impact": "low",
-          "category": "주가·수급",
-          "summary": "테슬라 연 200만대 생산 주장과 430배 PER 고평가 논쟁, 투자 판단 엇갈림",
-          "related": 0
-        },
-        {
-          "title": "Dan Ives Raises His SpaceX Stock Price Target to $250 and Still Expects a Tesla Merger in 2027",
-          "source": "24/7 Wall St.",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQTVnWjVHVE1xdVB2NkZlNzlRZWdhN1pzeVl1eDVrLXI0RzA2YVNoSkRiVWhpV1BGMjdBdUJWa3pTY3RocllUaEpNQUE1N1FTa0JsWnI5dHo5LTVjRjhaemhKWEJlM3FxcERYY2ZteWtoNzBxdnYycXpkMW1kcy1rdzJlUkUycG1wTC1nOEVIQ210UGhObDNjQzVYMTJlWHpCeEhvUE5TbUhlUWhNX3JFaF96OHkyTEltZ3FkVWxfcmxZalg2dGJaNnkzLUFqWGI3TTVN?oc=5",
-          "publishedAt": "2026-12-23T13:52:00.000Z",
-          "lang": "en",
-          "sentiment": "neutral",
-          "impact": "low",
-          "category": "애널리스트",
-          "summary": "이브스, 스페이스X 목표가 상향하고 2027년 테슬라 합병 전망 유지",
-          "related": 0
-        },
-        {
-          "title": "Tesla stock: Germany clears EMAG asset acquisition",
-          "source": "AD HOC NEWS",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOejRzVnhaU1Y0NnVWV2tETm5OTzZyYy1jTVA3T2hOLXIySjk2ZDh0bEIyZldhTGM5VktvMHZWZWw3eGN3UUZKTDM2bzFGSmRvMjJ1bTdXU1JsN1A0YUV2M1diQU9aT1dKRTVLUGNNUUR5WTRidnNSOXpBWnQza0FTR2g3V3VmNXYyQkdieW9KQndlWjNLdnVRTWp0Z19mNFUybmNiSTh6ZS05SXBuSWtPZTBR?oc=5",
-          "publishedAt": "2026-12-23T13:19:46.000Z",
-          "lang": "en",
-          "sentiment": "positive",
-          "impact": "medium",
-          "category": "경영·지배구조",
-          "summary": "독일 당국, 테슬라의 EMAG 자산 인수 승인으로 로봇 사업 확장 탄력",
-          "related": 0
-        },
-        {
-          "title": "Bad News For Tesla Stock Investors",
-          "source": "GuruFocus",
-          "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNejItaGxFTjQweFFGODBRdVYzUS1Tbjh4Nm1CMkRzd1ZPUlhsZ3ZQYkJBRzFGb3dQVUZDX0wtYWtObjl3eGV4cVpTb0hmZTNOSTI4RU9BbjlTYlloTi1VY095Z1JMZjZnVlExX2lzb1Riam4xa3FWdFQxcHJsMkRjT1hiRlFNOTVOWS1EMlBDa3NfM0o3bDd1ZEk1UV9sV1Badi1JT01kZmRKUnluYlFMV19uOUdFLTJtSUZrQXZyWkoxUkRCSXVEMHhzYmIweGYyLWY0VGZ2c2Rvdk1RQkJJS2VHWVJ3WGtLRXF1aWxXa0lTME9JVjk4cVZFa3BxUHVXZ3RpVXJPRTc4UGs?oc=5",
-          "publishedAt": "2026-12-23T13:10:19.000Z",
-          "lang": "en",
-          "sentiment": "negative",
-          "impact": "medium",
-          "category": "주가·수급",
-          "summary": "테슬라 주주에게 불리한 소식이 전해지며 투자심리 악화",
-          "related": 0
-        },
-        {
-          "title": "Tesla Has Never Delivered 500,000 Cars in a Quarter. Is That About to Change?",
-          "source": "Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObmZPeU5Va3AyUWNFRXBGRU80WUc5aE9XUjIyNXNsdHJEa3VEYTdwb25RaFRHeEJvSlB1Y1NfcW1EaWhhdGJYdHlHcy1Wb0NLQjk3cTVoNHhnYWdpdVRWMHBRSFlYakVnYldranRBOUsxRUdKX2QzaDg4Rm1HYUdDUGZOOGF2MXJIZk44QTRRQ0RwdGxEOXk3YXRB?oc=5",
-          "publishedAt": "2026-12-23T12:59:05.000Z",
-          "lang": "en",
-          "sentiment": "neutral",
-          "impact": "low",
-          "category": "실적",
-          "summary": "테슬라 분기 50만대 인도 달성 여부가 향후 관심사",
-          "related": 0
-        },
-        {
-          "title": "Piper Sandler Raises Its Tesla Target to $490. Is It Still Too Low?",
-          "source": "TIKR.com",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdWRfcDk0aHhTbXUwakotSS1rVE5CZkhBZ2JRV3pYSmF0NXdYNFp0Qm5uS1M0ZVlpcllhM01LdGlTcFpWNnp1djZaMnIyUWoyOVkzN3ZlWHZRUTMtY2x6eDV0X2NDMHVRY2VMY2FJdzBUZ2E3ZlJlMjRPV1piSHZPZjFwaG9nNkduNW5zb2xZOEk3RjRraWpUY29vYktWQmhzQjVzNENn?oc=5",
-          "publishedAt": "2026-12-23T12:44:46.000Z",
-          "lang": "en",
-          "sentiment": "positive",
-          "impact": "medium",
-          "category": "애널리스트",
-          "summary": "파이퍼 샌들러, 테슬라 목표가 490달러로 상향",
-          "related": 0
         }
       ]
     },
     "INTC": {
       "counts24h": {
         "positive": 5,
-        "negative": 2,
-        "neutral": 2
+        "negative": 4,
+        "neutral": 4
       },
       "items": [
+        {
+          "title": "오픈AI, 2027년 1월 15일부터 인텔 맥 챗GPT 앱 지원 종료",
+          "source": "디지털포커스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBwVXQ0LVZ1T1UtWU56VDZUMnE4YkVSeUJVZlVLc2ROdmdEMHVKQkp3Mnl3bTdINk1kUHZiNG1lWmF1LVduZGtVUnJLQkVnTFJ6Vm1mVEFnOE5hWjVocUpMOWlONVVKenNMZ3VTY2ZSazg?oc=5",
+          "publishedAt": "2026-12-24T22:49:07.000Z",
+          "lang": "ko",
+          "sentiment": "negative",
+          "impact": "low",
+          "category": "제품·기술",
+          "summary": "2027년 1월 15일부터 인텔 맥에서 ChatGPT 앱 지원 종료",
+          "related": 1
+        },
+        {
+          "title": "Intel (NASDAQ:INTC) Stock Falls 2.4% - Here's What Happened",
+          "source": "MarketBeat",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVXV6enlqZW16Z0U4Z3AyRmRGc3pvVEtXdjhWeVNZVERjazBiUGRNYlBQQXptR1p3YUZudVFIVHpyTS0wUzd3X2ZlM2hEblBFcThMNm5aeTU0R1pEdWU5TU1saThRU1B1QXBibGwzakE5aUtrbWFESk5JbkFwSVJrRU1QYldfc1ltU1hZeGtDcTEzV3pGRnN0VnluTjhEcWF5MjhsdWZyeFoyd2lkcksxX3F3?oc=5",
+          "publishedAt": "2026-12-24T22:27:11.000Z",
+          "lang": "en",
+          "sentiment": "negative",
+          "impact": "low",
+          "category": "주가·수급",
+          "summary": "인텔 주가 2.4% 하락, 단순 시황",
+          "related": 0
+        },
+        {
+          "title": "인텔, 뉴욕 증시서 1.6% 하락하며 57.07달러 마감",
+          "source": "재경일보",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE10dEJ6Q1V2MUtWX2c2TXpoT2hTUGJNRHVhUmZBMjRldzhuaGNxdUFFWks1bEhrYy1GSVQxYUZha1RoVTFOdDEwMVI5QQ?oc=5",
+          "publishedAt": "2026-12-24T22:15:00.000Z",
+          "lang": "ko",
+          "sentiment": "neutral",
+          "impact": "low",
+          "category": "주가·수급",
+          "summary": "인텔 1.6% 하락 57.07달러 마감",
+          "related": 0
+        },
+        {
+          "title": "Intel Stock Price Forecast: INTC Holds $58.02 With $64 Target as China Chip Pledges Meet 331-0 Export Bill",
+          "source": "TradingNEWS",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVER3LTVBOWo2Rm9WSW5hNV85N19haWNFeGVIRVNtQTJmY0ZmSkRjcDdTcElJTmRwWGw1VDdudEdUZjFRX2gwcWROWVVTN2MyblNUVDhZOXpEQ3plMkZVWUs0dERnOUkyYWdDd25pOVRudTFJMjJnSlBveHh5R1FTNEZxTmlBRmozTloxSkhOX2pGbjQ2VU9Qa0hoU0h6c2dpRm9DSF9MZEg1aXl0UldXWDdIeDVlZUxOOXh2d0ZmM1dLY3VhVG5kaEJ3bXhWVzA?oc=5",
+          "publishedAt": "2026-12-24T18:08:36.000Z",
+          "lang": "en",
+          "sentiment": "neutral",
+          "impact": "low",
+          "category": "애널리스트",
+          "summary": "인텔 58.02달러 유지, 목표가 64달러 전망",
+          "related": 0
+        },
         {
           "title": "Intel Has 72% of Its Stock Portfolio in Mobileye Global. The Stock Has Tumbled 36% Since Sept. 30",
           "source": "TIKR.com",
@@ -3298,54 +3346,6 @@
           "category": "제품·기술",
           "summary": "인텔이 CES 2027에서 노바 레이크 아키텍처를 본격 공개할 예정",
           "related": 0
-        },
-        {
-          "title": "Crescent Island GPUs a Big Seller, Notes Lip-Bu Tan; Intel Stock (NASDAQ:INTC) Slips",
-          "source": "TipRanks",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQT045SnJfVHNWcXRsX2cwaC1zaVVpU09tTVNSOC1KdEN3NGFjRVQtcW1kd1ZwSENPYWFyUmQxeWxmejFNLVZkT2lrUTFacmxpSUtoUDhwWkpTUGkxQlZLVWNhX2RVX3R2ZXVjeGhVMXJOaThiUHhnbW9DTTZCTXRqNG1RbkhEZ2dFMWNGWF9la2lqRkkwVHkyQjdNZWJadW1OWnNKRGtIQUpuWDU1MFE?oc=5",
-          "publishedAt": "2026-12-21T19:46:32.000Z",
-          "lang": "en",
-          "sentiment": "positive",
-          "impact": "medium",
-          "category": "제품·기술",
-          "summary": "크레센트 아일랜드 GPU 판매가 호조라는 CEO 발언, 주가는 소폭 하락",
-          "related": 0
-        },
-        {
-          "title": "Why are Intel and AMD stocks falling today?",
-          "source": "Invezz",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQazUxM29FSlJTbmVYVTVrUVZVdGNib19EMmhoNzRTc29QTnRiTm0yMzF3c29yRnFCV0ZSaWd4LVZwZGNNYXdJbC1TM0VjWW1Jd1ZzUVM0R1A0d3UxckdRc0xJTDN2TW9wYkJDRjdmc3NCWVc0Z1lkLTNURy1jRjg5U09PLWd0aUlTZDR0TQ?oc=5",
-          "publishedAt": "2026-12-21T18:52:27.000Z",
-          "lang": "en",
-          "sentiment": "negative",
-          "impact": "low",
-          "category": "주가·수급",
-          "summary": "인텔과 AMD 주가 하락 원인을 짚은 단기 시황 기사",
-          "related": 0
-        },
-        {
-          "title": "What Does Intel (INTC) Need To Prove After Its Lawsuit And Fab 28 Disruption?",
-          "source": "Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcEJaMC1ZOElDMVBPU3lkd2xaNDFFVjc5SUJTVlc3NXQwWTI4a3EydTMyZVYzQVE0bnBHT2tIanBHd2d5Vy1uTkNqQ3lCLWZkMFlqeHBoNWI1bEdVOEFob21wYVdmVk51N2NWa3U0OWk5YlhlTUw1VUx0RnVKaTQxQ0ZjYjZmTTNtUVhMb19tWTZSNmNDRXMzMTV3?oc=5",
-          "publishedAt": "2026-12-21T18:10:57.000Z",
-          "lang": "en",
-          "sentiment": "negative",
-          "impact": "medium",
-          "category": "규제·정책",
-          "summary": "인텔이 소송과 팹28 차질 이후 입증해야 할 과제가 있음",
-          "related": 0
-        },
-        {
-          "title": "Intel: An Awkward 2027 Before A Strong 2028 (NASDAQ:INTC)",
-          "source": "Seeking Alpha",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdzhPQTN4d1RNVHNadkRGS0t1ejQxZVRVT1JxdjRadVZVM21tRkRWZXpRUlotdWc1VXNWQ3ZKMVBFWXdrelFyRzNUcFlIVzBjMFBGMUh4RXNUVFlpTzNsWXdLUlJmUDdyQ2pGNjdvUTlIblpybDc1T2JmUU5zVl8yX19HVENYS3VBbFdn?oc=5",
-          "publishedAt": "2026-12-21T15:46:56.000Z",
-          "lang": "en",
-          "sentiment": "neutral",
-          "impact": "low",
-          "category": "실적",
-          "summary": "인텔 2027년 부진 후 2028년 회복 전망 분석",
-          "related": 0
         }
       ]
     },
@@ -3552,11 +3552,83 @@
     },
     "005930.KS": {
       "counts24h": {
-        "positive": 2,
-        "negative": 3,
-        "neutral": 3
+        "positive": 5,
+        "negative": 4,
+        "neutral": 4
       },
       "items": [
+        {
+          "title": "삼전닉스 주춤할 때 현대차그룹 달렸다…한 달 새 시총 56조 '쑥'",
+          "source": "이데일리",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUDBoeDQyOWhnYnEzcWtLUDc4ZnZTUzJMLUp0Yk9CSFhFbmtObzFrcXRjWTZlT3NTRDNrdzNncG9rbEwzdmE2ekprOGVMQlFwVlFiaFV0dFk0aTdLRllEN0IzRE15elgyTUh6R000dEZrMmZhb1pyRTRiTEEtSDVzcQ?oc=5",
+          "publishedAt": "2026-12-25T00:46:42.000Z",
+          "lang": "ko",
+          "sentiment": "positive",
+          "impact": "low",
+          "category": "주가·수급",
+          "summary": "삼성전자·SK하이닉스 주춤한 사이 현대차그룹 시총 급증, 시황 기사",
+          "related": 0
+        },
+        {
+          "title": "삼성전자·브로드컴부터 삼성전기·LG이노텍까지…AI 칩 병목, 후공정에",
+          "source": "파이낸셜포스트",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5BVlVIc0RUMk1RSm9SUjdoTVlULTcybURnRFJGNHJIbDBCZmRPUklOZm1JZ2xZYVROQnFXOXZ2VFVSeVlKMnZRV3BvbnRmV25xaWpXdXE2Q1BtTVpkRThwNFpwaGEwV2VaNHU4VGRNTHM1TXZ2?oc=5",
+          "publishedAt": "2026-12-24T23:00:00.000Z",
+          "lang": "ko",
+          "sentiment": "positive",
+          "impact": "low",
+          "category": "업황·거시",
+          "summary": "AI 칩 병목이 후공정으로 이동, 관련 기업 수혜 기대",
+          "related": 0
+        },
+        {
+          "title": "미국은 장비 막고 중국은 희토류 조이나…삼전닉스 시험대 By FinancialPost",
+          "source": "Investing.com 한국어",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE16MXhLTlF1MkxNMy1qWHh1YU03UnFxTlBrUjlQcDR1Y0VJcktIV0VoZm5PaWR6a2trdkJid3ZQNUcwa3NPMnZDSlNfVWpObXZLTFdHTFpMdDNTcFBMMVRISEkwbVA5SEEyQW5zaS10dGk?oc=5",
+          "publishedAt": "2026-12-24T22:57:00.000Z",
+          "lang": "ko",
+          "sentiment": "negative",
+          "impact": "medium",
+          "category": "규제·정책",
+          "summary": "미국 장비 수출 규제와 중국 희토류 통제로 삼성·SK하이닉스 부담",
+          "related": 0
+        },
+        {
+          "title": "삼성전자 주주들 ‘새해 선물’ 받나…75조 주주환원에 쏠리는 눈 [줍줍리포트]",
+          "source": "서울경제",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE16Z2ktWkZFeE10ckFaU1dvUjRDYWNjN01QUzYxdnBQaWVsdXN1dTNiRW9DV3N3X0c3Z3ZXT19MNjBISWdOZXdTcmlvNlpKSndoeEHSAVNBVV95cUxQVG9BYXNabmpjNTF2TjdDZlNNcE9rT3dqTTJqeGRwRk1YM0FfbTFXSmE1bkY1UGU2OHBYQkpMQk15bzlJaTd0MC1yRDA4ZnBqeFNOZw?oc=5",
+          "publishedAt": "2026-12-24T21:02:02.000Z",
+          "lang": "ko",
+          "sentiment": "positive",
+          "impact": "medium",
+          "category": "수주·계약",
+          "summary": "삼성전자 75조원 주주환원 기대감, 새해 배당 관심 집중",
+          "related": 0
+        },
+        {
+          "title": "인도, OLED TV 관세 분쟁에 삼성전자 고위 임원 소환…5%냐 15%냐",
+          "source": "KPI뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9NS0UzdFk2Vll3RXRwcG84NEV2SUpHMDUtcWJBbFZ1VlJYTVh4VEJnVGNDWjlRcDlQZVVRWHRVdHg2REdjV3B5R1dVUkx5NHhTM0plY0pKZ9IBU0FVX3lxTFBSSGpzQWNBanhRT0dUU2JyV2xQOThLMy1wLW1SMEUxWjNOei1tT2xIVjFDUzhCSC1fcFQtM3F1NnJZbENoODhqTWJiX0pYZGltWXh3?oc=5",
+          "publishedAt": "2026-12-24T20:02:13.000Z",
+          "lang": "ko",
+          "sentiment": "negative",
+          "impact": "medium",
+          "category": "규제·정책",
+          "summary": "인도 OLED TV 관세 분쟁으로 삼성전자 임원 소환, 관세 부담 우려",
+          "related": 0
+        },
+        {
+          "title": "돈 퍼줘도 못 사던 GPU, 이젠 1년 외상까지? … 엔비디아가 삼전닉스에 던진 ‘경고’",
+          "source": "매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0wNkFjMXFhY0djV2JkaHBUQkg4WWVSM0M2NFZlakV5QXVidnRfaXhxX0VKdHpSTm85MjhVTjBxbTlybFRjckRHaFY2ekE3alg3d2lCbg?oc=5",
+          "publishedAt": "2026-12-24T20:00:00.000Z",
+          "lang": "ko",
+          "sentiment": "neutral",
+          "impact": "medium",
+          "category": "수주·계약",
+          "summary": "엔비디아 GPU 1년 외상 판매 등장, 수요 경고 신호로 해석",
+          "related": 0
+        },
         {
           "title": "삼성전자·SK하이닉스 ‘50조 배당’…다음주 증시 돈의 흐름 바뀌나",
           "source": "경북매일",
@@ -3964,88 +4036,28 @@
           "category": "업황·거시",
           "summary": "삼성전자·SK하이닉스 호황 종료 시점 논쟁",
           "related": 0
-        },
-        {
-          "title": "삼전닉스 올해 납부한 법인세 11.2조…역대 최고 찍나",
-          "source": "JTBC",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4xVTM3UGtLaUZHU0pySlZialBHZ2tvOG51dDhoT05vNm11YU5KaHpqcnVNdWg0WUJlVmxaNjhVa1BFQ21URG9kN0hnbGNpQnRzcW85cGdJTnM1OUxiME9UZkpDYXJOME1oQlE?oc=5",
-          "publishedAt": "2026-12-18T14:30:14.000Z",
-          "lang": "ko",
-          "sentiment": "positive",
-          "impact": "medium",
-          "category": "실적",
-          "summary": "삼성전자·SK하이닉스 올해 법인세 11.2조원, 역대 최고 전망",
-          "related": 0
-        },
-        {
-          "title": "\"삼전닉스, 내년 주주환원 400조 가능…전고점 다시 간다\"",
-          "source": "한국경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGMVUzSkJ5dkZObGFFczhSYU1GbWViNk1QRzFteW9jMWRxOHA1dmtla2VXQTg3QnpEU2QwYV9LbnRacHZJZEU2ZDZkZnp6VGVyc3c0dVJ5Sy0yUQ?oc=5",
-          "publishedAt": "2026-12-18T13:00:45.000Z",
-          "lang": "ko",
-          "sentiment": "positive",
-          "impact": "medium",
-          "category": "수주·계약",
-          "summary": "삼성전자·SK하이닉스 내년 주주환원 대규모 확대 전망",
-          "related": 1
-        },
-        {
-          "title": "\"삼전닉스 내년 1분기 반등할 것\" [한경 프리미엄9 TODAY]",
-          "source": "한국경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTOGcwR3VDLTROaUppWk9pcGVocURiVTRxSFNXZ3dGUHRYN1NtM09QMWFBSl9pSThpcGszQ3JrWlRZN0UyUnRYYzJrUVlfUUZZN1FtU3haT2FBZw?oc=5",
-          "publishedAt": "2026-12-18T08:36:33.000Z",
-          "lang": "ko",
-          "sentiment": "positive",
-          "impact": "medium",
-          "category": "애널리스트",
-          "summary": "증권가 전망상 삼성전자·SK하이닉스 내년 1분기 반등 기대",
-          "related": 0
-        },
-        {
-          "title": "마이크론 최대 실적에도 주가 하락…삼전닉스 주가, 2028년 이익이 변수",
-          "source": "KPI뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1zNE93TnVIN1pYbnp3VVFNSFJURGtIa0RiSU9LcXRveVh1a3JYRjdRc2FVaW9YODJOdkdqRnJZMHlNRVVLa0laMTFRRHlCMHNfWFFUZFFic9IBU0FVX3lxTE94Qjg3SnBKd2V3aWJiVi1oUEJjQ3d1Ujg4aTF6cF9NNWd3V0M4TVF1d2h5dnR6NERoZ1lXSUM1QmtENlNLV0lka1FZckU5Z2dLRGtR?oc=5",
-          "publishedAt": "2026-12-18T08:24:50.000Z",
-          "lang": "ko",
-          "sentiment": "neutral",
-          "impact": "medium",
-          "category": "실적",
-          "summary": "마이크론 사상 최대 실적에도 하락, 2028년 이익 전망이 관건",
-          "related": 0
-        },
-        {
-          "title": "마이크론 분기 매출 636억달러 '사상 최대'…시간외 급락, 삼전·닉스 하락 마감",
-          "source": "공감신문",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ScEVaLTlyV2lWdnozSUFkV3MzcmpUelRxbVdhdURMRUpvNnFfMThzSUxOamVSVFNKb0N3SHZTSWgxT3J5S24zUEhTT2JwM19GVmRsalAxRWpLMnpzWlJLcFFWUi1SZnlK?oc=5",
-          "publishedAt": "2026-12-18T08:03:01.000Z",
-          "lang": "ko",
-          "sentiment": "negative",
-          "impact": "medium",
-          "category": "주가·수급",
-          "summary": "마이크론 사상 최대 매출에도 시간외 급락, 삼성·SK하이닉스 하락 마감",
-          "related": 0
-        },
-        {
-          "title": "삼성전자, 1년 만에 D램 세계 1위 탈환 전망…점유율 38%",
-          "source": "뉴스핌",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1BWHc1ZXFOUThZbEpQQWdLRS1HN09MRzJTcU9BNGxmWGxfcmE5TDR4TFZPVFVVQ0FGVXJPOEhlTDRUTG1BeUplbFFfaXJfX3NPQ1dyaHlDRDhMbUlS?oc=5",
-          "publishedAt": "2026-12-18T06:17:00.000Z",
-          "lang": "ko",
-          "sentiment": "negative",
-          "impact": "medium",
-          "category": "업황·거시",
-          "summary": "삼성전자 1년 만에 D램 세계 1위 탈환 전망, 점유율 38%",
-          "related": 0
         }
       ]
     },
     "006400.KS": {
       "counts24h": {
-        "positive": 3,
+        "positive": 4,
         "negative": 1,
         "neutral": 3
       },
       "items": [
+        {
+          "title": "中이 꽉 잡고 있는데…삼성·현대차 '로봇 동맹' 기대감 솔솔 [강경주의 테크X]",
+          "source": "한국경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80VE5vZjIya1ozQzB0RUNOMGFhemtZb25WZG01OGx2YTZJN0ZqUlJHTGRra3B5U0pvMVl0S1NzQ2tKY0Jub19Lbm5MREVXWUJvTnBPRHNJREVLUQ?oc=5",
+          "publishedAt": "2026-12-25T00:00:04.000Z",
+          "lang": "ko",
+          "sentiment": "positive",
+          "impact": "low",
+          "category": "제품·기술",
+          "summary": "삼성·현대차 로봇 동맹 기대감, 구체적 계약은 아님",
+          "related": 0
+        },
         {
           "title": "필에너지, 998억 규모 2차전지 조립설비 계약상대방 삼성SDI 공개",
           "source": "FA저널",
@@ -4513,24 +4525,12 @@
           "category": "규제·정책",
           "summary": "LG엔에너지솔루션 폴란드 공장에 EU 정책 변수 부각",
           "related": 0
-        },
-        {
-          "title": "삼성SDI, 47만 4500원에 마감… 2.27% 하락",
-          "source": "재경일보",
-          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBQeFBOV2ZKQ1ZzeDRwMmgzbWw2YWx4SGU3U3BLY0F6QUR4SmFwWDZMNXhWUVhOV0pNcU5vaVFGM2U5bmEzbkN1NmYxYw?oc=5",
-          "publishedAt": "2026-12-17T06:52:24.000Z",
-          "lang": "ko",
-          "sentiment": "negative",
-          "impact": "low",
-          "category": "주가·수급",
-          "summary": "삼성SDI 주가 2.27% 하락 마감, 단기 약세",
-          "related": 0
         }
       ]
     },
     "207940.KS": {
       "counts24h": {
-        "positive": 3,
+        "positive": 2,
         "negative": 0,
         "neutral": 0
       },
@@ -4804,10 +4804,34 @@
     "CBRS": {
       "counts24h": {
         "positive": 1,
-        "negative": 2,
-        "neutral": 0
+        "negative": 3,
+        "neutral": 1
       },
       "items": [
+        {
+          "title": "CBRS News Today | Why did Cerebras Systems stock go down today?",
+          "source": "MarketBeat",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5UYTZMWnhyWXRweTU3YllfaGloYnhLVVFYTGk5MmNEXzhyR3gwcVZaYnJwRHlGTTZZcmFfNlFETUJCQWtkV3pyQ2VlYmQyMFl2VDN0Wk1HZ3A4YjVJUFk0eg?oc=5",
+          "publishedAt": "2026-12-25T00:59:52.000Z",
+          "lang": "en",
+          "sentiment": "negative",
+          "impact": "low",
+          "category": "주가·수급",
+          "summary": "세레브라스 주가 하락, 단순 시황 성격",
+          "related": 0
+        },
+        {
+          "title": "CBRS vs INTC stock comparison - side by side",
+          "source": "Quantisnow",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xRl95Tl9sa21tNGVoOHN4eE5HZjNaZklWVU1FbGJ4XzhWRFVZSE5GTFMzZURxUzd1VG1ldGs0YlVwWVRmNG51X2xSU05HOU52cEZWU05lem5PaXc?oc=5",
+          "publishedAt": "2026-12-24T21:11:27.000Z",
+          "lang": "en",
+          "sentiment": "neutral",
+          "impact": "low",
+          "category": "애널리스트",
+          "summary": "세레브라스와 인텔 주가 단순 비교 자료",
+          "related": 0
+        },
         {
           "title": "Cerebras Systems (NASDAQ:CBRS) Soars After Teaming Up With Nvidia On AI Agents",
           "source": "Kalkine Media",
@@ -5006,126 +5030,154 @@
   "industries": {
     "ai": [
       {
-        "title": "AI Agents Find Love? OpenAI Shares Pictures Of Virtual Wedding Organised By 17 Bots",
-        "source": "NDTV Profit",
-        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPb0VmOW85aGNNcFY0TzJRWnA2LU1manBxcUwxRENWMl9JUHV5dGdqQlVoZGFSc25oejVCanpQQ2F5WWZnVnRqbnVac01QRTExM2d1SUREMURFdkNVVW8wbVZqU2JwRDVJUmJ4X2Q3VzBSTDE0NG9KT1JDMC1LX2VhdHNFN2RzaHlqajVyWVUwMGRFelJWa3UwbXQwbVFVc00zSFBhV2wzR2VqQnRZY1hJSFFLT3VqSUIyb3Qyd3pScGlTRTR1RFJrbQ?oc=5",
-        "publishedAt": "2026-12-24T17:06:48.000Z",
-        "lang": "en"
-      },
-      {
-        "title": "Nvidia stock faces a new test beyond AI: Can Jensen Huang restore trust after his apology as S&P's downgra",
-        "source": "The Economic Times",
-        "link": "https://news.google.com/rss/articles/CBMigwNBVV95cUxOcTN6aVB0MmMwb1RzeHhVbHBBY1hQakFJZ2tqTURBY1VQNU10T3VidXJ3YWZYRS1FaFZ0TGRKYS1CX3FQS1h2djhEQU5wcVRvRmRnX3M4WjllbkJqS3EtRDNobWpLalRoOHNWQ2Z6SDdBa3hnODRpdDFKM0dmNUNSN1BIZTN4OC0tQXU4ZkJjSHNQMEN0dVpicE00WWppLUVJT3Jva213S3JNRjBEa3VRUURpVGlKWVJILTFVZ1VqTTRHb0Y0MFFNaDFTV2R3MThJRlVpeF9TSnN3WGctNzFMcnNmX1R2UF9rR0JLNUYxZ1dXU0FOb3lkMmhGOEptNGxKaUZfMmRiSzhhQmRRSVNUUy0zUkY5dGRwRDdwU3RJNUw0Xy1uRzBJc0FtMWxhLTRGN2hjbXB1RTBEVnpWVnB6UTJ3ME5BdHFmM3JDMWdIal8wYXlUSW9GYlZRRWRteThFSmVaN1ZHdWQwb1VfNk5Ybng5d3lFYjZXRU1fSEpSNmE4VDjSAYgDQVVfeXFMTkhNTnFmZDRHSDJ5dnFsejBITDFiWC1oNDdjbE5Hd0FZWl9hRi1nZVpqdE0zS3FtWUI5RWswZXZJWnVuQmozUlMtaUJnV0k5RW5EUERrNzVLUkVjZjhiSjBoWHIyUW9ET3paRkstVjdObllrdFBfNTN1dTZPRUtkZ19WN1JFdUZkSFJUUHpHTWdJQmtDNE0wWmpnOGJYRXVLeUNQTHNsTmRJcTFxY2o3dkVKOFhPYnc5ZU5wTDI2X1RJaUZTdTY5SXFUemUxMHItSmVnRURBUlJMLW9ybjk1TzVuSGstNjVvdGZJYjBOOWtfaTRSdGdWNmlDbGNaZmRiV0RXWVNmTUN3QnpkcnRsanVXX0pMZFhPQThHV1IxbEVvZEI3R1lnTjdwQURKVlJBRlFvZHg0YU1ob1JsTl84R0pwdkRyX2E5eVhJSXA5MDFCNlh2Uy01OXBJVkxNdzhFWGRvdTc1ZlVYVFFwd0sxMXhTRW04dU5JTkhpN2IyeVMwSW94a194VFA?oc=5",
-        "publishedAt": "2026-12-24T16:39:55.000Z",
-        "lang": "en"
-      },
-      {
-        "title": "Underweight Position in Nvidia Corp. (NVDA) Detracted as Shares Surged on AI Chip Demand",
-        "source": "Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOa3lsMEh0cVhCNnp3bnVhNi1ydTNDSjZZQUo0R2VNNzI2My1Za1VDMktwWVhpYlo2Ti1RVXY0dGItZzZROU5FNnByVnpnWlR5RXVSWW5Wamw5OF9ZU2dYRk9RUVB5VmdjRlF1LTdBNExDblJRdDNyMGpCeUlLOVJ0WHVEdXg3WUo1OVo3SlhTRS1VaG9Rcm1BeENSaWQ3dW5yby1oXw?oc=5",
-        "publishedAt": "2026-12-24T16:27:35.000Z",
-        "lang": "en"
-      },
-      {
-        "title": "Michael Burry is betting on this top chip stock as he sees Nvidia’s reign fading",
-        "source": "Business Insider",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdzcyLU5hc05BTVVucGVkOW5tZlBhTTMtUkpXSjdldWtfNzhwS0JqVm94X2liaXBnVG5Vb0lKOEpBS3h0STU5YURDVXFvN3VaUlJwZW5TNWtiQTE5V0lndG9KN2tTQXVNYjNnV0JuUGRWVnBOenJ6UXppeHNCYXNubE9TQ0hYLTV2aTUwMU9hdldvUlU?oc=5",
-        "publishedAt": "2026-12-24T16:23:00.000Z",
-        "lang": "en"
-      },
-      {
-        "title": "Not Nvidia. Not Broadcom. Here’s My Top AI Chip Stock to Buy Ahead of 2027",
-        "source": "Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTVFmamJFUFJYcmxFanFldDQ5MjQ1elpueThBakxwSVh1UmpyRDJ4OHRlSlc2NEwxLW5QZHB4Qm5RZ2ljTXVBTFZWdmV6WV9aUzJjZFNzZno2X2I0TlhJT2VMYnlfSWhEeGpRQlJuRE1xTHgyS0ZaRU1HdUtHeE40NTNjeDNQelZUa2l1b1l3MGJzdndHTkE?oc=5",
-        "publishedAt": "2026-12-24T16:20:02.000Z",
-        "lang": "en"
-      },
-      {
-        "title": "Jim Cramer Reverses His Nvidia Stance After Huang Scandal",
-        "source": "cwibc.co.id",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9zbHJSZ1M4M05ZV2xyeGVLd2xSQ1BFWmUzeklOZ1c0YnlqakpBQ3FDOHRkTEFEdnd4MHBDQXBTMUlsemVUUTg1UXVpeGhtdXBiSmo1cVF3UG9ReWdpTEVqTndB?oc=5",
-        "publishedAt": "2026-12-24T16:10:25.000Z",
-        "lang": "en"
-      },
-      {
-        "title": "뉴욕｜3년째 안 온 산타…엔비디아·SK하이닉스에 쏠린 눈",
-        "source": "OBC 뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PeXo4N0RIQ2VROXhEcTlha29vOTRxdDNqdHpkdTJYdDhremhKUmdZVGVCblRhV250WHR0cWllcFBOeHBSdFA0WUV5b0tZTFpsMnM5aHFTY1dLdmNVckVFY1Nvc2Qzd1RtTVE?oc=5",
-        "publishedAt": "2026-12-24T15:53:42.000Z",
+        "title": "2026년 12월 25일 미국 AI 관련주, 마벨 루멘텀 인수 지연 우려에 2.41% 하락",
+        "source": "AI 매터스",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE03OHlUTXlWN290SjJQdGJpYmVJanQ1U0ZPdldsNGk1UHNNQVFjNVBsdzhMMkVZLURDUFBWeTA5TXpzaDFhaHpZLWhxT2QwWHBUM3MyMA?oc=5",
+        "publishedAt": "2026-12-25T00:30:51.000Z",
         "lang": "ko"
       },
       {
-        "title": "Michael Burry Ditched His Nvidia Calls and Bought Broadcom",
-        "source": "AOL.com",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdl9FeWdOai15dFBIZ2FTTWFRd1ZZTV9CR3F3VngtV3NJbTcwY0cyN052RjFtVmNaMGx3VENmM1hhcG9UMWFmZmpOVUM0a3VNTkJyelRiaUVoeVdVa3VtOEZFcTRsN3pBd3licExsTmM4Mm5vOVVkNkFsSE5yN2x6ZktteW8?oc=5",
-        "publishedAt": "2026-12-24T15:53:41.000Z",
+        "title": "Cathie Wood Just Bought $9 Million of Taiwan Semiconductor Across 2 ARK Funds",
+        "source": "TIKR.com",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTUxZcVl1QzVDM2FPN25CdE1xelJEbS1IdVR2bDNGLTdNVmZ0dUI2VHlfcTVUdHhNOTZ2T0t3TGJ2SU9CNWwzVjZKUWI4NmxRNUFXVEtYSTdYakJQcngyRXRfNTE1NS1aZGZEeXVQTEdDbC13c20yOXdfRkM0OVBWSjVuU1RCRHNiRjlwYzZaSnl6OER3aXZZbzNCOC0xWHFQV0FBLWJJS2Q?oc=5",
+        "publishedAt": "2026-12-24T23:47:05.000Z",
+        "lang": "ko"
+      },
+      {
+        "title": "브로드컴 혹 탄 CEO, 1,721만 달러 주식 처분…AI 반도체 랠리 속 지분 축소",
+        "source": "제민일보",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BM21EOWkxLWhGekgtZUMtYW9BRV9QeG4xcVpZVGtvejBadTJOUnFDQkExWkxnZVNPZjhlYUlQYVdyYkhoT05UMnNfWEZReXJSTkIyWDZfT0VEU3drRmZqY1ktNWQ1MDg?oc=5",
+        "publishedAt": "2026-12-24T23:29:15.000Z",
+        "lang": "ko"
+      },
+      {
+        "title": "[2026 증시 실록] 9월호 국내편 | 오픈AI 훈풍에 7,000선…추석 지나 금리 충격",
+        "source": "https://www.theconnectmoney.com/",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBiWWZPbXZOV0lRRGE0RDVzMEVCWHBzeFVYUTBXSmF4Vkc5ZTBYSG1fS1dZdzNwRTgxTDB1eEVnVXoyWlFZbHJ3eXE1ZFRFam5OeFVtTk1pRkNKNGd3emtpYg?oc=5",
+        "publishedAt": "2026-12-24T23:16:00.000Z",
+        "lang": "ko"
+      },
+      {
+        "title": "S&P’s Cut Dents Nvidia’s Role as “AI’s Central Bank.” CoreWeave Is the Real Loser",
+        "source": "TIKR.com",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUmRIVWJWX0R2SnhDRWJPWERRR3Z2UTNBNndfdXE5SWUxa0FJcHo3eHBjbmRwUnZZZy1MbUhQQ1hBczE0Ujcwc0JjanFyVlplcXVwR2lZSGY5WmU4ZGVYWXdzLUh3RGc5cThVVlJaWWkxWUtCdVdTVTJqZ0lhWDRFR1A0NGI2NjB3YlJZVGV1U2FmX0ZLUHZNT29jM1M4Z0FLUlE?oc=5",
+        "publishedAt": "2026-12-24T23:15:00.000Z",
+        "lang": "en"
+      },
+      {
+        "title": "미국증시 산타랠리 첫날 상승…트럼프 반도체 규제에 SK하이닉스 ADR·마이크론 하락",
+        "source": "톱스타뉴스",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8zSFczcmRXVVp4Uk1NNFdXQlA2RF9NSXU2M1BEbUcxdXdVQ3RKUjAxVmg2eUp0VjdkcUltekQwNGJoejVwT1ZydHVCbEEtek1UenV1RXN3RnljVV9uTlBxYTVGcm55WDhZQktwUmRPMVIzQQ?oc=5",
+        "publishedAt": "2026-12-24T22:42:02.000Z",
+        "lang": "ko"
+      },
+      {
+        "title": "AI selloff reflects growth fears as data center demand outstrips supply, Dan Ives says",
+        "source": "TOKENPOST",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE42ak05bW9lVEFwM21FUlZPdDJtV2VIQUNHSHVGanFja2JZTHdoVVVZa0Fra05Jc1VrZ001bG1ZTS1DcjBsVVBWYjlhMWVYQk5EeGRmXzkyWWk?oc=5",
+        "publishedAt": "2026-12-24T22:40:26.000Z",
+        "lang": "en"
+      },
+      {
+        "title": "Nvidia Just Flagged a New Risk for the AI Boom. Here's Where I'd Invest Instead in 2027.",
+        "source": "The Globe and Mail",
+        "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOb05vRE9Pd3ZEVVVUSXIzOTBkNGN1a0JUSXFJVU5CUU9NRmY1QnIzX2V0enVOMGhBU09ybjVYd0dpUkFaN3VsYWZReXZSRDI4VjNnMmN1X29xdzlHbFJoQjJoMGRHSEpkWElQdElJM3pPSXZLaV9QbS1fczR3VTFQWUlRQzNGaE5SdGJtTVdYdXdZY0VkaVZzOW4wN0JjMHo1OE5DZUZpemRCd3RRd2VwR3NfSDdGQ0R1dHM4b0tVRXJxWG1ySG9UQVNZaXBKbUNSZFlMTDctczJzN0k1cnJUWkMwZEk4ZURYSE1xdXZwSU1iMnNtRXZwM2lZVjNyUQ?oc=5",
+        "publishedAt": "2026-12-24T22:37:20.000Z",
         "lang": "en"
       }
     ],
     "rareearth": [
       {
-        "title": "Thailand Tackles Toxic Runoff From Myanmar Rare Earth Mines",
-        "source": "Manufacturing.net",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZ1FBYXU4cXVMMGtQR1p5Rm9ha3pRTTlKTjd6NlFPbHdaRWxiMDZuaTFfWXFMRTR4M1pMQkFzc3ZBcVRPWlhySFRYbm1MVjB6cUlrckpwbE5jOWVBZkt6UzlkRXlleFpIejFBdGhUX0VaWTlfcXpQVlJuOWRkSkZFRkQxQ3BzOTl6aG5jQWFPM294cFFWY3M4NUVyMzU4UE9SYlJCNURlRVNoalJRREpabU42RTBINU0?oc=5",
-        "publishedAt": "2026-12-24T16:44:30.000Z",
-        "lang": "en"
-      },
-      {
-        "title": "USA Rare Earth Stock Volatile After US, China Extend Trade Truce",
-        "source": "Benzinga",
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWm9vUU9keE5Kd0gxX25kMHdBQlgzYlBMZHVoazBEcVhLbDdJN3RBMERJMUtXcU1lZWN3VXkxVnNXVzlDZV8xel9HV093MTJRbFRfdnRNc05HMHlIX0hiNGJZOHhMX2h0R3dsY2dXeUhHVURXdkxucHB6N1BUQlB5MUNBaFNOdktzanc2LWh4cG9GLTZOb3VXalpId2htaF9hQ1RZNnpJd3Q3amlBRDlCLTRHV0RNR2ptN2VaNHIwSUs4QQ?oc=5",
-        "publishedAt": "2026-12-24T16:36:26.000Z",
-        "lang": "en"
-      },
-      {
-        "title": "Midday Need to Know: Rare earth stocks slide, diesel prices fall below $5 & more (SPY)",
-        "source": "Seeking Alpha",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQY2RsYVVCOEJndGVwMWJrMElXaWlwSmEzTVM5ZnBISlVDa1VSbzZHNFNvUDR2Q3NxYkZIZnFNRDh4aXMtU0h6OUhfUXJ5WWdIakZVYWdQWTZrZjB4N1lrQkh3OWJ4QU4xeVB3dEVlRVoybTlBMTI5ZEkzeHJpSzB4a19jRW9ZSG1SbDFac3NxdkpjQnJsd3pQbklrTGZydmNRR0trS3poVFJKZGF0dGhyZHNtWQ?oc=5",
-        "publishedAt": "2026-12-24T16:08:49.000Z",
-        "lang": "en"
-      },
-      {
-        "title": "USA Rare Earth (NASDAQ:USAR) Shares Gap Down - Here's Why",
-        "source": "MarketBeat",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTXhsb0k1YmhNV2ZpV1RfbG03MnZaVHJJZExQRWgwOFlvRzdWLVprVGpDMzk1X1RZV0NLakVacjNRNnNCLXpva0pDYk5aZGlEZHVUVUQyeHU1Y1RSNzg2c1kzakd1VDBYV3E0U1JBbVlnQzZwdGxIemlPdGtDT1d3WEJURElnOWcxbG9qbTJCVWpiREZtZkpic1dkajB0bE1uOFhfTk1nenp0aFVWYmthSi13?oc=5",
-        "publishedAt": "2026-12-24T16:06:52.000Z",
-        "lang": "en"
-      },
-      {
-        "title": "\"6개월 더\" 美·中 5번째 무역 휴전",
-        "source": "조선일보",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZGZEVGdnUkF1OVVCVGZidWlLMnhacUhXNGtLNGhqU2NSUXJvdzRWb3hodFVBSlBIdlI5TzlnVEEyNlNWUk5LSGtvWHdtM0dmMTQyRlQyQ0psSjIwcHhBai15b0xzSHVKRVh3V2dqaUJZMHFjRTRvOFUzOG5Nak5pRnFreEdqc0NxUEFDcmZzcDNqY0h3TWg0Nk5BNklFdw?oc=5",
-        "publishedAt": "2026-12-24T15:39:00.000Z",
+        "title": "트럼프, 중국과 무역 휴전 6개월 연장…희토류·AI 반도체 갈등 속 합의 유지",
+        "source": "파이낸스투데이",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9UOTQ3QWRNbTZlVkFfNk1uSnpnVW1NVFVJalBJTnFmQndkanlNem5ZelBCNnVpcU5MdUlURGJseTRQcWdMWV9Yb0FETDFjZUttMldHeGJ0OW5IVHpycTFJLUpERmpaenE2VXJobg?oc=5",
+        "publishedAt": "2026-12-25T01:16:00.000Z",
         "lang": "ko"
       },
       {
-        "title": "Anthropic Surges 4% Intraday to Record High, Market Cap Tops $2.09 Trillion; Rare Earth Stocks Slump",
-        "source": "BigGo Finance",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9NcHRXZGxQWHhGU0JUd0JyUThVa3NGal9FVmwzT3V2MjY3WUVYbjNQNTdKZVg3MVJSc3JtT25LVDZtbFB5bVdRX2Y0cWxJVUFObk81MHJONEQyT3BkeEpLbUw3R0xzb1BMcjRRTFliMk9RZkRZdlE?oc=5",
-        "publishedAt": "2026-12-24T15:35:00.000Z",
+        "title": "Trump Reportedly Backs Down From Veto Threat On Sweeping Chip Export Bill: Rare-Earth Stocks Rebound",
+        "source": "Stocktwits",
+        "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOWVRaMmVRRkJtRlF5bzFnMHlDTWxrNHBnRWc3TW9SUFpQVVQzZVpsT2dyNXZoaHRVNGJNbi1wT0JfMzgyV29MLXhpenJjcFpNVF9RWktxWVdPRHBLWmhFaENnSzNvVS1FTVZtcjdwMzVzZE51TlkwdmNZemtWSTNMWjZXQlIya19Hb083dkR5MTRpcHc4TnJRY1p5YlBPTVpQRWQwYmswS2JrMk40TzBwTXQ1ZlRQb3ZfYWZzMDNDMW4tbTllc3dPQlh1TWZ4TjJUeHdmZlNVc0kzY2wzZGpQdG4xRXA2a09fTXI0bnREU2hzclNCN3c?oc=5",
+        "publishedAt": "2026-12-25T00:52:58.000Z",
         "lang": "en"
       },
       {
-        "title": "Live Take | AI Stocks Rally, Rare Earths Tumble. Can the Trade Truce Fuel a Santa Rally?",
-        "source": "Moomoo",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOGF3Y2R6TGREWU5NSEFRM0QxYjF4YmdJVGQzWGdKSFRfM1BhcXFoSjBuVzMwWVo1VEcyWmFjUHRvN0NOQjI2MzBsVXFvVzU0emszTi1yOGU3UEdNcEdLeklHeTNDSFpYRWxoZjNacEpQTTVQTk4wbm5zNm9ocFBzTHFsZlB3VGR0MkZiWWt1UjM0UGpBMnZuOVgyYUhQN2FESmZJV21seldlUQ?oc=5",
-        "publishedAt": "2026-12-24T15:28:40.000Z",
+        "title": "Why USA Rare Earth Stock Rose Today After Initially Being Down Big",
+        "source": "The Globe and Mail",
+        "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNSnF5TWJxcnF0TTY4Vk9mWHVNZFJ6Q05xdmlnRVZZQTlFcXl5MG1zcVdXY3l4R0t5WmhPWUR0Qm1BdXBtcThadEZKNk9URHJnUzlaeFlGNGpybUllOHg3bEV1S0RrcndvUV9oeWdzR3dPT1RQWkpNQUJiZklxVXpaVzNUN2Q5RlFwWjFXdWN5blFLVkNab2pUb1dORXFMeUtPaFdEZjNvS0l5dHV4NkpORWpOdFkxZjhYd2docF9IZnM0MzExd0JOelppaVJ0Y3NwMUxKZ1FZUHBGcjFpalV4VUE5SVBjdw?oc=5",
+        "publishedAt": "2026-12-25T00:52:49.000Z",
         "lang": "en"
       },
       {
-        "title": "US Stocks Are Rising in a Short Christmas Eve Session",
-        "source": "StockTitan",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQ012VHM5QXlha0pnVm1BZFhjbnhFZlFFR2FtM0t0N1cyc1JpNmhrbnhYUUc2dGNHTk9CWk9fLXVHVmNMV3NlZnk0MlBmOHBaaE5yTldmMjI5MmQ5dGlGcWVib0lLQWZZNjZaZ2JMMEtVNkNPX1NMbkdQVVZEN01Sdk53?oc=5",
-        "publishedAt": "2026-12-24T15:22:27.000Z",
+        "title": "Myanmar's Mineral Belt Under Fire: Kachin Territorial Losses and Attacks on Mining Sites Deepen Supply-Chain Risks",
+        "source": "Rare Earth Exchanges",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4yR2MybEZBRG53LU5Rak84SDFsbzNvNUwxdjhzc1Nsdm9VeUVLOUg0bUY4VlNvZlMxR0JLRFBVdjZKbW4wNmpJdUtWVXZZaFFVMjFpRG83d1ZaZEFFZWdQT3Zwb0tQNFZ5RWVIZGtGQ01Qd2c1MWFlV3F4eE5kQQ?oc=5",
+        "publishedAt": "2026-12-25T00:52:25.000Z",
+        "lang": "en"
+      },
+      {
+        "title": "MIIT Rare Earth Penalty Guidelines Explained",
+        "source": "Rare Earth Exchanges",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9faDhMR0JPcWRRX0ZXOUlZNGVIRmw0NkJ4MXVlV29iMTFPZFlHeE9WdlRvTndUYk10djR6VTlzSm9QVVlialVMUUNiS0haZGdBRDltNExNNHM2QWZlSzl2MHNlWmhCS3hXU1V4YnRiLVFhU0lyMlVhOWVYdw?oc=5",
+        "publishedAt": "2026-12-25T00:14:30.000Z",
+        "lang": "en"
+      },
+      {
+        "title": "[국제·산업] 중국이 쥔 ‘희토류 패권’에 긴장하는 세계… 2027년 1월 수출 통제 앞두고 G20도 비상. 반도체 칩과 전기차 모터 등 첨단 산업의 핵심 소재인 희토류가 우크라이나 전쟁, 인공지능(AI) 규제와 어깨를 나란히 하는 세계 정치의 핵심 쟁점으로 떠올랐다.",
+        "source": "AI넷",
+        "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9aMDZYY0REZUFGZTU1c2RKS0FySERuTDA4UWVSekZ5SDFGWUozSmsyUTVJcjZEWHNXc3U5a3B3U0Q?oc=5",
+        "publishedAt": "2026-12-24T23:21:00.000Z",
+        "lang": "ko"
+      },
+      {
+        "title": "USA Rare Earth Soars 6% on Chip Bill Pledge: Trump Says “I’m Going to Sign It”",
+        "source": "Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcFlYalNIbVFXdjJ2N2NiX2NBM0Vkb3pPc0hlNFZ0LWtFeXZwaTN0dGZrUGExLWNlSnktTjZvN2dLUHY3Z21fOUMwcEhVa1NYTHA1dGFZaFZDNGx2bVctbDdHRHNud0RLcmcwLVgxUnZENFFCdjNWNUdxVUVsdW1PdUpQa05sS1EwWDhUakZSSXY?oc=5",
+        "publishedAt": "2026-12-24T23:14:19.000Z",
+        "lang": "en"
+      },
+      {
+        "title": "US-China trade truce extension dispels fears of rare earth ban",
+        "source": "Asia Times",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZWlkQzNZMGRVOURaVHlmbGhOYkVPd0xBcjZpV1hpQmdYZW82dWFjMVZqTGVMbGZPdEN2QnZDVmR2TklpZDNzc01EcF9XeTVKd3V6cWg1ZVFkRE1sa1hVQXBBLXRydWxLcF8zNk5MM0RONFBsVF9yQWNscUMtSUV6U1k1LW96Si1VUjZzbzBnbmZyV0lsa2JzdA?oc=5",
+        "publishedAt": "2026-12-24T22:29:10.000Z",
         "lang": "en"
       }
     ],
     "nuclear": [
       {
+        "title": "Centrus Energy vs. Nano Nuclear: Which Nuclear Stock Has the Clearer Path in 2027?",
+        "source": "The Motley Fool",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSVlCV2oxM2dMOGdRQm50UnhjWUFsd3BIc3RIREY3eDVCcWR1T3JrVEJMc09XbWhWQi1sek9BY24ySEF1X29RRThRQXotVUpoZ3Z1RXhtZHY2aFBselM2NFN4YURiUGtNVl9uM0JLYm0zVFpSS0wySkYtNGNWTGlOM3B5TlZDRGNfUGZEYkFsU29jWW5YX0JQSFZnY1JvS1VOLVJyNV9TRFhQMVJHLS1oRXNRY1pneHNyZG5UWjU5TQ?oc=5",
+        "publishedAt": "2026-12-24T21:30:02.000Z",
+        "lang": "en"
+      },
+      {
+        "title": "Nuclear Stocks To Watch Today - December 24th",
+        "source": "MarketBeat",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcExxZko5UnRFZUZjS3hwUUtxbWNKMTJtcDlSWUxDOFpxVHNZbW9zVHZ1c3FJbDJsYVZTVDlUNXAtTXBBUEpOSnBOREFsSV9HanZvLTZJYjhIQXZQRUYwclJGRkpiWnpjRUlOeDVQNzgzY3VEbnhUeko3SC1RZms4amZ6bVFXTjJQclJGcDRVcGVRaDBQSWNTWGNHY1pUcURVX1dnWA?oc=5",
+        "publishedAt": "2026-12-24T18:47:18.000Z",
+        "lang": "en"
+      },
+      {
+        "title": "나로벤처, ‘밀착 밸류업’ 전략 통했다…팁스 선정률 83% : 네이버 블로그",
+        "source": "Naver Blog",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQY2dYSTRTTUlHbERSMlljZURyU1B3OXM5RWtoZnh1WTIyNU5EOVY5SzJPWU1UY0h4R2RzczQwRG1QbjVUX2RHM29faHduMnpHUzRXc1N2R2lJVFpvWVZuQ1pTQ0VHT05YNDI1V3NCV3pTMFVoQ0ZueVZUNUNmckNyQWxXVnc4TlBmRnk0VGZEZw?oc=5",
+        "publishedAt": "2026-12-24T14:34:48.000Z",
+        "lang": "ko"
+      },
+      {
         "title": "Annual Financial Report 2026 – Company Announcement",
         "source": "Financial Times",
         "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRWhLU3lBRXloWktGU285LTA5QjNLSXVTLTZGcDlwT21WdG85NjZycldxaUszaU0wVF82a1o2aUJKeV95UHhmZ1p2M1Y4SGgtTExTczdvT1hPczJEUmVvX3lod2xUV0NRNjBhSlVnSlQyZ2R1RTIyZnIwS1Fjc2FhNnkzbmRwX25pOHJpMlk4QTl1ejdw?oc=5",
         "publishedAt": "2026-12-24T13:06:36.000Z",
+        "lang": "en"
+      },
+      {
+        "title": "Why Centrus Energy (NYSE American:LEU) Edged up on the FT Wilshire 5000: Nuclear Peers Moved Higher",
+        "source": "kalkine.com",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcFZkT0ZrblZ4N2N4RGt4Uk0tcWlFNlpoX052WUJPdjJNVmUxUDBHMk5hT0dwbkRVMUFaNHV6bmdrY1FXMWM5SUI3cG1WYktreUlVTU5fZDR2ekM5dFMyTVVfbU5xMUxsQzZFUjRLUGNxcFkyWmlfYzJaZlhXVjZDZmlodTl6d0VHU2Utb2hnUnJwV01YRElkRHZuNTdyNDhiWVdXbEVYMlFCbnR4YTNRNFFQV21nSTBjb0V5T3RJdTVkQUdTU2c?oc=5",
+        "publishedAt": "2026-12-24T11:46:00.000Z",
         "lang": "en"
       },
       {
@@ -5148,95 +5200,74 @@
         "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9iX3g1RUhCR09oSXFXcWFJYldodjVuX1IzZkdmZXJMbXJxa1ZaNHBKMlBSM1lsWGRuUkI0bVBlWGhMd1RSVldZQVhiX19ZNUh3WkVPNkRCdmo3WkFpSVBUTzd0VWFjQWJaRVU5eHVpS2vSAXRBVV95cUxPLUpCNTFNQW1WZVluODA3SEJkcUlTcDdrMnN2d2hWLXpvV1RQaTFVY2Q4Uk5vTXV1RzlDOTJmblhhbW1FN19NdWhBTnNJYkttci00ZzI5cUY3LTNiODQ3TVR2WlA3WEh5cEtRQ2V3MG1EQ09Zcw?oc=5",
         "publishedAt": "2026-12-24T08:30:00.000Z",
         "lang": "ko"
-      },
-      {
-        "title": "두산에너빌리티 박지원 '8천억 투자' 성과 고심, SMR 생산능력 키우는데 수주 시계 더디게 돈다",
-        "source": "비즈니스포스트",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1PR3U5aHlWV0FGVDVTUEQ2TUFfX1NhZG1tWVRtVmtmSnB0a2d3cUtHOXdHYnl3Qk9McFlPZjhZOUFNenZQSWdVdGdyeG9rR1poR1FENDRXZ2RjRjREVTJnaDU0aG9DN0VPZ2NTczJzdUVFbHc?oc=5",
-        "publishedAt": "2026-12-24T07:58:47.000Z",
-        "lang": "ko"
-      },
-      {
-        "title": "엑스에너지(XE), 아마존 SMR 프로젝트 확대…상업화 기대감 고조-유진",
-        "source": "인포스탁데일리",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ibXRUcG5ZSkp2X24temdNalFYRW5OOHJQUUNHLWNJcGtrdzU2YlVvQ0pVeHpZdWdFS3ZPMjMzZU9Gb3g0Q3JRcUYxSFl6elJqMjhiWE9MMXBhMmIyWk1BaklUNk5Bc1N3MEZPRi1wTkRzRHc1Snc?oc=5",
-        "publishedAt": "2026-12-24T07:34:41.000Z",
-        "lang": "ko"
-      },
-      {
-        "title": "기대만 앞섰던 2026년 원전 시장···K원전, 내년엔 결실 맺을까",
-        "source": "시사저널e",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5lcnp5RjBuT25hYUFJT2ZlNGlfQWozRXl0dmJoaWs1NWpkVzRrTEZHTFZaMlMzd2pJb3JwM01iaXJBalBSS202b2djZ1I0TWc2NG0tLUJGMDFXZl8zMEVKZmFrUm5DZkFWcjFOZFJ3cURjZ9IBdkFVX3lxTFBCX3ZpUEZGMFA3N2RjWThVUzB4TkRzeThpSE9VWDVHcGJRVDVKd1R6MkxPNF9zVDg2eHBJMHNnNDB3S0s2czdUR0JwTU4yWDZKdFctemI5YUZqZ1puRGdnUGNYd2lQVk9oamNjWVZjWElkVVRMOGc?oc=5",
-        "publishedAt": "2026-12-24T07:29:53.000Z",
-        "lang": "ko"
-      },
-      {
-        "title": "[2026년 전력·원자력산업 결산] 3대 메가프로젝트로 전력산업 중요성 부각, 대응에 총력전",
-        "source": "에너지플랫폼뉴스",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB2WnRrZlRIVWlSb2pEVmw4U2pRYThmdVZUNnVORnFmUWNEYzlySDdzSy1DZ3ZIdUdNQmsweTNqdFVhMGJIR25vTWFzUDJSaFR6YlI5Y1ZybEc1MUVLdHhIbHh0ZWhrcThmWEQ3dNIBcEFVX3lxTE1BdnUxX3ZrcFEzaEhCczQzMnNrb1dJVkU5SXNQX1k4djVneGdGUVltYzFqcVJkaUNYdThDVWEzT2xKWHZCZnc2UGtQbVgxQVQyYUhMNTdkQjVBcXZ4ZjhyaVdXSTBwR0V4UU5KWnJueGk?oc=5",
-        "publishedAt": "2026-12-24T06:11:06.000Z",
-        "lang": "ko"
       }
     ],
     "defense": [
       {
-        "title": "3 Aerospace-Defense Stocks Capitalizing on Growing Defense Spending",
-        "source": "The Globe and Mail",
-        "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPendMTzVhVnJabE1aOXlaandSS2JIZzFKU1dqNHpaX1A1OElWVUEtSkg3NFdUdVBGNThKMUNycVN5MjFodkhTME1OaHRQY2ZhWW5MSHBBTU9YOTRQYWVoQ0NRM19yMnFGSFZteUVlVGNYVlcySDVnWHNGVjBUM0lZYzRzR191ZlBkWUZvWXdQQ04yZUpwUS1sNVc2QWpPeFdPSGhybkNVbDFRVlYtZlRJRE1qQVd1TUt5MlByTnA3Z0EyZUF1VmtiUzRpUVp0b1NFLThpQkJVdGFjc00wTHlicmtOeHg?oc=5",
-        "publishedAt": "2026-12-24T14:15:03.000Z",
+        "title": "Pentagon Eyes Changes to Contractor Profit Rules",
+        "source": "Newsmax",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOElaMlpyOEY1TWpTX0VfVm9EVS1zNVZRMlhZVUJQQlpXWWZXX2s5RW9aUFlLcHEyTzRFRXdzcTljc0VPR1BkTFZCWmh5b282WllIblhkS29UWXlyVFN4OHlBZnNmYWxlUE5YY2hqU2NPSS1sbHF4TDlzWmNoRTF5Y19VbTBtZWduLXROZzJhbG1OSk1vWjRVLXQtLUdGZk0?oc=5",
+        "publishedAt": "2026-12-24T22:56:24.000Z",
         "lang": "en"
       },
       {
-        "title": "Can CH-53K Sustainment Demand Support Lockheed Martin's Growth?",
-        "source": "Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdHBOR3ZqZlBRUEFSRFRhQ1doUjZVQ3NsWTNPV3Y4ZlFaa1ljZUtqaFN5UUx0dXhQTDAwdkpPRDROcWtfWGxydndZXy11Mzg1Vk5jWjA0aTVPNFdYcUp3bi01YlBialo4YjgtbG1OY0ZxdEFNZXROSVRRbmptYnhsWTlZbEY5bTNncTg2VDlDSzhkR1VOSFB3dUo1QmlsMGM?oc=5",
-        "publishedAt": "2026-12-24T14:02:00.000Z",
+        "title": "한화오션·HD현대重·KAI·LIG, 말레이시아 총출동…K-방산 수출 정조준",
+        "source": "더구루",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9mTGZyaGJlYzNRbElmcTRlYkVZaW5xNy14ZEEzb1ZfZkkwRVpIcEVjWUZSYnk3WDA1V1kxLVYzWlg2VEZ3bjlZOTk4ZGRIcXBYOVFYVXJucTNmeHN5aEE?oc=5",
+        "publishedAt": "2026-12-24T22:40:10.000Z",
+        "lang": "ko"
+      },
+      {
+        "title": "‘4세 경영’ 막 올랐지만…바이오는 임상 난항·방산은 적자, 코오롱 이규호의 숙제 [비즈360]",
+        "source": "헤럴드경제",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBrRXptLUpOeVpoVWVfc1FjenRDNFh0SGo1eDZydk1hLU94OUhEYW04N3JLZWhwYXdGdFZkbDlJcHdQUDlyclJCNUI5am1XeGY4Ulp0WFZ3?oc=5",
+        "publishedAt": "2026-12-24T21:30:00.000Z",
+        "lang": "ko"
+      },
+      {
+        "title": "레인보우 美 조건부 승인·필리 매각가 1030억 뚝",
+        "source": "국민기자뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5EWTdPay1Xd2R2ZC1LRHRweklDSHpVZmQwN05KYkJHRVZ6NERUSE1CXzN4cFJ3MVh4TlZuVGw3NHkzQjFHb1RkMEo4Q2l5cHpWMzZwRXFjbEJBb1paV3FLa3pNTG8xX2fSAWdBVV95cUxORFk3T2stV3dkdmQtS0R0cHpJQ0h6VWZkMDdOSmJCR0VWejREVEhNQl8zeHBSdzFYeE5WblRsNzR5M0IxR29UZDBKOENpeXB6VjM2cEVxY2xCQW9aWldxS2t6TUxvMV9n?oc=5",
+        "publishedAt": "2026-12-24T19:07:46.000Z",
+        "lang": "ko"
+      },
+      {
+        "title": "[일본 방산 대전환] 일본 정부, 600명 방산기구·금융 투입…미쓰비시중공업·오스탈 앞세워 한국 20조 원과 다른 길",
+        "source": "글로벌이코노믹",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONG5ReVlUcm1RY19yRkdXdnZjNnJoNXh2SGgzU0RuTjVjY0drd2tMVnc4dHJFOGxRTzdGOGRtbHRrLUF5NlBQS3B2TWlGU2F4SUdxNnY1SXFEblMxSWpfYzFCQ3RkbU5YMGJZUjBsanNNY3M0RTBWT1VqdDdSZ2tvQ2p6QXVZdw?oc=5",
+        "publishedAt": "2026-12-24T18:15:00.000Z",
+        "lang": "ko"
+      },
+      {
+        "title": "LIG D&A, 12월에만 1조1265억 원 수주…입찰제한 위기 속 사업 순항",
+        "source": "굿모닝충청",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1STThoRDBaZDZ0WkhXZkRfaHhzOTQtRTZyZ2ZCZEZ3d3ZMeUlaaHRRbVZfdkIwbG1vSTAyZHpFdVhHZWlXQjJNUHcxRDRhRjFTTHE4aHBJRzhrZFJPVU9YNFppVzZqYmlUZGpjSnNCc3RXZw?oc=5",
+        "publishedAt": "2026-12-24T17:40:39.000Z",
+        "lang": "ko"
+      },
+      {
+        "title": "SpaceX Clinches $1.6 Billion Space Force Order for 18 Falcon 9 Launches",
+        "source": "BigGo Finance",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9TdEJSMUd5WGtTOTRCWUdRbHhBX2NBOG9Tb1JYVTFCTldaOXRvUnFUaF9DQm83aWs4OW5vMml4cnlYSVJqWHQ3aFNxd3JNWGU4T3lrbWVvcDhselMzRWNEMDN0SVpOOWNsMk5WdkcybDNaZ0I4bVE?oc=5",
+        "publishedAt": "2026-12-24T17:08:16.000Z",
         "lang": "en"
       },
       {
-        "title": "CATL Completes University Share Gift as Legal Challenge to Pentagon Listing Proceeds",
+        "title": "CATL's Record Quarter Meets a Washington Headache and a 300 Million Yuan Gift",
         "source": "AD HOC NEWS",
-        "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcnJVU0hfNVZCNXI2VzY2SmtPdFdTQzNrQjczWkVmQWtSUXVNWG9jREVEN1F0alA0eEFFZEFSS1ZrakFtdDl2bzhrSHFUYXNGS3NEU0R3a0Q3MjBweWpmT0l1QkxTTHZPUkU1UkNlX1BWLUNLMFhHQTBFcnFSNUR4bVMwYnkxNEt2NzJHZ2x2ZXhkdFFEcUduSmVlTGJtSkhJWTFsQnAxcFdwRnlYZldJQl9iSUNSWk9yTGNUeVBnTkNHMWtaTnczOFdfa2k0UEtYX29tYk5rUEdaYmlTaEF1amQ4S0NQTnAwMEVFXw?oc=5",
-        "publishedAt": "2026-12-24T13:33:31.000Z",
+        "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOX1RKV1pfLVh6dzVVX2xVbTJ4ZFhabEhQSjBrcXVmYTJTX3VLdkdUWHd4ay1DVDJVUFlrV3NsTjhONFAtanhGVGozM25DdDNXcm1CV01NSXNna1JDSzlJZ0lHaGlCM2FxR3B5WDhlMFBJT0ZPS1RIZ0dHZ3FzdHM0NkFJcDZNY09NWHBPQWVybjk2akZWdGJ3WGQ0OFI2eWJLM2N1R2xyWFMyOEdFSWNwMm9URkZpcHR0MmpnUkIzbFhSRXNidDdUdWZTT25OWXpSWEhEUnZ0Y2lqdDY3LWVjZTVhdw?oc=5",
+        "publishedAt": "2026-12-24T16:33:38.000Z",
         "lang": "en"
-      },
-      {
-        "title": "연말에 몰리는 방산계약…제재 가처분 LIG D&A도 이달 1.1조 수주",
-        "source": "동아일보",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBYZEw4RmtFa0tva1RIc0Z4MGwwek5uUlUzUWxxMGxVZEpNX0ZpNlMyR1V2RTlMRUtLS0xhelFLUXc4Tlkyb2c0N05neDBjbkFLejVXVTZITXpwY1o2dGtXWW1KS3RhRFFRcTQ1YlF1bXFfNTlIVVHSAWZBVV95cUxQZlF2b3pJWjBUbXhHVlBrYzdwR0V3QU1oeFdGSXhxcE5sS2s1ZHdmampvbXJzOVVEOVgyZWhtS0huU1E3dldBalZPZzdMTGZ6ZGtPZXlTNjAxc2kyU3c0cnktSy1Rcnc?oc=5",
-        "publishedAt": "2026-12-24T08:18:32.000Z",
-        "lang": "ko"
-      },
-      {
-        "title": "LIG D&A, 방사청과 이달 9000억원 규모 계약…해양정보함·현궁 추가 수주",
-        "source": "시큐리티팩트",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBTNUpnRHlISlU3SWJmcTFEaWZoMkk3Y1k2WVBKTkctZ0Y2NU13ZFJnR3JWZm85TnFXR1lwOWhxOUxyV3N3YWtEbVB5N0hPZU9VaDE1ZFA5ODNzM1VtZEp6QQ?oc=5",
-        "publishedAt": "2026-12-24T08:07:00.000Z",
-        "lang": "ko"
-      },
-      {
-        "title": "한화시스템, 제주 우주 산업 육성에 1조 투자",
-        "source": "디일렉",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9vR2t3MXotcGZ4WmhDbndDMkI3NWVrWFplZlpnMVM0MGFrNXJ4YnRQQkNkZEpIQTJGSmdya011YkJrSVNvZEhhVXpWM1BkMUZuX0p1bmJOUXJ5VnBuNzY5NUNTQnhQUQ?oc=5",
-        "publishedAt": "2026-12-24T07:29:10.000Z",
-        "lang": "ko"
-      },
-      {
-        "title": "미국 시장 노리는 LIG까지… K방산 상승세에 브레이크 걸린 이유",
-        "source": "핀포인트뉴스",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBNa0FhY2dhR2xzdW15QlJKbkN0clVsVXpjMjM0d2czMGpkbEc1T20wUWtXdWhuTjMxRTk0aTBSc0ttOXNoRzcwaFVmclhrMTFSNlRnNlhmR3IzXy1UT0ZjcmxkeUVpLV9sbFh0aFFSLVpkeFHSAXdBVV95cUxONi1WYnljYzhUcll6N1BuUTlnNXFqVnFMNG1hR1BEcGpabThHVWhZNUlwWjY1YWQ5T0VLcmxsanNfNndXTXN0NGZQZlBWYVhkdl9wZ0RpQzgtS1oxYkxoanJNdkxRZXNBUG43aWlxOEZoM0lXVzhlWQ?oc=5",
-        "publishedAt": "2026-12-24T07:28:33.000Z",
-        "lang": "ko"
-      },
-      {
-        "title": "오늘의 프리미엄9 콘텐츠 다이제스트(12월 24일)",
-        "source": "한국경제",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93cjFmNnBudnJKMDh5bHJZTXJVTkgxZDc0amRBUkNfRnZTbnhjWHZXV0cwcGN1S2xySUk0aWJwbVA3RmpxVXg3clNGRURiQnZNRTJPbGpIbjNrdw?oc=5",
-        "publishedAt": "2026-12-24T07:13:43.000Z",
-        "lang": "ko"
       }
     ],
     "battery": [
+      {
+        "title": "OCI stock shifts toward semiconductor materials as investment plans expand",
+        "source": "AD HOC NEWS",
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPc2tZamdPcGYxZGwyVng2SzRhVDRoSmo4RkIyRHAwX3lfZmhzMjh3THpKUVluWGZVbU8wdmprbkRweWgyUjNkeGJxQ3NzaDBZZWhyRndsSWhiNW41cmdjUHc0cVU1dF9xOHhkNHlhSEE3bXIxUGR2eHJoUjZ6WkMxQVBQZVBiSVRCSFJSai1SOFBBOC0zTUZCdzBOanFfMDQ0ZWFtMmhhRTRaTDQtS0Nfd1laZXR6dkM2RUNkd1ZIVVp1M0xwWlgwUC0zbXpadw?oc=5",
+        "publishedAt": "2026-12-25T01:39:56.000Z",
+        "lang": "en"
+      },
       {
         "title": "[주간 거래소 기관] 삼성전자·SK하이닉스 쓸어 담았다…2차전지주는 줄줄이 매도",
         "source": "핀포인트뉴스",
@@ -5285,74 +5316,81 @@
         "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5rc1I1SVlNZXNhakhKMndZcGZjWXZlX2RwYXBweVdQOE9ZdFZ3XzJucUxoeFVXRWRadzF1V1JFdm1JT0thMXY1M2Vtcw?oc=5",
         "publishedAt": "2026-12-24T06:55:59.000Z",
         "lang": "ko"
-      },
-      {
-        "title": "[마감분석] LG에너지솔루션, 3%대 하락하며 33만8500원 마감",
-        "source": "재경일보",
-        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1jVnF3SDhpVEZIM0hDOGtDekFuUnJ5bkNFX19sajdNMTFJbmxXdjNrbk5xVW9tbUhIaVZwVGpwZXM5c3l5UnNTaXl4SQ?oc=5",
-        "publishedAt": "2026-12-24T06:45:58.000Z",
-        "lang": "ko"
       }
     ],
     "power": [
       {
-        "title": "What 44 Million AI Requests Reveal About Data Center Power Demand",
-        "source": "Securities.io",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9wQ3JLMl9yaEl6QWpGd1FQNDBjLUpudmRMTU9NMzV6RGs1Q3hoRW0xTThHeEZWVkdyRWFYYVNrOG9LeHVNdlZYc0ZfSjZDVHBhTHFEVjdlZjZmYXhmYzRSX2t2b1k?oc=5",
-        "publishedAt": "2026-12-24T16:19:50.000Z",
+        "title": "3 Renewable Energy Stocks Built for a World of AI Power Demand and Grid Strain",
+        "source": "The Motley Fool",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUDQwenZmd3FjTWFqSXN1dnRNUFdsM003T2tjMkNsZ2pPcklxS0JxNng0ekVaY04wNWx0ZlltOFhtVm5hdU5VRGppaHB5OVZYczZlUEE2Q1Z4NnE4MFJyQlZxU2lhVjI2VE1EY2NTbzEzenpwdTMwemtXMFFhNUdlblEyX2wzeEhfSXloVmFGcll6bDlnMnpEclM1TWktRGdUdFdlY1RhclJ3c3Bmb2JqS0NoM0lsQTJFUXNHNDZn?oc=5",
+        "publishedAt": "2026-12-25T00:15:00.000Z",
         "lang": "en"
       },
       {
-        "title": "Data Center Power Cuts to Spare Homes Unapproved as PJM Grid Auction Falls 16 GW Short",
-        "source": "Tech Times",
-        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRFRWZmdRLVd5NEo4LW9ZZmRFQ3hWMGdfLXNSSGE3WjNjWjFlLTl1c25KYlJIRkZteVlFVm8xNzk1TjJiQ3k1d2tFQVliUUJzZ25CdzBDUjU0UThLYUNJbHJhQnVZMnF1dWI0N3FldWpBU0xjbTB6eWhxWWpfVnNwTVJnQ0NkRzB1TWpFNUthY0pZNlNScnFpUmZBdXI2MVZEOTBGQ2NOWjNtekdBeEdXYi1FY1NqM25Kc3lxVXlRYmdWUlp5N3J3RGdHMzdZbUgx?oc=5",
-        "publishedAt": "2026-12-24T16:05:27.000Z",
+        "title": "AI Data Centers Push US Power Demand Growth to 3%, Triggering Grid Investment Wave",
+        "source": "BigGo Finance",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1UV3BhcDV1RzNkT3dhVkw5VjIwYk0tR0NycFVKU0NmWTVxWU54OGdMMmlQakE0TnV1czdyTkNoeUlfXy10LVZ3b1Y5MEdfYktscnBOSEFfbjlRYjA1cnlCeC1jbU1tWldUZEUwd2ZPTWUtZFRYRWc?oc=5",
+        "publishedAt": "2026-12-24T22:55:26.000Z",
         "lang": "en"
       },
       {
-        "title": "Major US power grid falls unable to meet demand amid AI data center boom",
-        "source": "The Post Millennial",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaGlxX2dqYXd0cjkyQnktODFOanR2Wl9KTGhmMWRfLW9vdFVTak96T05uckg1MlFLWU1uTFMwR215RlBlNmZ3YmJYRHc3cGFyUzFNMzRtbi1pcm5hdUdSVnVsV19zeUhaWW9HdzY1U0JXa044ZTUtQzZaVS1ESlhCN3hRY3pRbENPMkV0RXFSWGpaZW9rdHp2QzMwTjNjZXB3RTE1c2JkV09RX2s?oc=5",
-        "publishedAt": "2026-12-24T15:34:44.000Z",
+        "title": "PJM electricity auction falls short of projected peak demand",
+        "source": "Delaware Business Now",
+        "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQZDh2MmxGY2ZWRlI2X1E5aWR2eHo5THRqRXJZd0NKM2N0Y05KZkxqVmlFY0k5blp5VnZaUzlXQUVnOE5FRmRqRWFKWHRuSE85RUxXVXV4THpsM2dwLXM4S05feXlEQjk4TFAyaW0zWW1Id25jZG82bjZOVG1yY0NIVTgyUUVHZXg0NkNZanhKaWRGa2RuWW56TkNMcmhybjZiam5QMzd1a0JJQWJUaXpVZXBBYXVaMDhzaFU2Q2lXQUM4YjcxSDRVMWVIdUhrclNFbFRXdFUwcUNJUTY1WEdycjlzNDQ3bmxNX0huenBxMXROdw?oc=5",
+        "publishedAt": "2026-12-24T22:49:00.000Z",
         "lang": "en"
       },
       {
-        "title": "National Grid, Endesa lead 10 top-rated foreign utilities stocks at year-end",
-        "source": "TradingView",
-        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUTRZd2l4alBZVVktaDBLM1VVRjdMOG5BNHhKRks4LVZwdE5Rdl9IejVPbWZHTEQtMk93V3NHRkI4Q0xKNTVVV0c1bGZYNVNWbklhbUMwamhveEQweGxwY1RhQ0ZhZEY3ekZoOHR1cnhsWnFnbUZFMGdkR0d1dFhEOFNHU2NLOVQ3WktheGdxeXhuZFBlR25wLXVGVTZoSTVkNjNvNVlNeVBaZ25lVm51enZVSUhkX2pacDdyRklyZF9JaWg5cW1qaHAzYUQ3RnBNdkFzQQ?oc=5",
-        "publishedAt": "2026-12-24T15:00:51.000Z",
+        "title": "How many data centers will actually be built in Texas? Grid officials are still trying to find out",
+        "source": "HPPR",
+        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdl9tcmxMamxGQ0hoY1V1ZWZPYUNaeXNOSk9yalJ6V0xhSjlhRkZDSmtOQzNSS2VaQUoyMHFkZmkxV2FfdTdnVnpaMWhXSkJQMVd4aUVqdXNfRnBTVEpPdVB1Q3lhbzByWlczX0RLZ1NZMWNGNGdMeXBVNWNYXzZ4NWM5QVlsc2RYSTBTcFF2NTV6U0ZTekJBMGlUV3RiUldYVzEwM2l6Q2lEV1hCRC0zeUgyZjgzVHc3OXNwcFBGR05Jd2w3VW9NbF85NVo0ejF6WW5JV25R?oc=5",
+        "publishedAt": "2026-12-24T20:39:05.000Z",
         "lang": "en"
       },
       {
-        "title": "Power grid cost, reliability focus of multi-state hearing",
-        "source": "On Pattison",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaU9YTHRDaWxQa0xEWkR5N253Vkh1MkZhZXdOZUxDLWZIMlQyREtoM1pGcUNvbEU0UG5zSmFFTU85Z1p5YTZxNTFUTC1wd0RYZ05YWjFHTENkMFJ2ODNsMkpJVzM2VmI1aFBZQ1VpTl9naFl3MnI4Q21qX2htUTNUcDJta0lwU0ZOWUhnbE1mSUljb2JjdWc?oc=5",
-        "publishedAt": "2026-12-24T14:59:00.000Z",
+        "title": "A water crisis in the Amazon tests Brazil’s reliance on hydropower as data centers expand",
+        "source": "Japan Today",
+        "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNemVDY2lKcXdtZ1pWM3RYWVNsSkI1X0dlNXVCQWZzTzZaaXF5T192Sno4ZFNGd1hRNWVLV2l1TFptQWNIWENkcWlLM1ZtQllld2ZFTm5BNGFONFpsN0E3OGdLTjlhb2U4eUsyaDZLWi1DSV94V3VvZHdRN0JRZlJfaXE2OHF1bWphbDhyVE5mVy1QWEpGZWwtRFd4NlpOd2xKVG5SMDZKc3BuSEt4ZzN0T0h4aS1BQWU0VFZVNHZEU21SYlJYdkgwYkNvOHl0ejRfY1dUU3VORFRfZWpmVmYzVE52SWU?oc=5",
+        "publishedAt": "2026-12-24T20:10:00.000Z",
         "lang": "en"
       },
       {
-        "title": "MasTec vs. Primoris: Which Infrastructure Stock Has the Edge in 2027?",
-        "source": "TradingView",
-        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPalpUem1JUV91a01yQVJ2RkNya1hCZnlSNWNrVDJoU1FSYnlwUU53SzhFN2ZMZnB0VjhTcjBwU1JBa1FZRWRUX09xcEtkdk41dTNqSzkwWmtrbGctaEYycmVtbjhkSXp2Mm5GNmdUS1h1REpIV2hOTWJ1R1RyTEp1UmdjQUQ0aER3N1hPQUMwTmU2anE3a0w2Ykh6RFg2R1FPYnNLVzRkZGVzTlNUOGQ0UzJiaXlEYUZFN1dqMXh0TQ?oc=5",
-        "publishedAt": "2026-12-24T14:40:00.000Z",
+        "title": "Data centres and air pollution: MIT study on health risks",
+        "source": "KarloBag.eu",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONGRWZnk4OTNtWnVQdVVIYWtnMFlSNmFhRzY1TWpiRENydXJsRGNKRS1vZmR3RDJ3NkxmTXplZnV4V2JmSlZzS05GdjhiRzd3UWFUd3YtdUo5LV9SV1hfS1BpOWhFa2NBWGdSS2JycjRQSUNQX1VEZ05XQ1QtOVRCcmhqa1g5VEdSVjhwTGROWmZvS1FSb3BMYkd2R1VOdk9RMW5ta0Y0Q1JheVJJeWVHT3I1NlhfNGVSU0g2b3JB?oc=5",
+        "publishedAt": "2026-12-24T19:23:04.000Z",
         "lang": "en"
       },
       {
-        "title": "3 Grid Equipment Stocks to Watch as Power Bottlenecks Persist in 2027",
-        "source": "Yahoo! Finance Canada",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSUVTU1JTWDFBUGtUaElMR3dnVFg3U1hXNF92UUlnNG1DclVXdjRTT3JuSlFXUWFaa1hGbzJMOGNUckhQMVJqbGdGOXVGYUF2emtuRXpNTUp1WkFmUWVveURDMHJxTnJua2ltZ1B5bDVtNUtHaThzeWpTcV90NWlFdzQ2Y3U?oc=5",
-        "publishedAt": "2026-12-24T14:12:00.000Z",
+        "title": "India's peak power demand to cross 300 GW in summer 2027 as data centres and EVs grow, says Power Minister Manohar Lal",
+        "source": "PropNewsTime",
+        "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNSllfNFl1eS1ZY2RFZGluLWFQSWVja1I0aUw3RHY3MVNZOE5Ba0xNSE1OMERMRU12T19QWl9RcXVDT2hHYnNjd2FfdDZhMU1NQ1UwLUlJQTR3bWpwajFRMlM1MlNvT2tiSjUySktrbjJ2akhzeFFzWFh5VWEyWHR4amVqRjJwbnQweno3bjQ3ZTlHbFQzcUIzZU9jbGVpeGpheUJLeWYwd0FZenJQaFVsamhuYU9JSE9QWmlVQUpRektobno5cU9Ma0VtS21GWmlKM2RBeDJ3ZHRfWXlCc1ZOSjFLQU10bW4tUGthOGF6SzVoNmVkOGdpVl83dTFVZw?oc=5",
+        "publishedAt": "2026-12-24T18:30:00.000Z",
         "lang": "en"
       },
       {
-        "title": "EVRG vs. FE: Which Electric Utility Stock Offers Better Return?",
-        "source": "TradingView",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbVBST1gtcnZGaWt1OGFHSlQzRlNFTXBVX1ljNndsZnQwdXh5WXR1WHBSbXpmZVB5bG5td1R5WGRDa1BVVEpMeXJramRXSjZEYkMwQWJUbmlROGc5MWY4RWc3dGF5bGNWN05iRDI5MGJXdHJqMzFWandXLVVVbWNvd1hzSTA5bEdmV0tWblNXMzhpbzJGdEV3QlY1eTA3SnVKM3lhMHpCUDhOa0sxQU1GSmxCc1d0aUU?oc=5",
-        "publishedAt": "2026-12-24T13:56:00.000Z",
+        "title": "PJM’s CEO Warns of a “Legitimate Reliability Threat” and Possible Outages in 2027. That’s Pricing Power for Constellation and Vistra",
+        "source": "TIKR.com",
+        "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNOEZSY29kcWNUWDIzSm5hdFBwSmNiR2JSRUg4TExRMlVIUFdQc3BDSWJvUGQzMDRSc05Rd1lHNWFya3VYZ3dVdlk2ZkRHLWNZZUoxMkNCenp4bjczRV9yR3BVSHlFb3VYSmtrQUxHQzZLU2lPZXhWcEszSjZtRE1vd29QeC1haHpkRFdqdkg5dGU4VXQ5d2R2VnhENm4zeTNqVUtPUHNqQVMyX2w1SU44ZHd1TndoSVZfeUM2cFpIWTg1OTJPSVNuWGtmdmNYWExxSWN5c29iYldUQUVBSllOcHE4TlB1dzFK?oc=5",
+        "publishedAt": "2026-12-24T18:28:00.000Z",
         "lang": "en"
       }
     ],
     "consumer": [
+      {
+        "title": "\"태국 대사도 강추\" 고삼석 교수 ‘NEXT KOREAN WAVE’ 아마존 출간",
+        "source": "아세안익스프레스",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBoV0RVNXplaXAwZGNaTy12OFZPMHBMWFRXbHRzSGFXYk1tdW1UZXQ2V2VsdHhhQTN3UXNwZTk0RDFjMFFQdHRMZ045aE0wX080Y2R1SFBIdkU1V2h6MldOaEZManZ5UDNR?oc=5",
+        "publishedAt": "2026-12-25T01:20:20.000Z",
+        "lang": "ko"
+      },
+      {
+        "title": "Zimbabwe inflation eases, as ZiG, US dollar rates moderate",
+        "source": "Herald.co.zw",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZzVjaFNPcUR3eDdQSVItRm9sU1RWdWFGUXVZT3l5MkdNa2g2RmdqSjBqRVNGYUYtVmNfcm96NWs5MFhucXY5b0RwZ3R6aHZPT2hPSWVLNDZmc1ZSLXlLa1Y0YU8yMkNNQ195RWw5YWg1ZWEzT0FuSkV0WlBzcXYyUy1aZkpNeVQzZTRRdlZad0ozZw?oc=5",
+        "publishedAt": "2026-12-24T22:02:45.000Z",
+        "lang": "en"
+      },
       {
         "title": "베트남 OTT 이용자 76.8% 한류 콘텐츠 이용…미국의 2.8배",
         "source": "뉴스코리아",
@@ -5394,177 +5432,198 @@
         "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaVF2TWt2NHpZcTlQZ3QySjBZT19aNDM2U3htTTUtMW5OdHl3bE5wY2lmdUpWa3pFU2M5RjZUU2xaTE1RSWlyNGgyay04MC16cjBxaUQ0VVBMamtORDBBOW5JY0lqT0x2aVcyak1WREdrZ2dFZTRQbFdwUmxfUmtTdTBZSHZJTk0tb3MtYTl4V05jMkNHbFNjd1d3?oc=5",
         "publishedAt": "2026-12-24T05:11:08.000Z",
         "lang": "en"
-      },
-      {
-        "title": "Some retailers cut costs to avoid holiday price hikes that might turn off US shoppers",
-        "source": "WRAL",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcHZ0WUlWRk5LaVlxOV9DYkdKWm5KQjRyX3h0UnFwYXlSc1dkY3lfQktuUWpFeW9hYzIyblVqMDZkd0JNRVc1Q3RmcnRwV3lTNzNrX3hOSXA3RXJBc3F5Q3Biak5TU01pQ0tnU1VCY3ZLd2ljeURYOEg1MHJhZUlKZnFkUGJCbzlDMnV1RXJnVDdBalV4bkFVcm9lWEF2djBsbE9NQmdvTUtkSXI2OGJJYUQ5X25rcTAwMXJ3aGpR?oc=5",
-        "publishedAt": "2026-12-24T05:10:10.000Z",
-        "lang": "en"
-      },
-      {
-        "title": "US holiday spending rises 5% as Americans defy inflation and economic uncertainty",
-        "source": "The American Bazaar",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYXo0UkNEdk1GX0FoM3BSUVJQMDR0dm96RXA5c0xvZV9VN21KQnEzRFJ3T2JUaHlzOXNHbEN6M3Z2YTN4RVJDZWdHYlNPREpYdWJYamlhM2JQOHc0ZWRQcWlnNXdxSUhlVTdCTWFYa0dIQlV3bkxoNHBFbVkweVZQRDNJUFh0X2VxTmFWSHFHekE3ZUk?oc=5",
-        "publishedAt": "2026-12-24T02:23:44.000Z",
-        "lang": "en"
       }
     ]
   },
   "industryDigest": {
     "ai": {
       "tone": "mixed",
-      "headline": "엔비디아 신뢰 논란 속 브로드컴·스페이스X 등으로 AI 반도체 수혜 분산",
+      "headline": "엔비디아 반등 속 AI 반도체 규제·공급 우려가 엇갈리는 국면",
       "points": [
         {
-          "text": "엔비디아는 젠슨 황 CEO 사과 이후 신뢰 논란과 S&P 등급 하향 우려에 직면해 있다.",
-          "link": "https://news.google.com/rss/articles/CBMigwNBVV95cUxOcTN6aVB0MmMwb1RzeHhVbHBBY1hQakFJZ2tqTURBY1VQNU10T3VidXJ3YWZYRS1FaFZ0TGRKYS1CX3FQS1h2djhEQU5wcVRvRmRnX3M4WjllbkJqS3EtRDNobWpLalRoOHNWQ2Z6SDdBa3hnODRpdDFKM0dmNUNSN1BIZTN4OC0tQXU4ZkJjSHNQMEN0dVpicE00WWppLUVJT3Jva213S3JNRjBEa3VRUURpVGlKWVJILTFVZ1VqTTRHb0Y0MFFNaDFTV2R3MThJRlVpeF9TSnN3WGctNzFMcnNmX1R2UF9rR0JLNUYxZ1dXU0FOb3lkMmhGOEptNGxKaUZfMmRiSzhhQmRRSVNUUy0zUkY5dGRwRDdwU3RJNUw0Xy1uRzBJc0FtMWxhLTRGN2hjbXB1RTBEVnpWVnB6UTJ3ME5BdHFmM3JDMWdIal8wYXlUSW9GYlZRRWRteThFSmVaN1ZHdWQwb1VfNk5Ybng5d3lFYjZXRU1fSEpSNmE4VDjSAYgDQVVfeXFMTkhNTnFmZDRHSDJ5dnFsejBITDFiWC1oNDdjbE5Hd0FZWl9hRi1nZVpqdE0zS3FtWUI5RWswZXZJWnVuQmozUlMtaUJnV0k5RW5EUERrNzVLUkVjZjhiSjBoWHIyUW9ET3paRkstVjdObllrdFBfNTN1dTZPRUtkZ19WN1JFdUZkSFJUUHpHTWdJQmtDNE0wWmpnOGJYRXVLeUNQTHNsTmRJcTFxY2o3dkVKOFhPYnc5ZU5wTDI2X1RJaUZTdTY5SXFUemUxMHItSmVnRURBUlJMLW9ybjk1TzVuSGstNjVvdGZJYjBOOWtfaTRSdGdWNmlDbGNaZmRiV0RXWVNmTUN3QnpkcnRsanVXX0pMZFhPQThHV1IxbEVvZEI3R1lnTjdwQURKVlJBRlFvZHg0YU1ob1JsTl84R0pwdkRyX2E5eVhJSXA5MDFCNlh2Uy01OXBJVkxNdzhFWGRvdTc1ZlVYVFFwd0sxMXhTRW04dU5JTkhpN2IyeVMwSW94a194VFA?oc=5",
-          "source": "The Economic Times"
+          "text": "엔비디아는 최근 7거래일 19% 급등하며 추세 상승 기대가 커졌지만, 마벨 루멘텀 인수 지연 등으로 관련주는 하락 변동성을 보였다.",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE03OHlUTXlWN290SjJQdGJpYmVJanQ1U0ZPdldsNGk1UHNNQVFjNVBsdzhMMkVZLURDUFBWeTA5TXpzaDFhaHpZLWhxT2QwWHBUM3MyMA?oc=5",
+          "source": "AI 매터스"
         },
         {
-          "text": "마이클 배리 등 투자자들이 엔비디아 대신 브로드컴으로 자금을 옮기며 AI 칩 경쟁 구도 변화가 거론된다.",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdl9FeWdOai15dFBIZ2FTTWFRd1ZZTV9CR3F3VngtV3NJbTcwY0cyN052RjFtVmNaMGx3VENmM1hhcG9UMWFmZmpOVUM0a3VNTkJyelRiaUVoeVdVa3VtOEZFcTRsN3pBd3licExsTmM4Mm5vOVVkNkFsSE5yN2x6ZktteW8?oc=5",
-          "source": "AOL.com"
+          "text": "트럼프 행정부의 반도체 수출 규제 법안 서명 방침이 전해지며 반도체주가 흔들렸고, 칩 규제 우려가 여전히 남아 있다.",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8zSFczcmRXVVp4Uk1NNFdXQlA2RF9NSXU2M1BEbUcxdXdVQ3RKUjAxVmg2eUp0VjdkcUltekQwNGJoejVwT1ZydHVCbEEtek1UenV1RXN3RnljVV9uTlBxYTVGcm55WDhZQktwUmRPMVIzQQ?oc=5",
+          "source": "톱스타뉴스"
         },
         {
-          "text": "스페이스X가 내년 엔비디아 칩 대규모 매입 전망으로 주가가 급등했다.",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE96Y3ZVUm9pMFFhNEhtNVE3WU1XUmVEa3gtV1M5WmFIWDJWQy10R3FiMEhjWjFUVGpzWjNLc0FWcklsb3A3NkdId2tidndZMm5GaWRZVg?oc=5",
-          "source": "bloomingbit"
+          "text": "데이터센터 수요가 공급을 앞지른다는 분석과 S&P의 엔비디아 신용 평가 하향 등 성장 둔화 우려가 공존한다.",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE42ak05bW9lVEFwM21FUlZPdDJtV2VIQUNHSHVGanFja2JZTHdoVVVZa0Fra05Jc1VrZ001bG1ZTS1DcjBsVVBWYjlhMWVYQk5EeGRmXzkyWWk?oc=5",
+          "source": "TOKENPOST"
+        },
+        {
+          "text": "브로드컴 CEO의 대규모 지분 처분 등 내부자 매도도 함께 나타났다.",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BM21EOWkxLWhGekgtZUMtYW9BRV9QeG4xcVpZVGtvejBadTJOUnFDQkExWkxnZVNPZjhlYUlQYVdyYkhoT05UMnNfWEZReXJSTkIyWDZfT0VEU3drRmZqY1ktNWQ1MDg?oc=5",
+          "source": "제민일보"
         }
       ],
-      "updatedAt": "2026-12-24T17:26:11.474Z"
+      "updatedAt": "2026-12-25T02:03:38.652Z"
     },
     "rareearth": {
       "tone": "mixed",
-      "headline": "미중 무역 휴전 연장에 희토류주 급락, 수출 규제 기대감 후퇴",
+      "headline": "미중 무역 휴전 연장에 희토류주 반등, 2027년 수출통제 변수는 잔존",
       "points": [
         {
-          "text": "미중 무역 휴전이 6개월 연장되면서 희토류 관련주가 수출 규제 랠리를 반납하고 하락했다.",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRnVnUFRPOHZYWC1ZaTZXcTMzQVlxMDNjbC10ODFWSkh0M2NuYnU0aTNhdkNZQkhPbkdtWnJaVDBvNktQQWRETzFxQ0k5aXBJSC1uZ1poMVFLWmNFaTlrRjl1NU92Zm1kN2UxNnQyRzZkUnNqVGpDUDFYMkN2SVdxTHZYamgxaVRPRTJadnRGcnE?oc=5",
+          "text": "미중 무역 휴전이 6개월 연장되며 희토류 공급 차질 우려가 완화되어 관련주가 상승 전환했다.",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9UOTQ3QWRNbTZlVkFfNk1uSnpnVW1NVFVJalBJTnFmQndkanlNem5ZelBCNnVpcU5MdUlURGJseTRQcWdMWV9Yb0FETDFjZUttMldHeGJ0OW5IVHpycTFJLUpERmpaenE2VXJobg?oc=5",
+          "source": "파이낸스투데이"
+        },
+        {
+          "text": "트럼프 대통령이 칩 수출 규제 법안 서명 의사를 밝히면서 희토류주가 반등했으며, USA Rare Earth는 6% 급등했다.",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcFlYalNIbVFXdjJ2N2NiX2NBM0Vkb3pPc0hlNFZ0LWtFeXZwaTN0dGZrUGExLWNlSnktTjZvN2dLUHY3Z21fOUMwcEhVa1NYTHA1dGFZaFZDNGx2bVctbDdHRHNud0RLcmcwLVgxUnZENFFCdjNWNUdxVUVsdW1PdUpQa05sS1EwWDhUakZSSXY?oc=5",
           "source": "Yahoo Finance"
         },
         {
-          "text": "의회와 트럼프 행정부의 대중 정책 충돌 가능성이 희토류 투자 심리를 압박하고 있다.",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTzh0T0VhOGRESG1IRW9BeVRLTjVtUEYzTEdhQTRwYXNtaFRrMXBwX1ZCaV9WWHJ0dkwwcmd3SW15ZW14SXFLbFlkRWFTVFBmOTdrSUxCTU1MOEN3d2lrTHJTV3Z6MFRWNG40RE4wVnN2SHlhcFlxakxuZGxDQldwdlVQRENHN2Y5UFU0NjQ4LVVGS1RqTWdWMm8xZHFQVHBxZ0VELWdGVnl2Zy1RaGc?oc=5",
-          "source": "Investor's Business Daily"
+          "text": "중국의 2027년 1월 희토류 수출 통제 예정으로 긴장이 이어지고 있다.",
+          "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9aMDZYY0REZUFGZTU1c2RKS0FySERuTDA4UWVSekZ5SDFGWUozSmsyUTVJcjZEWHNXc3U5a3B3U0Q?oc=5",
+          "source": "AI넷"
         },
         {
-          "text": "태국의 미얀마 희토류 광산 오염수 문제 등 공급 측면 이슈도 존재한다.",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZ1FBYXU4cXVMMGtQR1p5Rm9ha3pRTTlKTjd6NlFPbHdaRWxiMDZuaTFfWXFMRTR4M1pMQkFzc3ZBcVRPWlhySFRYbm1MVjB6cUlrckpwbE5jOWVBZkt6UzlkRXlleFpIejFBdGhUX0VaWTlfcXpQVlJuOWRkSkZFRkQxQ3BzOTl6aG5jQWFPM294cFFWY3M4NUVyMzU4UE9SYlJCNURlRVNoalJRREpabU42RTBINU0?oc=5",
-          "source": "Manufacturing.net"
+          "text": "미얀마 광산 지역의 무력 충돌과 중국 희토류 처벌 지침 등 공급망 리스크도 남아 있다.",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4yR2MybEZBRG53LU5Rak84SDFsbzNvNUwxdjhzc1Nsdm9VeUVLOUg0bUY4VlNvZlMxR0JLRFBVdjZKbW4wNmpJdUtWVXZZaFFVMjFpRG83d1ZaZEFFZWdQT3Zwb0tQNFZ5RWVIZGtGQ01Qd2c1MWFlV3F4eE5kQQ?oc=5",
+          "source": "Rare Earth Exchanges"
         }
       ],
-      "updatedAt": "2026-12-24T17:26:11.474Z"
+      "updatedAt": "2026-12-25T02:03:38.652Z"
     },
     "nuclear": {
       "tone": "positive",
-      "headline": "아마존 SMR 계약 확대로 소형원전과 원전 밸류체인 기대감 고조",
+      "headline": "아마존 SMR 계약 확대로 원전 상업화 기대감이 커지는 흐름",
       "points": [
         {
-          "text": "아마존이 비스트라와 20년 원전 전력 계약을 맺고 소형모듈원자로 12기 개발을 추진한다.",
+          "text": "아마존이 20년간 원전 전력을 공급받는 계약을 맺고 소형모듈원자로 12기 개발을 추진한다.",
           "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9iX3g1RUhCR09oSXFXcWFJYldodjVuX1IzZkdmZXJMbXJxa1ZaNHBKMlBSM1lsWGRuUkI0bVBlWGhMd1RSVldZQVhiX19ZNUh3WkVPNkRCdmo3WkFpSVBUTzd0VWFjQWJaRVU5eHVpS2vSAXRBVV95cUxPLUpCNTFNQW1WZVluODA3SEJkcUlTcDdrMnN2d2hWLXpvV1RQaTFVY2Q4Uk5vTXV1RzlDOTJmblhhbW1FN19NdWhBTnNJYkttci00ZzI5cUY3LTNiODQ3TVR2WlA3WEh5cEtRQ2V3MG1EQ09Zcw?oc=5",
           "source": "더페어"
         },
         {
-          "text": "엑스에너지도 아마존 SMR 프로젝트 확대로 상업화 기대가 커지고 있다.",
+          "text": "엑스에너지는 아마존 SMR 프로젝트 확대로 상업화 기대감이 고조되고 있다는 평가를 받았다.",
           "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ibXRUcG5ZSkp2X24temdNalFYRW5OOHJQUUNHLWNJcGtrdzU2YlVvQ0pVeHpZdWdFS3ZPMjMzZU9Gb3g0Q3JRcUYxSFl6elJqMjhiWE9MMXBhMmIyWk1BaklUNk5Bc1N3MEZPRi1wTkRzRHc1Snc?oc=5",
           "source": "인포스탁데일리"
         },
         {
-          "text": "SMR 투자 자금이 몰리는 반면 세액공제 일몰이 앞당겨져 정책 변수가 남아 있다.",
+          "text": "두산에너빌리티는 SMR 생산능력을 키우고 있지만 수주 속도는 더디다는 지적이 나온다.",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1PR3U5aHlWV0FGVDVTUEQ2TUFfX1NhZG1tWVRtVmtmSnB0a2d3cUtHOXdHYnl3Qk9McFlPZjhZOUFNenZQSWdVdGdyeG9rR1poR1FENDRXZ2RjRjREVTJnaDU0aG9DN0VPZ2NTczJzdUVFbHc?oc=5",
+          "source": "비즈니스포스트"
+        },
+        {
+          "text": "SMR 세액공제가 1년 먼저 종료될 예정이어서 투자 유인이 줄 수 있다.",
           "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBTQXdPZEZYUFdyNGZGSGoxcXBVSWJqZkJmcGFOZ0VrUGp3TTA1dVBEOVRTM0RQam9YcENPeHk2UlVWSHFuR2toaUkycFBIWktBTTBRbHhValhCV3l0TGtwNHhCS2cxdE51N1NJ?oc=5",
           "source": "뉴스저널리즘"
         }
       ],
-      "updatedAt": "2026-12-24T17:26:11.474Z"
+      "updatedAt": "2026-12-25T02:03:38.652Z"
     },
     "defense": {
       "tone": "positive",
-      "headline": "연말 방산 계약 집중, LIG D&A 대형 수주로 K방산 기대감 유지",
+      "headline": "연말 방산 수주가 집중되며 국내외 방산주에 우호적인 모멘텀",
       "points": [
         {
-          "text": "LIG D&A가 방사청과 이달 9000억원 규모 계약을 체결하며 추가 수주를 확보했다.",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBTNUpnRHlISlU3SWJmcTFEaWZoMkk3Y1k2WVBKTkctZ0Y2NU13ZFJnR3JWZm85TnFXR1lwOWhxOUxyV3N3YWtEbVB5N0hPZU9VaDE1ZFA5ODNzM1VtZEp6QQ?oc=5",
-          "source": "시큐리티팩트"
+          "text": "LIG D&A가 12월에만 1조1265억 원을 수주하며 연말 계약 효과가 뚜렷하다.",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1STThoRDBaZDZ0WkhXZkRfaHhzOTQtRTZyZ2ZCZEZ3d3ZMeUlaaHRRbVZfdkIwbG1vSTAyZHpFdVhHZWlXQjJNUHcxRDRhRjFTTHE4aHBJRzhrZFJPVU9YNFppVzZqYmlUZGpjSnNCc3RXZw?oc=5",
+          "source": "굿모닝충청"
         },
         {
-          "text": "LIG D&A가 하루 새 3267억원 규모 현궁 추가 양산 수주를 따냈다.",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BU2tTQll1aVFSRVZOa05wWFp3cGlmREVUWjlPZWdOdG1KUHFTbXd3YUpsaEhQT1czUkxGRHJzTkxRYWVGY1N0VGZ6ZDctbDlkOGc?oc=5",
-          "source": "한국정경신문"
+          "text": "한화오션·HD현대중공업·KAI·LIG 등이 말레이시아 시장 공략에 나서며 K방산 수출이 확대되고 있다.",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9mTGZyaGJlYzNRbElmcTRlYkVZaW5xNy14ZEEzb1ZfZkkwRVpIcEVjWUZSYnk3WDA1V1kxLVYzWlg2VEZ3bjlZOTk4ZGRIcXBYOVFYVXJucTNmeHN5aEE?oc=5",
+          "source": "더구루"
         },
         {
-          "text": "일부에서는 K방산 상승세가 둔화됐다는 분석도 나온다.",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBNa0FhY2dhR2xzdW15QlJKbkN0clVsVXpjMjM0d2czMGpkbEc1T20wUWtXdWhuTjMxRTk0aTBSc0ttOXNoRzcwaFVmclhrMTFSNlRnNlhmR3IzXy1UT0ZjcmxkeUVpLV9sbFh0aFFSLVpkeFHSAXdBVV95cUxONi1WYnljYzhUcll6N1BuUTlnNXFqVnFMNG1hR1BEcGpabThHVWhZNUlwWjY1YWQ5T0VLcmxsanNfNndXTXN0NGZQZlBWYVhkdl9wZ0RpQzgtS1oxYkxoanJNdkxRZXNBUG43aWlxOEZoM0lXVzhlWQ?oc=5",
-          "source": "핀포인트뉴스"
+          "text": "스페이스X가 16억 달러 규모 우주군 발사 계약을 따내는 등 국방 우주 수주도 이어지고 있다.",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9TdEJSMUd5WGtTOTRCWUdRbHhBX2NBOG9Tb1JYVTFCTldaOXRvUnFUaF9DQm83aWs4OW5vMml4cnlYSVJqWHQ3aFNxd3JNWGU4T3lrbWVvcDhselMzRWNEMDN0SVpOOWNsMk5WdkcybDNaZ0I4bVE?oc=5",
+          "source": "BigGo Finance"
+        },
+        {
+          "text": "미국 국방부의 계약업체 이익 규정 개편 검토는 방산 기업 수익성에 변수가 될 수 있다.",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOElaMlpyOEY1TWpTX0VfVm9EVS1zNVZRMlhZVUJQQlpXWWZXX2s5RW9aUFlLcHEyTzRFRXdzcTljc0VPR1BkTFZCWmh5b282WllIblhkS29UWXlyVFN4OHlBZnNmYWxlUE5YY2hqU2NPSS1sbHF4TDlzWmNoRTF5Y19VbTBtZWduLXROZzJhbG1OSk1vWjRVLXQtLUdGZk0?oc=5",
+          "source": "Newsmax"
         }
       ],
-      "updatedAt": "2026-12-24T17:26:11.474Z"
+      "updatedAt": "2026-12-25T02:03:38.652Z"
     },
     "battery": {
       "tone": "negative",
-      "headline": "전기차 캐즘 지속에 2차전지주 매도세, ESS 전환 기대는 차별화",
+      "headline": "전기차 둔화와 리튬 가격 부담 속 2차전지주는 매도세가 우세",
       "points": [
         {
-          "text": "기관과 외국인이 2차전지주를 매도하며 반도체 쪽으로 자금이 이동했다.",
+          "text": "기관과 외국인이 삼성전자·SK하이닉스를 사들이는 동안 2차전지주는 줄줄이 매도 대상이 됐다.",
           "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9IaldzTXpYQ2dRMlBCSEI4MjZJYVhIenZtUE4wejNfaVh2cEstc09UN0U0cjhSM2lmY1cxQkxSWVFGa1IxTnBiNGpkaUo2ZjZNOFlxdEphSk9SYlBEUWVELWgxMGxhSjAwNHhPc0RYaGZkTkHSAXdBVV95cUxPZ1Q2Zm1HdThHcWpqQkhTNVQyNXVSRUdpa3hlR1hJdmlOZkNlMWMtTmo1YWQ4bEg1Z0ZGS2NLcDNFN0FhcHBhbHdKMkhVaWUyN2VXd3kwU2lDSUQ4WnZnZ1ZxSlZUQnNDSXlYenNia0s1ckVtckoxTQ?oc=5",
           "source": "핀포인트뉴스"
         },
         {
-          "text": "전기차 둔화와 규제 이중고로 이차전지 반등이 힘겹다는 평가가 나온다.",
+          "text": "전기차 캐즘과 PFE 규제로 이차전지 업황이 어렵다는 진단이 나오며, ESS 전환만으로는 부족하다는 평가가 나온다.",
           "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBKNldxRVQ4Y0pPdU1VMEVhRV9ZX0QzX1VCb2JvaVNIb2daRXVxMmN4SHZsUFRxNzRSQkdaOE9ESFByQUNKQW1ub0ZrdkI3aWFsS1Bn?oc=5",
           "source": "수도시민경제"
         },
         {
-          "text": "배터리 3사가 AI 데이터센터용 ESS로 돌파구를 모색하고 있다.",
+          "text": "배터리 3사는 AI 데이터센터와 전력망용 ESS로 돌파구를 모색하고 있다.",
           "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4tQXh1cVJrcUR5NTVrRGY2bVZVX29XY28ybnhzYTJKSGNHLS0xYjNaTUt2cml2OTI3RUZzSl92bUdJcWZqUHpyQ21jT1ZqdEx4ckRyVkIwelNrTWVlUHc?oc=5",
           "source": "뉴스투데이"
+        },
+        {
+          "text": "중국 스마트폰 업체의 대용량 배터리 경쟁은 소재 수요에 일부 긍정적 신호로 해석된다.",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1pMXU4R2pIZDBXTzE3dkFXSzNZaGVxcHl3RGNHRUl3YVNQTnBSQ2Nid1J3V0s4OVBWMWxabzhiT09RejllXzMteTBGNnprcV9KMnpic3kwT0Z4T044N0szQmdvMEp2TnM2YzNtbnVPNHNBSWRfSmNjZmxn0gGOAUFVX3lxTE13VDN4MmhwREtaa0NTemRNTUFMLWx4UmwtQU1FdUVpTnR2NFF2OTNYb1JrbXlDbTQwZXNrdi1QTnY0ZktjMGRFYkpDWnJYVGVqOFRVVU9OU3ByeWVESWl5Z2pwM1hhalNFdUlXdWlrRHhXTzBFeEl3ZDRMZnhxT1RydUZ6YWRoazdaejNNMXc?oc=5",
+          "source": "Chosunbiz"
         }
       ],
-      "updatedAt": "2026-12-24T17:26:11.474Z"
+      "updatedAt": "2026-12-25T02:03:38.652Z"
     },
     "power": {
-      "tone": "mixed",
-      "headline": "AI 데이터센터發 전력 수요 급증, 전력망 병목은 투자 기회로 이어져",
+      "tone": "positive",
+      "headline": "AI 데이터센터발 전력 수요 급증으로 전력 인프라 투자 확대 전망",
       "points": [
         {
-          "text": "PJM 그리드 경매가 16GW 부족하며 데이터센터 전력 수요와 공급 불균형이 드러났다.",
+          "text": "미국 전력 수요 성장률이 AI 데이터센터 영향으로 3%로 올라서며 송배전 투자 물결이 예상된다.",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1UV3BhcDV1RzNkT3dhVkw5VjIwYk0tR0NycFVKU0NmWTVxWU54OGdMMmlQakE0TnV1czdyTkNoeUlfXy10LVZ3b1Y5MEdfYktscnBOSEFfbjlRYjA1cnlCeC1jbU1tWldUZEUwd2ZPTWUtZFRYRWc?oc=5",
+          "source": "BigGo Finance"
+        },
+        {
+          "text": "PJM 용량 경매가 목표 피크 수요에 못 미치며 2027년 신뢰성 위협 경고가 나왔고, 발전사에 가격 결정력이 생길 수 있다.",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNOEZSY29kcWNUWDIzSm5hdFBwSmNiR2JSRUg4TExRMlVIUFdQc3BDSWJvUGQzMDRSc05Rd1lHNWFya3VYZ3dVdlk2ZkRHLWNZZUoxMkNCenp4bjczRV9yR3BVSHlFb3VYSmtrQUxHQzZLU2lPZXhWcEszSjZtRE1vd29QeC1haHpkRFdqdkg5dGU4VXQ5d2R2VnhENm4zeTNqVUtPUHNqQVMyX2w1SU44ZHd1TndoSVZfeUM2cFpIWTg1OTJPSVNuWGtmdmNYWExxSWN5c29iYldUQUVBSllOcHE4TlB1dzFK?oc=5",
+          "source": "TIKR.com"
+        },
+        {
+          "text": "PJM 경매가 16GW 부족해 데이터센터 전력 차단 가능성이 제기됐다.",
           "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRFRWZmdRLVd5NEo4LW9ZZmRFQ3hWMGdfLXNSSGE3WjNjWjFlLTl1c25KYlJIRkZteVlFVm8xNzk1TjJiQ3k1d2tFQVliUUJzZ25CdzBDUjU0UThLYUNJbHJhQnVZMnF1dWI0N3FldWpBU0xjbTB6eWhxWWpfVnNwTVJnQ0NkRzB1TWpFNUthY0pZNlNScnFpUmZBdXI2MVZEOTBGQ2NOWjNtekdBeEdXYi1FY1NqM25Kc3lxVXlRYmdWUlp5N3J3RGdHMzdZbUgx?oc=5",
           "source": "Tech Times"
         },
         {
-          "text": "2027년까지 전력 병목이 지속될 것으로 보여 그리드 장비주가 주목받고 있다.",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSUVTU1JTWDFBUGtUaElMR3dnVFg3U1hXNF92UUlnNG1DclVXdjRTT3JuSlFXUWFaa1hGbzJMOGNUckhQMVJqbGdGOXVGYUF2emtuRXpNTUp1WkFmUWVveURDMHJxTnJua2ltZ1B5bDVtNUtHaThzeWpTcV90NWlFdzQ2Y3U?oc=5",
-          "source": "Yahoo! Finance Canada"
-        },
-        {
-          "text": "데이터센터가 전력망을 우회해 천연가스 발전을 활용하는 사례도 늘고 있다.",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTXo0bWNubkUzWURmMndQaGdVNXBIUnQ2UThzZ1JGNlVLQWFMcVd4Qm5Da011YmlXbWNvSjQ0bHNqZTJfdmN1S29xREhub3lQcVpadGthSVpZUXRiblBTSndURTNWcVVJX3ZYSEFFaklVUW5LbXpOcEp3TVNPR2J2M01XMHM0QUtIaGZEYkw2RnhoSVJjaF9ic2tmbEJRc3J5Z1lydVVmOA?oc=5",
-          "source": "The Business Journals"
+          "text": "인도의 피크 전력 수요도 데이터센터와 전기차 확산으로 2027년 300GW를 넘을 전망이다.",
+          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNSllfNFl1eS1ZY2RFZGluLWFQSWVja1I0aUw3RHY3MVNZOE5Ba0xNSE1OMERMRU12T19QWl9RcXVDT2hHYnNjd2FfdDZhMU1NQ1UwLUlJQTR3bWpwajFRMlM1MlNvT2tiSjUySktrbjJ2akhzeFFzWFh5VWEyWHR4amVqRjJwbnQweno3bjQ3ZTlHbFQzcUIzZU9jbGVpeGpheUJLeWYwd0FZenJQaFVsamhuYU9JSE9QWmlVQUpRektobno5cU9Ma0VtS21GWmlKM2RBeDJ3ZHRfWXlCc1ZOSjFLQU10bW4tUGthOGF6SzVoNmVkOGdpVl83dTFVZw?oc=5",
+          "source": "PropNewsTime"
         }
       ],
-      "updatedAt": "2026-12-24T17:26:11.474Z"
+      "updatedAt": "2026-12-25T02:03:38.652Z"
     },
     "consumer": {
       "tone": "mixed",
-      "headline": "12월 소비자 신뢰 하락 속 홀리데이 지출 증가, 리테일 가격 전략은 신중",
+      "headline": "연말 소비는 견조하지만 소비자 신뢰 하락과 관세 부담이 맞서",
       "points": [
         {
-          "text": "12월 미국 소비자 신뢰지수가 하락했지만 홀리데이 지출은 5% 늘었다.",
+          "text": "미국 연말 쇼핑 지출은 전년 대비 5% 늘어 물가 부담에도 소비가 버티고 있다.",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYXo0UkNEdk1GX0FoM3BSUVJQMDR0dm96RXA5c0xvZV9VN21KQnEzRFJ3T2JUaHlzOXNHbEN6M3Z2YTN4RVJDZWdHYlNPREpYdWJYamlhM2JQOHc0ZWRQcWlnNXdxSUhlVTdCTWFYa0dIQlV3bkxoNHBFbVkweVZQRDNJUFh0X2VxTmFWSHFHekE3ZUk?oc=5",
+          "source": "The American Bazaar"
+        },
+        {
+          "text": "12월 미국 소비자신뢰지수는 하락해 소비 심리에 경고등이 켜졌다.",
           "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaVF2TWt2NHpZcTlQZ3QySjBZT19aNDM2U3htTTUtMW5OdHl3bE5wY2lmdUpWa3pFU2M5RjZUU2xaTE1RSWlyNGgyay04MC16cjBxaUQ0VVBMamtORDBBOW5JY0lqT0x2aVcyak1WREdrZ2dFZTRQbFdwUmxfUmtTdTBZSHZJTk0tb3MtYTl4V05jMkNHbFNjd1d3?oc=5",
           "source": "Prescott eNews"
         },
         {
-          "text": "일부 리테일러는 홀리데이 가격 인상을 피하기 위해 비용을 절감하고 있다.",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcHZ0WUlWRk5LaVlxOV9DYkdKWm5KQjRyX3h0UnFwYXlSc1dkY3lfQktuUWpFeW9hYzIyblVqMDZkd0JNRVc1Q3RmcnRwV3lTNzNrX3hOSXA3RXJBc3F5Q3Biak5TU01pQ0tnU1VCY3ZLd2ljeURYOEg1MHJhZUlKZnFkUGJCbzlDMnV1RXJnVDdBalV4bkFVcm9lWEF2djBsbE9NQmdvTUtkSXI2OGJJYUQ5X25rcTAwMXJ3aGpR?oc=5",
-          "source": "WRAL"
-        },
-        {
-          "text": "타겟은 매장 개편 효과로 주가가 크게 올랐으나 관세 환급 효과의 지속성은 불확실하다.",
+          "text": "타겟은 매장 개선 효과로 연초 대비 64% 올랐지만 13억 달러 관세 환급 기대가 2027년 실적을 좌우할 수 있다.",
           "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNNmFQb3FWUHh4aWpxcUNlOXB4M1VRa3pKLTJxN3ZUT2QzS3NsRW1yU0d6VnFENTk4ZnVJamZDOGwyWnU1QXlqck45TnRxenpZNnpULVhMTnFMOFdweU1rMV9nSTc0aWh4Slh1TF9aQjJMSTZEaWp1aUtQTlZPLU1pbTFGc3FHOFRzeGtET3dyX0R3YkpEci1sTkxQdjZpVC1mX0pQSXlDQjZhMFFQYXVBaEZRZ3RLQ21fMS1mT1BoVG4tcm41MWdpM1BUM0FRQktSZ0RVbzlDUmpvcC1NNjFOVWIxMG5RYUU1?oc=5",
           "source": "TradingView"
+        },
+        {
+          "text": "일부 리테일러는 연말 가격 인상을 피하기 위해 비용을 줄이고 있다.",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcHZ0WUlWRk5LaVlxOV9DYkdKWm5KQjRyX3h0UnFwYXlSc1dkY3lfQktuUWpFeW9hYzIyblVqMDZkd0JNRVc1Q3RmcnRwV3lTNzNrX3hOSXA3RXJBc3F5Q3Biak5TU01pQ0tnU1VCY3ZLd2ljeURYOEg1MHJhZUlKZnFkUGJCbzlDMnV1RXJnVDdBalV4bkFVcm9lWEF2djBsbE9NQmdvTUtkSXI2OGJJYUQ5X25rcTAwMXJ3aGpR?oc=5",
+          "source": "WRAL"
         }
       ],
-      "updatedAt": "2026-12-24T17:26:11.474Z"
+      "updatedAt": "2026-12-25T02:03:38.652Z"
     },
     "hydrogen-placeholder-unused": {
       "tone": "neutral",
@@ -5589,6 +5648,12 @@
       "headline": "",
       "points": [],
       "updatedAt": "2026-12-24T14:33:31.999Z"
+    },
+    "semi": {
+      "tone": "neutral",
+      "headline": "",
+      "points": [],
+      "updatedAt": "2026-12-25T02:03:38.652Z"
     }
   }
 }
