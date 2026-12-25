@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T07:59:19.790Z",
+  "updatedAt": "2026-12-25T14:25:22.720Z",
   "overview": [
     {
       "symbol": "^GSPC",
@@ -832,10 +832,10 @@
       "region": "fx",
       "unit": "원",
       "name": "USD/KRW",
-      "price": 1338.01,
-      "changePct": 0.38,
-      "weekPct": -0.06,
-      "monthPct": -0.41,
+      "price": 1342.14,
+      "changePct": 0.69,
+      "weekPct": 0.25,
+      "monthPct": -0.1,
       "marketState": "REGULAR",
       "currency": "KRW",
       "spark": [
@@ -957,30 +957,30 @@
         },
         {
           "d": "2026-12-25",
-          "c": 1338.01
+          "c": 1342.14
         }
       ],
       "tech": {
-        "ma20": 1328.84,
-        "ma50": 1333.54,
-        "ma200": 1422.71,
-        "vsMa20": 0.69,
-        "vsMa50": 0.34,
-        "vsMa200": -5.95,
-        "rsi": 52.97,
+        "ma20": 1329.04,
+        "ma50": 1333.62,
+        "ma200": 1422.73,
+        "vsMa20": 0.99,
+        "vsMa50": 0.64,
+        "vsMa200": -5.66,
+        "rsi": 55.29,
         "macd": {
-          "line": 1.09,
-          "signal": -0.51,
-          "hist": 1.59
+          "line": 1.42,
+          "signal": -0.44,
+          "hist": 1.86
         },
         "high52": 1554.48,
         "low52": 1311.71,
-        "pos52": 11,
-        "offHigh": -13.93,
+        "pos52": 13,
+        "offHigh": -13.66,
         "volRatio": null,
-        "atr": 13.06,
-        "atrPct": 0.98,
-        "moveVsAtr": 0.39,
+        "atr": 13.34,
+        "atrPct": 0.99,
+        "moveVsAtr": 0.7,
         "upDownVol": null,
         "score": 0,
         "trend": "side",
@@ -1156,10 +1156,10 @@
       "region": "us",
       "name": "CBOE Volatility Index",
       "price": 14.82,
-      "changePct": -5.48,
+      "changePct": 0,
       "weekPct": -27.28,
       "monthPct": -44.7,
-      "marketState": "PREPRE",
+      "marketState": "REGULAR",
       "currency": "USD",
       "spark": [
         {
@@ -1303,7 +1303,7 @@
         "volRatio": null,
         "atr": 3.38,
         "atrPct": 22.83,
-        "moveVsAtr": 0.24,
+        "moveVsAtr": 0,
         "upDownVol": null,
         "score": -4,
         "trend": "strong-down",

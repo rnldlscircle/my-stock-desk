@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T08:00:50.973Z",
+  "updatedAt": "2026-12-25T14:26:54.054Z",
   "events": [
     {
       "id": "2024-08-07-INTC-dividend-43",
@@ -725,7 +725,7 @@
       "source": "Yahoo"
     },
     {
-      "id": "2026-12-10-m-macro-82",
+      "id": "2026-12-10-m-macro-83",
       "typeName": "매크로",
       "date": "2026-12-10",
       "time": "04:00",
@@ -829,6 +829,18 @@
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1jbUVRMUJSS0JsUFBrQ2VmYzBFZWQwM0VldmU0c1dWR0MzLVNVSTJGa1ZsTkUxS2xNdHFmQUItTnBLREhVd3Z4VllUTlR6eXBUQTNOejNR?oc=5",
       "source": "뉴스 추출",
       "addedAt": "2026-12-25T08:00:50.972Z"
+    },
+    {
+      "id": "2027-01-06-NVDA-event-82",
+      "typeName": "기업 행사",
+      "date": "2027-01-06",
+      "ticker": "NVDA",
+      "type": "event",
+      "title": "NVIDIA CES 2027 RTX 60 공개",
+      "detail": "기사: 엔비디아 RTX 60, CES 2027 공개·2027년 2월 출시 가능성…PANews 보도",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9OUWt6dWpmaXVqUElsWWlCenFkQ0VVdWNleFE5WEpEalMxWGxQZERtSFZQaXk2ZVJsc3lmZXlqRVRjU0NrakpweDBZeTNxRXdTVm9j0gFYQVVfeXFMTjlYRGw4NFNLOWg5T2d4aTFrTWk5cWxKam5sM0JORndlUU9JTjBINGV6d1Y1YjV6aFNwcEdUZzJxaHBMWjFobTQxZXVfMGpfR2YyMFp0MHZnTg?oc=5",
+      "source": "뉴스 추출",
+      "addedAt": "2026-12-25T14:26:54.053Z"
     },
     {
       "id": "2027-01-12-INTC-other-77",
