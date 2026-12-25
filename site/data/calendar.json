@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T02:03:39.284Z",
+  "updatedAt": "2026-12-25T08:00:50.973Z",
   "events": [
     {
       "id": "2024-08-07-INTC-dividend-43",
@@ -725,7 +725,7 @@
       "source": "Yahoo"
     },
     {
-      "id": "2026-12-10-m-macro-80",
+      "id": "2026-12-10-m-macro-82",
       "typeName": "매크로",
       "date": "2026-12-10",
       "time": "04:00",
@@ -819,6 +819,18 @@
       "addedAt": "2026-12-09T07:20:04.000Z"
     },
     {
+      "id": "2027-01-06-005930.KS-event-81",
+      "typeName": "기업 행사",
+      "date": "2027-01-06",
+      "ticker": "005930.KS",
+      "type": "event",
+      "title": "삼전 CES 휴머노이드 시연",
+      "detail": "기사: [단독] 삼성이 만든 휴머노이드, CES서 K팝 아이돌과 손발 맞춘다",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1jbUVRMUJSS0JsUFBrQ2VmYzBFZWQwM0VldmU0c1dWR0MzLVNVSTJGa1ZsTkUxS2xNdHFmQUItTnBLREhVd3Z4VllUTlR6eXBUQTNOejNR?oc=5",
+      "source": "뉴스 추출",
+      "addedAt": "2026-12-25T08:00:50.972Z"
+    },
+    {
       "id": "2027-01-12-INTC-other-77",
       "typeName": "기타",
       "date": "2027-01-12",
@@ -901,6 +913,18 @@
       "detail": "날짜 추정(회사 미확정) · EPS 예상 $0.25 ($0.21~$0.27) · 매출 예상 $15.62B",
       "estimate": true,
       "source": "Yahoo"
+    },
+    {
+      "id": "2027-02-01-006400.KS-other-80",
+      "typeName": "기타",
+      "date": "2027-02-01",
+      "ticker": "006400.KS",
+      "type": "other",
+      "title": "삼성SDI EUV 블랭크마스크 재평가",
+      "detail": "기사: 삼성 EUV 블랭크마스크 국산화 눈앞…내년 2월 재평가",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5DRFEtN3JGd05kSmtfdFh5SktLNlRibmhPclp4U0M0R2dVaExPdFJ0dlZGMkxKcU93bWdUVzA5TGlCMjNTVHJabUlfUkJXeGdiMGFybXJsTFplc3BGTUhsZ1U2WEo3QQ?oc=5",
+      "source": "뉴스 추출",
+      "addedAt": "2026-12-25T08:00:50.972Z"
     },
     {
       "id": "2027-02-02-PLTR-earnings-0",
