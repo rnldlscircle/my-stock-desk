@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T17:25:05.385Z",
+  "updatedAt": "2026-12-28T21:04:57.924Z",
   "events": [
     {
       "id": "2024-08-07-INTC-dividend-43",
@@ -725,7 +725,7 @@
       "source": "Yahoo"
     },
     {
-      "id": "2026-12-10-m-macro-85",
+      "id": "2026-12-10-m-macro-87",
       "typeName": "매크로",
       "date": "2026-12-10",
       "time": "04:00",
@@ -805,6 +805,30 @@
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYld2TjRxTURCeHAwa2RZVFZEUVlZWjhJS2k4X25UTVViLUhPS2hDT1duWkR4ckxfMU85VEFNTWVNV0c0SHI2dHg4alVNX1pDQ04wZXRlUFpVTmZZbElvLV9jZzNPUlpja0d2ZzZpdXNUaVR1eFlTb1FBRUNBYUhhVnFFOGVPai1jcEh1cUVleHk?oc=5",
       "source": "뉴스 추출",
       "addedAt": "2026-12-23T17:32:04.335Z"
+    },
+    {
+      "id": "2026-12-31-000660.KS-event-86",
+      "typeName": "기업 행사",
+      "date": "2026-12-31",
+      "ticker": "000660.KS",
+      "type": "event",
+      "title": "SK하이닉스 미국 장비 반입 허가 만료",
+      "detail": "기사: [경제 PICK] 삼성전자·SK하이닉스에 남은 또 다른 시한…31일 끝나는 美 장비 반입 허가",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0wMVRBaWxSVkJ4eVZpNm0xd0xQb0JjeG5FdTgzbkpfX2kyN1d5eVl2Qk9ZQWZmQmpta1psakwzam5iS3dNNG11d2xZcnRlWlMwblJPckhiNjJ0RzhOZkhvWGFaYm1RcGZ6ZDhkYkF3?oc=5",
+      "source": "뉴스 추출",
+      "addedAt": "2026-12-28T21:04:57.923Z"
+    },
+    {
+      "id": "2027-01-01-NVDA-other-85",
+      "typeName": "기타",
+      "date": "2027-01-01",
+      "ticker": "NVDA",
+      "type": "other",
+      "title": "NVIDIA 엔비디아 주목 일정",
+      "detail": "기사: Dear Nvidia Stock Fans, Mark Your Calendars for January 1",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORDduUTBQdnhKV1l4Q0NZdDZ5QWZhVWRoX0NseTMzYkR2RkNRRXo1VHIzai1JSGtxb21JeURYckl6d2NtZy14SUxzVExDTVNqMFNRaGF5VDU2WXFvZEJxMDU4Wnh4U1N6TE1GNXhReWh2WVRwRlctRGgyOUVLbUVxaDZyRTBhTDlxZGZ3VUFkX1ViSlBqNTk3a2toazM3eWhMRHc?oc=5",
+      "source": "뉴스 추출",
+      "addedAt": "2026-12-28T21:04:57.923Z"
     },
     {
       "id": "2027-01-06-000660.KS-event-72",
