@@ -1,22 +1,18 @@
 {
-  "updatedAt": "2026-12-28T08:44:09.974Z",
+  "updatedAt": "2026-12-28T17:23:32.802Z",
   "overview": [
     {
       "symbol": "^GSPC",
       "label": "S&P 500",
       "region": "us",
       "name": "S&P 500",
-      "price": 7430.93,
-      "changePct": 0.71,
-      "weekPct": 3.26,
-      "monthPct": 3.45,
-      "marketState": "PREPRE",
+      "price": 7408.05,
+      "changePct": -0.31,
+      "weekPct": 1.46,
+      "monthPct": 1.52,
+      "marketState": "REGULAR",
       "currency": "USD",
       "spark": [
-        {
-          "d": "2026-11-12",
-          "c": 7592.3999
-        },
         {
           "d": "2026-11-13",
           "c": 7561.6699
@@ -132,36 +128,40 @@
         {
           "d": "2026-12-24",
           "c": 7430.9302
+        },
+        {
+          "d": "2026-12-28",
+          "c": 7408.0498
         }
       ],
       "tech": {
-        "ma20": 7241.39,
-        "ma50": 7405.69,
-        "ma200": 7391.33,
-        "vsMa20": 2.62,
-        "vsMa50": 0.34,
-        "vsMa200": 0.54,
-        "rsi": 57.07,
+        "ma20": 7246.92,
+        "ma50": 7398.97,
+        "ma200": 7395.01,
+        "vsMa20": 2.22,
+        "vsMa50": 0.12,
+        "vsMa200": 0.18,
+        "rsi": 55.83,
         "macd": {
-          "line": -17.3,
-          "signal": -64.39,
-          "hist": 47.09
+          "line": -4.56,
+          "signal": -52.43,
+          "hist": 47.86
         },
         "high52": 7818.93,
         "low52": 6343.72,
-        "pos52": 74,
-        "offHigh": -4.96,
-        "volRatio": 0.37,
-        "atr": 118.18,
-        "atrPct": 1.59,
-        "moveVsAtr": 0.45,
-        "upDownVol": 1.89,
+        "pos52": 72,
+        "offHigh": -5.25,
+        "volRatio": 0.13,
+        "atr": 113.44,
+        "atrPct": 1.53,
+        "moveVsAtr": 0.2,
+        "upDownVol": 1.78,
         "score": 4,
         "trend": "strong-up",
         "signals": [
           {
             "type": "pos",
-            "text": "200일선 회복 (오늘)"
+            "text": "200일선 회복 (1거래일 전)"
           }
         ],
         "freshCross": null
@@ -172,17 +172,13 @@
       "label": "나스닥",
       "region": "us",
       "name": "NASDAQ Composite",
-      "price": 25187.15,
-      "changePct": 0.63,
-      "weekPct": 3.14,
-      "monthPct": 6.79,
-      "marketState": "PREPRE",
+      "price": 25024.559,
+      "changePct": -0.65,
+      "weekPct": 0.55,
+      "monthPct": 3.71,
+      "marketState": "REGULAR",
       "currency": "USD",
       "spark": [
-        {
-          "d": "2026-11-12",
-          "c": 25366.0898
-        },
         {
           "d": "2026-11-13",
           "c": 25136.2695
@@ -298,36 +294,40 @@
         {
           "d": "2026-12-24",
           "c": 25187.1504
+        },
+        {
+          "d": "2026-12-28",
+          "c": 25024.5586
         }
       ],
       "tech": {
-        "ma20": 24252.34,
-        "ma50": 24857.4,
-        "ma200": 25319.78,
-        "vsMa20": 3.85,
-        "vsMa50": 1.33,
-        "vsMa200": -0.52,
-        "rsi": 57.72,
+        "ma20": 24297.09,
+        "ma50": 24823.63,
+        "ma200": 25333.35,
+        "vsMa20": 2.99,
+        "vsMa50": 0.81,
+        "vsMa200": -1.22,
+        "rsi": 55.77,
         "macd": {
-          "line": 36.08,
-          "signal": -186.59,
-          "hist": 222.67
+          "line": 75.71,
+          "signal": -134.13,
+          "hist": 209.83
         },
         "high52": 27599.79,
         "low52": 20794.64,
-        "pos52": 65,
-        "offHigh": -8.74,
-        "volRatio": 0.67,
-        "atr": 536.94,
-        "atrPct": 2.13,
-        "moveVsAtr": 0.3,
-        "upDownVol": 1.98,
+        "pos52": 62,
+        "offHigh": -9.33,
+        "volRatio": 0.45,
+        "atr": 520.57,
+        "atrPct": 2.08,
+        "moveVsAtr": 0.31,
+        "upDownVol": 1.77,
         "score": 0,
         "trend": "side",
         "signals": [
           {
             "type": "neg",
-            "text": "데드크로스 50·200일선 (7거래일 전)"
+            "text": "데드크로스 50·200일선 (8거래일 전)"
           }
         ],
         "freshCross": null
@@ -338,17 +338,13 @@
       "label": "필라델피아 반도체",
       "region": "us",
       "name": "PHLX Semiconductor",
-      "price": 9743.253,
-      "changePct": -0.9,
-      "weekPct": -4.29,
-      "monthPct": 11.04,
-      "marketState": "PREPRE",
+      "price": 9679.863,
+      "changePct": -0.65,
+      "weekPct": -5.05,
+      "monthPct": 5.37,
+      "marketState": "REGULAR",
       "currency": "USD",
       "spark": [
-        {
-          "d": "2026-11-12",
-          "c": 10506.6699
-        },
         {
           "d": "2026-11-13",
           "c": 10146.3203
@@ -464,36 +460,40 @@
         {
           "d": "2026-12-24",
           "c": 9743.25
+        },
+        {
+          "d": "2026-12-28",
+          "c": 9679.8633
         }
       ],
       "tech": {
-        "ma20": 9472.51,
-        "ma50": 9980.42,
-        "ma200": 11076.1,
-        "vsMa20": 2.86,
-        "vsMa50": -2.38,
-        "vsMa200": -12.03,
-        "rsi": 50.84,
+        "ma20": 9497.17,
+        "ma50": 9942.39,
+        "ma200": 11086.28,
+        "vsMa20": 1.92,
+        "vsMa50": -2.64,
+        "vsMa200": -12.69,
+        "rsi": 50.08,
         "macd": {
-          "line": -21.39,
-          "signal": -147.76,
-          "hist": 126.37
+          "line": -16.55,
+          "signal": -121.52,
+          "hist": 104.96
         },
         "high52": 14634.72,
         "low52": 7083.13,
-        "pos52": 35,
-        "offHigh": -33.42,
+        "pos52": 34,
+        "offHigh": -33.86,
         "volRatio": null,
-        "atr": 494.21,
-        "atrPct": 5.07,
-        "moveVsAtr": 0.18,
+        "atr": 471.17,
+        "atrPct": 4.87,
+        "moveVsAtr": 0.13,
         "upDownVol": null,
         "score": -2,
         "trend": "down",
         "signals": [
           {
             "type": "neg",
-            "text": "데드크로스 50·200일선 (15거래일 전)"
+            "text": "데드크로스 50·200일선 (16거래일 전)"
           }
         ],
         "freshCross": null
@@ -506,11 +506,15 @@
       "name": "KOSPI Composite Index",
       "price": 5139.09,
       "changePct": -2.05,
-      "weekPct": -0.22,
-      "monthPct": 4.54,
-      "marketState": "POST",
+      "weekPct": -0.28,
+      "monthPct": 9.08,
+      "marketState": "PREPRE",
       "currency": "KRW",
       "spark": [
+        {
+          "d": "2026-11-13",
+          "c": 5290.5298
+        },
         {
           "d": "2026-11-16",
           "c": 5100.5
@@ -626,34 +630,30 @@
         {
           "d": "2026-12-24",
           "c": 5246.4302
-        },
-        {
-          "d": "2026-12-28",
-          "c": 5139.0898
         }
       ],
       "tech": {
-        "ma20": 5220.04,
-        "ma50": 5288.3,
-        "ma200": 6479.42,
-        "vsMa20": -1.55,
-        "vsMa50": -2.82,
-        "vsMa200": -20.69,
-        "rsi": 47.22,
+        "ma20": 5203.51,
+        "ma50": 5296.73,
+        "ma200": 6481.11,
+        "vsMa20": -1.24,
+        "vsMa50": -2.98,
+        "vsMa200": -20.71,
+        "rsi": 47.38,
         "macd": {
-          "line": -33.28,
-          "signal": -53.79,
+          "line": -40.12,
+          "signal": -60.63,
           "hist": 20.51
         },
         "high52": 9114.55,
         "low52": 3994.51,
         "pos52": 22,
         "offHigh": -43.62,
-        "volRatio": 0.78,
-        "atr": 189.39,
-        "atrPct": 3.69,
-        "moveVsAtr": 0.56,
-        "upDownVol": 1.65,
+        "volRatio": 0.74,
+        "atr": 194.66,
+        "atrPct": 3.79,
+        "moveVsAtr": 0.54,
+        "upDownVol": 1.67,
         "score": -4,
         "trend": "strong-down",
         "signals": [],
@@ -667,11 +667,15 @@
       "name": "Kosdaq Composite Index",
       "price": 737.7,
       "changePct": 0.06,
-      "weekPct": -1.23,
-      "monthPct": 4.05,
-      "marketState": "POST",
+      "weekPct": -0.77,
+      "monthPct": 12.5,
+      "marketState": "PREPRE",
       "currency": "KRW",
       "spark": [
+        {
+          "d": "2026-11-13",
+          "c": 699.66
+        },
         {
           "d": "2026-11-16",
           "c": 665.65
@@ -787,40 +791,36 @@
         {
           "d": "2026-12-24",
           "c": 737.23
-        },
-        {
-          "d": "2026-12-28",
-          "c": 737.7
         }
       ],
       "tech": {
-        "ma20": 734.38,
-        "ma50": 716.34,
-        "ma200": 900.13,
-        "vsMa20": 0.45,
-        "vsMa50": 2.98,
-        "vsMa200": -18.05,
-        "rsi": 52.7,
+        "ma20": 732.97,
+        "ma50": 717.49,
+        "ma200": 902.22,
+        "vsMa20": 0.65,
+        "vsMa50": 2.82,
+        "vsMa200": -18.23,
+        "rsi": 52.71,
         "macd": {
-          "line": 8.22,
-          "signal": 6.88,
-          "hist": 1.34
+          "line": 8.8,
+          "signal": 6.55,
+          "hist": 2.25
         },
         "high52": 1226.18,
         "low52": 635.45,
         "pos52": 17,
         "offHigh": -39.84,
-        "volRatio": 0.75,
-        "atr": 24.07,
-        "atrPct": 3.26,
+        "volRatio": 0.92,
+        "atr": 24.39,
+        "atrPct": 3.31,
         "moveVsAtr": 0.02,
-        "upDownVol": 1.19,
+        "upDownVol": 1.21,
         "score": 2,
         "trend": "up",
         "signals": [
           {
             "type": "pos",
-            "text": "20일선이 50일선 상향 돌파 (3거래일 전)"
+            "text": "20일선이 50일선 상향 돌파 (2거래일 전)"
           }
         ],
         "freshCross": null
@@ -832,10 +832,10 @@
       "region": "fx",
       "unit": "원",
       "name": "USD/KRW",
-      "price": 1339.19,
-      "changePct": 0.48,
-      "weekPct": 0.03,
-      "monthPct": -0.32,
+      "price": 1337.87,
+      "changePct": 0.38,
+      "weekPct": -0.07,
+      "monthPct": -0.42,
       "marketState": "REGULAR",
       "currency": "KRW",
       "spark": [
@@ -957,30 +957,30 @@
         },
         {
           "d": "2026-12-28",
-          "c": 1339.84
+          "c": 1337.87
         }
       ],
       "tech": {
-        "ma20": 1328.9,
-        "ma50": 1333.57,
-        "ma200": 1422.72,
-        "vsMa20": 0.77,
-        "vsMa50": 0.42,
-        "vsMa200": -5.87,
-        "rsi": 53.66,
+        "ma20": 1328.83,
+        "ma50": 1333.54,
+        "ma200": 1422.71,
+        "vsMa20": 0.68,
+        "vsMa50": 0.32,
+        "vsMa200": -5.96,
+        "rsi": 52.89,
         "macd": {
-          "line": 1.18,
-          "signal": -0.49,
-          "hist": 1.67
+          "line": 1.08,
+          "signal": -0.51,
+          "hist": 1.58
         },
         "high52": 1554.48,
         "low52": 1311.71,
         "pos52": 11,
-        "offHigh": -13.85,
+        "offHigh": -13.93,
         "volRatio": null,
-        "atr": 13.22,
+        "atr": 13.28,
         "atrPct": 0.99,
-        "moveVsAtr": 0.48,
+        "moveVsAtr": 0.38,
         "upDownVol": null,
         "score": 0,
         "trend": "side",
@@ -996,15 +996,11 @@
       "name": "10-Year Bond",
       "price": 5.028,
       "changePct": 0,
-      "weekPct": 1.15,
-      "monthPct": 3.71,
-      "marketState": "PREPRE",
+      "weekPct": 0.98,
+      "monthPct": 1.86,
+      "marketState": "REGULAR",
       "currency": "USD",
       "spark": [
-        {
-          "d": "2026-11-12",
-          "c": 5.103
-        },
         {
           "d": "2026-11-13",
           "c": 5.154
@@ -1120,18 +1116,22 @@
         {
           "d": "2026-12-24",
           "c": 5.028
+        },
+        {
+          "d": "2026-12-28",
+          "c": 5.028
         }
       ],
       "tech": {
-        "ma20": 4.97,
+        "ma20": 4.98,
         "ma50": 4.99,
-        "ma200": 4.7,
-        "vsMa20": 1.1,
-        "vsMa50": 0.8,
-        "vsMa200": 6.92,
+        "ma200": 4.71,
+        "vsMa20": 1.01,
+        "vsMa50": 0.83,
+        "vsMa200": 6.83,
         "rsi": 55.83,
         "macd": {
-          "line": 0,
+          "line": 0.01,
           "signal": -0.01,
           "hist": 0.01
         },
@@ -1141,7 +1141,7 @@
         "offHigh": -5.33,
         "volRatio": null,
         "atr": 0.06,
-        "atrPct": 1.2,
+        "atrPct": 1.15,
         "moveVsAtr": 0,
         "upDownVol": null,
         "score": 4,
@@ -1155,10 +1155,10 @@
       "label": "VIX 공포지수",
       "region": "us",
       "name": "CBOE Volatility Index",
-      "price": 17.13,
-      "changePct": 15.59,
-      "weekPct": -1.5,
-      "monthPct": -28.06,
+      "price": 16.02,
+      "changePct": 8.1,
+      "weekPct": -7.88,
+      "monthPct": -32.72,
       "marketState": "REGULAR",
       "currency": "USD",
       "spark": [
@@ -1280,30 +1280,30 @@
         },
         {
           "d": "2026-12-28",
-          "c": 17.13
+          "c": 16.02
         }
       ],
       "tech": {
-        "ma20": 20.43,
-        "ma50": 21.31,
+        "ma20": 20.37,
+        "ma50": 21.28,
         "ma200": 18.62,
-        "vsMa20": -16.14,
-        "vsMa50": -19.6,
-        "vsMa200": -8.02,
-        "rsi": 43.57,
+        "vsMa20": -21.36,
+        "vsMa50": -24.73,
+        "vsMa200": -13.96,
+        "rsi": 41.23,
         "macd": {
-          "line": -1.56,
-          "signal": -0.71,
-          "hist": -0.85
+          "line": -1.65,
+          "signal": -0.73,
+          "hist": -0.92
         },
         "high52": 35.89,
         "low52": 14.21,
-        "pos52": 13,
-        "offHigh": -52.27,
+        "pos52": 8,
+        "offHigh": -55.36,
         "volRatio": null,
-        "atr": 3.31,
-        "atrPct": 19.32,
-        "moveVsAtr": 0.81,
+        "atr": 3.32,
+        "atrPct": 20.71,
+        "moveVsAtr": 0.39,
         "upDownVol": null,
         "score": -4,
         "trend": "strong-down",
@@ -1322,10 +1322,10 @@
       "region": "cmd",
       "unit": "$",
       "name": "Crude Oil Feb 27",
-      "price": 81,
-      "changePct": 0.09,
-      "weekPct": -0.31,
-      "monthPct": -2.5,
+      "price": 79.47,
+      "changePct": -1.8,
+      "weekPct": -2.19,
+      "monthPct": -4.35,
       "marketState": "REGULAR",
       "currency": "USD",
       "spark": [
@@ -1447,31 +1447,31 @@
         },
         {
           "d": "2026-12-28",
-          "c": 81
+          "c": 79.47
         }
       ],
       "tech": {
-        "ma20": 81.63,
-        "ma50": 87.99,
-        "ma200": 89.47,
-        "vsMa20": -0.77,
-        "vsMa50": -7.95,
-        "vsMa200": -9.47,
-        "rsi": 45.33,
+        "ma20": 81.55,
+        "ma50": 87.96,
+        "ma200": 89.46,
+        "vsMa20": -2.55,
+        "vsMa50": -9.66,
+        "vsMa200": -11.17,
+        "rsi": 42.32,
         "macd": {
-          "line": -1.49,
-          "signal": -2.03,
-          "hist": 0.54
+          "line": -1.61,
+          "signal": -2.05,
+          "hist": 0.44
         },
         "high52": 112.95,
         "low52": 55.99,
-        "pos52": 44,
-        "offHigh": -28.29,
-        "volRatio": 0.16,
-        "atr": 3.04,
-        "atrPct": 3.75,
-        "moveVsAtr": 0.02,
-        "upDownVol": 0.71,
+        "pos52": 41,
+        "offHigh": -29.64,
+        "volRatio": 0.49,
+        "atr": 3.08,
+        "atrPct": 3.88,
+        "moveVsAtr": 0.46,
+        "upDownVol": 0.66,
         "score": -4,
         "trend": "strong-down",
         "signals": [
@@ -1489,10 +1489,10 @@
       "region": "cmd",
       "unit": "$",
       "name": "Gold Feb 27",
-      "price": 3611.8,
-      "changePct": -0.96,
-      "weekPct": -1.8,
-      "monthPct": -0.76,
+      "price": 3604.6,
+      "changePct": -1.15,
+      "weekPct": -1.99,
+      "monthPct": -0.96,
       "marketState": "REGULAR",
       "currency": "USD",
       "spark": [
@@ -1614,34 +1614,38 @@
         },
         {
           "d": "2026-12-28",
-          "c": 3611.8
+          "c": 3604.6001
         }
       ],
       "tech": {
-        "ma20": 3699.99,
-        "ma50": 3838.67,
-        "ma200": 4273.1,
-        "vsMa20": -2.38,
-        "vsMa50": -5.91,
-        "vsMa200": -15.48,
-        "rsi": 40.59,
+        "ma20": 3699.63,
+        "ma50": 3838.53,
+        "ma200": 4273.06,
+        "vsMa20": -2.57,
+        "vsMa50": -6.09,
+        "vsMa200": -15.64,
+        "rsi": 40.14,
         "macd": {
-          "line": -56.23,
-          "signal": -56.69,
-          "hist": 0.46
+          "line": -56.81,
+          "signal": -56.81,
+          "hist": 0
         },
         "high52": 5318.4,
         "low52": 3515.4,
         "pos52": 5,
-        "offHigh": -32.09,
-        "volRatio": 0.25,
-        "atr": 94.57,
-        "atrPct": 2.62,
-        "moveVsAtr": 0.37,
-        "upDownVol": 1.5,
-        "score": -4,
+        "offHigh": -32.22,
+        "volRatio": 0.5,
+        "atr": 94.82,
+        "atrPct": 2.63,
+        "moveVsAtr": 0.44,
+        "upDownVol": 1.45,
+        "score": -6,
         "trend": "strong-down",
         "signals": [
+          {
+            "type": "neg",
+            "text": "MACD 시그널 하향 돌파 (오늘)"
+          },
           {
             "type": "neg",
             "text": "52주 신저가 부근"
@@ -1656,17 +1660,13 @@
       "symbol": "XLK",
       "label": "기술",
       "name": "State Street Technology Select ",
-      "price": 167.56,
-      "changePct": 0.45,
-      "weekPct": 1.26,
-      "monthPct": 7.56,
-      "marketState": "PREPRE",
+      "price": 166.345,
+      "changePct": -0.73,
+      "weekPct": -1.14,
+      "monthPct": 3.87,
+      "marketState": "REGULAR",
       "currency": "USD",
       "spark": [
-        {
-          "d": "2026-11-12",
-          "c": 173.77
-        },
         {
           "d": "2026-11-13",
           "c": 170.28
@@ -1782,36 +1782,40 @@
         {
           "d": "2026-12-24",
           "c": 167.56
+        },
+        {
+          "d": "2026-12-28",
+          "c": 166.345
         }
       ],
       "tech": {
-        "ma20": 161.53,
-        "ma50": 169.06,
-        "ma200": 173.7,
-        "vsMa20": 3.73,
-        "vsMa50": -0.89,
-        "vsMa200": -3.53,
-        "rsi": 53.94,
+        "ma20": 161.84,
+        "ma50": 168.61,
+        "ma200": 173.84,
+        "vsMa20": 2.78,
+        "vsMa50": -1.34,
+        "vsMa200": -4.31,
+        "rsi": 52.47,
         "macd": {
-          "line": -0.47,
-          "signal": -2.33,
-          "hist": 1.86
+          "line": -0.21,
+          "signal": -1.9,
+          "hist": 1.7
         },
         "high52": 202,
         "low52": 127.5,
-        "pos52": 54,
-        "offHigh": -17.05,
-        "volRatio": 0.29,
-        "atr": 5.07,
-        "atrPct": 3.02,
-        "moveVsAtr": 0.15,
-        "upDownVol": 1.59,
+        "pos52": 52,
+        "offHigh": -17.65,
+        "volRatio": 0.23,
+        "atr": 4.87,
+        "atrPct": 2.93,
+        "moveVsAtr": 0.25,
+        "upDownVol": 1.47,
         "score": -2,
         "trend": "down",
         "signals": [
           {
             "type": "neg",
-            "text": "데드크로스 50·200일선 (6거래일 전)"
+            "text": "데드크로스 50·200일선 (7거래일 전)"
           }
         ],
         "freshCross": null
@@ -1821,17 +1825,13 @@
       "symbol": "XLC",
       "label": "커뮤니케이션",
       "name": "State Street Communication Serv",
-      "price": 118.03,
-      "changePct": 1.21,
-      "weekPct": 6.22,
-      "monthPct": 12,
-      "marketState": "PREPRE",
+      "price": 117.17,
+      "changePct": -0.73,
+      "weekPct": 2.79,
+      "monthPct": 9.02,
+      "marketState": "REGULAR",
       "currency": "USD",
       "spark": [
-        {
-          "d": "2026-11-12",
-          "c": 107.56
-        },
         {
           "d": "2026-11-13",
           "c": 108.69
@@ -1947,42 +1947,37 @@
         {
           "d": "2026-12-24",
           "c": 118.03
+        },
+        {
+          "d": "2026-12-28",
+          "c": 117.17
         }
       ],
       "tech": {
-        "ma20": 111.26,
-        "ma50": 107.83,
-        "ma200": 111.3,
-        "vsMa20": 6.08,
-        "vsMa50": 9.46,
-        "vsMa200": 6.05,
-        "rsi": 69.58,
+        "ma20": 111.75,
+        "ma50": 107.93,
+        "ma200": 111.31,
+        "vsMa20": 4.85,
+        "vsMa50": 8.57,
+        "vsMa200": 5.27,
+        "rsi": 66.48,
         "macd": {
-          "line": 2.39,
-          "signal": 1.57,
-          "hist": 0.82
+          "line": 2.52,
+          "signal": 1.76,
+          "hist": 0.76
         },
         "high52": 120.08,
         "low52": 99.9,
-        "pos52": 90,
-        "offHigh": -1.71,
-        "volRatio": 0.5,
-        "atr": 2.18,
-        "atrPct": 1.85,
-        "moveVsAtr": 0.65,
-        "upDownVol": 2.26,
+        "pos52": 86,
+        "offHigh": -2.42,
+        "volRatio": 0.24,
+        "atr": 2.13,
+        "atrPct": 1.82,
+        "moveVsAtr": 0.4,
+        "upDownVol": 2.11,
         "score": 4,
         "trend": "strong-up",
-        "signals": [
-          {
-            "type": "pos",
-            "text": "20일선이 50일선 상향 돌파 (9거래일 전)"
-          },
-          {
-            "type": "pos",
-            "text": "200일선 회복 (4거래일 전)"
-          }
-        ],
+        "signals": [],
         "freshCross": null
       }
     },
@@ -1990,17 +1985,13 @@
       "symbol": "XLY",
       "label": "임의소비재",
       "name": "State Street Consumer Discretio",
-      "price": 119.01,
-      "changePct": 0.52,
-      "weekPct": 3.16,
-      "monthPct": 1.29,
-      "marketState": "PREPRE",
+      "price": 118.365,
+      "changePct": -0.54,
+      "weekPct": 0.59,
+      "monthPct": -1.34,
+      "marketState": "REGULAR",
       "currency": "USD",
       "spark": [
-        {
-          "d": "2026-11-12",
-          "c": 120.46
-        },
         {
           "d": "2026-11-13",
           "c": 119.98
@@ -2116,44 +2107,40 @@
         {
           "d": "2026-12-24",
           "c": 119.01
+        },
+        {
+          "d": "2026-12-28",
+          "c": 118.365
         }
       ],
       "tech": {
-        "ma20": 117.65,
-        "ma50": 117.21,
-        "ma200": 115.5,
-        "vsMa20": 1.15,
-        "vsMa50": 1.53,
-        "vsMa200": 3.04,
-        "rsi": 56.3,
+        "ma20": 117.57,
+        "ma50": 117.31,
+        "ma200": 115.54,
+        "vsMa20": 0.67,
+        "vsMa50": 0.9,
+        "vsMa200": 2.45,
+        "rsi": 53.89,
         "macd": {
-          "line": 0.07,
-          "signal": -0.17,
-          "hist": 0.24
+          "line": 0.15,
+          "signal": -0.11,
+          "hist": 0.26
         },
         "high52": 124.52,
         "low52": 105.66,
-        "pos52": 71,
-        "offHigh": -4.42,
-        "volRatio": 0.38,
-        "atr": 2,
-        "atrPct": 1.68,
-        "moveVsAtr": 0.31,
-        "upDownVol": 1,
+        "pos52": 67,
+        "offHigh": -4.94,
+        "volRatio": 0.21,
+        "atr": 1.93,
+        "atrPct": 1.63,
+        "moveVsAtr": 0.33,
+        "upDownVol": 0.91,
         "score": 6,
         "trend": "strong-up",
         "signals": [
           {
             "type": "pos",
-            "text": "골든크로스 50·200일선 (15거래일 전)"
-          },
-          {
-            "type": "pos",
-            "text": "200일선 회복 (4거래일 전)"
-          },
-          {
-            "type": "pos",
-            "text": "MACD 시그널 상향 돌파 (2거래일 전)"
+            "text": "골든크로스 50·200일선 (16거래일 전)"
           }
         ],
         "freshCross": null
@@ -2163,17 +2150,13 @@
       "symbol": "XLP",
       "label": "필수소비재",
       "name": "State Street Consumer Staples S",
-      "price": 89.01,
-      "changePct": 0.72,
-      "weekPct": 1.12,
-      "monthPct": -3.56,
-      "marketState": "PREPRE",
+      "price": 89.45,
+      "changePct": 0.49,
+      "weekPct": 0.35,
+      "monthPct": -3.49,
+      "marketState": "REGULAR",
       "currency": "USD",
       "spark": [
-        {
-          "d": "2026-11-12",
-          "c": 91.06
-        },
         {
           "d": "2026-11-13",
           "c": 92.35
@@ -2289,33 +2272,42 @@
         {
           "d": "2026-12-24",
           "c": 89.01
+        },
+        {
+          "d": "2026-12-28",
+          "c": 89.45
         }
       ],
       "tech": {
-        "ma20": 89.99,
-        "ma50": 89.88,
-        "ma200": 85.3,
-        "vsMa20": -1.09,
-        "vsMa50": -0.97,
-        "vsMa200": 4.35,
-        "rsi": 47.6,
+        "ma20": 89.83,
+        "ma50": 89.93,
+        "ma200": 85.33,
+        "vsMa20": -0.42,
+        "vsMa50": -0.54,
+        "vsMa200": 4.83,
+        "rsi": 49.83,
         "macd": {
-          "line": -0.56,
-          "signal": -0.3,
-          "hist": -0.26
+          "line": -0.47,
+          "signal": -0.33,
+          "hist": -0.14
         },
         "high52": 92.68,
         "low52": 76.62,
-        "pos52": 77,
-        "offHigh": -3.96,
-        "volRatio": 0.27,
-        "atr": 1.36,
-        "atrPct": 1.53,
-        "moveVsAtr": 0.47,
-        "upDownVol": 0.67,
-        "score": 0,
-        "trend": "side",
-        "signals": [],
+        "pos52": 80,
+        "offHigh": -3.49,
+        "volRatio": 0.21,
+        "atr": 1.3,
+        "atrPct": 1.46,
+        "moveVsAtr": 0.34,
+        "upDownVol": 0.62,
+        "score": -2,
+        "trend": "down",
+        "signals": [
+          {
+            "type": "neg",
+            "text": "20일선이 50일선 하향 이탈 (오늘)"
+          }
+        ],
         "freshCross": null
       }
     },
@@ -2323,17 +2315,13 @@
       "symbol": "XLE",
       "label": "에너지",
       "name": "State Street Energy Select Sect",
-      "price": 62.08,
-      "changePct": 0.88,
-      "weekPct": 5.78,
-      "monthPct": 1.94,
-      "marketState": "PREPRE",
+      "price": 62.25,
+      "changePct": 0.27,
+      "weekPct": 3.66,
+      "monthPct": 0.94,
+      "marketState": "REGULAR",
       "currency": "USD",
       "spark": [
-        {
-          "d": "2026-11-12",
-          "c": 64.33
-        },
         {
           "d": "2026-11-13",
           "c": 64.96
@@ -2449,40 +2437,40 @@
         {
           "d": "2026-12-24",
           "c": 62.08
+        },
+        {
+          "d": "2026-12-28",
+          "c": 62.25
         }
       ],
       "tech": {
-        "ma20": 61.09,
-        "ma50": 63.42,
-        "ma200": 60.4,
-        "vsMa20": 1.63,
-        "vsMa50": -2.11,
-        "vsMa200": 2.79,
-        "rsi": 53.55,
+        "ma20": 61.12,
+        "ma50": 63.33,
+        "ma200": 60.42,
+        "vsMa20": 1.86,
+        "vsMa50": -1.71,
+        "vsMa200": 3.03,
+        "rsi": 54.31,
         "macd": {
-          "line": -0.61,
-          "signal": -0.94,
-          "hist": 0.34
+          "line": -0.44,
+          "signal": -0.84,
+          "hist": 0.4
         },
         "high52": 70.02,
         "low52": 44.2,
-        "pos52": 69,
-        "offHigh": -11.34,
-        "volRatio": 0.34,
-        "atr": 1.26,
-        "atrPct": 2.03,
-        "moveVsAtr": 0.43,
-        "upDownVol": 1.64,
+        "pos52": 70,
+        "offHigh": -11.1,
+        "volRatio": 0.29,
+        "atr": 1.2,
+        "atrPct": 1.93,
+        "moveVsAtr": 0.14,
+        "upDownVol": 1.59,
         "score": 2,
         "trend": "up",
         "signals": [
           {
             "type": "pos",
-            "text": "200일선 회복 (3거래일 전)"
-          },
-          {
-            "type": "pos",
-            "text": "MACD 시그널 상향 돌파 (2거래일 전)"
+            "text": "200일선 회복 (4거래일 전)"
           }
         ],
         "freshCross": null
@@ -2492,17 +2480,13 @@
       "symbol": "XLF",
       "label": "금융",
       "name": "State Street Financial Select S",
-      "price": 56.1,
-      "changePct": 1.04,
-      "weekPct": 3.41,
-      "monthPct": -0.73,
-      "marketState": "PREPRE",
+      "price": 56.055,
+      "changePct": -0.08,
+      "weekPct": 2.09,
+      "monthPct": -1.93,
+      "marketState": "REGULAR",
       "currency": "USD",
       "spark": [
-        {
-          "d": "2026-11-12",
-          "c": 58.21
-        },
         {
           "d": "2026-11-13",
           "c": 58.68
@@ -2618,44 +2602,44 @@
         {
           "d": "2026-12-24",
           "c": 56.1
+        },
+        {
+          "d": "2026-12-28",
+          "c": 56.055
         }
       ],
       "tech": {
-        "ma20": 55.48,
-        "ma50": 56.23,
-        "ma200": 54.45,
-        "vsMa20": 1.12,
-        "vsMa50": -0.24,
-        "vsMa200": 3.03,
-        "rsi": 54.28,
+        "ma20": 55.42,
+        "ma50": 56.25,
+        "ma200": 54.49,
+        "vsMa20": 1.14,
+        "vsMa50": -0.35,
+        "vsMa200": 2.88,
+        "rsi": 53.91,
         "macd": {
-          "line": -0.35,
-          "signal": -0.5,
-          "hist": 0.15
+          "line": -0.25,
+          "signal": -0.45,
+          "hist": 0.2
         },
         "high52": 59.2,
         "low52": 47.81,
-        "pos52": 73,
-        "offHigh": -5.24,
-        "volRatio": 0.3,
-        "atr": 0.81,
-        "atrPct": 1.45,
-        "moveVsAtr": 0.72,
-        "upDownVol": 0.76,
+        "pos52": 72,
+        "offHigh": -5.31,
+        "volRatio": 0.15,
+        "atr": 0.77,
+        "atrPct": 1.38,
+        "moveVsAtr": 0.06,
+        "upDownVol": 0.7,
         "score": 2,
         "trend": "up",
         "signals": [
           {
             "type": "neg",
-            "text": "20일선이 50일선 하향 이탈 (8거래일 전)"
+            "text": "20일선이 50일선 하향 이탈 (9거래일 전)"
           },
           {
             "type": "pos",
-            "text": "200일선 회복 (4거래일 전)"
-          },
-          {
-            "type": "pos",
-            "text": "MACD 시그널 상향 돌파 (1거래일 전)"
+            "text": "MACD 시그널 상향 돌파 (2거래일 전)"
           }
         ],
         "freshCross": null
@@ -2665,17 +2649,13 @@
       "symbol": "XLV",
       "label": "헬스케어",
       "name": "State Street Health Care Select",
-      "price": 181.48,
-      "changePct": 0.96,
-      "weekPct": 2.07,
-      "monthPct": -1.2,
-      "marketState": "PREPRE",
+      "price": 181.74,
+      "changePct": 0.14,
+      "weekPct": 2.08,
+      "monthPct": -1.34,
+      "marketState": "REGULAR",
       "currency": "USD",
       "spark": [
-        {
-          "d": "2026-11-12",
-          "c": 187.83
-        },
         {
           "d": "2026-11-13",
           "c": 188.85
@@ -2791,36 +2771,44 @@
         {
           "d": "2026-12-24",
           "c": 181.48
+        },
+        {
+          "d": "2026-12-28",
+          "c": 181.74
         }
       ],
       "tech": {
-        "ma20": 180.88,
-        "ma50": 182.03,
-        "ma200": 163.7,
-        "vsMa20": 0.33,
-        "vsMa50": -0.3,
-        "vsMa200": 10.86,
-        "rsi": 52.67,
+        "ma20": 180.76,
+        "ma50": 182.12,
+        "ma200": 163.86,
+        "vsMa20": 0.54,
+        "vsMa50": -0.21,
+        "vsMa200": 10.91,
+        "rsi": 53.34,
         "macd": {
-          "line": -0.83,
-          "signal": -0.78,
-          "hist": -0.05
+          "line": -0.6,
+          "signal": -0.75,
+          "hist": 0.14
         },
         "high52": 189.66,
         "low52": 142.84,
         "pos52": 83,
-        "offHigh": -4.31,
-        "volRatio": 0.3,
-        "atr": 2.87,
-        "atrPct": 1.58,
-        "moveVsAtr": 0.61,
-        "upDownVol": 0.84,
-        "score": 0,
-        "trend": "side",
+        "offHigh": -4.18,
+        "volRatio": 0.18,
+        "atr": 2.72,
+        "atrPct": 1.5,
+        "moveVsAtr": 0.09,
+        "upDownVol": 0.81,
+        "score": 2,
+        "trend": "up",
         "signals": [
           {
             "type": "neg",
-            "text": "20일선이 50일선 하향 이탈 (4거래일 전)"
+            "text": "20일선이 50일선 하향 이탈 (5거래일 전)"
+          },
+          {
+            "type": "pos",
+            "text": "MACD 시그널 상향 돌파 (오늘)"
           }
         ],
         "freshCross": null
@@ -2830,17 +2818,13 @@
       "symbol": "XLI",
       "label": "산업재",
       "name": "State Street Industrial Select ",
-      "price": 169.66,
-      "changePct": 0.65,
-      "weekPct": 3.68,
-      "monthPct": 4.12,
-      "marketState": "PREPRE",
+      "price": 169.615,
+      "changePct": -0.03,
+      "weekPct": 2.19,
+      "monthPct": 2.45,
+      "marketState": "REGULAR",
       "currency": "USD",
       "spark": [
-        {
-          "d": "2026-11-12",
-          "c": 169.44
-        },
         {
           "d": "2026-11-13",
           "c": 168.78
@@ -2956,33 +2940,42 @@
         {
           "d": "2026-12-24",
           "c": 169.66
+        },
+        {
+          "d": "2026-12-28",
+          "c": 169.615
         }
       ],
       "tech": {
-        "ma20": 166.36,
-        "ma50": 166.38,
-        "ma200": 172.34,
-        "vsMa20": 1.99,
-        "vsMa50": 1.97,
-        "vsMa200": -1.56,
-        "rsi": 57.28,
+        "ma20": 166.56,
+        "ma50": 166.42,
+        "ma200": 172.36,
+        "vsMa20": 1.84,
+        "vsMa50": 1.92,
+        "vsMa200": -1.6,
+        "rsi": 57.18,
         "macd": {
-          "line": 0.14,
-          "signal": -0.47,
-          "hist": 0.61
+          "line": 0.41,
+          "signal": -0.3,
+          "hist": 0.7
         },
         "high52": 186.51,
         "low52": 155.12,
         "pos52": 46,
-        "offHigh": -9.03,
-        "volRatio": 0.33,
-        "atr": 2.87,
-        "atrPct": 1.69,
-        "moveVsAtr": 0.38,
-        "upDownVol": 1.66,
-        "score": 0,
-        "trend": "side",
-        "signals": [],
+        "offHigh": -9.06,
+        "volRatio": 0.28,
+        "atr": 2.71,
+        "atrPct": 1.6,
+        "moveVsAtr": 0.02,
+        "upDownVol": 1.49,
+        "score": 2,
+        "trend": "up",
+        "signals": [
+          {
+            "type": "pos",
+            "text": "20일선이 50일선 상향 돌파 (오늘)"
+          }
+        ],
         "freshCross": null
       }
     },
@@ -2990,17 +2983,13 @@
       "symbol": "XLB",
       "label": "소재",
       "name": "State Street Materials Select S",
-      "price": 49.73,
-      "changePct": 0.85,
-      "weekPct": 2.6,
-      "monthPct": -2.89,
-      "marketState": "PREPRE",
+      "price": 49.79,
+      "changePct": 0.12,
+      "weekPct": 1.7,
+      "monthPct": -4.53,
+      "marketState": "REGULAR",
       "currency": "USD",
       "spark": [
-        {
-          "d": "2026-11-12",
-          "c": 52.34
-        },
         {
           "d": "2026-11-13",
           "c": 52.23
@@ -3116,36 +3105,44 @@
         {
           "d": "2026-12-24",
           "c": 49.73
+        },
+        {
+          "d": "2026-12-28",
+          "c": 49.79
         }
       ],
       "tech": {
-        "ma20": 50.28,
-        "ma50": 51.07,
+        "ma20": 50.16,
+        "ma50": 51.05,
         "ma200": 51.01,
-        "vsMa20": -1.09,
-        "vsMa50": -2.62,
-        "vsMa200": -2.52,
-        "rsi": 47.39,
+        "vsMa20": -0.73,
+        "vsMa50": -2.47,
+        "vsMa200": -2.4,
+        "rsi": 47.84,
         "macd": {
-          "line": -0.62,
-          "signal": -0.59,
-          "hist": -0.03
+          "line": -0.54,
+          "signal": -0.58,
+          "hist": 0.03
         },
         "high52": 53.9,
         "low52": 45.35,
-        "pos52": 51,
-        "offHigh": -7.74,
-        "volRatio": 0.33,
-        "atr": 0.87,
-        "atrPct": 1.75,
-        "moveVsAtr": 0.49,
-        "upDownVol": 0.85,
-        "score": -4,
-        "trend": "strong-down",
+        "pos52": 52,
+        "offHigh": -7.63,
+        "volRatio": 0.26,
+        "atr": 0.83,
+        "atrPct": 1.68,
+        "moveVsAtr": 0.07,
+        "upDownVol": 0.78,
+        "score": -2,
+        "trend": "down",
         "signals": [
           {
             "type": "pos",
-            "text": "골든크로스 50·200일선 (10거래일 전)"
+            "text": "골든크로스 50·200일선 (11거래일 전)"
+          },
+          {
+            "type": "pos",
+            "text": "MACD 시그널 상향 돌파 (오늘)"
           }
         ],
         "freshCross": null
@@ -3155,17 +3152,13 @@
       "symbol": "XLRE",
       "label": "부동산",
       "name": "State Street Real Estate Select",
-      "price": 45.17,
-      "changePct": 1.19,
-      "weekPct": 2.17,
-      "monthPct": 2.99,
-      "marketState": "PREPRE",
+      "price": 45.24,
+      "changePct": 0.15,
+      "weekPct": 2.12,
+      "monthPct": 2.49,
+      "marketState": "REGULAR",
       "currency": "USD",
       "spark": [
-        {
-          "d": "2026-11-12",
-          "c": 44.36
-        },
         {
           "d": "2026-11-13",
           "c": 44.37
@@ -3281,56 +3274,56 @@
         {
           "d": "2026-12-24",
           "c": 45.17
+        },
+        {
+          "d": "2026-12-28",
+          "c": 45.24
         }
       ],
       "tech": {
-        "ma20": 44.01,
-        "ma50": 43.59,
-        "ma200": 43.62,
-        "vsMa20": 2.64,
-        "vsMa50": 3.63,
-        "vsMa200": 3.55,
-        "rsi": 65.05,
+        "ma20": 44.06,
+        "ma50": 43.65,
+        "ma200": 43.64,
+        "vsMa20": 2.67,
+        "vsMa50": 3.64,
+        "vsMa200": 3.67,
+        "rsi": 65.63,
         "macd": {
-          "line": 0.27,
-          "signal": 0.17,
-          "hist": 0.1
+          "line": 0.33,
+          "signal": 0.21,
+          "hist": 0.13
         },
         "high52": 46.01,
         "low52": 40.01,
-        "pos52": 86,
-        "offHigh": -1.83,
-        "volRatio": 0.42,
-        "atr": 0.6,
-        "atrPct": 1.33,
-        "moveVsAtr": 0.89,
-        "upDownVol": 1.24,
-        "score": 4,
+        "pos52": 87,
+        "offHigh": -1.67,
+        "volRatio": 0.27,
+        "atr": 0.57,
+        "atrPct": 1.26,
+        "moveVsAtr": 0.12,
+        "upDownVol": 1.2,
+        "score": 6,
         "trend": "strong-up",
         "signals": [
           {
             "type": "pos",
-            "text": "MACD 시그널 상향 돌파 (2거래일 전)"
+            "text": "골든크로스 50·200일선 (오늘)"
           }
         ],
-        "freshCross": null
+        "freshCross": "up"
       }
     },
     {
       "symbol": "XLU",
       "label": "유틸리티",
       "name": "State Street Utilities Select S",
-      "price": 43.69,
-      "changePct": 0.78,
-      "weekPct": 2.27,
-      "monthPct": 0.18,
-      "marketState": "PREPRE",
+      "price": 43.735,
+      "changePct": 0.1,
+      "weekPct": 1.78,
+      "monthPct": 0.01,
+      "marketState": "REGULAR",
       "currency": "USD",
       "spark": [
-        {
-          "d": "2026-11-12",
-          "c": 43.81
-        },
         {
           "d": "2026-11-13",
           "c": 44.04
@@ -3446,36 +3439,40 @@
         {
           "d": "2026-12-24",
           "c": 43.69
+        },
+        {
+          "d": "2026-12-28",
+          "c": 43.735
         }
       ],
       "tech": {
         "ma20": 43.28,
-        "ma50": 43.16,
-        "ma200": 44,
-        "vsMa20": 0.94,
-        "vsMa50": 1.22,
-        "vsMa200": -0.71,
-        "rsi": 56.51,
+        "ma50": 43.2,
+        "ma200": 43.99,
+        "vsMa20": 1.04,
+        "vsMa50": 1.23,
+        "vsMa200": -0.58,
+        "rsi": 56.96,
         "macd": {
-          "line": -0.05,
-          "signal": -0.09,
-          "hist": 0.04
+          "line": 0.01,
+          "signal": -0.07,
+          "hist": 0.08
         },
         "high52": 47.73,
         "low52": 39.25,
-        "pos52": 52,
-        "offHigh": -8.46,
-        "volRatio": 0.3,
-        "atr": 0.58,
-        "atrPct": 1.34,
-        "moveVsAtr": 0.58,
-        "upDownVol": 1.34,
+        "pos52": 53,
+        "offHigh": -8.37,
+        "volRatio": 0.16,
+        "atr": 0.56,
+        "atrPct": 1.28,
+        "moveVsAtr": 0.08,
+        "upDownVol": 1.28,
         "score": 2,
         "trend": "up",
         "signals": [
           {
             "type": "pos",
-            "text": "MACD 시그널 상향 돌파 (오늘)"
+            "text": "MACD 시그널 상향 돌파 (1거래일 전)"
           }
         ],
         "freshCross": null
@@ -3491,7 +3488,7 @@
       "changePct": -2.56,
       "weekPct": -5.45,
       "monthPct": -0.9,
-      "marketState": "POST",
+      "marketState": "PREPRE",
       "currency": "KRW",
       "spark": [
         {
@@ -3632,7 +3629,7 @@
         "low52": 54205,
         "pos52": 24,
         "offHigh": -53.91,
-        "volRatio": 0.62,
+        "volRatio": 0.64,
         "atr": 5149.01,
         "atrPct": 5.93,
         "moveVsAtr": 0.43,
@@ -3651,7 +3648,7 @@
       "changePct": 0.29,
       "weekPct": -3.25,
       "monthPct": 1.84,
-      "marketState": "POST",
+      "marketState": "PREPRE",
       "currency": "KRW",
       "spark": [
         {
@@ -3792,7 +3789,7 @@
         "low52": 13850,
         "pos52": 13,
         "offHigh": -44.68,
-        "volRatio": 0.79,
+        "volRatio": 0.83,
         "atr": 675.21,
         "atrPct": 4.28,
         "moveVsAtr": 0.07,
@@ -3816,7 +3813,7 @@
       "changePct": -0.93,
       "weekPct": 7.9,
       "monthPct": 11.65,
-      "marketState": "POST",
+      "marketState": "PREPRE",
       "currency": "KRW",
       "spark": [
         {
@@ -3981,7 +3978,7 @@
       "changePct": -2.12,
       "weekPct": 1.87,
       "monthPct": 21.04,
-      "marketState": "POST",
+      "marketState": "PREPRE",
       "currency": "KRW",
       "spark": [
         {
@@ -4122,11 +4119,11 @@
         "low52": 32435,
         "pos52": 16,
         "offHigh": -55.75,
-        "volRatio": 0.73,
+        "volRatio": 0.75,
         "atr": 1958.48,
         "atrPct": 4.62,
         "moveVsAtr": 0.46,
-        "upDownVol": 1.88,
+        "upDownVol": 1.87,
         "score": 2,
         "trend": "up",
         "signals": [
@@ -4146,7 +4143,7 @@
       "changePct": -1.95,
       "weekPct": 8.43,
       "monthPct": 18.94,
-      "marketState": "POST",
+      "marketState": "PREPRE",
       "currency": "KRW",
       "spark": [
         {
@@ -4287,7 +4284,7 @@
         "low52": 20190,
         "pos52": 27,
         "offHigh": -37.75,
-        "volRatio": 1.91,
+        "volRatio": 1.92,
         "atr": 815.29,
         "atrPct": 3.15,
         "moveVsAtr": 0.62,
@@ -4311,7 +4308,7 @@
       "changePct": -0.5,
       "weekPct": 3.9,
       "monthPct": -1.28,
-      "marketState": "POST",
+      "marketState": "PREPRE",
       "currency": "KRW",
       "spark": [
         {
@@ -4476,7 +4473,7 @@
       "changePct": 2.09,
       "weekPct": 1.05,
       "monthPct": -0.97,
-      "marketState": "POST",
+      "marketState": "PREPRE",
       "currency": "KRW",
       "spark": [
         {
@@ -4649,7 +4646,7 @@
       "changePct": -2.94,
       "weekPct": 1.24,
       "monthPct": 14.42,
-      "marketState": "POST",
+      "marketState": "PREPRE",
       "currency": "KRW",
       "spark": [
         {
@@ -4790,7 +4787,7 @@
         "low52": 4020,
         "pos52": 37,
         "offHigh": -37.2,
-        "volRatio": 0.78,
+        "volRatio": 0.77,
         "atr": 234.54,
         "atrPct": 3.84,
         "moveVsAtr": 0.77,
@@ -4813,17 +4810,13 @@
       "label": "AI (미국 ETF)",
       "industry": "ai",
       "name": "Global X Artificial Intelligenc",
-      "price": 59.82,
-      "changePct": 0.72,
-      "weekPct": 2.87,
-      "monthPct": 11.85,
-      "marketState": "PREPRE",
+      "price": 59.035,
+      "changePct": -1.31,
+      "weekPct": -0.25,
+      "monthPct": 6.41,
+      "marketState": "REGULAR",
       "currency": "USD",
       "spark": [
-        {
-          "d": "2026-11-12",
-          "c": 59.49
-        },
         {
           "d": "2026-11-13",
           "c": 58.72
@@ -4939,40 +4932,44 @@
         {
           "d": "2026-12-24",
           "c": 59.82
+        },
+        {
+          "d": "2026-12-28",
+          "c": 59.035
         }
       ],
       "tech": {
-        "ma20": 56.94,
-        "ma50": 58.33,
-        "ma200": 59.79,
-        "vsMa20": 5.07,
-        "vsMa50": 2.56,
-        "vsMa200": 0.06,
-        "rsi": 58.75,
+        "ma20": 57.11,
+        "ma50": 58.23,
+        "ma200": 59.84,
+        "vsMa20": 3.37,
+        "vsMa50": 1.39,
+        "vsMa200": -1.34,
+        "rsi": 55.41,
         "macd": {
-          "line": 0.39,
-          "signal": -0.25,
-          "hist": 0.64
+          "line": 0.45,
+          "signal": -0.11,
+          "hist": 0.56
         },
         "high52": 70.14,
         "low52": 44.78,
-        "pos52": 59,
-        "offHigh": -14.71,
-        "volRatio": 0.41,
-        "atr": 1.51,
-        "atrPct": 2.52,
-        "moveVsAtr": 0.29,
-        "upDownVol": 1.75,
-        "score": 2,
-        "trend": "up",
+        "pos52": 56,
+        "offHigh": -15.83,
+        "volRatio": 0.32,
+        "atr": 1.48,
+        "atrPct": 2.51,
+        "moveVsAtr": 0.52,
+        "upDownVol": 1.6,
+        "score": 0,
+        "trend": "side",
         "signals": [
           {
             "type": "neg",
-            "text": "데드크로스 50·200일선 (7거래일 전)"
+            "text": "데드크로스 50·200일선 (8거래일 전)"
           },
           {
-            "type": "pos",
-            "text": "200일선 회복 (오늘)"
+            "type": "neg",
+            "text": "200일선 이탈 (오늘)"
           }
         ],
         "freshCross": null
@@ -4987,7 +4984,7 @@
       "changePct": -2.56,
       "weekPct": -5.45,
       "monthPct": -0.9,
-      "marketState": "POST",
+      "marketState": "PREPRE",
       "currency": "KRW",
       "spark": [
         {
@@ -5128,7 +5125,7 @@
         "low52": 54205,
         "pos52": 24,
         "offHigh": -53.91,
-        "volRatio": 0.62,
+        "volRatio": 0.64,
         "atr": 5149.01,
         "atrPct": 5.93,
         "moveVsAtr": 0.43,
@@ -5144,17 +5141,13 @@
       "label": "희토류 (미국 ETF)",
       "industry": "rareearth",
       "name": "VanEck Rare Earth and Strategic",
-      "price": 47.28,
-      "changePct": -0.59,
-      "weekPct": 1.76,
-      "monthPct": 7.95,
-      "marketState": "PREPRE",
+      "price": 47.29,
+      "changePct": 0.02,
+      "weekPct": 2.74,
+      "monthPct": 4.12,
+      "marketState": "REGULAR",
       "currency": "USD",
       "spark": [
-        {
-          "d": "2026-11-12",
-          "c": 50.88
-        },
         {
           "d": "2026-11-13",
           "c": 50.02
@@ -5270,30 +5263,34 @@
         {
           "d": "2026-12-24",
           "c": 47.28
+        },
+        {
+          "d": "2026-12-28",
+          "c": 47.29
         }
       ],
       "tech": {
-        "ma20": 46.09,
-        "ma50": 48.58,
-        "ma200": 75.01,
-        "vsMa20": 2.59,
-        "vsMa50": -2.67,
-        "vsMa200": -36.97,
-        "rsi": 51.33,
+        "ma20": 46.18,
+        "ma50": 48.41,
+        "ma200": 74.78,
+        "vsMa20": 2.4,
+        "vsMa50": -2.31,
+        "vsMa200": -36.76,
+        "rsi": 51.37,
         "macd": {
-          "line": -0.65,
-          "signal": -1.22,
-          "hist": 0.57
+          "line": -0.51,
+          "signal": -1.08,
+          "hist": 0.56
         },
         "high52": 109.53,
         "low52": 42.06,
         "pos52": 8,
-        "offHigh": -56.83,
-        "volRatio": 0.82,
-        "atr": 1.54,
-        "atrPct": 3.25,
-        "moveVsAtr": 0.18,
-        "upDownVol": 1.6,
+        "offHigh": -56.82,
+        "volRatio": 0.7,
+        "atr": 1.5,
+        "atrPct": 3.18,
+        "moveVsAtr": 0.01,
+        "upDownVol": 1.65,
         "score": -2,
         "trend": "down",
         "signals": [],
@@ -5305,17 +5302,13 @@
       "label": "원전 (미국 ETF)",
       "industry": "nuclear",
       "name": "Global X Uranium ETF",
-      "price": 30.71,
-      "changePct": 0.59,
-      "weekPct": 2.06,
-      "monthPct": 10.83,
-      "marketState": "PREPRE",
+      "price": 30.1598,
+      "changePct": -1.79,
+      "weekPct": -0.43,
+      "monthPct": 3.39,
+      "marketState": "REGULAR",
       "currency": "USD",
       "spark": [
-        {
-          "d": "2026-11-12",
-          "c": 32.36
-        },
         {
           "d": "2026-11-13",
           "c": 31.84
@@ -5431,30 +5424,34 @@
         {
           "d": "2026-12-24",
           "c": 30.71
+        },
+        {
+          "d": "2026-12-28",
+          "c": 30.1598
         }
       ],
       "tech": {
-        "ma20": 29.8,
-        "ma50": 31.49,
-        "ma200": 42.62,
-        "vsMa20": 3.06,
-        "vsMa50": -2.47,
-        "vsMa200": -27.95,
-        "rsi": 52.59,
+        "ma20": 29.85,
+        "ma50": 31.37,
+        "ma200": 42.52,
+        "vsMa20": 1.04,
+        "vsMa50": -3.85,
+        "vsMa200": -29.07,
+        "rsi": 48.86,
         "macd": {
-          "line": -0.33,
-          "signal": -0.69,
-          "hist": 0.36
+          "line": -0.29,
+          "signal": -0.61,
+          "hist": 0.32
         },
         "high52": 61.81,
         "low52": 26.79,
-        "pos52": 11,
-        "offHigh": -50.32,
-        "volRatio": 0.47,
-        "atr": 1.06,
-        "atrPct": 3.46,
-        "moveVsAtr": 0.17,
-        "upDownVol": 2.3,
+        "pos52": 10,
+        "offHigh": -51.21,
+        "volRatio": 0.46,
+        "atr": 1.04,
+        "atrPct": 3.44,
+        "moveVsAtr": 0.52,
+        "upDownVol": 2.02,
         "score": -2,
         "trend": "down",
         "signals": [],
@@ -5470,7 +5467,7 @@
       "changePct": -2.12,
       "weekPct": 1.87,
       "monthPct": 21.04,
-      "marketState": "POST",
+      "marketState": "PREPRE",
       "currency": "KRW",
       "spark": [
         {
@@ -5611,11 +5608,11 @@
         "low52": 32435,
         "pos52": 16,
         "offHigh": -55.75,
-        "volRatio": 0.73,
+        "volRatio": 0.75,
         "atr": 1958.48,
         "atrPct": 4.62,
         "moveVsAtr": 0.46,
-        "upDownVol": 1.88,
+        "upDownVol": 1.87,
         "score": 2,
         "trend": "up",
         "signals": [
@@ -5632,17 +5629,13 @@
       "label": "방산·국방테크 (미국 ETF)",
       "industry": "defense",
       "name": "iShares U.S. Aerospace & Defens",
-      "price": 75.85,
-      "changePct": 0.72,
-      "weekPct": 6.08,
-      "monthPct": 10.3,
-      "marketState": "PREPRE",
+      "price": 75.58092,
+      "changePct": -0.35,
+      "weekPct": 3.18,
+      "monthPct": 7.42,
+      "marketState": "REGULAR",
       "currency": "USD",
       "spark": [
-        {
-          "d": "2026-11-12",
-          "c": 71.73
-        },
         {
           "d": "2026-11-13",
           "c": 71.51
@@ -5758,36 +5751,40 @@
         {
           "d": "2026-12-24",
           "c": 75.85
+        },
+        {
+          "d": "2026-12-28",
+          "c": 75.5809
         }
       ],
       "tech": {
-        "ma20": 72.82,
-        "ma50": 70.93,
-        "ma200": 74.82,
-        "vsMa20": 4.15,
-        "vsMa50": 6.94,
-        "vsMa200": 1.38,
-        "rsi": 62.75,
+        "ma20": 73.09,
+        "ma50": 71.06,
+        "ma200": 74.81,
+        "vsMa20": 3.41,
+        "vsMa50": 6.36,
+        "vsMa200": 1.03,
+        "rsi": 61.53,
         "macd": {
-          "line": 1.08,
-          "signal": 0.76,
-          "hist": 0.32
+          "line": 1.16,
+          "signal": 0.84,
+          "hist": 0.33
         },
         "high52": 84.41,
         "low52": 66.17,
-        "pos52": 53,
-        "offHigh": -10.14,
-        "volRatio": 0.4,
-        "atr": 1.49,
-        "atrPct": 1.96,
-        "moveVsAtr": 0.37,
-        "upDownVol": 1.41,
+        "pos52": 52,
+        "offHigh": -10.46,
+        "volRatio": 0.43,
+        "atr": 1.43,
+        "atrPct": 1.9,
+        "moveVsAtr": 0.18,
+        "upDownVol": 1.3,
         "score": 4,
         "trend": "strong-up",
         "signals": [
           {
             "type": "pos",
-            "text": "200일선 회복 (1거래일 전)"
+            "text": "200일선 회복 (2거래일 전)"
           }
         ],
         "freshCross": null
@@ -5802,7 +5799,7 @@
       "changePct": -0.93,
       "weekPct": 7.9,
       "monthPct": 11.65,
-      "marketState": "POST",
+      "marketState": "PREPRE",
       "currency": "KRW",
       "spark": [
         {
@@ -5964,17 +5961,13 @@
       "label": "차세대 배터리·드론 (미국 ETF)",
       "industry": "battery",
       "name": "Global X Lithium & Battery Tech",
-      "price": 55.42,
-      "changePct": -0.57,
-      "weekPct": -0.98,
-      "monthPct": 4.84,
-      "marketState": "PREPRE",
+      "price": 54.9,
+      "changePct": -0.94,
+      "weekPct": -1.35,
+      "monthPct": -0.67,
+      "marketState": "REGULAR",
       "currency": "USD",
       "spark": [
-        {
-          "d": "2026-11-12",
-          "c": 59.43
-        },
         {
           "d": "2026-11-13",
           "c": 58.76
@@ -6090,32 +6083,36 @@
         {
           "d": "2026-12-24",
           "c": 55.42
+        },
+        {
+          "d": "2026-12-28",
+          "c": 54.9
         }
       ],
       "tech": {
-        "ma20": 55.41,
-        "ma50": 57.97,
-        "ma200": 71.64,
-        "vsMa20": 0.03,
-        "vsMa50": -4.4,
-        "vsMa200": -22.64,
-        "rsi": 46.23,
+        "ma20": 55.39,
+        "ma50": 57.76,
+        "ma200": 71.56,
+        "vsMa20": -0.88,
+        "vsMa50": -4.95,
+        "vsMa200": -23.28,
+        "rsi": 43.95,
         "macd": {
-          "line": -0.68,
-          "signal": -1.06,
-          "hist": 0.38
+          "line": -0.67,
+          "signal": -0.98,
+          "hist": 0.31
         },
         "high52": 91.62,
         "low52": 51.98,
-        "pos52": 9,
-        "offHigh": -39.51,
-        "volRatio": 0.43,
-        "atr": 1.16,
-        "atrPct": 2.1,
-        "moveVsAtr": 0.27,
-        "upDownVol": 1.11,
-        "score": -2,
-        "trend": "down",
+        "pos52": 7,
+        "offHigh": -40.08,
+        "volRatio": 0.73,
+        "atr": 1.13,
+        "atrPct": 2.06,
+        "moveVsAtr": 0.46,
+        "upDownVol": 0.96,
+        "score": -4,
+        "trend": "strong-down",
         "signals": [],
         "freshCross": null
       }
@@ -6129,7 +6126,7 @@
       "changePct": 0.29,
       "weekPct": -3.25,
       "monthPct": 1.84,
-      "marketState": "POST",
+      "marketState": "PREPRE",
       "currency": "KRW",
       "spark": [
         {
@@ -6270,7 +6267,7 @@
         "low52": 13850,
         "pos52": 13,
         "offHigh": -44.68,
-        "volRatio": 0.79,
+        "volRatio": 0.83,
         "atr": 675.21,
         "atrPct": 4.28,
         "moveVsAtr": 0.07,
@@ -6291,17 +6288,13 @@
       "label": "전력 인프라 (미국 ETF)",
       "industry": "power",
       "name": "First Trust NASDAQ Clean Edge S",
-      "price": 161.47,
-      "changePct": 0.62,
-      "weekPct": 2.25,
-      "monthPct": 7.63,
-      "marketState": "PREPRE",
+      "price": 160.585,
+      "changePct": -0.55,
+      "weekPct": 0.99,
+      "monthPct": 4.51,
+      "marketState": "REGULAR",
       "currency": "USD",
       "spark": [
-        {
-          "d": "2026-11-12",
-          "c": 161.39
-        },
         {
           "d": "2026-11-13",
           "c": 160.29
@@ -6417,30 +6410,34 @@
         {
           "d": "2026-12-24",
           "c": 161.47
+        },
+        {
+          "d": "2026-12-28",
+          "c": 160.585
         }
       ],
       "tech": {
-        "ma20": 157.27,
-        "ma50": 159.59,
-        "ma200": 176.43,
-        "vsMa20": 2.67,
-        "vsMa50": 1.18,
-        "vsMa200": -8.48,
-        "rsi": 55.7,
+        "ma20": 157.62,
+        "ma50": 159.36,
+        "ma200": 176.4,
+        "vsMa20": 1.88,
+        "vsMa50": 0.77,
+        "vsMa200": -8.97,
+        "rsi": 54.15,
         "macd": {
-          "line": -0.02,
-          "signal": -1.12,
-          "hist": 1.1
+          "line": 0.2,
+          "signal": -0.86,
+          "hist": 1.05
         },
         "high52": 199.8,
         "low52": 145.44,
-        "pos52": 29,
-        "offHigh": -19.18,
-        "volRatio": 0.22,
-        "atr": 3.4,
-        "atrPct": 2.1,
-        "moveVsAtr": 0.3,
-        "upDownVol": 3.87,
+        "pos52": 28,
+        "offHigh": -19.63,
+        "volRatio": 0.27,
+        "atr": 3.28,
+        "atrPct": 2.04,
+        "moveVsAtr": 0.27,
+        "upDownVol": 3.57,
         "score": 0,
         "trend": "side",
         "signals": [],
@@ -6452,17 +6449,13 @@
       "label": "미국 소비·리테일 (미국 ETF)",
       "industry": "consumer",
       "name": "State Street SPDR S&P Retail ET",
-      "price": 84.88,
-      "changePct": 0.07,
-      "weekPct": 0.05,
-      "monthPct": -5.33,
-      "marketState": "PREPRE",
+      "price": 85.255,
+      "changePct": 0.44,
+      "weekPct": -0.84,
+      "monthPct": -5.99,
+      "marketState": "REGULAR",
       "currency": "USD",
       "spark": [
-        {
-          "d": "2026-11-12",
-          "c": 90.67
-        },
         {
           "d": "2026-11-13",
           "c": 91.05
@@ -6578,40 +6571,48 @@
         {
           "d": "2026-12-24",
           "c": 84.88
+        },
+        {
+          "d": "2026-12-28",
+          "c": 85.255
         }
       ],
       "tech": {
-        "ma20": 86.2,
-        "ma50": 87.97,
-        "ma200": 85.73,
-        "vsMa20": -1.53,
-        "vsMa50": -3.51,
-        "vsMa200": -0.99,
-        "rsi": 44.26,
+        "ma20": 85.93,
+        "ma50": 87.91,
+        "ma200": 85.75,
+        "vsMa20": -0.78,
+        "vsMa50": -3.03,
+        "vsMa200": -0.58,
+        "rsi": 45.87,
         "macd": {
-          "line": -1.01,
+          "line": -0.94,
           "signal": -0.94,
-          "hist": -0.07
+          "hist": 0
         },
         "high52": 93.72,
         "low52": 78.37,
-        "pos52": 42,
-        "offHigh": -9.43,
-        "volRatio": 0.33,
-        "atr": 1.62,
-        "atrPct": 1.91,
-        "moveVsAtr": 0.04,
-        "upDownVol": 0.83,
-        "score": -4,
-        "trend": "strong-down",
+        "pos52": 45,
+        "offHigh": -9.03,
+        "volRatio": 0.53,
+        "atr": 1.59,
+        "atrPct": 1.87,
+        "moveVsAtr": 0.24,
+        "upDownVol": 0.82,
+        "score": -2,
+        "trend": "down",
         "signals": [
           {
             "type": "neg",
-            "text": "20일선이 50일선 하향 이탈 (7거래일 전)"
+            "text": "20일선이 50일선 하향 이탈 (8거래일 전)"
           },
           {
             "type": "neg",
-            "text": "200일선 이탈 (3거래일 전)"
+            "text": "200일선 이탈 (4거래일 전)"
+          },
+          {
+            "type": "pos",
+            "text": "MACD 시그널 상향 돌파 (오늘)"
           }
         ],
         "freshCross": null
@@ -6623,17 +6624,13 @@
       "symbol": "PLTR",
       "label": "팔란티어",
       "name": "Palantir Technologies Inc.",
-      "price": 208.16,
-      "changePct": 0.16,
-      "weekPct": 6.86,
-      "monthPct": 27.24,
-      "marketState": "PREPRE",
+      "price": 206.5,
+      "changePct": -0.8,
+      "weekPct": 1.1,
+      "monthPct": 19.94,
+      "marketState": "REGULAR",
       "currency": "USD",
       "spark": [
-        {
-          "d": "2026-11-12",
-          "c": 171.58
-        },
         {
           "d": "2026-11-13",
           "c": 167.99
@@ -6749,49 +6746,53 @@
         {
           "d": "2026-12-24",
           "c": 208.16
+        },
+        {
+          "d": "2026-12-28",
+          "c": 206.5
         }
       ],
       "tech": {
-        "ma20": 187.02,
-        "ma50": 180.58,
-        "ma200": 158.92,
-        "vsMa20": 11.3,
-        "vsMa50": 15.27,
-        "vsMa200": 30.99,
-        "rsi": 68.74,
+        "ma20": 188.74,
+        "ma50": 180.7,
+        "ma200": 159.18,
+        "vsMa20": 9.41,
+        "vsMa50": 14.28,
+        "vsMa200": 29.72,
+        "rsi": 66.8,
         "macd": {
-          "line": 8.63,
-          "signal": 5.43,
-          "hist": 3.21
+          "line": 8.86,
+          "signal": 6.11,
+          "hist": 2.75
         },
         "high52": 209.05,
         "low52": 107.27,
-        "pos52": 99,
-        "offHigh": -0.43,
-        "volRatio": 0.39,
-        "atr": 7.94,
-        "atrPct": 3.81,
-        "moveVsAtr": 0.04,
-        "upDownVol": 1.6,
+        "pos52": 97,
+        "offHigh": -1.22,
+        "volRatio": 0.25,
+        "atr": 7.74,
+        "atrPct": 3.75,
+        "moveVsAtr": 0.21,
+        "upDownVol": 1.45,
         "rs": {
           "symbol": "QQQ",
           "name": "나스닥100",
-          "rs1m": 21.04,
-          "rs3m": 20.01,
-          "rs6m": 91.28,
-          "self3m": 9.75,
-          "bench3m": -8.55
+          "rs1m": 18.33,
+          "rs3m": 19.97,
+          "rs6m": 91.11,
+          "self3m": 10.15,
+          "bench3m": -8.19
         },
         "rsSpx": {
-          "rs1m": 25.15,
-          "rs3m": 14.36
+          "rs1m": 22.39,
+          "rs3m": 14.24
         },
         "score": 6,
         "trend": "strong-up",
         "signals": [
           {
             "type": "pos",
-            "text": "20일선이 50일선 상향 돌파 (2거래일 전)"
+            "text": "20일선이 50일선 상향 돌파 (3거래일 전)"
           },
           {
             "type": "pos",
@@ -6804,19 +6805,6 @@
         ],
         "freshCross": null,
         "chart": [
-          {
-            "d": "2026-06-23",
-            "o": 120.15,
-            "h": 120.94,
-            "l": 116.18,
-            "c": 116.7,
-            "a20": 136.12,
-            "a50": 137.99,
-            "a200": null,
-            "v": 44661900,
-            "va": 42587495,
-            "rs": 0.163526
-          },
           {
             "d": "2026-06-24",
             "o": 114.12,
@@ -8493,10 +8481,22 @@
             "v": 7639900,
             "va": 19078985,
             "rs": 0.30574
+          },
+          {
+            "d": "2026-12-28",
+            "o": 205.43,
+            "h": 207.23,
+            "l": 203.05,
+            "c": 206.5,
+            "a20": 188.74,
+            "a50": 180.7,
+            "a200": 159.18,
+            "v": 4727772,
+            "va": 18562649,
+            "rs": 0.305369
           }
         ],
         "histSeries": [
-          0.22,
           0.06,
           -0.05,
           0,
@@ -8555,10 +8555,10 @@
           3.37,
           3.46,
           3.43,
-          3.21
+          3.21,
+          2.75
         ],
         "rsiSeries": [
-          63.06,
           61.18,
           61.8,
           64.32,
@@ -8617,7 +8617,8 @@
           68.83,
           67.55,
           68.57,
-          68.74
+          68.74,
+          66.8
         ]
       }
     },
@@ -8625,17 +8626,13 @@
       "symbol": "MP",
       "label": "MP머티리얼즈",
       "name": "MP Materials Corp.",
-      "price": 41.56,
-      "changePct": 3.69,
-      "weekPct": 25.18,
-      "monthPct": 17.73,
-      "marketState": "PREPRE",
+      "price": 42.83,
+      "changePct": 3.06,
+      "weekPct": 21.99,
+      "monthPct": 19.6,
+      "marketState": "REGULAR",
       "currency": "USD",
       "spark": [
-        {
-          "d": "2026-11-12",
-          "c": 37.45
-        },
         {
           "d": "2026-11-13",
           "c": 38.76
@@ -8751,74 +8748,61 @@
         {
           "d": "2026-12-24",
           "c": 41.56
+        },
+        {
+          "d": "2026-12-28",
+          "c": 42.835
         }
       ],
       "tech": {
-        "ma20": 37.24,
-        "ma50": 37.49,
-        "ma200": 50.52,
-        "vsMa20": 11.59,
-        "vsMa50": 10.87,
-        "vsMa200": -17.73,
-        "rsi": 60.6,
+        "ma20": 37.6,
+        "ma50": 37.51,
+        "ma200": 50.43,
+        "vsMa20": 13.92,
+        "vsMa50": 14.18,
+        "vsMa200": -15.07,
+        "rsi": 62.98,
         "macd": {
-          "line": 0.19,
-          "signal": -0.55,
-          "hist": 0.74
+          "line": 0.6,
+          "signal": -0.32,
+          "hist": 0.92
         },
         "high52": 72.65,
         "low52": 32.52,
-        "pos52": 23,
-        "offHigh": -42.79,
-        "volRatio": 2.21,
-        "atr": 3.24,
-        "atrPct": 7.79,
-        "moveVsAtr": 0.47,
-        "upDownVol": 1.2,
+        "pos52": 26,
+        "offHigh": -41.05,
+        "volRatio": 1.69,
+        "atr": 3.23,
+        "atrPct": 7.54,
+        "moveVsAtr": 0.41,
+        "upDownVol": 1.35,
         "rs": {
           "symbol": "REMX",
           "name": "희토류 ETF",
-          "rs1m": 7.04,
-          "rs3m": 20,
-          "rs6m": 41.12,
-          "self3m": -14.89,
-          "bench3m": -29.07
+          "rs1m": 12.38,
+          "rs3m": 25.7,
+          "rs6m": 42.92,
+          "self3m": -7.79,
+          "bench3m": -26.65
         },
         "rsSpx": {
-          "rs1m": 12.15,
-          "rs3m": -11.31
+          "rs1m": 17.64,
+          "rs3m": -4.36
         },
-        "score": 0,
-        "trend": "side",
+        "score": 2,
+        "trend": "up",
         "signals": [
           {
             "type": "pos",
-            "text": "MACD 시그널 상향 돌파 (2거래일 전)"
-          },
-          {
-            "type": "neu",
-            "text": "거래량 평소의 2.2배"
+            "text": "20일선이 50일선 상향 돌파 (오늘)"
           },
           {
             "type": "pos",
-            "text": "희토류 ETF 대비 3개월 20.0%p 강세"
+            "text": "희토류 ETF 대비 3개월 25.7%p 강세"
           }
         ],
         "freshCross": null,
         "chart": [
-          {
-            "d": "2026-06-23",
-            "o": 57.75,
-            "h": 60.88,
-            "l": 57.01,
-            "c": 58.9,
-            "a20": 61.74,
-            "a50": 62.67,
-            "a200": null,
-            "v": 5636500,
-            "va": 5983150,
-            "rs": 0.641472
-          },
           {
             "d": "2026-06-24",
             "o": 57.29,
@@ -10495,10 +10479,22 @@
             "v": 23143900,
             "va": 11286755,
             "rs": 0.879019
+          },
+          {
+            "d": "2026-12-28",
+            "o": 43,
+            "h": 43.73,
+            "l": 40.59,
+            "c": 42.83,
+            "a20": 37.6,
+            "a50": 37.51,
+            "a200": 50.43,
+            "v": 19127910,
+            "va": 12052476,
+            "rs": 0.905688
           }
         ],
         "histSeries": [
-          -0.41,
           -0.31,
           -0.22,
           -0.04,
@@ -10557,10 +10553,10 @@
           -0.13,
           0.31,
           0.53,
-          0.74
+          0.74,
+          0.92
         ],
         "rsiSeries": [
-          38.81,
           41.62,
           41.32,
           46.74,
@@ -10619,7 +10615,8 @@
           48,
           59.75,
           57.65,
-          60.6
+          60.6,
+          62.98
         ]
       }
     },
@@ -10627,17 +10624,13 @@
       "symbol": "DLTR",
       "label": "달러트리",
       "name": "Dollar Tree, Inc.",
-      "price": 147.31,
-      "changePct": -0.51,
-      "weekPct": -0.13,
-      "monthPct": -3.22,
-      "marketState": "PREPRE",
+      "price": 152.505,
+      "changePct": 3.53,
+      "weekPct": 0.9,
+      "monthPct": 2.68,
+      "marketState": "REGULAR",
       "currency": "USD",
       "spark": [
-        {
-          "d": "2026-11-12",
-          "c": 141.27
-        },
         {
           "d": "2026-11-13",
           "c": 138.08
@@ -10753,66 +10746,61 @@
         {
           "d": "2026-12-24",
           "c": 147.31
+        },
+        {
+          "d": "2026-12-28",
+          "c": 152.505
         }
       ],
       "tech": {
-        "ma20": 147.36,
-        "ma50": 140.03,
-        "ma200": 120.43,
-        "vsMa20": -0.04,
-        "vsMa50": 5.2,
-        "vsMa200": 22.32,
-        "rsi": 53.15,
+        "ma20": 147.56,
+        "ma50": 140.59,
+        "ma200": 120.63,
+        "vsMa20": 3.35,
+        "vsMa50": 8.47,
+        "vsMa200": 26.42,
+        "rsi": 58.9,
         "macd": {
-          "line": 1.94,
-          "signal": 2.54,
-          "hist": -0.6
+          "line": 2.23,
+          "signal": 2.48,
+          "hist": -0.25
         },
         "high52": 154.65,
         "low52": 86.8,
-        "pos52": 89,
-        "offHigh": -4.75,
-        "volRatio": 0.34,
-        "atr": 5.04,
-        "atrPct": 3.42,
-        "moveVsAtr": 0.15,
-        "upDownVol": 0.94,
+        "pos52": 97,
+        "offHigh": -1.39,
+        "volRatio": 0.41,
+        "atr": 5.28,
+        "atrPct": 3.47,
+        "moveVsAtr": 1.02,
+        "upDownVol": 1.05,
         "rs": {
           "symbol": "XRT",
           "name": "리테일 ETF",
-          "rs1m": 0.66,
-          "rs3m": 25.47,
-          "rs6m": 24.3,
-          "self3m": 29.14,
-          "bench3m": 2.92
+          "rs1m": 5.37,
+          "rs3m": 27.28,
+          "rs6m": 28.29,
+          "self3m": 31.45,
+          "bench3m": 3.28
         },
         "rsSpx": {
-          "rs1m": -7.69,
-          "rs3m": 34.57
+          "rs1m": -2.85,
+          "rs3m": 36.34
         },
-        "score": 2,
-        "trend": "up",
+        "score": 4,
+        "trend": "strong-up",
         "signals": [
           {
             "type": "pos",
-            "text": "리테일 ETF 대비 3개월 25.5%p 강세"
+            "text": "52주 신고가 부근"
+          },
+          {
+            "type": "pos",
+            "text": "리테일 ETF 대비 3개월 27.3%p 강세"
           }
         ],
         "freshCross": null,
         "chart": [
-          {
-            "d": "2026-06-23",
-            "o": 113.8,
-            "h": 115.43,
-            "l": 112.76,
-            "c": 113.41,
-            "a20": 109.92,
-            "a50": 101.96,
-            "a200": null,
-            "v": 3017300,
-            "va": 3934435,
-            "rs": 1.3221
-          },
           {
             "d": "2026-06-24",
             "o": 115.24,
@@ -12489,10 +12477,22 @@
             "v": 773600,
             "va": 2151765,
             "rs": 1.73551
+          },
+          {
+            "d": "2026-12-28",
+            "o": 147.87,
+            "h": 155.78,
+            "l": 147.87,
+            "c": 152.505,
+            "a20": 147.56,
+            "a50": 140.59,
+            "a200": 120.63,
+            "v": 883499,
+            "va": 2122790,
+            "rs": 1.78881
           }
         ],
         "histSeries": [
-          0.2,
           0.16,
           0.23,
           0.48,
@@ -12551,10 +12551,10 @@
           -0.72,
           -0.7,
           -0.61,
-          -0.6
+          -0.6,
+          -0.25
         ],
         "rsiSeries": [
-          41.27,
           37.66,
           40.22,
           47.04,
@@ -12613,7 +12613,8 @@
           51.34,
           53.01,
           54.16,
-          53.15
+          53.15,
+          58.9
         ]
       }
     },
@@ -12621,17 +12622,13 @@
       "symbol": "AMPX",
       "label": "앰프리어스",
       "name": "Amprius Technologies, Inc.",
-      "price": 8.23,
-      "changePct": 3,
-      "weekPct": 7.58,
-      "monthPct": 44.64,
-      "marketState": "PREPRE",
+      "price": 8.26,
+      "changePct": 0.36,
+      "weekPct": -5.17,
+      "monthPct": 34.09,
+      "marketState": "REGULAR",
       "currency": "USD",
       "spark": [
-        {
-          "d": "2026-11-12",
-          "c": 8.35
-        },
         {
           "d": "2026-11-13",
           "c": 7.93
@@ -12747,61 +12744,52 @@
         {
           "d": "2026-12-24",
           "c": 8.23
+        },
+        {
+          "d": "2026-12-28",
+          "c": 8.26
         }
       ],
       "tech": {
-        "ma20": 7.51,
-        "ma50": 7.72,
-        "ma200": 12.53,
-        "vsMa20": 9.57,
-        "vsMa50": 6.66,
-        "vsMa200": -34.33,
-        "rsi": 55.75,
+        "ma20": 7.62,
+        "ma50": 7.71,
+        "ma200": 12.48,
+        "vsMa20": 8.46,
+        "vsMa50": 7.09,
+        "vsMa200": -33.82,
+        "rsi": 56.02,
         "macd": {
-          "line": 0.19,
-          "signal": 0.03,
-          "hist": 0.17
+          "line": 0.21,
+          "signal": 0.06,
+          "hist": 0.15
         },
         "high52": 22.91,
         "low52": 5.69,
         "pos52": 15,
-        "offHigh": -64.08,
-        "volRatio": 0.36,
-        "atr": 0.62,
-        "atrPct": 7.5,
-        "moveVsAtr": 0.4,
-        "upDownVol": 1.57,
+        "offHigh": -63.95,
+        "volRatio": 0.29,
+        "atr": 0.59,
+        "atrPct": 7.2,
+        "moveVsAtr": 0.05,
+        "upDownVol": 1.52,
         "rs": {
           "symbol": "LIT",
           "name": "배터리 ETF",
-          "rs1m": 39.39,
-          "rs3m": 5.12,
-          "rs6m": -12.66,
-          "self3m": -15.59,
-          "bench3m": -19.7
+          "rs1m": 39.77,
+          "rs3m": 7.01,
+          "rs6m": -13.97,
+          "self3m": -13.96,
+          "bench3m": -19.6
         },
         "rsSpx": {
-          "rs1m": 39.43,
-          "rs3m": -12.04
+          "rs1m": 40.75,
+          "rs3m": -10.76
         },
         "score": 0,
         "trend": "side",
         "signals": [],
         "freshCross": null,
         "chart": [
-          {
-            "d": "2026-06-23",
-            "o": 14.98,
-            "h": 15.21,
-            "l": 14.085,
-            "c": 14.12,
-            "a20": 18.2,
-            "a50": 18.58,
-            "a200": null,
-            "v": 7591900,
-            "va": 8322415,
-            "rs": 0.180033
-          },
           {
             "d": "2026-06-24",
             "o": 14.3,
@@ -14478,10 +14466,22 @@
             "v": 1922100,
             "va": 5062125,
             "rs": 0.148502
+          },
+          {
+            "d": "2026-12-28",
+            "o": 8.09,
+            "h": 8.31,
+            "l": 8.002,
+            "c": 8.26,
+            "a20": 7.62,
+            "a50": 7.71,
+            "a200": 12.48,
+            "v": 1475473,
+            "va": 4962269,
+            "rs": 0.150455
           }
         ],
         "histSeries": [
-          0.07,
           0.07,
           0.05,
           0.04,
@@ -14540,10 +14540,10 @@
           0.24,
           0.23,
           0.19,
-          0.17
+          0.17,
+          0.15
         ],
         "rsiSeries": [
-          45.68,
           46.81,
           43.27,
           43.69,
@@ -14602,7 +14602,8 @@
           62.01,
           57.34,
           53.63,
-          55.75
+          55.75,
+          56.02
         ]
       }
     },
@@ -14610,17 +14611,13 @@
       "symbol": "NVDA",
       "label": "NVIDIA",
       "name": "NVIDIA Corporation",
-      "price": 141.83,
-      "changePct": 0.72,
-      "weekPct": 2.95,
-      "monthPct": -5,
-      "marketState": "PREPRE",
+      "price": 140.345,
+      "changePct": -1.05,
+      "weekPct": -0.62,
+      "monthPct": -6.74,
+      "marketState": "REGULAR",
       "currency": "USD",
       "spark": [
-        {
-          "d": "2026-11-12",
-          "c": 166.19
-        },
         {
           "d": "2026-11-13",
           "c": 162.85
@@ -14736,70 +14733,57 @@
         {
           "d": "2026-12-24",
           "c": 141.83
+        },
+        {
+          "d": "2026-12-28",
+          "c": 140.345
         }
       ],
       "tech": {
-        "ma20": 137.58,
-        "ma50": 167.21,
-        "ma200": 198.07,
-        "vsMa20": 3.09,
-        "vsMa50": -15.18,
-        "vsMa200": -28.39,
-        "rsi": 47.39,
+        "ma20": 137.07,
+        "ma50": 165.67,
+        "ma200": 197.85,
+        "vsMa20": 2.39,
+        "vsMa50": -15.29,
+        "vsMa200": -29.07,
+        "rsi": 46.42,
         "macd": {
-          "line": -7.65,
-          "signal": -11.14,
-          "hist": 3.48
+          "line": -6.83,
+          "signal": -10.27,
+          "hist": 3.44
         },
         "high52": 239.24,
         "low52": 119.22,
-        "pos52": 19,
-        "offHigh": -40.72,
-        "volRatio": 0.42,
-        "atr": 8.59,
-        "atrPct": 6.06,
-        "moveVsAtr": 0.12,
-        "upDownVol": 1.22,
+        "pos52": 18,
+        "offHigh": -41.34,
+        "volRatio": 0.27,
+        "atr": 8.27,
+        "atrPct": 5.9,
+        "moveVsAtr": 0.18,
+        "upDownVol": 1.11,
         "rs": {
           "symbol": "XLK",
           "name": "기술 섹터",
-          "rs1m": -14.42,
-          "rs3m": -26.19,
-          "rs6m": -20.38,
-          "self3m": -36.98,
-          "bench3m": -14.63
+          "rs1m": -11.96,
+          "rs3m": -28.29,
+          "rs6m": -19.77,
+          "self3m": -38.68,
+          "bench3m": -14.49
         },
         "rsSpx": {
-          "rs1m": -11.54,
-          "rs3m": -34.33
+          "rs1m": -8.86,
+          "rs3m": -36.39
         },
         "score": -2,
         "trend": "down",
         "signals": [
           {
             "type": "neg",
-            "text": "데드크로스 50·200일선 (19거래일 전)"
-          },
-          {
-            "type": "neg",
-            "text": "기술 섹터 대비 3개월 26.2%p 약세"
+            "text": "기술 섹터 대비 3개월 28.3%p 약세"
           }
         ],
         "freshCross": null,
         "chart": [
-          {
-            "d": "2026-06-23",
-            "o": 202.17,
-            "h": 203.77,
-            "l": 200,
-            "c": 200.04,
-            "a20": 210.49,
-            "a50": 210.03,
-            "a200": null,
-            "v": 153496200,
-            "va": 170826975,
-            "rs": 1.08605
-          },
           {
             "d": "2026-06-24",
             "o": 200.12,
@@ -16476,10 +16460,22 @@
             "v": 116821500,
             "va": 263208845,
             "rs": 0.846443
+          },
+          {
+            "d": "2026-12-28",
+            "o": 138.655,
+            "h": 140.93,
+            "l": 137.71,
+            "c": 140.345,
+            "a20": 137.07,
+            "a50": 165.67,
+            "a200": 197.85,
+            "v": 69844218,
+            "va": 257413076,
+            "rs": 0.843698
           }
         ],
         "histSeries": [
-          0.61,
           0.83,
           1.21,
           1.38,
@@ -16538,10 +16534,10 @@
           2.92,
           2.92,
           3.27,
-          3.48
+          3.48,
+          3.44
         ],
         "rsiSeries": [
-          60.1,
           62.9,
           66.9,
           67.16,
@@ -16600,7 +16596,8 @@
           46.23,
           42.53,
           46.68,
-          47.39
+          47.39,
+          46.42
         ]
       }
     },
@@ -16610,11 +16607,15 @@
       "name": "SK hynix",
       "price": 1134000,
       "changePct": -3.74,
-      "weekPct": -7.43,
-      "monthPct": 2.16,
-      "marketState": "POST",
+      "weekPct": -7.35,
+      "monthPct": 7.69,
+      "marketState": "PREPRE",
       "currency": "KRW",
       "spark": [
+        {
+          "d": "2026-11-13",
+          "c": 1216000
+        },
         {
           "d": "2026-11-16",
           "c": 1120000
@@ -16730,46 +16731,42 @@
         {
           "d": "2026-12-24",
           "c": 1178000
-        },
-        {
-          "d": "2026-12-28",
-          "c": 1134000
         }
       ],
       "tech": {
-        "ma20": 1221650,
-        "ma50": 1232500,
-        "ma200": 1564590,
-        "vsMa20": -7.17,
-        "vsMa50": -7.99,
-        "vsMa200": -27.52,
-        "rsi": 42.62,
+        "ma20": 1218250,
+        "ma50": 1234380,
+        "ma200": 1563320,
+        "vsMa20": -6.92,
+        "vsMa50": -8.13,
+        "vsMa200": -27.46,
+        "rsi": 42.83,
         "macd": {
-          "line": -20247.3,
-          "signal": -18266.21,
-          "hist": -1981.09
+          "line": -19624.1,
+          "signal": -18472.93,
+          "hist": -1151.16
         },
         "high52": 2919000,
         "low52": 530000,
         "pos52": 25,
         "offHigh": -61.15,
-        "volRatio": 0.9,
-        "atr": 78105.96,
-        "atrPct": 6.89,
-        "moveVsAtr": 0.54,
-        "upDownVol": 1.81,
+        "volRatio": 0.53,
+        "atr": 80037.19,
+        "atrPct": 7.06,
+        "moveVsAtr": 0.53,
+        "upDownVol": 1.96,
         "rs": {
           "symbol": "^KS11",
           "name": "코스피",
-          "rs1m": -1.27,
-          "rs3m": -16.09,
-          "rs6m": -28.68,
-          "self3m": -39.1,
-          "bench3m": -27.42
+          "rs1m": 0.64,
+          "rs3m": -15.84,
+          "rs6m": -29.15,
+          "self3m": -38.37,
+          "bench3m": -26.77
         },
         "rsSpx": {
-          "rs1m": 6.42,
-          "rs3m": -35.6
+          "rs1m": -5.1,
+          "rs3m": -36.57
         },
         "score": -6,
         "trend": "strong-down",
@@ -16780,11 +16777,24 @@
           },
           {
             "type": "neg",
-            "text": "코스피 대비 3개월 16.1%p 약세"
+            "text": "코스피 대비 3개월 15.8%p 약세"
           }
         ],
         "freshCross": null,
         "chart": [
+          {
+            "d": "2026-06-18",
+            "o": 2556000,
+            "h": 2738000,
+            "l": 2556000,
+            "c": 2685000,
+            "a20": 2196750,
+            "a50": 1700820,
+            "a200": null,
+            "v": 5808765,
+            "va": 5191559,
+            "rs": 296.232
+          },
           {
             "d": "2026-06-19",
             "o": 2824000,
@@ -18454,29 +18464,17 @@
             "o": 1201000,
             "h": 1208000,
             "l": 1171000,
-            "c": 1178000,
-            "a20": 1220450,
-            "a50": 1235260,
-            "a200": 1563540,
+            "c": 1134000,
+            "a20": 1218250,
+            "a50": 1234380,
+            "a200": 1563320,
             "v": 1819439,
             "va": 3346119,
-            "rs": 224.534
-          },
-          {
-            "d": "2026-12-28",
-            "o": 1148000,
-            "h": 1165000,
-            "l": 1125000,
-            "c": 1134000,
-            "a20": 1221650,
-            "a50": 1232500,
-            "a200": 1564590,
-            "v": 2995651,
-            "va": 3344187,
             "rs": 220.662
           }
         ],
         "histSeries": [
+          470.87,
           1965.13,
           3084.95,
           -945.82,
@@ -18535,10 +18533,10 @@
           8663.85,
           5511.71,
           3100.84,
-          1656.81,
-          -1981.09
+          -1151.16
         ],
         "rsiSeries": [
+          51.19,
           55.05,
           55.59,
           50.16,
@@ -18597,8 +18595,7 @@
           51.53,
           46.43,
           46.06,
-          46.15,
-          42.62
+          42.83
         ]
       }
     },
@@ -18606,17 +18603,13 @@
       "symbol": "TSLA",
       "label": "테슬라",
       "name": "Tesla, Inc.",
-      "price": 393.52,
-      "changePct": -0.13,
-      "weekPct": 4.65,
-      "monthPct": 3.52,
-      "marketState": "PREPRE",
+      "price": 382.2843,
+      "changePct": -2.86,
+      "weekPct": -2.81,
+      "monthPct": -4.43,
+      "marketState": "REGULAR",
       "currency": "USD",
       "spark": [
-        {
-          "d": "2026-11-12",
-          "c": 397.45
-        },
         {
           "d": "2026-11-13",
           "c": 390.22
@@ -18732,74 +18725,61 @@
         {
           "d": "2026-12-24",
           "c": 393.52
+        },
+        {
+          "d": "2026-12-28",
+          "c": 382.2843
         }
       ],
       "tech": {
-        "ma20": 385.5,
-        "ma50": 382.97,
-        "ma200": 378.92,
-        "vsMa20": 2.08,
-        "vsMa50": 2.76,
-        "vsMa200": 3.85,
-        "rsi": 55.27,
+        "ma20": 384.61,
+        "ma50": 383.37,
+        "ma200": 378.85,
+        "vsMa20": -0.61,
+        "vsMa50": -0.28,
+        "vsMa200": 0.91,
+        "rsi": 49.98,
         "macd": {
-          "line": 1.41,
-          "signal": -1.24,
-          "hist": 2.65
+          "line": 1.19,
+          "signal": -0.76,
+          "hist": 1.94
         },
-        "high52": 485.4,
+        "high52": 475.19,
         "low52": 298.32,
-        "pos52": 51,
-        "offHigh": -18.93,
-        "volRatio": 0.4,
-        "atr": 16.35,
-        "atrPct": 4.15,
-        "moveVsAtr": 0.03,
-        "upDownVol": 1.36,
+        "pos52": 47,
+        "offHigh": -19.55,
+        "volRatio": 0.35,
+        "atr": 16.16,
+        "atrPct": 4.23,
+        "moveVsAtr": 0.68,
+        "upDownVol": 1.22,
         "rs": {
           "symbol": "XLY",
           "name": "임의소비재 섹터",
-          "rs1m": 1.19,
-          "rs3m": -1.76,
-          "rs6m": -0.4,
-          "self3m": 5.75,
-          "bench3m": 7.64
+          "rs1m": -0.18,
+          "rs3m": -1.51,
+          "rs6m": -8.15,
+          "self3m": 6.95,
+          "bench3m": 8.59
         },
         "rsSpx": {
-          "rs1m": -0.87,
-          "rs3m": 10.2
+          "rs1m": -2.49,
+          "rs3m": 10.93
         },
-        "score": 6,
-        "trend": "strong-up",
+        "score": 2,
+        "trend": "up",
         "signals": [
           {
             "type": "pos",
-            "text": "골든크로스 50·200일선 (15거래일 전)"
+            "text": "골든크로스 50·200일선 (16거래일 전)"
           },
           {
             "type": "pos",
-            "text": "20일선이 50일선 상향 돌파 (4거래일 전)"
-          },
-          {
-            "type": "pos",
-            "text": "200일선 회복 (4거래일 전)"
+            "text": "20일선이 50일선 상향 돌파 (5거래일 전)"
           }
         ],
         "freshCross": null,
         "chart": [
-          {
-            "d": "2026-06-23",
-            "o": 392.61,
-            "h": 392.87,
-            "l": 379.06,
-            "c": 381.61,
-            "a20": 410.84,
-            "a50": 404.33,
-            "a200": null,
-            "v": 50420200,
-            "va": 47427170,
-            "rs": 3.35452
-          },
           {
             "d": "2026-06-24",
             "o": 380.08,
@@ -20476,10 +20456,22 @@
             "v": 13762900,
             "va": 33767985,
             "rs": 3.30661
+          },
+          {
+            "d": "2026-12-28",
+            "o": 388.907,
+            "h": 391.25,
+            "l": 379.78,
+            "c": 382.2843,
+            "a20": 384.61,
+            "a50": 383.37,
+            "a200": 378.85,
+            "v": 11924681,
+            "va": 33032489,
+            "rs": 3.22971
           }
         ],
         "histSeries": [
-          -2.43,
           -1.5,
           -0.35,
           0.49,
@@ -20538,10 +20530,10 @@
           1.03,
           1.87,
           2.44,
-          2.65
+          2.65,
+          1.94
         ],
         "rsiSeries": [
-          45.62,
           54.99,
           58.77,
           59.65,
@@ -20600,7 +20592,8 @@
           54.61,
           54.83,
           55.52,
-          55.27
+          55.27,
+          49.98
         ]
       }
     },
@@ -20608,17 +20601,13 @@
       "symbol": "INTC",
       "label": "인텔",
       "name": "Intel Corporation",
-      "price": 57.07,
-      "changePct": -1.6,
-      "weekPct": -2.59,
-      "monthPct": 4.77,
-      "marketState": "PREPRE",
+      "price": 57.0957,
+      "changePct": 0.05,
+      "weekPct": -2.9,
+      "monthPct": -0.53,
+      "marketState": "REGULAR",
       "currency": "USD",
       "spark": [
-        {
-          "d": "2026-11-12",
-          "c": 61.2
-        },
         {
           "d": "2026-11-13",
           "c": 59.66
@@ -20734,70 +20723,57 @@
         {
           "d": "2026-12-24",
           "c": 57.07
+        },
+        {
+          "d": "2026-12-28",
+          "c": 57.095
         }
       ],
       "tech": {
-        "ma20": 57.15,
-        "ma50": 64.89,
-        "ma200": 88.81,
-        "vsMa20": -0.14,
-        "vsMa50": -12.05,
-        "vsMa200": -35.74,
-        "rsi": 46.44,
+        "ma20": 57.14,
+        "ma50": 64.12,
+        "ma200": 88.87,
+        "vsMa20": -0.07,
+        "vsMa50": -10.96,
+        "vsMa200": -35.75,
+        "rsi": 46.48,
         "macd": {
-          "line": -2.04,
-          "signal": -3.15,
-          "hist": 1.11
+          "line": -1.88,
+          "signal": -2.9,
+          "hist": 1.02
         },
         "high52": 140.94,
-        "low52": 36.16,
+        "low52": 36.2,
         "pos52": 20,
-        "offHigh": -59.51,
-        "volRatio": 0.41,
-        "atr": 3.77,
-        "atrPct": 6.61,
-        "moveVsAtr": 0.24,
-        "upDownVol": 1.44,
+        "offHigh": -59.49,
+        "volRatio": 0.32,
+        "atr": 3.61,
+        "atrPct": 6.32,
+        "moveVsAtr": 0.01,
+        "upDownVol": 1.38,
         "rs": {
           "symbol": "XLK",
           "name": "기술 섹터",
-          "rs1m": -2.37,
-          "rs3m": -45.65,
-          "rs6m": -51.93,
-          "self3m": -53.6,
-          "bench3m": -14.63
+          "rs1m": -1.83,
+          "rs3m": -42.45,
+          "rs6m": -51.69,
+          "self3m": -50.79,
+          "bench3m": -14.49
         },
         "rsSpx": {
-          "rs1m": 0.92,
-          "rs3m": -51.65
+          "rs1m": 1.63,
+          "rs3m": -48.96
         },
         "score": -4,
         "trend": "strong-down",
         "signals": [
           {
             "type": "neg",
-            "text": "데드크로스 50·200일선 (19거래일 전)"
-          },
-          {
-            "type": "neg",
-            "text": "기술 섹터 대비 3개월 45.6%p 약세"
+            "text": "기술 섹터 대비 3개월 42.5%p 약세"
           }
         ],
         "freshCross": null,
         "chart": [
-          {
-            "d": "2026-06-23",
-            "o": 129.73,
-            "h": 137.98,
-            "l": 128.3,
-            "c": 132.28,
-            "a20": 118.09,
-            "a50": 104.41,
-            "a200": null,
-            "v": 132976700,
-            "va": 134945370,
-            "rs": 0.718171
-          },
           {
             "d": "2026-06-24",
             "o": 133.05,
@@ -22474,10 +22450,22 @@
             "v": 39582200,
             "va": 92359980,
             "rs": 0.340594
+          },
+          {
+            "d": "2026-12-28",
+            "o": 55.955,
+            "h": 57.405,
+            "l": 55.91,
+            "c": 57.0957,
+            "a20": 57.14,
+            "a50": 64.12,
+            "a200": 88.87,
+            "v": 29655339,
+            "va": 90014042,
+            "rs": 0.343237
           }
         ],
         "histSeries": [
-          0.75,
           0.44,
           -0.04,
           -0.62,
@@ -22536,10 +22524,10 @@
           1.31,
           1.22,
           1.21,
-          1.11
+          1.11,
+          1.02
         ],
         "rsiSeries": [
-          61.53,
           60.64,
           56.49,
           51.99,
@@ -22598,7 +22586,8 @@
           49.26,
           46.01,
           47.81,
-          46.44
+          46.44,
+          46.48
         ]
       }
     },
@@ -22606,17 +22595,13 @@
       "symbol": "FSLR",
       "label": "First Solar",
       "name": "First Solar, Inc.",
-      "price": 149.78,
-      "changePct": -0.62,
-      "weekPct": 1.06,
-      "monthPct": 1.28,
-      "marketState": "PREPRE",
+      "price": 149.1,
+      "changePct": -0.45,
+      "weekPct": -0.27,
+      "monthPct": -0.45,
+      "marketState": "REGULAR",
       "currency": "USD",
       "spark": [
-        {
-          "d": "2026-11-12",
-          "c": 172.3
-        },
         {
           "d": "2026-11-13",
           "c": 171.39
@@ -22732,61 +22717,52 @@
         {
           "d": "2026-12-24",
           "c": 149.78
+        },
+        {
+          "d": "2026-12-28",
+          "c": 149.1
         }
       ],
       "tech": {
-        "ma20": 147.88,
-        "ma50": 161.94,
-        "ma200": 203.39,
-        "vsMa20": 1.28,
-        "vsMa50": -7.51,
-        "vsMa200": -26.36,
-        "rsi": 47.08,
+        "ma20": 147.85,
+        "ma50": 161.35,
+        "ma200": 203.14,
+        "vsMa20": 0.84,
+        "vsMa50": -7.59,
+        "vsMa200": -26.6,
+        "rsi": 46.34,
         "macd": {
-          "line": -3.22,
-          "signal": -5.12,
-          "hist": 1.9
+          "line": -2.95,
+          "signal": -4.69,
+          "hist": 1.74
         },
         "high52": 318.25,
         "low52": 137.59,
-        "pos52": 7,
-        "offHigh": -52.94,
-        "volRatio": 0.4,
-        "atr": 7.09,
-        "atrPct": 4.74,
-        "moveVsAtr": 0.13,
-        "upDownVol": 0.91,
+        "pos52": 6,
+        "offHigh": -53.15,
+        "volRatio": 0.28,
+        "atr": 6.81,
+        "atrPct": 4.57,
+        "moveVsAtr": 0.1,
+        "upDownVol": 0.83,
         "rs": {
           "symbol": "XLK",
           "name": "기술 섹터",
-          "rs1m": -5.12,
-          "rs3m": -1.28,
-          "rs6m": -32.28,
-          "self3m": -15.72,
-          "bench3m": -14.63
+          "rs1m": -5.57,
+          "rs3m": 0.81,
+          "rs6m": -28.61,
+          "self3m": -13.8,
+          "bench3m": -14.49
         },
         "rsSpx": {
-          "rs1m": -1.93,
-          "rs3m": -12.17
+          "rs1m": -2.24,
+          "rs3m": -10.59
         },
         "score": -2,
         "trend": "down",
         "signals": [],
         "freshCross": null,
         "chart": [
-          {
-            "d": "2026-06-23",
-            "o": 254,
-            "h": 264.45,
-            "l": 248.86,
-            "c": 249.24,
-            "a20": 278.4,
-            "a50": 238.92,
-            "a200": null,
-            "v": 1799400,
-            "va": 2927205,
-            "rs": 1.35317
-          },
           {
             "d": "2026-06-24",
             "o": 249.72,
@@ -24463,10 +24439,22 @@
             "v": 986300,
             "va": 2355395,
             "rs": 0.893889
+          },
+          {
+            "d": "2026-12-28",
+            "o": 148.29,
+            "h": 151.08,
+            "l": 147.98,
+            "c": 149.1,
+            "a20": 147.85,
+            "a50": 161.35,
+            "a200": 203.14,
+            "v": 670990,
+            "va": 2322930,
+            "rs": 0.89633
           }
         ],
         "histSeries": [
-          -2,
           -1.59,
           -1.07,
           -0.37,
@@ -24525,10 +24513,10 @@
           1.76,
           2.01,
           2.02,
-          1.9
+          1.9,
+          1.74
         ],
         "rsiSeries": [
-          34.12,
           36.34,
           37.74,
           41.02,
@@ -24587,7 +24575,8 @@
           50.52,
           49.72,
           48.04,
-          47.08
+          47.08,
+          46.34
         ]
       }
     },
@@ -24597,11 +24586,15 @@
       "name": "SamsungElec",
       "price": 178700,
       "changePct": -2.72,
-      "weekPct": 0.34,
-      "monthPct": -0.22,
-      "marketState": "POST",
+      "weekPct": -0.17,
+      "monthPct": 4.32,
+      "marketState": "PREPRE",
       "currency": "KRW",
       "spark": [
+        {
+          "d": "2026-11-13",
+          "c": 206000
+        },
         {
           "d": "2026-11-16",
           "c": 196800
@@ -24717,57 +24710,66 @@
         {
           "d": "2026-12-24",
           "c": 183700
-        },
-        {
-          "d": "2026-12-28",
-          "c": 178700
         }
       ],
       "tech": {
-        "ma20": 183695,
-        "ma50": 196124,
-        "ma200": 242102.75,
-        "vsMa20": -2.72,
-        "vsMa50": -8.88,
-        "vsMa200": -26.19,
-        "rsi": 44.4,
+        "ma20": 183465,
+        "ma50": 196760,
+        "ma200": 242125.25,
+        "vsMa20": -2.6,
+        "vsMa50": -9.18,
+        "vsMa200": -26.2,
+        "rsi": 44.19,
         "macd": {
-          "line": -4868.56,
-          "signal": -6219.97,
-          "hist": 1351.4
+          "line": -5428.9,
+          "signal": -6637.59,
+          "hist": 1208.69
         },
         "high52": 362500,
         "low52": 102800,
         "pos52": 29,
         "offHigh": -50.7,
-        "volRatio": 1.21,
-        "atr": 8852.79,
-        "atrPct": 4.95,
-        "moveVsAtr": 0.55,
-        "upDownVol": 1.21,
+        "volRatio": 0.7,
+        "atr": 9149.16,
+        "atrPct": 5.12,
+        "moveVsAtr": 0.53,
+        "upDownVol": 1.29,
         "rs": {
           "symbol": "^KS11",
           "name": "코스피",
-          "rs1m": -4.37,
-          "rs3m": -13.76,
-          "rs6m": -13.49,
-          "self3m": -37.41,
-          "bench3m": -27.42
+          "rs1m": -4.31,
+          "rs3m": -11.74,
+          "rs6m": -7.98,
+          "self3m": -35.37,
+          "bench3m": -26.77
         },
         "rsSpx": {
-          "rs1m": 1.19,
-          "rs3m": -32.47
+          "rs1m": -8.57,
+          "rs3m": -31.85
         },
         "score": -4,
         "trend": "strong-down",
         "signals": [
           {
             "type": "neg",
-            "text": "코스피 대비 3개월 13.8%p 약세"
+            "text": "코스피 대비 3개월 11.7%p 약세"
           }
         ],
         "freshCross": null,
         "chart": [
+          {
+            "d": "2026-06-18",
+            "o": 345000,
+            "h": 363000,
+            "l": 344500,
+            "c": 362500,
+            "a20": 320550,
+            "a50": 269422,
+            "a200": null,
+            "v": 32764450,
+            "va": 29735931,
+            "rs": 39.9941
+          },
           {
             "d": "2026-06-19",
             "o": 372500,
@@ -26437,29 +26439,17 @@
             "o": 184100,
             "h": 185000,
             "l": 181600,
-            "c": 183700,
-            "a20": 183715,
-            "a50": 196860,
-            "a200": 242150.25,
+            "c": 178700,
+            "a20": 183465,
+            "a50": 196760,
+            "a200": 242125.25,
             "v": 12222643,
             "va": 17338217,
-            "rs": 35.0143
-          },
-          {
-            "d": "2026-12-28",
-            "o": 180800,
-            "h": 182600,
-            "l": 178700,
-            "c": 178700,
-            "a20": 183695,
-            "a50": 196124,
-            "a200": 242102.75,
-            "v": 21004063,
-            "va": 17666358,
             "rs": 34.7727
           }
         ],
         "histSeries": [
+          1357.73,
           1409.86,
           1346.73,
           956.34,
@@ -26518,10 +26508,10 @@
           1147.27,
           1142.91,
           1267.69,
-          1527.78,
-          1351.4
+          1208.69
         ],
         "rsiSeries": [
+          52.24,
           55.75,
           55.75,
           53.32,
@@ -26580,8 +26570,7 @@
           48.17,
           44.11,
           45.51,
-          47.67,
-          44.4
+          44.19
         ]
       }
     },
@@ -26591,11 +26580,15 @@
       "name": "SAMSUNG SDI CO.,LTD.",
       "price": 420500,
       "changePct": -1.64,
-      "weekPct": -10.53,
-      "monthPct": -7.07,
-      "marketState": "POST",
+      "weekPct": -11.38,
+      "monthPct": 0.6,
+      "marketState": "PREPRE",
       "currency": "KRW",
       "spark": [
+        {
+          "d": "2026-11-13",
+          "c": 478000
+        },
         {
           "d": "2026-11-16",
           "c": 462500
@@ -26711,65 +26704,70 @@
         {
           "d": "2026-12-24",
           "c": 427500
-        },
-        {
-          "d": "2026-12-28",
-          "c": 420500
         }
       ],
       "tech": {
-        "ma20": 461325,
-        "ma50": 473880,
-        "ma200": 503072.5,
-        "vsMa20": -8.85,
-        "vsMa50": -11.26,
-        "vsMa200": -16.41,
-        "rsi": 39.94,
+        "ma20": 462575,
+        "ma50": 475930,
+        "ma200": 502987.5,
+        "vsMa20": -9.1,
+        "vsMa50": -11.65,
+        "vsMa200": -16.4,
+        "rsi": 40.03,
         "macd": {
-          "line": -8752.9,
-          "signal": -4603.94,
-          "hist": -4148.95
+          "line": -7050.01,
+          "signal": -3678.39,
+          "hist": -3371.62
         },
         "high52": 712000,
         "low52": 262500,
         "pos52": 35,
         "offHigh": -40.94,
-        "volRatio": 0.81,
-        "atr": 27102.01,
-        "atrPct": 6.45,
+        "volRatio": 0.65,
+        "atr": 27532.94,
+        "atrPct": 6.55,
         "moveVsAtr": 0.25,
-        "upDownVol": 0.84,
+        "upDownVol": 1.02,
         "rs": {
           "symbol": "^KS11",
           "name": "코스피",
-          "rs1m": -7.78,
-          "rs3m": 11.21,
-          "rs6m": 41.74,
-          "self3m": -19.29,
-          "bench3m": -27.42
+          "rs1m": -8.05,
+          "rs3m": 8.55,
+          "rs6m": 43.13,
+          "self3m": -20.51,
+          "bench3m": -26.77
         },
         "rsSpx": {
-          "rs1m": -2.76,
-          "rs3m": -16.94
+          "rs1m": -9.45,
+          "rs3m": -17.56
         },
         "score": -6,
         "trend": "strong-down",
         "signals": [
           {
             "type": "neg",
-            "text": "데드크로스 50·200일선 (14거래일 전)"
+            "text": "데드크로스 50·200일선 (13거래일 전)"
           },
           {
             "type": "neg",
-            "text": "MACD 시그널 하향 돌파 (2거래일 전)"
-          },
-          {
-            "type": "pos",
-            "text": "코스피 대비 3개월 11.2%p 강세"
+            "text": "MACD 시그널 하향 돌파 (1거래일 전)"
           }
         ],
         "freshCross": null,
         "chart": [
+          {
+            "d": "2026-06-18",
+            "o": 543000,
+            "h": 544000,
+            "l": 520000,
+            "c": 522000,
+            "a20": 581200,
+            "a50": 587680,
+            "a200": null,
+            "v": 391100,
+            "va": 678888,
+            "rs": 57.5915
+          },
           {
             "d": "2026-06-19",
             "o": 527000,
@@ -28439,29 +28437,17 @@
             "o": 433500,
             "h": 436500,
             "l": 423750,
-            "c": 427500,
-            "a20": 462925,
-            "a50": 476070,
-            "a200": 503022.5,
+            "c": 420500,
+            "a20": 462575,
+            "a50": 475930,
+            "a200": 502987.5,
             "v": 330630,
             "va": 497902,
-            "rs": 81.484
-          },
-          {
-            "d": "2026-12-28",
-            "o": 419000,
-            "h": 435500,
-            "l": 414000,
-            "c": 420500,
-            "a20": 461325,
-            "a50": 473880,
-            "a200": 503072.5,
-            "v": 402161,
-            "va": 489594,
             "rs": 81.8238
           }
         ],
         "histSeries": [
+          -6699.25,
           -6354.76,
           -5118.49,
           -1206.62,
@@ -28520,10 +28506,10 @@
           3327.39,
           813.62,
           -1388.19,
-          -2924.9,
-          -4148.95
+          -3371.62
         ],
         "rsiSeries": [
+          46.89,
           47.53,
           51.31,
           62.48,
@@ -28582,8 +28568,7 @@
           50.23,
           43.98,
           42.13,
-          41.35,
-          39.94
+          40.03
         ]
       }
     },
@@ -28593,11 +28578,15 @@
       "name": "SAMSUNG BIOLOGICS",
       "price": 1464000,
       "changePct": 2.66,
-      "weekPct": 6.32,
-      "monthPct": 8.36,
-      "marketState": "POST",
+      "weekPct": 4.2,
+      "monthPct": 9.5,
+      "marketState": "PREPRE",
       "currency": "KRW",
       "spark": [
+        {
+          "d": "2026-11-13",
+          "c": 1411000
+        },
         {
           "d": "2026-11-16",
           "c": 1423000
@@ -28713,46 +28702,42 @@
         {
           "d": "2026-12-24",
           "c": 1426000
-        },
-        {
-          "d": "2026-12-28",
-          "c": 1464000
         }
       ],
       "tech": {
-        "ma20": 1391650,
-        "ma50": 1403620,
-        "ma200": 1441783.06,
-        "vsMa20": 5.2,
-        "vsMa50": 4.3,
-        "vsMa200": 1.54,
-        "rsi": 57.74,
+        "ma20": 1387900,
+        "ma50": 1401060,
+        "ma200": 1442873.06,
+        "vsMa20": 5.48,
+        "vsMa50": 4.49,
+        "vsMa200": 1.46,
+        "rsi": 57.95,
         "macd": {
-          "line": 13949.76,
-          "signal": 8121.76,
-          "hist": 5828
+          "line": 13190.78,
+          "signal": 7271.02,
+          "hist": 5919.76
         },
         "high52": 1965000,
         "low52": 1182000,
         "pos52": 36,
         "offHigh": -25.5,
-        "volRatio": 0.79,
-        "atr": 56805.14,
-        "atrPct": 3.88,
-        "moveVsAtr": 0.69,
-        "upDownVol": 1.23,
+        "volRatio": 0.44,
+        "atr": 55713.22,
+        "atrPct": 3.81,
+        "moveVsAtr": 0.7,
+        "upDownVol": 1.31,
         "rs": {
           "symbol": "^KS11",
           "name": "코스피",
-          "rs1m": 0.38,
-          "rs3m": 48.67,
-          "rs6m": 74.24,
-          "self3m": 7.9,
-          "bench3m": -27.42
+          "rs1m": -1.82,
+          "rs3m": 44.7,
+          "rs6m": 83.59,
+          "self3m": 5.96,
+          "bench3m": -26.77
         },
         "rsSpx": {
-          "rs1m": 3.82,
-          "rs3m": 10.72
+          "rs1m": 9.98,
+          "rs3m": 9.11
         },
         "score": 2,
         "trend": "up",
@@ -28763,11 +28748,24 @@
           },
           {
             "type": "pos",
-            "text": "코스피 대비 3개월 48.7%p 강세"
+            "text": "코스피 대비 3개월 44.7%p 강세"
           }
         ],
         "freshCross": null,
         "chart": [
+          {
+            "d": "2026-06-18",
+            "o": 1376000,
+            "h": 1456000,
+            "l": 1362000,
+            "c": 1430000,
+            "a20": 1350450,
+            "a50": 1447440,
+            "a200": null,
+            "v": 113690,
+            "va": 63804,
+            "rs": 157.77
+          },
           {
             "d": "2026-06-19",
             "o": 1442000,
@@ -30437,29 +30435,17 @@
             "o": 1441000,
             "h": 1449000,
             "l": 1425000,
-            "c": 1426000,
-            "a20": 1386000,
-            "a50": 1400300,
-            "a200": 1442683.06,
+            "c": 1464000,
+            "a20": 1387900,
+            "a50": 1401060,
+            "a200": 1442873.06,
             "v": 28302,
             "va": 64053,
-            "rs": 271.804
-          },
-          {
-            "d": "2026-12-28",
-            "o": 1422000,
-            "h": 1489000,
-            "l": 1418000,
-            "c": 1464000,
-            "a20": 1391650,
-            "a50": 1403620,
-            "a200": 1441783.06,
-            "v": 50578,
-            "va": 64898,
             "rs": 284.875
           }
         ],
         "histSeries": [
+          -3612.35,
           281.8,
           -1201.38,
           -4611.11,
@@ -30518,10 +30504,10 @@
           1022.73,
           1082.75,
           3251.85,
-          3494.69,
-          5828
+          5919.76
         ],
         "rsiSeries": [
+          39.43,
           47.48,
           38.05,
           33.26,
@@ -30580,8 +30566,7 @@
           46.93,
           51.73,
           55.51,
-          53.7,
-          57.74
+          57.95
         ]
       }
     },
@@ -30589,17 +30574,13 @@
       "symbol": "CBRS",
       "label": "Cerebras Systems",
       "name": "Cerebras Systems Inc.",
-      "price": 131.31,
-      "changePct": 0.78,
-      "weekPct": -7.2,
-      "monthPct": 46.42,
-      "marketState": "PREPRE",
+      "price": 121.71,
+      "changePct": -7.31,
+      "weekPct": -14.6,
+      "monthPct": 29.15,
+      "marketState": "REGULAR",
       "currency": "USD",
       "spark": [
-        {
-          "d": "2026-11-12",
-          "c": 97.75
-        },
         {
           "d": "2026-11-13",
           "c": 108.72
@@ -30715,70 +30696,61 @@
         {
           "d": "2026-12-24",
           "c": 131.31
+        },
+        {
+          "d": "2026-12-28",
+          "c": 121.71
         }
       ],
       "tech": {
-        "ma20": 116.31,
-        "ma50": 108.76,
+        "ma20": 117.69,
+        "ma50": 108.35,
         "ma200": null,
-        "vsMa20": 12.89,
-        "vsMa50": 20.73,
+        "vsMa20": 3.42,
+        "vsMa50": 12.33,
         "vsMa200": null,
-        "rsi": 57.52,
+        "rsi": 52.03,
         "macd": {
-          "line": 6.96,
-          "signal": 4,
-          "hist": 2.96
+          "line": 6.21,
+          "signal": 4.44,
+          "hist": 1.76
         },
         "high52": 311.07,
         "low52": 81.71,
-        "pos52": 22,
-        "offHigh": -57.79,
-        "volRatio": 0.24,
-        "atr": 11.03,
-        "atrPct": 8.4,
-        "moveVsAtr": 0.09,
-        "upDownVol": 2.66,
+        "pos52": 17,
+        "offHigh": -60.87,
+        "volRatio": 0.38,
+        "atr": 11.19,
+        "atrPct": 9.2,
+        "moveVsAtr": 0.79,
+        "upDownVol": 2.4,
         "rs": {
           "symbol": "XLK",
           "name": "기술 섹터",
-          "rs1m": 38.66,
-          "rs3m": -25.61,
-          "rs6m": -21.84,
-          "self3m": -36.49,
-          "bench3m": -14.63
+          "rs1m": 27.1,
+          "rs3m": -27.65,
+          "rs6m": -37.24,
+          "self3m": -38.14,
+          "bench3m": -14.49
         },
         "rsSpx": {
-          "rs1m": 43.33,
-          "rs3m": -33.82
+          "rs1m": 31.59,
+          "rs3m": -35.83
         },
         "score": 6,
         "trend": "strong-up",
         "signals": [
           {
             "type": "pos",
-            "text": "20일선이 50일선 상향 돌파 (3거래일 전)"
+            "text": "20일선이 50일선 상향 돌파 (4거래일 전)"
           },
           {
             "type": "neg",
-            "text": "기술 섹터 대비 3개월 25.6%p 약세"
+            "text": "기술 섹터 대비 3개월 27.6%p 약세"
           }
         ],
         "freshCross": null,
         "chart": [
-          {
-            "d": "2026-06-23",
-            "o": 213.75,
-            "h": 237,
-            "l": 210,
-            "c": 226.72,
-            "a20": 227.08,
-            "a50": null,
-            "a200": null,
-            "v": 8337400,
-            "va": 5591145,
-            "rs": 1.2309
-          },
           {
             "d": "2026-06-24",
             "o": 208,
@@ -32455,10 +32427,22 @@
             "v": 2491200,
             "va": 10241670,
             "rs": 0.78366
+          },
+          {
+            "d": "2026-12-28",
+            "o": 124.8,
+            "h": 125.58,
+            "l": 118,
+            "c": 121.71,
+            "a20": 117.69,
+            "a50": 108.35,
+            "a200": null,
+            "v": 3910953,
+            "va": 10181848,
+            "rs": 0.731672
           }
         ],
         "histSeries": [
-          -2.07,
           -3.08,
           -2.57,
           -2.37,
@@ -32517,10 +32501,10 @@
           5.39,
           4.34,
           3.59,
-          2.96
+          2.96,
+          1.76
         ],
         "rsiSeries": [
-          36.89,
           35.79,
           44.51,
           42.67,
@@ -32579,13 +32563,14 @@
           63.92,
           56.06,
           57.08,
-          57.52
+          57.52,
+          52.03
         ]
       }
     }
   ],
   "marketState": {
-    "us": "PREPRE",
-    "kr": "POST"
+    "us": "REGULAR",
+    "kr": "PREPRE"
   }
 }
