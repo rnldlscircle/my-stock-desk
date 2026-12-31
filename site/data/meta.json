@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T08:31:51.259Z",
+  "updatedAt": "2026-12-31T15:01:14.254Z",
   "holdings": [
     {
       "ticker": "PLTR",
@@ -255,6 +255,12 @@
       "inputTokens": 1395725,
       "outputTokens": 1089021,
       "usd": 4.6847
+    },
+    "2027-01": {
+      "calls": 3,
+      "inputTokens": 24506,
+      "outputTokens": 19277,
+      "usd": 0.1166
     }
   }
 }
