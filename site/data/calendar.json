@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T02:22:30.193Z",
+  "updatedAt": "2027-01-01T08:52:54.984Z",
   "events": [
     {
       "id": "2024-08-07-INTC-dividend-43",
@@ -725,7 +725,7 @@
       "source": "Yahoo"
     },
     {
-      "id": "2026-12-10-m-macro-92",
+      "id": "2026-12-10-m-macro-93",
       "typeName": "매크로",
       "date": "2026-12-10",
       "time": "04:00",
@@ -1057,6 +1057,18 @@
       "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPaGdoMnJFTmpaQjR2MmtfVFpZVndDUHFGcDZPZkhmU0sxNElvdEJYenBwSm51YW5KRnh0ODlZYTBzUjk3ZXF1Nm5MMTVCeXNBa0ppRHVOb1BFN3pIeFJ6N2RSOEt0SDlZUjFrQTQzVXlUSWpxYlVJRGlLc09abTE1STVycG5lRTB3Yjg5NHZscXV3NFVZRG14VHl4RG5oak1ScEhMc1U1aWh3RXpYMW9DQ0lKc0dqTUpiRGV3dVBreWVHamlvNW1tZ1FqLTEzVG9mcmdnZlpHSGdnRDM3X1pSLVZOc1JoSFd5ckY4Q1NlZ3lvMV9VZGlIOWh3NXd3cTdhVzdDUnVQTG1uTmhJcDN4ZWx5OEJuX2R5UzlFTEpsc3ctcjJTQ3o5ZHpLRmFKY19LdFhTaFBocUhDZjY1amJiclFuUkRFUQ?oc=5",
       "source": "뉴스 추출",
       "addedAt": "2026-12-25T17:23:04.355Z"
+    },
+    {
+      "id": "2027-02-22-CBRS-other-92",
+      "typeName": "기타",
+      "date": "2027-02-22",
+      "ticker": "CBRS",
+      "type": "other",
+      "title": "Cerebras Systems 소송 주도원고 신청 마감",
+      "detail": "기사: Faruqi & Faruqi, LLP Urges Cerebras Systems Inc. (NASDAQ: CBRS) Investors to Seek Counsel Before the February 22, 2027 Lead Plaintiff Deadline in the Securities Class Action",
+      "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxOcU5rSUtGM0plWlhyc1Q0bWJ1Rm1TZm90bHN1NHh6TUkwaVF5XzBtNHVRbTJmWFNOd1d3bXpaNV9qa1Z4aldzeWpsMjVqXy13ZW03SllMY0FPTHBraWcyUldIMGQzcWdhS2xPcDIyd01QVXI5THR0M0tHanZ4MTl0N194aHM4RzREY0Z5MGctdUdGc1hhWDdZR3NPWHFDa085Yk9acTN4YXQwcTRzZGM0cVNMQ1JtY3l2S3ctV3JKdUhjbXE1NTIwVUxkdHFFbmdObEpxSl9ZZlRNRzk2d1Z6Mk9aZGY2OS1RZnk2MFRlTjljcWRjbzhWS0RJY1VUMnRyRVNkQkNVZl9jTDFtWFVYcmxUVTdjV2lEZS1RMWQzb0dzVW1rYjdpQXRjWmFBZ2YxQ3U4UFJUUE9mblFXWlN5Qk5LdW9Uc2p2VkE?oc=5",
+      "source": "뉴스 추출",
+      "addedAt": "2027-01-01T08:52:54.983Z"
     },
     {
       "id": "2027-02-24-FSLR-earnings-45",
