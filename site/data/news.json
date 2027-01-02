@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2027-01-01T18:28:05.989Z",
+  "updatedAt": "2027-01-02T02:37:23.229Z",
   "holdings": {
     "PLTR": {
       "counts24h": {
-        "positive": 12,
-        "negative": 4,
-        "neutral": 11
+        "positive": 6,
+        "negative": 2,
+        "neutral": 6
       },
       "items": [
         {
@@ -494,7 +494,7 @@
       "counts24h": {
         "positive": 2,
         "negative": 0,
-        "neutral": 5
+        "neutral": 3
       },
       "items": [
         {
@@ -1273,18 +1273,6 @@
           "category": "애널리스트",
           "summary": "달러트리 23% 상승 후 주가 적정성 점검 기사",
           "related": 0
-        },
-        {
-          "title": "Dollar Tree chief people officer sells $458,323 in stock By Investing.com",
-          "source": "Investing.com Canada",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbG1ZQWp6QlIxQmo2dmZYUGdITTFVV0hJaExzS285cTRqNTlCeVVjcEplYTlGc2QxMTRBbFpRRWxCdGw3OUVsWHNvQWJwNVg1bm9EbF9qTHZwSV90bXk0QmF2VTdndUhrb0pzTVZnOG9aUDd0NEdISU1fMmJ4OUFxb0g5dzNiaEE2aEVoR3hjeXAxX2kxbDFCQTJqdmRVUnBWdzRTVXFjTk0xdUtKTFNSb0JUQVlMdw?oc=5",
-          "publishedAt": "2026-12-22T23:18:04.000Z",
-          "lang": "en",
-          "sentiment": "neutral",
-          "impact": "low",
-          "category": "기타",
-          "summary": "달러트리 임원이 약 46만달러 어치 주식을 매도한 내부자 거래 소식",
-          "related": 4
         }
       ]
     },
@@ -1323,9 +1311,9 @@
     },
     "NVDA": {
       "counts24h": {
-        "positive": 9,
-        "negative": 13,
-        "neutral": 21
+        "positive": 6,
+        "negative": 7,
+        "neutral": 12
       },
       "items": [
         {
@@ -1812,9 +1800,9 @@
     },
     "000660.KS": {
       "counts24h": {
-        "positive": 25,
-        "negative": 7,
-        "neutral": 21
+        "positive": 17,
+        "negative": 4,
+        "neutral": 13
       },
       "items": [
         {
@@ -2301,9 +2289,9 @@
     },
     "TSLA": {
       "counts24h": {
-        "positive": 16,
-        "negative": 11,
-        "neutral": 14
+        "positive": 9,
+        "negative": 8,
+        "neutral": 7
       },
       "items": [
         {
@@ -2790,9 +2778,9 @@
     },
     "INTC": {
       "counts24h": {
-        "positive": 8,
-        "negative": 5,
-        "neutral": 10
+        "positive": 4,
+        "negative": 2,
+        "neutral": 2
       },
       "items": [
         {
@@ -3468,9 +3456,9 @@
     },
     "005930.KS": {
       "counts24h": {
-        "positive": 1,
-        "negative": 1,
-        "neutral": 8
+        "positive": 0,
+        "negative": 0,
+        "neutral": 1
       },
       "items": [
         {
@@ -3957,9 +3945,9 @@
     },
     "006400.KS": {
       "counts24h": {
-        "positive": 4,
-        "negative": 1,
-        "neutral": 2
+        "positive": 2,
+        "negative": 0,
+        "neutral": 0
       },
       "items": [
         {
@@ -4446,9 +4434,9 @@
     },
     "207940.KS": {
       "counts24h": {
-        "positive": 1,
+        "positive": 0,
         "negative": 0,
-        "neutral": 2
+        "neutral": 1
       },
       "items": [
         {
@@ -4882,50 +4870,14 @@
           "category": "수주·계약",
           "summary": "삼성바이오로직스, 유럽 제약사 위탁생산 계약 282억원 증액",
           "related": 0
-        },
-        {
-          "title": "Samsung C&T stock wins Singapore power plant contract on Dec. 18",
-          "source": "AD HOC NEWS",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOEp2N3dhNFZSQ2xacW5DUlVqTXhxQ3lyMEdMTmNBSmJDY1ZZcEZVRnRMNXpIQU1ZSWk0Z2tmVUYwbkdOUTBKaFNHeTM3bGwyVEVOUG5CbldmSmc3LVZtWEE3emc0cHNFUGVuOHFaTUJ3Zm5Wc2pxQURlSnJTNWJHekc5MTUtbWxPbUFEbjZZNThfZFo2a2ZSa0RnWGVqVVFDSTdfOUJoUllQMGQ4eEFLU3VrdlRNVGptQWhfYUxtUF9nZXdx?oc=5",
-          "publishedAt": "2026-12-23T00:51:55.000Z",
-          "lang": "en",
-          "sentiment": "positive",
-          "impact": "medium",
-          "category": "수주·계약",
-          "summary": "삼성물산이 싱가포르 발전소 계약을 따내 수주 실적이 늘어남",
-          "related": 0
-        },
-        {
-          "title": "Samsung Biologics expands European drug manufacturing contract by 28.2 billion won",
-          "source": "Chosunbiz",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPX0NXTzIxalR0OUw4d3dwaW9kV3M1TTBfcUNuVGl3WURGNC1zbkwzNGVaa1JJS0Z1SEVEUTRwTmVzOVpiR2tjRW94TEw3bHlRQVQtTnhZVWFueDRBcEZ3cjhBeUQ2ektPb1M4alRzZUNOcTBZeGNaNEthaUtzM0l6cdIBlAFBVV95cUxPY1hIVzNvZDg5QUFfTTVhTG9JMHJIeEEzalNyV3RwOUR6TGdSMVN6RWlSNjhnS0VPQldjOHlJU2RWd29SanJndTRocGlBdm1NckltZVlWVkVUSkV5aGVfU1gxWWdTVHUyelFiZlBCQ0U0bjVDOUQ3VUd0Rkg1M0dXVFJRa2FJVGJrMDhMMjJWaXZXYUZy?oc=5",
-          "publishedAt": "2026-12-23T00:11:00.000Z",
-          "lang": "en",
-          "sentiment": "positive",
-          "impact": "medium",
-          "category": "수주·계약",
-          "summary": "삼성바이오로직스가 유럽 의약품 위탁생산 계약을 282억원 규모로 확대",
-          "related": 1
-        },
-        {
-          "title": "Y-Biologics Targets 2027 Trial Entry for Next-Generation Cancer Immunotherapy",
-          "source": "Seoul Economic Daily",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONDgwUXlLa3hrOEhoV2prc2NnLUU1R1hDYmdQb1NCQTU4bUVjLURhRkNpeWJLang1cWgwX2hQbFZ6UWZZa3A0Z1M5ald1YlVwM195OTUtWjNCTi1Ca0V5YkR6MWI2Wk9SZ2FzSV8zT0ZLM3lqaGhjanVPa2RiU2FObXhYUk9tN192bkhNR1pRdm81TVE0VTNWMFpfcFE3UENr?oc=5",
-          "publishedAt": "2026-12-22T23:49:50.000Z",
-          "lang": "en",
-          "sentiment": "neutral",
-          "impact": "low",
-          "category": "제품·기술",
-          "summary": "Y-Biologics의 차세대 면역항암제 2027년 임상 진입 목표 소식",
-          "related": 0
         }
       ]
     },
     "CBRS": {
       "counts24h": {
         "positive": 0,
-        "negative": 2,
-        "neutral": 2
+        "negative": 1,
+        "neutral": 1
       },
       "items": [
         {

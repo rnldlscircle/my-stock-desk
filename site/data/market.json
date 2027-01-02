@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T18:26:40.209Z",
+  "updatedAt": "2027-01-02T02:22:05.367Z",
   "overview": [
     {
       "symbol": "^GSPC",
@@ -839,10 +839,14 @@
       "price": 1326.8,
       "changePct": -0.26,
       "weekPct": -0.71,
-      "monthPct": 0.09,
-      "marketState": "REGULAR",
+      "monthPct": -0.05,
+      "marketState": "CLOSED",
       "currency": "KRW",
       "spark": [
+        {
+          "d": "2026-11-19",
+          "c": 1330.4
+        },
         {
           "d": "2026-11-20",
           "c": 1334.79
@@ -958,42 +962,33 @@
         {
           "d": "2026-12-31",
           "c": 1333.61
-        },
-        {
-          "d": "2027-01-01",
-          "c": 1326.8
         }
       ],
       "tech": {
-        "ma20": 1329.58,
-        "ma50": 1333.75,
-        "ma200": 1419.39,
-        "vsMa20": -0.21,
-        "vsMa50": -0.52,
-        "vsMa200": -6.52,
-        "rsi": 45.83,
+        "ma20": 1329.18,
+        "ma50": 1333.59,
+        "ma200": 1420.23,
+        "vsMa20": -0.18,
+        "vsMa50": -0.51,
+        "vsMa200": -6.58,
+        "rsi": 45.82,
         "macd": {
-          "line": -0.11,
-          "signal": -0.02,
-          "hist": -0.09
+          "line": -0.06,
+          "signal": -0.11,
+          "hist": 0.05
         },
         "high52": 1554.48,
         "low52": 1311.71,
         "pos52": 6,
         "offHigh": -14.65,
         "volRatio": null,
-        "atr": 12.07,
-        "atrPct": 0.91,
-        "moveVsAtr": 0.29,
+        "atr": 12.47,
+        "atrPct": 0.94,
+        "moveVsAtr": 0.28,
         "upDownVol": null,
-        "score": -6,
+        "score": -4,
         "trend": "strong-down",
-        "signals": [
-          {
-            "type": "neg",
-            "text": "MACD 시그널 하향 돌파 (오늘)"
-          }
-        ],
+        "signals": [],
         "freshCross": null
       }
     },
@@ -1177,7 +1172,7 @@
       "changePct": 0,
       "weekPct": 12.82,
       "monthPct": -3.75,
-      "marketState": "REGULAR",
+      "marketState": "POSTPOST",
       "currency": "USD",
       "spark": [
         {
@@ -1341,7 +1336,7 @@
       "unit": "$",
       "name": "Crude Oil Feb 27",
       "price": 80.64,
-      "changePct": 5.61,
+      "changePct": null,
       "weekPct": -0.8,
       "monthPct": -7.3,
       "marketState": "CLOSED",
@@ -1488,7 +1483,7 @@
         "volRatio": 0.97,
         "atr": 3.18,
         "atrPct": 3.94,
-        "moveVsAtr": 1.42,
+        "moveVsAtr": null,
         "upDownVol": 0.52,
         "score": -2,
         "trend": "down",
@@ -1508,7 +1503,7 @@
       "unit": "$",
       "name": "Gold Feb 27",
       "price": 3588.9,
-      "changePct": 1.56,
+      "changePct": null,
       "weekPct": -0.82,
       "monthPct": -2.46,
       "marketState": "CLOSED",
@@ -1655,7 +1650,7 @@
         "volRatio": 0.86,
         "atr": 91.36,
         "atrPct": 2.55,
-        "moveVsAtr": 0.61,
+        "moveVsAtr": null,
         "upDownVol": 1.19,
         "score": -6,
         "trend": "strong-down",
