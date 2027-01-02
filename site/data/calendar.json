@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T02:37:23.469Z",
+  "updatedAt": "2027-01-02T05:13:44.889Z",
   "events": [
     {
       "id": "2024-08-07-INTC-dividend-43",
@@ -725,7 +725,7 @@
       "source": "Yahoo"
     },
     {
-      "id": "2026-12-10-m-macro-94",
+      "id": "2026-12-10-m-macro-95",
       "typeName": "매크로",
       "date": "2026-12-10",
       "time": "04:00",
@@ -853,6 +853,18 @@
       "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNYm1ub1BzU213ZFpOUkRsM1k4eVZJNmg4X3FjNjA1U3RERUJfN1F4Y0FYTUhQNHVmcldfV1B0VUdHWDBVSVc2djdwbWFoREUyUFdxZTY3OG5SRWdIZTVVaDBRb1JfakFRaWlMVlAxM2FHcjUxVFZ2U1JMcFZBcjZWSDY0ZXdnWkhDTTMyMWZmRXJrTWotWlpqYWx0d0pFOThEMl9DbHo2enV0cG1jWk1oZy1IMXZNV25hQnJnOUE0UXdvNG5wZWktTFQtWWtaMDhCSWZYY2Z3cGpvYnBybl80YUVNd1ZGenFDVTQxdw?oc=5",
       "source": "뉴스 추출",
       "addedAt": "2026-12-29T18:17:02.791Z"
+    },
+    {
+      "id": "2027-01-03-TSLA-earnings-94",
+      "typeName": "실적 발표",
+      "date": "2027-01-03",
+      "ticker": "TSLA",
+      "type": "earnings",
+      "title": "테슬라 테슬라 4분기 인도량 발표",
+      "detail": "기사: Tesla Q4 Deliveries: What to Watch for Saturday’s Report",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5nYTNhamZtaHBQeFUxVlR2WUYwbjExSEJpVW1vcTc4bGgyTG5jcXlZR19fenVneEljUlJ0RlhJYldsQ1VHSUZYUTRMVklyUzVxREV2X0xDS3hvWDBFaGJGVXRVOUNCRmYxLUZma2NmM08xMnFtU1E?oc=5",
+      "source": "뉴스 추출",
+      "addedAt": "2027-01-02T05:13:44.888Z"
     },
     {
       "id": "2027-01-04-TSLA-other-89",
